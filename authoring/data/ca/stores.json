@@ -14,7 +14,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.loblaws.ca/print-flyer"
     },
     {
       "id": "ca-sobeys",
@@ -28,7 +29,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.sobeys.com/en/flyer/"
     },
     {
       "id": "ca-metro",
@@ -42,7 +44,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.metro.ca/en/flyer"
     },
     {
       "id": "ca-walmart",
@@ -56,7 +59,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.walmart.ca/en/flyer"
     },
     {
       "id": "ca-no-frills",
@@ -70,7 +74,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.nofrills.ca/print-flyer"
     },
     {
       "id": "ca-costco",
@@ -84,7 +89,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.costco.ca/online-offers.html"
     },
     {
       "id": "ca-freshco",
@@ -98,7 +104,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://freshco.com/flyer/"
     },
     {
       "id": "ca-food-basics",
@@ -112,7 +119,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.foodbasics.ca/flyer"
     }
   ]
 }

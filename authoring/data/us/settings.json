@@ -9,5 +9,6 @@
     "fr"
   ],
   "adultMealCost": 4.5,
-  "kidMealCost": 2.8
+  "kidMealCost": 2.8,
+  "flyersUrl": "https://flipp.com/"
 }

@@ -14,7 +14,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://tienda.mercadona.es/"
     },
     {
       "id": "es-carrefour",
@@ -28,7 +29,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.carrefour.es/folletos"
     },
     {
       "id": "es-lidl",
@@ -42,7 +44,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.lidl.es/es/folletos"
     },
     {
       "id": "es-dia",
@@ -56,7 +59,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.dia.es/folletos"
     },
     {
       "id": "es-alcampo",
@@ -70,7 +74,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.alcampo.es/"
     },
     {
       "id": "es-eroski",
@@ -84,7 +89,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.eroski.es/folletos/"
     },
     {
       "id": "es-aldi",
@@ -98,7 +104,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.aldi.es/ofertas.html"
     },
     {
       "id": "es-consum",
@@ -112,7 +119,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.consum.es/folletos"
     }
   ]
 }

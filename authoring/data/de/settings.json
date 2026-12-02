@@ -9,5 +9,6 @@
     "fr"
   ],
   "adultMealCost": 3.2,
-  "kidMealCost": 2
+  "kidMealCost": 2,
+  "flyersUrl": "https://www.kaufda.de/"
 }

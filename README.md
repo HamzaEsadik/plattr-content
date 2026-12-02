@@ -33,7 +33,7 @@ http://localhost:4321. It runs on this Mac only and needs the app repository nex
   diets, allergens and the cost per serving update as you type.
 - **Ingredients & prices:** change the Lidl price in the table and press Enter, or open an
   ingredient for its names, nutrition per 100 g, allergens and the real price at each store.
-- **Offers:** the week's real offers from the store flyers: store, ingredient, offer price and
+- **Offers:** links to each store's offers page and a site with all the flyers, then the week's real offers from the store flyers: store, ingredient, offer price and
   dates. The regular price and the % off show next to each one. Copy last week's offers to start
   the next week, and choose which week the app shows.
 - **Stores:** the order users see when they pick their stores (↑ ↓), each store's price level

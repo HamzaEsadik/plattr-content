@@ -14,7 +14,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.tesco.com/groceries/en-GB/promotions"
     },
     {
       "id": "gb-sainsbury-s",
@@ -28,7 +29,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.sainsburys.co.uk/gol-ui/features/offers"
     },
     {
       "id": "gb-asda",
@@ -42,7 +44,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.asda.com/groceries/rollback"
     },
     {
       "id": "gb-aldi",
@@ -56,7 +59,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.aldi.co.uk/specialbuys"
     },
     {
       "id": "gb-morrisons",
@@ -70,7 +74,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://groceries.morrisons.com/"
     },
     {
       "id": "gb-lidl",
@@ -84,7 +89,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.lidl.co.uk/"
     },
     {
       "id": "gb-co-op",
@@ -98,7 +104,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.coop.co.uk/offers"
     },
     {
       "id": "gb-waitrose",
@@ -112,7 +119,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.waitrose.com/ecom/shop/browse/offers"
     }
   ]
 }

@@ -203,6 +203,7 @@ async function api(request, response, parts, country) {
     if (ranks.some((rank) => !Number.isInteger(rank) || rank < 1) || new Set(ranks).size !== ranks.length) problems.push('Every store needs its own position.');
     for (const store of stores.stores) {
       if (!(store.factor > 0.5 && store.factor < 2)) problems.push(`${store.name}: the price level must be between 0.5 and 2.`);
+      if (store.offersUrl !== undefined && !/^https:\/\/\S+$/.test(store.offersUrl)) problems.push(`${store.name}: the offers page must start with https://`);
       if (store.pricesCheckedOn !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(store.pricesCheckedOn)) problems.push(`${store.name}: the checked date must look like 2026-12-01.`);
     }
     if (problems.length > 0) return send(response, 422, { problems });
@@ -211,12 +212,14 @@ async function api(request, response, parts, country) {
   }
 
   if (resource === 'settings' && request.method === 'PUT') {
-    const { enabled, adultMealCost, kidMealCost } = await body(request);
+    const { enabled, adultMealCost, kidMealCost, flyersUrl } = await body(request);
     const problems = [];
+    if (flyersUrl !== undefined && !/^https:\/\/\S+$/.test(flyersUrl)) problems.push('The flyer site must start with https://');
     if (!(adultMealCost > 0) || !(kidMealCost > 0)) problems.push('Meal costs must be above 0.');
     if (enabled === true && data.recipes.length === 0) problems.push('A country needs recipes before it can be switched on.');
     if (problems.length > 0) return send(response, 422, { problems });
-    saveSettings(country, { ...data.settings, enabled: enabled === true, adultMealCost, kidMealCost });
+    const { flyersUrl: _previous, ...rest } = data.settings;
+    saveSettings(country, { ...rest, enabled: enabled === true, adultMealCost, kidMealCost, ...(flyersUrl ? { flyersUrl } : {}) });
     return send(response, 200, {});
   }
 

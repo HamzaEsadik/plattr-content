@@ -9,5 +9,6 @@
     "fr"
   ],
   "adultMealCost": 3.5,
-  "kidMealCost": 2.2
+  "kidMealCost": 2.2,
+  "flyersUrl": "https://www.bonial.fr/"
 }

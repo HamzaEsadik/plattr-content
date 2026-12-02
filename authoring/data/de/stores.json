@@ -7,56 +7,64 @@
       "name": "Edeka",
       "rank": 1,
       "factor": 1.2,
-      "aisleOrder": "produce|meat-fish|dairy-eggs|bakery|pantry|frozen"
+      "aisleOrder": "produce|meat-fish|dairy-eggs|bakery|pantry|frozen",
+      "offersUrl": "https://www.edeka.de/angebote/"
     },
     {
       "id": "de-rewe",
       "name": "Rewe",
       "rank": 2,
       "factor": 1.18,
-      "aisleOrder": "produce|meat-fish|dairy-eggs|bakery|pantry|frozen"
+      "aisleOrder": "produce|meat-fish|dairy-eggs|bakery|pantry|frozen",
+      "offersUrl": "https://www.rewe.de/angebote/"
     },
     {
       "id": "de-lidl",
       "name": "Lidl",
       "rank": 3,
       "factor": 1,
-      "aisleOrder": "produce|bakery|dairy-eggs|meat-fish|pantry|frozen"
+      "aisleOrder": "produce|bakery|dairy-eggs|meat-fish|pantry|frozen",
+      "offersUrl": "https://www.lidl.de/c/online-prospekte/s10005610"
     },
     {
       "id": "de-aldi-sued",
       "name": "Aldi Süd",
       "rank": 4,
       "factor": 0.99,
-      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen"
+      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen",
+      "offersUrl": "https://www.aldi-sued.de/de/angebote.html"
     },
     {
       "id": "de-aldi-nord",
       "name": "Aldi Nord",
       "rank": 5,
       "factor": 0.99,
-      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen"
+      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen",
+      "offersUrl": "https://www.aldi-nord.de/angebote.html"
     },
     {
       "id": "de-kaufland",
       "name": "Kaufland",
       "rank": 6,
       "factor": 1.03,
-      "aisleOrder": "produce|bakery|meat-fish|dairy-eggs|frozen|pantry"
+      "aisleOrder": "produce|bakery|meat-fish|dairy-eggs|frozen|pantry",
+      "offersUrl": "https://filiale.kaufland.de/angebote/aktuelle-woche.html"
     },
     {
       "id": "de-netto",
       "name": "Netto",
       "rank": 7,
       "factor": 1.01,
-      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen"
+      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen",
+      "offersUrl": "https://www.netto-online.de/filialangebote"
     },
     {
       "id": "de-penny",
       "name": "Penny",
       "rank": 8,
       "factor": 1.02,
-      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen"
+      "aisleOrder": "produce|bakery|pantry|dairy-eggs|meat-fish|frozen",
+      "offersUrl": "https://www.penny.de/angebote"
     }
   ]
 }

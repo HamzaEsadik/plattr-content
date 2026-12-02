@@ -496,6 +496,7 @@ function settingsPanel() {
       field(`Per child meal ${sym()}`, number(settings.kidMealCost, (value) => (settings.kidMealCost = value), '0.05')),
       field('Currency', h('input', { value: settings.currency, disabled: true })),
       field('Languages', h('input', { value: settings.languages.join(', '), disabled: true }))),
+    field('Site with all the store flyers', h('input', { value: settings.flyersUrl, placeholder: 'https://…', onInput: (event) => (event.target.value.trim() ? (settings.flyersUrl = event.target.value.trim()) : delete settings.flyersUrl) })),
     h('div', { class: 'actions' }, h('button', {
       class: 'btn primary',
       onClick: async () => {
@@ -524,13 +525,16 @@ function storesPanel() {
     h('h2', {}, 'Stores'),
     h('p', { class: 'hint' }, `The price level turns the ${base()} price into an estimate for each store: 1.00 is the same, 1.18 is 18 % more expensive. Prices you type for a store always win over the estimate.`),
     h('p', { class: 'hint' }, 'The order here is the order users see when they pick their stores. Put the most popular first.'),
-    h('table', {}, h('tr', {}, h('th', {}, '#'), h('th', {}, 'Store'), h('th', {}, 'Price level'), h('th', { class: 'num' }, 'Real prices'), h('th', {}, 'Real prices checked on'), h('th', {})),
+    h('table', {}, h('tr', {}, h('th', {}, '#'), h('th', {}, 'Store'), h('th', {}, 'Price level'), h('th', { class: 'num' }, 'Real prices'), h('th', {}, 'Real prices checked on'), h('th', {}, 'Offers page'), h('th', {})),
       stores.stores.map((store, index) => h('tr', {},
         h('td', { class: 'hint' }, index + 1),
         h('td', {}, store.name),
         h('td', { style: 'width:120px' }, number(store.factor, (value) => (store.factor = value), '0.01')),
         h('td', { class: 'num' }, `${realCount(store)} of ${data.ingredients.length}`),
         h('td', { style: 'width:190px' }, h('input', { type: 'date', value: store.pricesCheckedOn, onInput: (event) => (event.target.value ? (store.pricesCheckedOn = event.target.value) : delete store.pricesCheckedOn) })),
+        h('td', { style: 'width:240px' }, h('div', { style: 'display:flex;gap:6px;align-items:center' },
+          h('input', { value: store.offersUrl, placeholder: 'https://…', onInput: (event) => (event.target.value.trim() ? (store.offersUrl = event.target.value.trim()) : delete store.offersUrl) }),
+          store.offersUrl ? h('a', { href: store.offersUrl, target: '_blank', rel: 'noopener', title: 'Open' }, '↗') : null)),
         h('td', {},
           h('button', { class: 'icon', title: 'Move up', disabled: index === 0, onClick: () => moveStore(stores, index, -1) }, '↑'),
           h('button', { class: 'icon', title: 'Move down', disabled: index === stores.stores.length - 1, onClick: () => moveStore(stores, index, 1) }, '↓'))))),
@@ -649,6 +653,12 @@ function offersView() {
       h('button', { class: 'btn', onClick: () => openOfferWeek(addDays(offerWeek, 7)) }, 'Next week →'),
       h('span', { class: offerWeek === live ? 'ok' : 'hint' }, offerWeek === live ? '● This week is shown in the app' : `The app shows the week of ${live}`),
       offerWeek === live ? null : h('button', { class: 'btn', onClick: setLive }, 'Show this week in the app')),
+    h('h3', {}, 'Where to find this week’s offers'),
+    h('div', { class: 'chips' },
+      data.settings.flyersUrl ? h('a', { class: 'chip all', href: data.settings.flyersUrl, target: '_blank', rel: 'noopener' }, `All flyers: ${new URL(data.settings.flyersUrl).hostname.replace(/^www\./, '')} ↗`) : null,
+      data.stores.stores.filter((store) => store.offersUrl).map((store) =>
+        h('a', { class: 'chip', href: store.offersUrl, target: '_blank', rel: 'noopener', title: store.offersUrl }, `${store.name} ↗`))),
+    h('p', { class: 'hint' }, 'Some stores ask you to pick a branch first, because offers differ by region. Change a link under Stores.'),
     options,
     h('table', { style: 'margin-top:12px' },
       h('tr', {}, h('th', {}, 'Store'), h('th', {}, 'Ingredient'), h('th', { class: 'num' }, 'Regular'), h('th', {}, `Offer ${sym()}`), h('th', { class: 'num' }, 'Off'), h('th', {}, 'From'), h('th', {}, 'To'), h('th', {}, 'Label'), h('th', {})),
@@ -707,7 +717,8 @@ document.getElementById('tabs').addEventListener('click', (event) => {
 
 countries = await (await fetch('/api/countries')).json();
 const savedCountry = localStorage.getItem('plattr-editor-country');
-country = countries.some((item) => item.code === savedCountry) ? savedCountry : (countries.find((item) => item.settings.enabled) ?? countries[0])?.code;
+const preferred = countries.find((item) => item.code === 'de' && item.settings.enabled) ?? countries.find((item) => item.settings.enabled) ?? countries[0];
+country = countries.some((item) => item.code === savedCountry) ? savedCountry : preferred?.code;
 const picker = document.getElementById('country');
 picker.replaceChildren(...countries.map((item) => h('option', { value: item.code, selected: item.code === country }, `${item.settings.country} · ${item.settings.currency}${item.settings.enabled ? '' : ' (off)'}`)));
 picker.addEventListener('change', async () => {

@@ -14,7 +14,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.walmart.com/shop/deals"
     },
     {
       "id": "us-kroger",
@@ -28,7 +29,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.kroger.com/weeklyad"
     },
     {
       "id": "us-costco",
@@ -42,7 +44,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.costco.com/warehouse-savings.html"
     },
     {
       "id": "us-aldi",
@@ -56,7 +59,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.aldi.us/weekly-specials/"
     },
     {
       "id": "us-target",
@@ -70,7 +74,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.target.com/weekly-ad"
     },
     {
       "id": "us-safeway",
@@ -84,7 +89,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.safeway.com/weeklyad"
     },
     {
       "id": "us-trader-joe-s",
@@ -98,7 +104,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.traderjoes.com/home/products/category/whats-new"
     },
     {
       "id": "us-whole-foods",
@@ -112,7 +119,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.wholefoodsmarket.com/sales-flyer"
     }
   ]
 }

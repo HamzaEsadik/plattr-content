@@ -14,7 +14,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.e.leclerc/prospectus"
     },
     {
       "id": "fr-carrefour",
@@ -28,7 +29,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.carrefour.fr/promotions"
     },
     {
       "id": "fr-intermarche",
@@ -42,7 +44,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.intermarche.com/catalogues"
     },
     {
       "id": "fr-auchan",
@@ -56,7 +59,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.auchan.fr/"
     },
     {
       "id": "fr-super-u",
@@ -70,7 +74,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.magasins-u.com/catalogues"
     },
     {
       "id": "fr-lidl",
@@ -84,7 +89,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.lidl.fr/"
     },
     {
       "id": "fr-aldi",
@@ -98,7 +104,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.aldi.fr/"
     },
     {
       "id": "fr-monoprix",
@@ -112,7 +119,8 @@
         "meat-fish",
         "pantry",
         "frozen"
-      ]
+      ],
+      "offersUrl": "https://www.monoprix.fr/promotions"
     }
   ]
 }
