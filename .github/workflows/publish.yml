@@ -1,0 +1,54 @@
+name: publish
+
+on:
+  push:
+    branches: [main]
+    paths: ['public/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the manifest and every file it lists against its SHA-256 (CD-02, CD-04)
+        working-directory: public
+        run: |
+          set -euo pipefail
+          jq -e '.schemaVersion == 1 and (.countries | length) > 0' manifest.json > /dev/null
+          jq -r '.countries[].files[] | "\(.sha256)  \(.url)"' manifest.json | sha256sum --check --strict
+      - name: Check that every website page the app links to exists (NF-S-03)
+        working-directory: public
+        run: |
+          set -euo pipefail
+          for lang in en de es fr; do
+            for page in "" privacy/ terms/ faq/ support/; do
+              test -f "$lang/${page}index.html"
+            done
+          done
+
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4
