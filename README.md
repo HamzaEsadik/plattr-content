@@ -12,7 +12,7 @@ estimate. **Offers are only the ones you enter**: with none, the app shows no de
 
 | Path                      | Content                                                                         |
 | ------------------------- | ------------------------------------------------------------------------------- |
-| `authoring/data/`         | The source: ingredients, stores and one JSON file per recipe, in four languages. |
+| `authoring/data/<country>/` | The source per country: settings, ingredients, stores, offers and one JSON file per recipe. |
 | `sheets/<country>/*.csv`  | Generated from `authoring/`, one CSV per spreadsheet tab. What the tools check. |
 | `public/manifest.json`    | Generated. Every country's files with their SHA-256 and `contentVersion`.       |
 | `public/<country>/*.json` | Generated. `stores`, `ingredients`, `products`, `recipes`, `deals-YYYY-WW`.     |
@@ -36,11 +36,18 @@ http://localhost:4321. It runs on this Mac only and needs the app repository nex
 - **Offers:** the week's real offers from the store flyers: store, ingredient, offer price and
   dates. The regular price and the % off show next to each one. Copy last week's offers to start
   the next week, and choose which week the app shows.
-- **Stores:** each store's price level compared with Lidl, and when its real prices were checked.
+- **Stores:** the order users see when they pick their stores (↑ ↓), each store's price level
+  compared with the base store (level 1.00), and when its real prices were checked.
+
+**Countries are separate.** Pick the country at the top right. Each country has its own stores,
+ingredients, prices, offers and recipes, and a phone only loads its own country. To add a country,
+copy `authoring/data/de` to a new two-letter folder (for example `at`), change `settings.json`
+(country, currency, languages, `enabled: false` until it is ready) and replace the stores, then
+edit it in the editor. Its sheets go to `sheets/<country>/`.
 - **Check & publish:** Check runs every content rule; Publish checks again, builds `public/`,
   commits and pushes. Users get the changes on their next app start.
 
-Everything is saved in `authoring/data/` (one JSON file per recipe). Nutrition per serving is
+Everything is saved in `authoring/data/<country>/` (one JSON file per recipe). Nutrition per serving is
 computed from the ingredients, and the `highProtein`, `lowCalorie` and `quick` labels follow
 from it.
 

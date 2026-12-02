@@ -1,0 +1,13 @@
+{
+  "country": "DE",
+  "enabled": true,
+  "currency": "EUR",
+  "languages": [
+    "en",
+    "de",
+    "es",
+    "fr"
+  ],
+  "adultMealCost": 3.2,
+  "kidMealCost": 2
+}

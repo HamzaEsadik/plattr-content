@@ -1,9 +1,9 @@
-id,name,aisleOrder
-de-lidl,Lidl,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
-de-aldi-sued,Aldi Süd,produce|bakery|pantry|dairy-eggs|meat-fish|frozen
-de-rewe,Rewe,produce|meat-fish|dairy-eggs|bakery|pantry|frozen
-de-edeka,Edeka,produce|meat-fish|dairy-eggs|bakery|pantry|frozen
-de-kaufland,Kaufland,produce|bakery|meat-fish|dairy-eggs|frozen|pantry
-de-penny,Penny,produce|bakery|pantry|dairy-eggs|meat-fish|frozen
-de-netto,Netto,produce|bakery|pantry|dairy-eggs|meat-fish|frozen
-de-aldi-nord,Aldi Nord,produce|bakery|pantry|dairy-eggs|meat-fish|frozen
+id,name,rank,aisleOrder
+de-edeka,Edeka,1,produce|meat-fish|dairy-eggs|bakery|pantry|frozen
+de-rewe,Rewe,2,produce|meat-fish|dairy-eggs|bakery|pantry|frozen
+de-lidl,Lidl,3,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+de-aldi-sued,Aldi Süd,4,produce|bakery|pantry|dairy-eggs|meat-fish|frozen
+de-aldi-nord,Aldi Nord,5,produce|bakery|pantry|dairy-eggs|meat-fish|frozen
+de-kaufland,Kaufland,6,produce|bakery|meat-fish|dairy-eggs|frozen|pantry
+de-netto,Netto,7,produce|bakery|pantry|dairy-eggs|meat-fish|frozen
+de-penny,Penny,8,produce|bakery|pantry|dairy-eggs|meat-fish|frozen

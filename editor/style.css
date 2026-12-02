@@ -32,6 +32,7 @@ nav button {
 }
 nav button.active { background: var(--bg); color: var(--ink); font-weight: 600; }
 .status { margin-left: auto; color: var(--muted); font-size: 13px; }
+.country { width: auto; font-weight: 600; }
 
 main { padding: 20px; }
 .split { display: grid; grid-template-columns: 320px 1fr; gap: 20px; align-items: start; }

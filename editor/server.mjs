@@ -11,6 +11,7 @@ import { buildSheets } from '../authoring/build.mjs';
 import { dealProblems, ingredientProblems, isId, isMonday, recipeProblems } from '../authoring/lib.mjs';
 import {
   deleteRecipe,
+  listCountries,
   loadData,
   recipeExists,
   saveDeals,
@@ -132,9 +133,13 @@ function send(response, status, value) {
   response.end(JSON.stringify(value));
 }
 
-async function api(request, response, parts) {
+async function api(request, response, parts, country) {
   const [resource, id] = parts;
-  const data = loadData();
+  if (request.method === 'GET' && resource === 'countries') {
+    return send(response, 200, listCountries().map((code) => ({ code, settings: loadData(code).settings })));
+  }
+  if (!listCountries().includes(country)) return send(response, 404, { problems: [`Unknown country "${country}"`] });
+  const data = loadData(country);
 
   if (request.method === 'GET' && resource === 'data') {
     return send(response, 200, { ...data, usage: usage(data), status: status() });
@@ -145,15 +150,15 @@ async function api(request, response, parts) {
       const { recipe, previousId } = await body(request);
       const byId = new Map(data.ingredients.map((item) => [item.id, item]));
       const problems = recipeProblems(recipe, byId);
-      if (recipe.id !== previousId && recipeExists(recipe.id)) problems.push(`A recipe with the id "${recipe.id}" already exists.`);
+      if (recipe.id !== previousId && recipeExists(country, recipe.id)) problems.push(`A recipe with the id "${recipe.id}" already exists.`);
       if (problems.length > 0) return send(response, 422, { problems });
       const previous = data.recipes.find((item) => item.id === (previousId ?? recipe.id));
       const saved = { ...recipe, version: previous === undefined ? 1 : sameContent(previous, recipe) ? previous.version : (previous.version ?? 1) + 1 };
-      saveRecipe(saved, previousId);
+      saveRecipe(country, saved, previousId);
       return send(response, 200, { recipe: saved });
     }
     if (request.method === 'DELETE') {
-      deleteRecipe(id);
+      deleteRecipe(country, id);
       return send(response, 200, {});
     }
   }
@@ -174,7 +179,7 @@ async function api(request, response, parts) {
       if (renamed && (usage(data)[previousId] ?? []).length > 0) problems.push('The id of an ingredient that recipes use cannot change.');
       if (problems.length > 0) return send(response, 422, { problems });
       const rest = data.ingredients.filter((item) => item.id !== (previousId ?? ingredient.id));
-      saveIngredients([...rest, ingredient]);
+      saveIngredients(country, [...rest, ingredient]);
       return send(response, 200, { ingredient });
     }
     if (request.method === 'DELETE') {
@@ -183,7 +188,7 @@ async function api(request, response, parts) {
       if (data.ingredients.find((item) => item.id === id)?.pantryChipRank || data.ingredients.find((item) => item.id === id)?.oftenDislikedRank) {
         return send(response, 422, { problems: ['This ingredient is one of the onboarding chips and cannot be deleted.'] });
       }
-      saveIngredients(data.ingredients.filter((item) => item.id !== id));
+      saveIngredients(country, data.ingredients.filter((item) => item.id !== id));
       return send(response, 200, {});
     }
   }
@@ -193,12 +198,14 @@ async function api(request, response, parts) {
     const problems = [];
     if (!isMonday(stores.dealsWeek)) problems.push('The offers week must start on a Monday.');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(stores.pricesUpdatedAt ?? '')) problems.push('The estimate date must look like 2026-12-01.');
+    const ranks = stores.stores.map((store) => store.rank);
+    if (ranks.some((rank) => !Number.isInteger(rank) || rank < 1) || new Set(ranks).size !== ranks.length) problems.push('Every store needs its own position.');
     for (const store of stores.stores) {
       if (!(store.factor > 0.5 && store.factor < 2)) problems.push(`${store.name}: the price level must be between 0.5 and 2.`);
       if (store.pricesCheckedOn !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(store.pricesCheckedOn)) problems.push(`${store.name}: the checked date must look like 2026-12-01.`);
     }
     if (problems.length > 0) return send(response, 422, { problems });
-    saveStores(stores);
+    saveStores(country, stores);
     return send(response, 200, { stores });
   }
 
@@ -216,7 +223,7 @@ async function api(request, response, parts) {
       if (overlapping) seen.add(key);
     });
     if (problems.length > 0) return send(response, 422, { problems });
-    saveDeals(deals.map(({ store, ingredient, price, from, to, label }) => ({ store, ingredient, price, from, to, ...(label?.trim() ? { label: label.trim() } : {}) })));
+    saveDeals(country, deals.map(({ store, ingredient, price, from, to, label }) => ({ store, ingredient, price, from, to, ...(label?.trim() ? { label: label.trim() } : {}) })));
     return send(response, 200, {});
   }
 
@@ -233,7 +240,8 @@ const server = createServer(async (request, response) => {
   try {
     const url = new URL(request.url ?? '/', `http://localhost:${PORT}`);
     if (url.pathname.startsWith('/api/')) {
-      return await api(request, response, url.pathname.slice(5).split('/').map(decodeURIComponent));
+      const country = url.searchParams.get('country') ?? listCountries()[0];
+      return await api(request, response, url.pathname.slice(5).split('/').map(decodeURIComponent), country);
     }
     const entry = STATIC[url.pathname];
     if (entry === undefined || request.method !== 'GET') {

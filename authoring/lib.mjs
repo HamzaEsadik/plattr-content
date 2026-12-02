@@ -226,7 +226,7 @@ export function dealProblems(deal, ingredientsById, storesById) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(deal.from ?? '') || !/^\d{4}-\d{2}-\d{2}$/.test(deal.to ?? '')) problems.push('Enter both dates.');
   else if (deal.from > deal.to) problems.push('The offer cannot end before it starts.');
   if (store && ingredient && deal.price >= storePrice(ingredient, store)) {
-    problems.push(`The offer price must be below the regular price (€${storePrice(ingredient, store).toFixed(2)}).`);
+    problems.push(`The offer price must be below the regular price (${storePrice(ingredient, store).toFixed(2)}).`);
   }
   return problems;
 }

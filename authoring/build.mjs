@@ -1,4 +1,4 @@
-// Writes sheets/de/*.csv from authoring/data.
+// Writes sheets/<country>/*.csv from authoring/data/<country>.
 // node authoring/build.mjs [--deals-week 2026-12-07]
 
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -6,10 +6,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { LANGS, addDays, dealsOfWeek, derivedTags, isMonday, nutritionOf, storePrice } from './lib.mjs';
-import { loadData } from './store.mjs';
+import { listCountries, loadData } from './store.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const out = path.join(here, '..', 'sheets', 'de');
 
 function csv(rows, columns) {
   const cell = (value) => {
@@ -26,8 +25,9 @@ export function nextMonday(today = new Date()) {
   return date.toISOString().slice(0, 10);
 }
 
-export function buildSheets({ dealsWeek } = {}) {
-  const { ingredients, stores, deals, recipes } = loadData();
+export function buildCountry(country, { dealsWeek } = {}) {
+  const { settings, ingredients, stores, deals, recipes } = loadData(country);
+  const out = path.join(here, '..', 'sheets', country);
   const ingredientsById = new Map(ingredients.map((item) => [item.id, item]));
   const dealsMonday = dealsWeek ?? stores.dealsWeek ?? nextMonday();
 
@@ -113,15 +113,15 @@ export function buildSheets({ dealsWeek } = {}) {
   mkdirSync(out, { recursive: true });
   const write = (name, rows, columns) => writeFileSync(path.join(out, `${name}.csv`), csv(rows, columns));
   write('settings', [
-    { key: 'country', value: 'DE' },
-    { key: 'enabled', value: 'TRUE' },
-    { key: 'currency', value: 'EUR' },
-    { key: 'languages', value: LANGS.join('|') },
-    { key: 'adultMealCost', value: '3.20' },
-    { key: 'kidMealCost', value: '2.00' },
+    { key: 'country', value: settings.country },
+    { key: 'enabled', value: settings.enabled ? 'TRUE' : 'FALSE' },
+    { key: 'currency', value: settings.currency },
+    { key: 'languages', value: (settings.languages ?? LANGS).join('|') },
+    { key: 'adultMealCost', value: settings.adultMealCost.toFixed(2) },
+    { key: 'kidMealCost', value: settings.kidMealCost.toFixed(2) },
     { key: 'dealsWeek', value: dealsMonday },
   ], ['key', 'value']);
-  write('stores', stores.stores.map(({ id, name, aisleOrder }) => ({ id, name, aisleOrder })), ['id', 'name', 'aisleOrder']);
+  write('stores', stores.stores.map(({ id, name, rank, aisleOrder }) => ({ id, name, rank, aisleOrder })), ['id', 'name', 'rank', 'aisleOrder']);
   write('ingredients', ingredientRows, ['id', 'name', 'aisle', 'baseUnit', 'gramsPerPiece', 'gramsPerMl', 'allergens', 'flags', 'proteinGroup', 'pantryChipRank', 'defaultPantryStaple', 'oftenDislikedRank', 'pantryDurable']);
   write('products', productRows, ['id', 'storeId', 'ingredientId', 'packQty', 'packUnit', 'price', 'updatedAt']);
   write('deals', dealRows, ['productId', 'dealPrice', 'validFrom', 'validTo', 'label']);
@@ -135,10 +135,20 @@ export function buildSheets({ dealsWeek } = {}) {
 
   const bySlot = {};
   for (const recipe of recipes) for (const slot of recipe.slots) bySlot[slot] = (bySlot[slot] ?? 0) + 1;
-  return `${recipes.length} recipes ${JSON.stringify(bySlot)}, ${ingredients.length} ingredients, ${productRows.length} products, ${dealRows.length} deals for the week of ${dealsMonday} (to ${addDays(dealsMonday, 6)})`;
+  return `${settings.country}: ${recipes.length} recipes ${JSON.stringify(bySlot)}, ${ingredients.length} ingredients, ${productRows.length} products, ${dealRows.length} deals for the week of ${dealsMonday} (to ${addDays(dealsMonday, 6)})`;
+}
+
+/** Every country; `dealsWeek` only overrides the week of a single-country build. */
+export function buildSheets() {
+  return listCountries().map((country) => buildCountry(country)).join('\n');
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const index = process.argv.indexOf('--deals-week');
-  console.log(buildSheets(index === -1 ? {} : { dealsWeek: process.argv[index + 1] }));
+  const countryIndex = process.argv.indexOf('--country');
+  if (countryIndex !== -1) {
+    console.log(buildCountry(process.argv[countryIndex + 1], index === -1 ? {} : { dealsWeek: process.argv[index + 1] }));
+  } else {
+    console.log(buildSheets());
+  }
 }
