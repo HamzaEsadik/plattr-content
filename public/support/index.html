@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Plattr</title>
+<link rel="canonical" href="https://hamzaesadik.github.io/plattr-content/en/support/">
+<script>
+(function () {
+  var supported = ["en","de","es","fr"];
+  var languages = navigator.languages || [navigator.language || 'en'];
+  for (var i = 0; i < languages.length; i++) {
+    var code = String(languages[i]).slice(0, 2).toLowerCase();
+    if (supported.indexOf(code) !== -1) {
+      location.replace("https://hamzaesadik.github.io/plattr-content/en/support/".replace('/en/', '/' + code + '/'));
+      return;
+    }
+  }
+  location.replace("https://hamzaesadik.github.io/plattr-content/en/support/");
+})();
+</script>
+<meta http-equiv="refresh" content="2; url=https://hamzaesadik.github.io/plattr-content/en/support/">
+</head>
+<body>
+<p><a href="https://hamzaesadik.github.io/plattr-content/en/support/">Plattr</a></p>
+</body>
+</html>
