@@ -5,19 +5,11 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { LANGS, derivedTags, nutritionOf } from './lib.mjs';
+import { LANGS, addDays, dealsOfWeek, derivedTags, isMonday, nutritionOf, storePrice } from './lib.mjs';
 import { loadData } from './store.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const out = path.join(here, '..', 'sheets', 'de');
-
-function hash(text) {
-  let value = 2166136261;
-  for (const char of text) {
-    value = Math.imul(value ^ char.codePointAt(0), 16777619) >>> 0;
-  }
-  return value / 4294967295;
-}
 
 function csv(rows, columns) {
   const cell = (value) => {
@@ -28,12 +20,6 @@ function csv(rows, columns) {
   return `${[columns.join(','), ...rows.map((row) => columns.map((key) => cell(row[key])).join(','))].join('\n')}\n`;
 }
 
-function priceAt(base, store, ingredientId) {
-  const jitter = 1 + (hash(`${store.id}:${ingredientId}`) - 0.5) * 0.08;
-  const raw = base * store.factor * jitter;
-  return Math.max(0.19, Math.round(raw * 10) / 10 - 0.01).toFixed(2);
-}
-
 export function nextMonday(today = new Date()) {
   const date = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()));
   date.setUTCDate(date.getUTCDate() + ((8 - date.getUTCDay()) % 7 || 7));
@@ -41,7 +27,7 @@ export function nextMonday(today = new Date()) {
 }
 
 export function buildSheets({ dealsWeek } = {}) {
-  const { ingredients, stores, recipes } = loadData();
+  const { ingredients, stores, deals, recipes } = loadData();
   const ingredientsById = new Map(ingredients.map((item) => [item.id, item]));
   const dealsMonday = dealsWeek ?? stores.dealsWeek ?? nextMonday();
 
@@ -70,37 +56,26 @@ export function buildSheets({ dealsWeek } = {}) {
   const productRows = [];
   for (const store of stores.stores) {
     for (const item of ingredients) {
-      const { qty, unit, price } = item.pack;
+      const { qty, unit } = item.pack;
       productRows.push({
         id: `${store.id}-${item.id}-${String(qty).replace('.', 'p')}${unit}`,
         storeId: store.id,
         ingredientId: item.id,
         packQty: qty,
         packUnit: unit,
-        price: priceAt(price, store, item.id),
-        updatedAt: stores.pricesUpdatedAt,
+        price: storePrice(item, store).toFixed(2),
+        updatedAt: item.storePrices?.[store.id] !== undefined ? (store.pricesCheckedOn ?? stores.pricesUpdatedAt) : stores.pricesUpdatedAt,
       });
     }
   }
 
-  const monday = new Date(`${dealsMonday}T00:00:00Z`);
-  if (Number.isNaN(monday.getTime()) || monday.getUTCDay() !== 1) {
-    throw new Error(`The deals week must start on a Monday, got ${dealsMonday}`);
-  }
-  const saturday = new Date(monday.getTime() + 5 * 86400000).toISOString().slice(0, 10);
-  const dealRows = [];
-  for (const store of stores.stores) {
-    const picks = stores.dealCandidates
-      .filter((id) => ingredientsById.has(id))
-      .sort((a, b) => hash(`${dealsMonday}:${store.id}:${a}`) - hash(`${dealsMonday}:${store.id}:${b}`))
-      .slice(0, 6);
-    for (const ingredientId of picks) {
-      const product = productRows.find((row) => row.storeId === store.id && row.ingredientId === ingredientId);
-      const off = 0.2 + Math.floor(hash(`${dealsMonday}:${product.id}`) * 4) * 0.05;
-      const dealPrice = Math.max(0.19, Math.round(Number(product.price) * (1 - off) * 10) / 10 - 0.01);
-      dealRows.push({ productId: product.id, dealPrice: dealPrice.toFixed(2), validFrom: dealsMonday, validTo: saturday });
-    }
-  }
+  if (!isMonday(dealsMonday)) throw new Error(`The deals week must start on a Monday, got ${dealsMonday}`);
+  const productFor = new Map(productRows.map((row) => [`${row.storeId}|${row.ingredientId}`, row]));
+  const dealRows = dealsOfWeek(deals, dealsMonday).map((deal) => {
+    const product = productFor.get(`${deal.store}|${deal.ingredient}`);
+    if (product === undefined) throw new Error(`No product for the offer on ${deal.ingredient} at ${deal.store}`);
+    return { productId: product.id, dealPrice: deal.price.toFixed(2), validFrom: deal.from, validTo: deal.to, label: deal.label };
+  });
 
   const recipeRows = [];
   const recipeIngredientRows = [];
@@ -144,11 +119,15 @@ export function buildSheets({ dealsWeek } = {}) {
     { key: 'languages', value: LANGS.join('|') },
     { key: 'adultMealCost', value: '3.20' },
     { key: 'kidMealCost', value: '2.00' },
+    { key: 'dealsWeek', value: dealsMonday },
   ], ['key', 'value']);
   write('stores', stores.stores.map(({ id, name, aisleOrder }) => ({ id, name, aisleOrder })), ['id', 'name', 'aisleOrder']);
   write('ingredients', ingredientRows, ['id', 'name', 'aisle', 'baseUnit', 'gramsPerPiece', 'gramsPerMl', 'allergens', 'flags', 'proteinGroup', 'pantryChipRank', 'defaultPantryStaple', 'oftenDislikedRank', 'pantryDurable']);
   write('products', productRows, ['id', 'storeId', 'ingredientId', 'packQty', 'packUnit', 'price', 'updatedAt']);
-  write('deals', dealRows, ['productId', 'dealPrice', 'validFrom', 'validTo']);
+  write('deals', dealRows, ['productId', 'dealPrice', 'validFrom', 'validTo', 'label']);
+  for (const row of dealRows) {
+    if (row.label) translations.push({ key: `deal.${row.productId}.${row.validFrom}.label`, de: row.label, es: row.label, fr: row.label });
+  }
   write('recipes', recipeRows, ['id', 'title', 'summary', 'slots', 'servings', 'activeMin', 'totalMin', 'equipment', 'cuisine', 'tags', 'leftoverDays', 'photoUrl', 'photoCredit', 'kcal', 'proteinG', 'carbsG', 'fatG', 'version']);
   write('recipe-ingredients', recipeIngredientRows, ['recipeId', 'ingredientId', 'qty', 'unit', 'optional']);
   write('steps', stepRows, ['recipeId', 'step', 'text', 'timerMin', 'tempC']);
@@ -156,7 +135,7 @@ export function buildSheets({ dealsWeek } = {}) {
 
   const bySlot = {};
   for (const recipe of recipes) for (const slot of recipe.slots) bySlot[slot] = (bySlot[slot] ?? 0) + 1;
-  return `${recipes.length} recipes ${JSON.stringify(bySlot)}, ${ingredients.length} ingredients, ${productRows.length} products, ${dealRows.length} deals for the week of ${dealsMonday}`;
+  return `${recipes.length} recipes ${JSON.stringify(bySlot)}, ${ingredients.length} ingredients, ${productRows.length} products, ${dealRows.length} deals for the week of ${dealsMonday} (to ${addDays(dealsMonday, 6)})`;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

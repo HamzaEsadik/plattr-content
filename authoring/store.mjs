@@ -32,6 +32,7 @@ export function loadData() {
   return {
     ingredients: readJson(path.join(dataDir, 'ingredients.json')),
     stores: readJson(path.join(dataDir, 'stores.json')),
+    deals: readJson(path.join(dataDir, 'deals.json')),
     recipes,
   };
 }
@@ -57,4 +58,9 @@ export function saveIngredients(ingredients) {
 
 export function saveStores(stores) {
   writeJson(path.join(dataDir, 'stores.json'), stores);
+}
+
+export function saveDeals(deals) {
+  const sorted = [...deals].sort((a, b) => a.from.localeCompare(b.from) || a.store.localeCompare(b.store) || a.ingredient.localeCompare(b.ingredient));
+  writeJson(path.join(dataDir, 'deals.json'), sorted);
 }

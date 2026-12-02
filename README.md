@@ -4,9 +4,9 @@ Recipes, ingredients, store products and weekly deals for the Plattr app, publis
 JSON on GitHub Pages (SRS CD-01). The app downloads them on launch, so changes here reach users
 without an app update.
 
-**Prices are estimates.** Pack prices are typical German discounter prices (late 2026), scaled
-per store in `authoring/stores.mjs`. They were not read from store websites. Check them in store
-and correct the pack prices in `authoring/ingredients.mjs`.
+**Prices start as estimates.** Each ingredient has a Lidl pack price, and the other stores get an
+estimate from their price level (Stores tab). Typing a store's real price in the editor replaces its
+estimate. **Offers are only the ones you enter**: with none, the app shows no deals.
 
 ## Layout
 
@@ -31,10 +31,12 @@ http://localhost:4321. It runs on this Mac only and needs the app repository nex
 - **Recipes:** add, edit, duplicate or delete. Titles, summaries and steps in English, German,
   Spanish and French. Click a step, then an ingredient chip to insert its amount. Nutrition, labels,
   diets, allergens and the cost per serving update as you type.
-- **Ingredients & prices:** change a pack price in the table and press Enter, or open an
-  ingredient for its names, nutrition per 100 g and allergens.
-- **Stores & deals:** each store's price level compared with Lidl, the week of the deals and the
-  products that can be on offer.
+- **Ingredients & prices:** change the Lidl price in the table and press Enter, or open an
+  ingredient for its names, nutrition per 100 g, allergens and the real price at each store.
+- **Offers:** the week's real offers from the store flyers: store, ingredient, offer price and
+  dates. The regular price and the % off show next to each one. Copy last week's offers to start
+  the next week, and choose which week the app shows.
+- **Stores:** each store's price level compared with Lidl, and when its real prices were checked.
 - **Check & publish:** Check runs every content rule; Publish checks again, builds `public/`,
   commits and pushes. Users get the changes on their next app start.
 
@@ -65,7 +67,8 @@ npm run content:site -- --out ../plattr-content/public
 Commit `authoring/`, `sheets/` and `public/` together and push to `main`. The `publish` workflow
 checks every hash again and deploys `public/` to Pages.
 
-**Weekly deals:** set next week's Monday under Stores & deals and publish before Monday. Deals run Monday to Saturday; an expired week just shows no deals in the app.
+**Weekly offers:** enter next week's offers under Offers, press "Show this week in the app" and
+publish before Monday. Deals run Monday to Saturday; an expired week just shows no deals in the app.
 
 ## Repository settings
 

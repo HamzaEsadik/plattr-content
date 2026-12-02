@@ -177,3 +177,56 @@ export function dietsOf(recipe, ingredientsById, nutrition) {
   };
   return Object.keys(rules).filter((diet) => rules[diet]);
 }
+
+function hash(text) {
+  let value = 2166136261;
+  for (const char of text) {
+    value = Math.imul(value ^ char.codePointAt(0), 16777619) >>> 0;
+  }
+  return value / 4294967295;
+}
+
+/** The pack price at a store when nobody has entered the real one: Lidl price × store level, ±4 %. */
+export function estimatedPrice(ingredient, store) {
+  if (store.factor === 1) return ingredient.pack.price;
+  const jitter = 1 + (hash(`${store.id}:${ingredient.id}`) - 0.5) * 0.08;
+  const raw = ingredient.pack.price * store.factor * jitter;
+  return Number(Math.max(0.19, Math.round(raw * 10) / 10 - 0.01).toFixed(2));
+}
+
+export function storePrice(ingredient, store) {
+  return ingredient.storePrices?.[store.id] ?? estimatedPrice(ingredient, store);
+}
+
+export function addDays(date, days) {
+  return new Date(Date.parse(`${date}T00:00:00Z`) + days * 86400000).toISOString().slice(0, 10);
+}
+
+export function isMonday(date) {
+  return /^\d{4}-\d{2}-\d{2}$/.test(date ?? '') && new Date(`${date}T00:00:00Z`).getUTCDay() === 1;
+}
+
+export function mondayOf(date) {
+  const day = new Date(`${date}T00:00:00Z`).getUTCDay();
+  return addDays(date, -((day + 6) % 7));
+}
+
+/** A deal belongs to the week its first day falls in. */
+export function dealsOfWeek(deals, monday) {
+  return deals.filter((deal) => mondayOf(deal.from) === monday);
+}
+
+export function dealProblems(deal, ingredientsById, storesById) {
+  const problems = [];
+  const ingredient = ingredientsById.get(deal.ingredient);
+  const store = storesById.get(deal.store);
+  if (store === undefined) problems.push('Pick a store.');
+  if (ingredient === undefined) problems.push('Pick an ingredient.');
+  if (!(deal.price > 0)) problems.push('The offer price must be above 0.');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(deal.from ?? '') || !/^\d{4}-\d{2}-\d{2}$/.test(deal.to ?? '')) problems.push('Enter both dates.');
+  else if (deal.from > deal.to) problems.push('The offer cannot end before it starts.');
+  if (store && ingredient && deal.price >= storePrice(ingredient, store)) {
+    problems.push(`The offer price must be below the regular price (€${storePrice(ingredient, store).toFixed(2)}).`);
+  }
+  return problems;
+}

@@ -11,6 +11,12 @@ import {
   SLOTS,
   UNITS,
   DIET_LABELS,
+  addDays,
+  dealProblems,
+  dealsOfWeek,
+  estimatedPrice,
+  mondayOf,
+  storePrice,
   derivedTags,
   dietsOf,
   grams,
@@ -35,6 +41,8 @@ let recipeQuery = '';
 let recipeSlot = '';
 let ingredientQuery = '';
 let output = '';
+let offerWeek;
+let offerDraft;
 
 const main = document.getElementById('main');
 
@@ -101,7 +109,7 @@ function select(options, value, onChange, labels = {}) {
 
 function render() {
   for (const button of document.querySelectorAll('#tabs button')) button.classList.toggle('active', button.dataset.tab === tab);
-  main.replaceChildren(({ recipes: recipesView, ingredients: ingredientsView, stores: storesView, publish: publishView })[tab]());
+  main.replaceChildren(({ recipes: recipesView, ingredients: ingredientsView, offers: offersView, stores: storesView, publish: publishView })[tab]());
 }
 
 // Recipes
@@ -339,9 +347,9 @@ function ingredientsView() {
     h('div', { class: 'grid cols-2' },
       h('input', { placeholder: 'Search ingredients…', value: ingredientQuery, onInput: (event) => { ingredientQuery = event.target.value; render(); const input = main.querySelector('input'); input.focus(); input.setSelectionRange(input.value.length, input.value.length); } }),
       h('button', { class: 'btn primary', onClick: () => { selectedIngredient = undefined; ingredientDraft = emptyIngredient(); render(); } }, '+ New ingredient')),
-    h('p', { class: 'hint' }, 'The price is for one pack at Lidl or Aldi. The other stores follow their price level under “Stores & deals”. Change a price and press Enter.'),
+    h('p', { class: 'hint' }, 'The price column is the Lidl pack price. Other stores use their own real price when you have entered one, and an estimate from their price level otherwise. Change a price and press Enter.'),
     h('table', {},
-      h('tr', {}, h('th', {}, 'Ingredient'), h('th', {}, 'Aisle'), h('th', {}, 'Pack'), h('th', { class: 'num' }, 'Price €'), h('th', { class: 'num' }, 'Recipes')),
+      h('tr', {}, h('th', {}, 'Ingredient'), h('th', {}, 'Aisle'), h('th', {}, 'Pack'), h('th', { class: 'num' }, 'Lidl €'), h('th', { class: 'num' }, 'Real prices'), h('th', { class: 'num' }, 'Recipes')),
       items.map((item) => h('tr', { class: 'clickable', onClick: (event) => { if (event.target.tagName !== 'INPUT') { selectedIngredient = item.id; ingredientDraft = clone(item); render(); } } },
         h('td', {}, item.names.en, h('div', { class: 'hint' }, item.names.de)),
         h('td', {}, item.aisle),
@@ -358,6 +366,7 @@ function ingredientsView() {
             }
           },
         })),
+        h('td', { class: 'num' }, `${Object.keys(item.storePrices ?? {}).length} of ${data.stores.stores.length}`),
         h('td', { class: 'num' }, (data.usage[item.id] ?? []).length)))));
   return h('div', { class: 'split', style: 'grid-template-columns: 1fr 460px' }, table, ingredientDraft ? ingredientEditor() : h('div', { class: 'panel' }, h('p', { class: 'hint' }, 'Click an ingredient to edit its names, nutrition and allergens.')));
 }
@@ -371,7 +380,22 @@ function ingredientEditor() {
   };
   const set = (change) => { change(); refresh(); };
   const used = selectedIngredient ? (data.usage[selectedIngredient] ?? []) : [];
-  const preview = data.stores.stores.map((store) => `${store.name} €${(item.pack.price * store.factor).toFixed(2)}`).join(' · ');
+  const storeTable = h('table', {}, h('tr', {}, h('th', {}, 'Store'), h('th', { class: 'num' }, 'Estimate €'), h('th', { class: 'num' }, 'Real price €'), h('th', {})),
+    data.stores.stores.map((store) => {
+      const input = h('input', {
+        type: 'number', step: '0.01', min: '0.01', placeholder: estimatedPrice(item, store).toFixed(2), value: item.storePrices?.[store.id],
+        onInput: (event) => set(() => {
+          const value = event.target.value === '' ? undefined : Number(event.target.value);
+          const prices = { ...(item.storePrices ?? {}) };
+          if (value === undefined) delete prices[store.id];
+          else prices[store.id] = value;
+          if (Object.keys(prices).length === 0) delete item.storePrices;
+          else item.storePrices = prices;
+        }),
+      });
+      return h('tr', {}, h('td', {}, store.name), h('td', { class: 'num hint' }, estimatedPrice(item, store).toFixed(2)), h('td', { class: 'num', style: 'width:120px' }, input),
+        h('td', {}, h('button', { class: 'icon', title: 'Use the estimate', onClick: () => { input.value = ''; input.dispatchEvent(new Event('input')); } }, '✕')));
+    }));
   const panel = h('div', { class: 'panel side' },
     h('h2', {}, selectedIngredient ? item.names.en : 'New ingredient'),
     h('div', { class: 'grid cols-2' }, LANGS.map((lang) => field(LANG_NAMES[lang], h('input', {
@@ -391,13 +415,15 @@ function ingredientEditor() {
       field('Grams per piece', number(item.gramsPerPiece, (value) => set(() => (value ? (item.gramsPerPiece = value) : delete item.gramsPerPiece))), 'Needed for anything counted in pieces'),
       field('Grams per ml', number(item.gramsPerMl, (value) => set(() => (value ? (item.gramsPerMl = value) : delete item.gramsPerMl))), 'Needed for spoons of dry things'),
       field('Protein group', select(['', ...PROTEIN_GROUPS], item.proteinGroup ?? '', (value) => set(() => (value ? (item.proteinGroup = value) : delete item.proteinGroup)), { '': '—' }))),
-    h('h3', {}, 'Pack and price (Lidl/Aldi)'),
+    h('h3', {}, 'Pack and Lidl price'),
     h('div', { class: 'grid cols-4' },
       field('Size', number(item.pack.qty, (value) => set(() => (item.pack.qty = value)))),
       field('Unit', select(UNITS, item.pack.unit, (value) => set(() => (item.pack.unit = value)))),
-      field('Price €', number(item.pack.price, (value) => set(() => (item.pack.price = value)), '0.01')),
+      field('Lidl price €', number(item.pack.price, (value) => set(() => (item.pack.price = value)), '0.01'), 'Base for the estimates'),
       field('Keeps long', h('input', { type: 'checkbox', checked: item.pantryDurable, onChange: (event) => set(() => (event.target.checked ? (item.pantryDurable = true) : delete item.pantryDurable)) }))),
-    h('p', { class: 'hint' }, `About: ${preview}`),
+    h('h3', {}, 'Price per store (same pack)'),
+    h('p', { class: 'hint' }, 'Type the shelf price you saw. Empty means the estimate is used. Save the ingredient afterwards.'),
+    storeTable,
     h('h3', {}, 'Nutrition per 100 g'),
     h('div', { class: 'grid cols-4' }, [['kcal', 'kcal'], ['proteinG', 'Protein g'], ['carbsG', 'Carbs g'], ['fatG', 'Fat g']].map(([key, label]) =>
       field(label, number(item.nutrition[key], (value) => set(() => (item.nutrition[key] = value ?? 0)))))),
@@ -440,23 +466,22 @@ async function removeIngredient() {
   }
 }
 
-// Stores and deals
+// Stores
 
 function storesView() {
   const stores = clone(data.stores);
-  const names = new Map(data.ingredients.map((item) => [item.id, item.names.en]));
+  const realCount = (store) => data.ingredients.filter((item) => item.storePrices?.[store.id] !== undefined).length;
   return h('div', { class: 'panel', style: 'max-width:900px' },
     h('h2', {}, 'Stores'),
-    h('p', { class: 'hint' }, 'Price level compared with Lidl: 1.00 is the same, 1.18 is 18 % more expensive.'),
-    h('table', {}, h('tr', {}, h('th', {}, 'Store'), h('th', {}, 'Price level')),
-      stores.stores.map((store) => h('tr', {}, h('td', {}, store.name), h('td', { style: 'width:140px' }, number(store.factor, (value) => (store.factor = value), '0.01'))))),
-    h('h2', { style: 'margin-top:24px' }, 'Weekly deals'),
-    h('div', { class: 'grid cols-2' },
-      field('Deals week (a Monday)', h('input', { type: 'date', value: stores.dealsWeek, onInput: (event) => (stores.dealsWeek = event.target.value) }), 'Deals run Monday to Saturday. Set next week’s Monday, then publish before it starts.'),
-      field('Prices checked on', h('input', { type: 'date', value: stores.pricesUpdatedAt, onInput: (event) => (stores.pricesUpdatedAt = event.target.value) }))),
-    h('h3', {}, 'Products that can be on offer'),
-    h('p', { class: 'hint' }, 'Each store gets six of these each week, 20–35 % off.'),
-    checks(data.ingredients.map((item) => item.id).sort((a, b) => names.get(a).localeCompare(names.get(b))), stores.dealCandidates, (value) => (stores.dealCandidates = value), Object.fromEntries(names)),
+    h('p', { class: 'hint' }, 'The price level turns the Lidl price into an estimate for each store: 1.00 is the same, 1.18 is 18 % more expensive. Prices you type for a store always win over the estimate.'),
+    h('table', {}, h('tr', {}, h('th', {}, 'Store'), h('th', {}, 'Price level'), h('th', { class: 'num' }, 'Real prices'), h('th', {}, 'Real prices checked on')),
+      stores.stores.map((store) => h('tr', {},
+        h('td', {}, store.name),
+        h('td', { style: 'width:120px' }, number(store.factor, (value) => (store.factor = value), '0.01')),
+        h('td', { class: 'num' }, `${realCount(store)} of ${data.ingredients.length}`),
+        h('td', { style: 'width:190px' }, h('input', { type: 'date', value: store.pricesCheckedOn, onInput: (event) => (event.target.value ? (store.pricesCheckedOn = event.target.value) : delete store.pricesCheckedOn) }))))),
+    h('div', { class: 'grid cols-2', style: 'margin-top:12px' },
+      field('Estimates made on', h('input', { type: 'date', value: stores.pricesUpdatedAt, onInput: (event) => (stores.pricesUpdatedAt = event.target.value) }), 'The date shown in the app for prices that are still estimates.')),
     h('div', { class: 'actions' }, h('button', {
       class: 'btn primary',
       onClick: async () => {
@@ -469,7 +494,107 @@ function storesView() {
           toast(error.message.split('\n')[0]);
         }
       },
-    }, 'Save stores and deals')));
+    }, 'Save stores')));
+}
+
+// Offers
+
+function openOfferWeek(monday) {
+  offerWeek = monday;
+  offerDraft = clone(dealsOfWeek(data.deals, monday));
+  render();
+}
+
+function offersView() {
+  if (offerWeek === undefined) {
+    offerWeek = data.stores.dealsWeek;
+    offerDraft = clone(dealsOfWeek(data.deals, offerWeek));
+  }
+  const ingredients = byId();
+  const stores = new Map(data.stores.stores.map((store) => [store.id, store]));
+  const live = data.stores.dealsWeek;
+  const problemsBox = h('div');
+  const refresh = () => {
+    const problems = offerDraft.flatMap((deal, index) => dealProblems(deal, ingredients, stores).map((problem) => `Offer ${index + 1}: ${problem}`));
+    problemsBox.replaceChildren(offerDraft.length === 0 ? h('p', { class: 'hint' }, 'No offers this week: the app shows none.') :
+      problems.length === 0 ? h('p', { class: 'ok' }, '✓ Ready to save') : h('ul', { class: 'problems' }, problems.map((problem) => h('li', {}, problem))));
+  };
+  const options = h('datalist', { id: 'offer-ingredients' }, data.ingredients.map((item) => h('option', { value: `${item.names.en} — ${item.id}` })));
+  const rows = [...offerDraft.entries()].sort(([, a], [, b]) => a.store.localeCompare(b.store)).map(([index, deal]) => {
+    const ingredient = ingredients.get(deal.ingredient);
+    const store = stores.get(deal.store);
+    const regular = ingredient && store ? storePrice(ingredient, store) : undefined;
+    const off = h('td', { class: 'num' });
+    const showOff = () => (off.textContent = regular && deal.price > 0 ? `−${Math.round((1 - deal.price / regular) * 100)} %` : '');
+    showOff();
+    return h('tr', {},
+      h('td', { style: 'width:130px' }, select(data.stores.stores.map((item) => item.id), deal.store, (value) => { deal.store = value; render(); }, Object.fromEntries(data.stores.stores.map((item) => [item.id, item.name])))),
+      h('td', {}, h('input', { list: 'offer-ingredients', value: ingredient ? `${ingredient.names.en} — ${ingredient.id}` : deal.ingredient, onChange: (event) => { deal.ingredient = event.target.value.split(' — ').at(-1).trim(); render(); } }),
+        ingredient ? h('div', { class: 'hint' }, `${ingredient.pack.qty} ${ingredient.pack.unit} pack`) : null),
+      h('td', { class: 'num hint' }, regular === undefined ? '' : `€${regular.toFixed(2)}${ingredient.storePrices?.[deal.store] === undefined ? ' (est.)' : ''}`),
+      h('td', { style: 'width:100px' }, number(deal.price, (value) => { deal.price = value; showOff(); refresh(); }, '0.01')),
+      off,
+      h('td', { style: 'width:150px' }, h('input', { type: 'date', value: deal.from, onInput: (event) => { deal.from = event.target.value; refresh(); } })),
+      h('td', { style: 'width:150px' }, h('input', { type: 'date', value: deal.to, onInput: (event) => { deal.to = event.target.value; refresh(); } })),
+      h('td', { style: 'width:120px' }, h('input', { value: deal.label, placeholder: '−% shown', onInput: (event) => (deal.label = event.target.value) })),
+      h('td', {}, h('button', { class: 'icon', title: 'Remove', onClick: () => { offerDraft.splice(index, 1); render(); } }, '✕')));
+  });
+
+  const save = async () => {
+    try {
+      const others = data.deals.filter((deal) => mondayOf(deal.from) !== offerWeek);
+      await call('PUT', '/api/deals', [...others, ...offerDraft]);
+      await reload();
+      openOfferWeek(offerWeek);
+      toast('Offers saved');
+    } catch (error) {
+      toast(error.message.split('\n')[0]);
+    }
+  };
+  const setLive = async () => {
+    try {
+      await call('PUT', '/api/stores', { ...data.stores, dealsWeek: offerWeek });
+      await reload();
+      render();
+      toast('The app will show this week after you publish');
+    } catch (error) {
+      toast(error.message.split('\n')[0]);
+    }
+  };
+  const copyLastWeek = () => {
+    const previous = dealsOfWeek(data.deals, addDays(offerWeek, -7));
+    if (previous.length === 0) return toast('No offers last week');
+    const have = new Set(offerDraft.map((deal) => `${deal.store}|${deal.ingredient}`));
+    for (const deal of previous) {
+      if (!have.has(`${deal.store}|${deal.ingredient}`)) offerDraft.push({ ...deal, from: addDays(deal.from, 7), to: addDays(deal.to, 7) });
+    }
+    render();
+    toast('Copied. Check the prices, then save.');
+  };
+
+  const view = h('div', { class: 'panel' },
+    h('h2', {}, 'Weekly offers'),
+    h('p', { class: 'hint' }, 'Enter this week’s real offers from the store flyers (lidl.de/angebote, rewe.de/angebote, kaufda.de, marktguru.de …). Only ingredients the recipes use matter. Offers usually run Monday to Saturday.'),
+    h('div', { class: 'actions', style: 'align-items:center;margin-top:0' },
+      h('button', { class: 'btn', onClick: () => openOfferWeek(addDays(offerWeek, -7)) }, '← Previous week'),
+      h('strong', {}, `Week of ${offerWeek} – ${addDays(offerWeek, 6)}`),
+      h('button', { class: 'btn', onClick: () => openOfferWeek(addDays(offerWeek, 7)) }, 'Next week →'),
+      h('span', { class: offerWeek === live ? 'ok' : 'hint' }, offerWeek === live ? '● This week is shown in the app' : `The app shows the week of ${live}`),
+      offerWeek === live ? null : h('button', { class: 'btn', onClick: setLive }, 'Show this week in the app')),
+    options,
+    h('table', { style: 'margin-top:12px' },
+      h('tr', {}, h('th', {}, 'Store'), h('th', {}, 'Ingredient'), h('th', { class: 'num' }, 'Regular'), h('th', {}, 'Offer €'), h('th', { class: 'num' }, 'Off'), h('th', {}, 'From'), h('th', {}, 'To'), h('th', {}, 'Label'), h('th', {})),
+      rows),
+    h('div', { class: 'actions' },
+      h('button', { class: 'btn', onClick: () => { offerDraft.push({ store: offerDraft.at(-1)?.store ?? 'de-lidl', ingredient: '', price: undefined, from: offerWeek, to: addDays(offerWeek, 5) }); render(); } }, '+ Offer'),
+      h('button', { class: 'btn', onClick: copyLastWeek }, 'Copy last week’s offers'),
+      h('button', { class: 'btn primary', onClick: save }, 'Save offers'),
+      h('button', { class: 'btn', onClick: () => openOfferWeek(offerWeek) }, 'Discard changes')),
+    problemsBox,
+    h('h3', {}, 'Offers per store this week'),
+    h('p', {}, data.stores.stores.map((store) => `${store.name} ${offerDraft.filter((deal) => deal.store === store.id).length}`).join(' · ')));
+  refresh();
+  return view;
 }
 
 // Check and publish
@@ -492,6 +617,7 @@ function publishView() {
   return h('div', { class: 'panel', style: 'max-width:1000px' },
     h('h2', {}, 'Check & publish'),
     h('p', {}, data.status.changedFiles > 0 ? `${data.status.changedFiles} files changed since the last publish.` : 'Everything is published.'),
+    h('p', {}, `Offers that go live: week of ${data.stores.dealsWeek}, ${dealsOfWeek(data.deals, data.stores.dealsWeek).length} offers.`),
     data.status.operatorReady ? null : h('p', { class: 'problems', style: 'list-style:none;padding:0' }, 'Publishing waits for the postal address in the app repository (content-tools/site/operator.json).'),
     h('ol', { class: 'hint' },
       h('li', {}, 'Check: rebuilds the sheets and runs every content rule and the diet coverage check.'),
@@ -527,7 +653,7 @@ if (hashKey === 'recipe') {
     selectedIngredient = ingredient.id;
     ingredientDraft = clone(ingredient);
   }
-} else if (['recipes', 'ingredients', 'stores', 'publish'].includes(hashKey)) {
+} else if (['recipes', 'ingredients', 'offers', 'stores', 'publish'].includes(hashKey)) {
   tab = hashKey;
 }
 render();

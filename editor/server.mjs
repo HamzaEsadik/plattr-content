@@ -8,11 +8,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { buildSheets } from '../authoring/build.mjs';
-import { ingredientProblems, isId, recipeProblems } from '../authoring/lib.mjs';
+import { dealProblems, ingredientProblems, isId, isMonday, recipeProblems } from '../authoring/lib.mjs';
 import {
   deleteRecipe,
   loadData,
   recipeExists,
+  saveDeals,
   saveIngredients,
   saveRecipe,
   saveStores,
@@ -162,6 +163,10 @@ async function api(request, response, parts) {
     if (request.method === 'PUT') {
       const { ingredient, previousId } = await body(request);
       const problems = ingredientProblems(ingredient);
+      for (const [storeId, price] of Object.entries(ingredient.storePrices ?? {})) {
+        if (!data.stores.stores.some((store) => store.id === storeId)) problems.push(`Unknown store ${storeId}.`);
+        if (!(price > 0)) problems.push(`The price at ${storeId} must be above 0.`);
+      }
       const renamed = previousId !== undefined && previousId !== ingredient.id;
       if ((previousId === undefined || renamed) && data.ingredients.some((item) => item.id === ingredient.id)) {
         problems.push(`An ingredient with the id "${ingredient.id}" already exists.`);
@@ -174,11 +179,11 @@ async function api(request, response, parts) {
     }
     if (request.method === 'DELETE') {
       if (used.length > 0) return send(response, 422, { problems: [`Used by ${used.length} recipes: ${used.join(', ')}`] });
+      if (data.deals.some((deal) => deal.ingredient === id)) return send(response, 422, { problems: ['This ingredient has offers. Delete them first.'] });
       if (data.ingredients.find((item) => item.id === id)?.pantryChipRank || data.ingredients.find((item) => item.id === id)?.oftenDislikedRank) {
         return send(response, 422, { problems: ['This ingredient is one of the onboarding chips and cannot be deleted.'] });
       }
       saveIngredients(data.ingredients.filter((item) => item.id !== id));
-      saveStores({ ...data.stores, dealCandidates: data.stores.dealCandidates.filter((item) => item !== id) });
       return send(response, 200, {});
     }
   }
@@ -186,15 +191,33 @@ async function api(request, response, parts) {
   if (resource === 'stores' && request.method === 'PUT') {
     const stores = await body(request);
     const problems = [];
-    const monday = new Date(`${stores.dealsWeek}T00:00:00Z`);
-    if (Number.isNaN(monday.getTime()) || monday.getUTCDay() !== 1) problems.push('The deals week must start on a Monday.');
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(stores.pricesUpdatedAt ?? '')) problems.push('The price date must look like 2026-12-01.');
+    if (!isMonday(stores.dealsWeek)) problems.push('The offers week must start on a Monday.');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(stores.pricesUpdatedAt ?? '')) problems.push('The estimate date must look like 2026-12-01.');
     for (const store of stores.stores) {
       if (!(store.factor > 0.5 && store.factor < 2)) problems.push(`${store.name}: the price level must be between 0.5 and 2.`);
+      if (store.pricesCheckedOn !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(store.pricesCheckedOn)) problems.push(`${store.name}: the checked date must look like 2026-12-01.`);
     }
     if (problems.length > 0) return send(response, 422, { problems });
     saveStores(stores);
     return send(response, 200, { stores });
+  }
+
+  if (resource === 'deals' && request.method === 'PUT') {
+    const deals = await body(request);
+    const ingredientsById = new Map(data.ingredients.map((item) => [item.id, item]));
+    const storesById = new Map(data.stores.stores.map((store) => [store.id, store]));
+    const problems = [];
+    const seen = new Set();
+    deals.forEach((deal, index) => {
+      for (const problem of dealProblems(deal, ingredientsById, storesById)) problems.push(`Offer ${index + 1}: ${problem}`);
+      const key = `${deal.store}|${deal.ingredient}`;
+      const overlapping = deals.some((other, otherIndex) => otherIndex !== index && `${other.store}|${other.ingredient}` === key && other.from <= deal.to && deal.from <= other.to);
+      if (overlapping && !seen.has(key)) problems.push(`Two offers on ${deal.ingredient} at ${storesById.get(deal.store)?.name ?? deal.store} overlap.`);
+      if (overlapping) seen.add(key);
+    });
+    if (problems.length > 0) return send(response, 422, { problems });
+    saveDeals(deals.map(({ store, ingredient, price, from, to, label }) => ({ store, ingredient, price, from, to, ...(label?.trim() ? { label: label.trim() } : {}) })));
+    return send(response, 200, {});
   }
 
   if (request.method === 'POST' && resource === 'check') return send(response, 200, check());
