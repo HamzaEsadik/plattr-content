@@ -58,8 +58,10 @@ Everything is saved in `authoring/data/<country>/` (one JSON file per recipe). N
 computed from the ingredients, and the `highProtein`, `lowCalorie` and `quick` labels follow
 from it.
 
-Photos: put the photo in `public/photos/<recipe id>.jpg`, then enter
-`https://hamzaesadik.github.io/plattr-content/photos/<recipe id>.jpg` as the recipe's photo URL.
+Photos: open a recipe and drop a photo on the Photo box (JPEG, PNG or iPhone HEIC). The editor
+resizes it to 1200 px, saves it in `public/photos/` under a name that changes with the picture,
+and fills in its address. Save the recipe, then publish. With "every country" ticked, the same
+recipe in the other countries gets the photo too.
 
 ## Updating content
 

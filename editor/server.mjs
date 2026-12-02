@@ -2,7 +2,9 @@
 // Listens on this Mac only. Reads and writes authoring/data; Check and Publish call the app repository.
 
 import { spawnSync } from 'node:child_process';
-import { existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { createServer } from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -25,6 +27,10 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const contentRoot = path.resolve(here, '..');
 const appRoot = path.resolve(process.env.PLATTR_APP ?? path.join(contentRoot, '..', 'plattr'));
 const PORT = Number(process.env.PORT ?? 4321);
+/** Where public/ is served; recipe photos are linked from here. */
+const SITE = (process.env.PLATTR_SITE ?? 'https://hamzaesadik.github.io/plattr-content').replace(/\/$/, '');
+const photosDir = path.join(contentRoot, 'public', 'photos');
+const MAX_PHOTO_BYTES = 25 * 1024 * 1024;
 
 const STATIC = {
   '/': ['index.html', 'text/html; charset=utf-8'],
@@ -120,6 +126,37 @@ function status() {
   const result = run('git', ['status', '--porcelain', 'authoring', 'sheets', 'public'], contentRoot);
   const changed = result.text.split('\n').slice(1).filter((line) => line.trim() !== '').length;
   return { changedFiles: changed, operatorReady: operatorReady(), appRoot };
+}
+
+async function rawBody(request, limit) {
+  const chunks = [];
+  let size = 0;
+  for await (const chunk of request) {
+    size += chunk.length;
+    if (size > limit) throw new Error('The photo is larger than 25 MB.');
+    chunks.push(chunk);
+  }
+  return Buffer.concat(chunks);
+}
+
+/** Any image macOS can read (JPEG, PNG, HEIC…) becomes a 1200 px JPEG named after its content. */
+function savePhoto(recipeId, bytes) {
+  const work = path.join(tmpdir(), `plattr-photo-${process.pid}-${Date.now()}`);
+  mkdirSync(work, { recursive: true });
+  try {
+    const input = path.join(work, 'input');
+    const output = path.join(work, 'photo.jpg');
+    writeFileSync(input, bytes);
+    const converted = spawnSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '80', '-Z', '1200', input, '--out', output], { encoding: 'utf8' });
+    if (converted.status !== 0 || !existsSync(output)) throw new Error('This file is not an image macOS can open.');
+    const jpeg = readFileSync(output);
+    const name = `${recipeId}-${createHash('sha256').update(jpeg).digest('hex').slice(0, 8)}.jpg`;
+    mkdirSync(photosDir, { recursive: true });
+    renameSync(output, path.join(photosDir, name));
+    return { name, url: `${SITE}/photos/${name}`, kilobytes: Math.round(jpeg.length / 1024) };
+  } finally {
+    rmSync(work, { recursive: true, force: true });
+  }
 }
 
 async function body(request) {
@@ -241,6 +278,29 @@ async function api(request, response, parts, country) {
     return send(response, 200, {});
   }
 
+  if (resource === 'photo' && request.method === 'POST' && isId(id)) {
+    const photo = savePhoto(id, await rawBody(request, MAX_PHOTO_BYTES));
+    return send(response, 200, photo);
+  }
+
+  if (resource === 'photo-everywhere' && request.method === 'POST' && isId(id)) {
+    const { photo } = await body(request);
+    if (photo !== undefined && !/^https:\/\/\S+$/.test(photo.url ?? '')) return send(response, 422, { problems: ['The photo address must start with https://'] });
+    const updated = [];
+    for (const other of listCountries()) {
+      if (other === country) continue;
+      const recipe = loadData(other).recipes.find((item) => item.id === id);
+      if (recipe === undefined) continue;
+      const { photo: _old, ...rest } = recipe;
+      const next = { ...rest, ...(photo === undefined ? {} : { photo }) };
+      if (JSON.stringify(next) !== JSON.stringify(recipe)) {
+        saveRecipe(other, { ...next, version: (recipe.version ?? 1) + 1 });
+        updated.push(other.toUpperCase());
+      }
+    }
+    return send(response, 200, { updated });
+  }
+
   if (request.method === 'POST' && resource === 'check') return send(response, 200, check());
   if (request.method === 'POST' && resource === 'publish') {
     const { message } = await body(request);
@@ -256,6 +316,13 @@ const server = createServer(async (request, response) => {
     if (url.pathname.startsWith('/api/')) {
       const country = url.searchParams.get('country') ?? listCountries()[0];
       return await api(request, response, url.pathname.slice(5).split('/').map(decodeURIComponent), country);
+    }
+    if (request.method === 'GET' && /^\/photos\/[a-z0-9-]+\.jpg$/.test(url.pathname)) {
+      const file = path.join(photosDir, path.basename(url.pathname));
+      if (existsSync(file)) {
+        response.writeHead(200, { 'content-type': 'image/jpeg', 'cache-control': 'no-store' });
+        return response.end(readFileSync(file));
+      }
     }
     const entry = STATIC[url.pathname];
     if (entry === undefined || request.method !== 'GET') {

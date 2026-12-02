@@ -84,6 +84,9 @@ a.chip { color: var(--ink); text-decoration: none; font-size: 13px; padding: 6px
 a.chip.all { background: #f3e4e3; border-color: #e7c9c7; font-weight: 600; }
 
 .side { position: sticky; top: 72px; max-height: calc(100vh - 92px); overflow: auto; }
+.photo-drop { border: 2px dashed var(--line); border-radius: var(--radius); min-height: 150px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px; cursor: pointer; background: #fff; margin-top: 3px; overflow: hidden; }
+.photo-drop.over { border-color: var(--accent); background: #fbf1f0; }
+.photo-drop img { max-width: 100%; max-height: 260px; border-radius: 8px; display: block; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
 .facts div { background: var(--bg); border-radius: 8px; padding: 8px 4px; }
 .facts b { display: block; font-size: 18px; }

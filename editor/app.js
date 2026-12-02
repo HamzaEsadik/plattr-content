@@ -42,6 +42,8 @@ let recipeSlot = '';
 let ingredientQuery = '';
 let output = '';
 let offerWeek;
+let photoChanged = false;
+let photoEverywhere = true;
 let offerDraft;
 
 const main = document.getElementById('main');
@@ -132,7 +134,55 @@ function emptyRecipe() {
   return { id: '', title: text(), summary: text(), slots: ['dinner'], servings: 4, activeMin: 15, totalMin: 30, equipment: ['stovetop'], cuisine: 'german', tags: [], ingredients: [], steps: [{ text: text() }], version: 1 };
 }
 
+function photoSource(url) {
+  const name = url?.split('/').at(-1);
+  return name && /^[a-z0-9-]+\.jpg$/.test(name) ? `/photos/${name}` : url;
+}
+
+async function uploadPhoto(file) {
+  if (!draft.id) return toast('Give the recipe a title first');
+  toast('Preparing the photo…');
+  try {
+    const response = await fetch(`/api/photo/${encodeURIComponent(draft.id)}?country=${encodeURIComponent(country)}`, { method: 'POST', body: file });
+    const value = await response.json();
+    if (!response.ok) throw new Error((value.problems ?? ['Upload failed']).join(' '));
+    draft.photo = { url: value.url, ...(draft.photo?.credit ? { credit: draft.photo.credit } : {}) };
+    photoChanged = true;
+    render();
+    toast(`Photo added (${value.kilobytes} KB). Save the recipe to keep it.`);
+  } catch (error) {
+    toast(error.message);
+  }
+}
+
+function photoPanel(update) {
+  const input = h('input', { type: 'file', accept: 'image/*', style: 'display:none', onChange: (event) => event.target.files[0] && uploadPhoto(event.target.files[0]) });
+  const drop = h('div', {
+    class: 'photo-drop',
+    onClick: () => input.click(),
+    onDragover: (event) => { event.preventDefault(); drop.classList.add('over'); },
+    onDragleave: () => drop.classList.remove('over'),
+    onDrop: (event) => { event.preventDefault(); drop.classList.remove('over'); const file = event.dataTransfer.files[0]; if (file) uploadPhoto(file); },
+  },
+  draft.photo?.url ? h('img', { src: photoSource(draft.photo.url), alt: '' }) : h('div', { class: 'hint' }, 'Drop a photo here or click to choose one. JPEG, PNG or iPhone HEIC; it is resized to 1200 px.'));
+  return h('div', { class: 'grid cols-2', style: 'margin-top:10px;align-items:start' },
+    h('div', {}, h('span', { class: 'hint' }, 'Photo'), drop, input),
+    h('div', { class: 'grid' },
+      field('Photo credit (optional)', h('input', { value: draft.photo?.credit, disabled: !draft.photo?.url, placeholder: 'e.g. Photo: Hamza Esadik', onInput: (event) => update(() => {
+        if (!draft.photo) return;
+        const credit = event.target.value.trim();
+        draft.photo = credit ? { ...draft.photo, credit } : { url: draft.photo.url };
+        photoChanged = true;
+      }) })),
+      h('label', { class: 'checks' }, h('input', { type: 'checkbox', checked: photoEverywhere, onChange: (event) => (photoEverywhere = event.target.checked) }), 'Use this photo for this recipe in every country'),
+      draft.photo?.url ? h('div', { class: 'actions', style: 'margin-top:0' },
+        h('button', { class: 'btn', onClick: () => input.click() }, 'Replace photo'),
+        h('button', { class: 'btn danger', onClick: () => { delete draft.photo; photoChanged = true; render(); } }, 'Remove photo')) : null,
+      h('p', { class: 'hint' }, 'The photo goes online when you publish. Until then the app shows the drawn placeholder.')));
+}
+
 function openRecipe(recipe) {
+  photoChanged = false;
   history.replaceState(null, '', recipe ? `#recipe=${recipe.id}` : '#recipes');
   selectedRecipe = recipe?.id;
   previousId = recipe?.id;
@@ -252,9 +302,7 @@ function recipeEditor() {
       field('Meals', checks(SLOTS, draft.slots, (value) => update(() => (draft.slots = value)), SLOT_LABELS)),
       field('Equipment', checks(EQUIPMENT, draft.equipment, (value) => update(() => (draft.equipment = value))))),
     field('Labels', checks(AUTHORED_TAGS, draft.tags.filter((tag) => AUTHORED_TAGS.includes(tag)), (value) => update(() => (draft.tags = value)), TAG_LABELS), 'High protein, low calorie and quick are added automatically.'),
-    h('div', { class: 'grid cols-2', style: 'margin-top:10px' },
-      field('Photo URL (https)', h('input', { value: draft.photo?.url, placeholder: 'https://hamzaesadik.github.io/plattr-content/photos/…', onInput: (event) => update(() => setPhoto('url', event.target.value)) })),
-      field('Photo credit', h('input', { value: draft.photo?.credit, onInput: (event) => update(() => setPhoto('credit', event.target.value)) }))),
+    photoPanel(update),
     h('h3', {}, 'Ingredients (for all servings)'),
     ingredientOptions, ingredientRows,
     h('button', { class: 'btn', onClick: () => { draft.ingredients.push({ id: '', qty: 100, unit: 'g' }); render(); } }, '+ Ingredient'),
@@ -271,12 +319,6 @@ function recipeEditor() {
 
   refreshSide();
   return h('div', { class: 'editor' }, form, side);
-}
-
-function setPhoto(key, value) {
-  const photo = { ...(draft.photo ?? {}), [key]: value.trim() };
-  if (!photo.url) delete draft.photo;
-  else draft.photo = photo.credit ? photo : { url: photo.url };
 }
 
 function insertToken(token) {
@@ -327,9 +369,14 @@ function recipeSide(ingredients) {
 async function saveRecipe() {
   try {
     const { recipe } = await call('PUT', `/api/recipes/${encodeURIComponent(draft.id || 'new')}`, { recipe: draft, previousId });
+    let also = '';
+    if (photoChanged && photoEverywhere) {
+      const { updated } = await call('POST', `/api/photo-everywhere/${encodeURIComponent(recipe.id)}`, { photo: recipe.photo });
+      if (updated.length > 0) also = ` · photo also set in ${updated.join(', ')}`;
+    }
     await reload();
     openRecipe(recipe);
-    toast('Saved');
+    toast(`Saved${also}`);
   } catch (error) {
     toast(`Not saved: ${error.message.split('\n')[0]}`);
   }
