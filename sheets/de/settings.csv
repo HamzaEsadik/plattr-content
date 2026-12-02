@@ -1,0 +1,7 @@
+key,value
+country,DE
+enabled,TRUE
+currency,EUR
+languages,en|de|es|fr
+adultMealCost,3.20
+kidMealCost,2.00
