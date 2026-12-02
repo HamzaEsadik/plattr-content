@@ -1,0 +1,114 @@
+{
+  "id": "tofu-lentil-shepherds-pie",
+  "title": {
+    "en": "Vegan lentil and tofu shepherd’s pie",
+    "de": "Veganer Linsen-Tofu-Auflauf mit Kartoffelhaube",
+    "es": "Pastel vegano de lentejas y tofu con puré",
+    "fr": "Hachis parmentier végan aux lentilles et tofu"
+  },
+  "summary": {
+    "en": "High-protein vegan comfort food under a potato crust.",
+    "de": "Eiweißreiches veganes Wohlfühlessen unter einer Kartoffelhaube.",
+    "es": "Comida reconfortante vegana y proteica bajo una capa de puré.",
+    "fr": "Un plat végan réconfortant et protéiné sous une croûte de purée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "tofu",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "red-lentils",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "soy-drink",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with {{qty:soy-drink}} soya drink, half of {{qty:vegetable-oil}} oil and salt.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit {{qty:soy-drink}} Sojadrink, der Hälfte von {{qty:vegetable-oil}} Öl und Salz.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y hazlas puré con {{qty:soy-drink}} de bebida de soja, la mitad de {{qty:vegetable-oil}} de aceite y sal.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec {{qty:soy-drink}} de boisson au soja, la moitié de {{qty:vegetable-oil}} d’huile et du sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Crumble {{qty:tofu}} tofu and fry with {{qty:onion}} onion and {{qty:carrots}} carrots in the rest of the oil for {{time:8}}. Add {{qty:red-lentils}} lentils, {{qty:tomato-paste}} tomato purée, 600 ml water and {{qty:stock-cubes}} stock cube and simmer for {{time:12}}.",
+        "de": "Bröckle {{qty:tofu}} Tofu und brate ihn mit {{qty:onion}} Zwiebel und {{qty:carrots}} Karotten im restlichen Öl {{time:8}}. Gib {{qty:red-lentils}} Linsen, {{qty:tomato-paste}} Tomatenmark, 600 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:12}} köcheln.",
+        "es": "Desmenuza {{qty:tofu}} de tofu y sofríelo con {{qty:onion}} cebolla y {{qty:carrots}} zanahorias en el resto del aceite {{time:8}}. Añade {{qty:red-lentils}} de lentejas, {{qty:tomato-paste}} de concentrado, 600 ml de agua y {{qty:stock-cubes}} pastilla de caldo y cuece {{time:12}}.",
+        "fr": "Émiettez {{qty:tofu}} de tofu et faites-le revenir avec {{qty:onion}} oignon et {{qty:carrots}} carottes dans le reste d’huile {{time:8}}. Ajoutez {{qty:red-lentils}} de lentilles, {{qty:tomato-paste}} de concentré, 600 ml d’eau et {{qty:stock-cubes}} cube de bouillon et laissez mijoter {{time:12}}."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Top with the mash and bake at {{temp:200}} for {{time:20}}.",
+        "de": "Bedecke alles mit dem Püree und backe es bei {{temp:200}} {{time:20}}.",
+        "es": "Cubre con el puré y hornea a {{temp:200}} durante {{time:20}}.",
+        "fr": "Couvrez de purée et enfournez à {{temp:200}} pendant {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

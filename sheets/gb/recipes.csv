@@ -1,0 +1,164 @@
+id,title,summary,slots,servings,activeMin,totalMin,equipment,cuisine,tags,leftoverDays,photoUrl,photoCredit,kcal,proteinG,carbsG,fatG,version
+almonds-and-pear,Pear with almonds,"A simple vegan, gluten-free snack.",snack,2,2,2,,international,lowCalorie|quick,,,,223,6,23,11,1
+apple-cinnamon-quark-bowl,Apple cinnamon quark bowl,"Quark with grated apple, cinnamon and walnuts.",breakfast|snack,2,5,5,,german,highProtein|lowCalorie|quick,,,,347,33,30,11,1
+apple-peanut-butter-slices,Apple slices with peanut butter,"Crunchy, sweet and vegan.",snack,2,3,3,,american,kidFriendly|lowCalorie|quick,,,,214,6,23,10,1
+avocado-egg-toast,Avocado toast with fried egg,"Wholegrain toast, crushed avocado and a runny egg.",breakfast|lunch,2,10,10,stovetop,international,lowCalorie|quick,,,,432,17,39,21,1
+bacon-eggs-tomatoes,"Bacon, eggs and grilled tomatoes","A keto, dairy-free cooked breakfast.",breakfast,2,10,10,stovetop,british,lowCalorie|quick,,,,385,26,4,28,1
+banana-oat-cookies,Banana oat cookies,Vegan cookies sweetened only with banana and raisins.,snack|breakfast,4,10,25,oven,international,kidFriendly|batchable|lowCalorie|quick,,,,224,6,42,3,1
+banana-oat-porridge,Banana porridge with peanut butter,"Warm, creamy oats with banana and a spoon of peanut butter.",breakfast,2,8,8,stovetop,international,kidFriendly|lowCalorie|quick,,,,463,18,54,19,1
+beef-broccoli-stir-fry,Beef and broccoli stir-fry,"Tender beef strips and broccoli in a glossy sauce, with rice.",dinner,4,20,25,stovetop,asian,highProtein|quick,,,,550,41,61,14,1
+beef-goulash,Beef goulash with potatoes,Slow-simmered beef with onions and paprika.,dinner,4,20,90,stovetop,hungarian,batchable|freezable|highProtein,3,,,549,49,44,16,1
+beef-mince-rice-bowl,Ginger beef mince rice bowl,"A quick, high-protein bowl with broccoli.",dinner|lunchbox,4,15,20,stovetop,asian,kidFriendly|highProtein|quick,,,,699,34,59,34,1
+beef-pepper-skillet,Beef and pepper skillet,"Seared beef strips with peppers and onions, low-carb.",dinner,4,20,20,stovetop,international,highProtein|lowCalorie|quick,,,,348,39,12,15,1
+berry-quark-cream,Berry quark cream,Quark whipped with berries and a little honey.,breakfast|snack,2,5,5,,german,kidFriendly|highProtein|lowCalorie|quick,,,,261,32,26,2,1
+black-bean-tacos,Black bean tacos,"Vegan, gluten-free corn tacos with avocado and lime.",dinner,4,20,20,stovetop,mexican,kidFriendly|lowCalorie|quick,,,,498,15,60,18,1
+boiled-eggs-snack,Boiled eggs with paprika salt,"A keto, gluten-free snack to keep in the fridge.",snack|lunchbox,2,2,12,stovetop,international,lowCalorie|quick,,,,173,15,1,11,1
+bratwurst-sauerkraut-mash,Bratwurst with sauerkraut and mash,"Hearty and quick: sausages, warm sauerkraut and creamy mash.",dinner,4,20,30,stovetop,german,kidFriendly|quick,,,,758,29,46,48,1
+bratwurst-sauerkraut-pan,Bratwurst and sauerkraut pan,A low-carb German classic with apple and onion.,dinner,4,15,25,stovetop,german,quick,,,,531,24,14,40,1
+bunless-burger-salad,Bunless burger salad,Juicy beef patties on a crunchy salad with a mustard dressing.,dinner|lunch,4,20,20,stovetop,american,highProtein|quick,,,,560,33,6,43,1
+cabbage-mince-stir-fry,Cabbage and mince stir-fry,"A cheap, low-carb German weeknight pan.",dinner,4,20,25,stovetop,german,lowCalorie|quick,,,,406,26,11,28,1
+cauliflower-cheese-bake,Cauliflower cheese with eggs,"Vegetarian, low-carb comfort food.",dinner,4,15,40,oven|stovetop,british,kidFriendly|lowCalorie,,,,451,25,6,35,1
+cheese-herb-omelette,Cheese and herb omelette,"Fluffy eggs with Gouda and chives, ready in ten minutes.",breakfast|lunch,2,10,10,stovetop,french,kidFriendly|highProtein|lowCalorie|quick,,,,404,30,2,30,1
+cheese-veggie-snack-box,Cheese and vegetable snack box,"Cheese cubes, veggie sticks and apple: no cooking.",lunchbox|snack,2,5,5,,international,kidFriendly|lowCalorie|quick,,,,262,13,18,13,1
+cheesy-broccoli-pasta,Cheesy broccoli pasta,A vegetarian family favourite ready in twenty minutes.,dinner,4,15,20,stovetop,italian,kidFriendly|quick,,,,645,28,79,22,1
+chia-coconut-pudding,Coconut chia pudding with berries,Vegan and gluten-free; make it the evening before.,breakfast|snack,2,5,245,,international,lowCalorie,,,,425,11,19,29,1
+chicken-broccoli-cheese-bake,Chicken and broccoli cheese bake,"Creamy, cheesy and keto-friendly.",dinner,4,15,40,oven,international,kidFriendly|highProtein,,,,550,56,8,30,1
+chicken-caesar-wrap,Chicken Caesar wrap,A lunchbox wrap with a light yoghurt Caesar dressing.,lunch|lunchbox,2,15,15,stovetop,american,highProtein|lowCalorie|quick,,,,449,46,34,13,1
+chicken-couscous-box,Chicken couscous lunch box,"High protein, eaten cold, ready the night before.",lunchbox|lunch,2,15,20,stovetop,mediterranean,highProtein|lowCalorie|quick,,,,461,43,44,11,1
+chicken-fajita-wraps,Chicken fajita wraps,Spiced chicken and peppers that everyone wraps at the table.,dinner,4,20,25,stovetop,mexican,kidFriendly|highProtein|quick,,,,671,47,72,19,1
+chicken-noodle-soup,Chicken noodle soup,"Clear broth with chicken, vegetables and egg noodles.",dinner|lunch,4,15,35,stovetop,german,kidFriendly|freezable|highProtein|lowCalorie,3,,,353,36,33,4,1
+chicken-rice-soup-lunch,Lemon chicken and rice soup,"Light, gluten-free and warming.",lunch|lunchbox,2,10,25,stovetop,international,kidFriendly|highProtein|lowCalorie|quick,,,,314,38,28,3,1
+chicken-sweet-potato-traybake,Chicken and sweet potato traybake,"Gluten- and dairy-free, with paprika and red onion.",dinner,4,15,40,oven,international,kidFriendly|highProtein,,,,685,43,47,33,1
+chicken-thighs-green-beans,Garlic chicken thighs with green beans,"Gluten-free, dairy-free and low-carb from the oven.",dinner,4,15,35,oven,international,highProtein|lowCalorie,,,,482,39,9,29,1
+chickpea-feta-traybake,Chickpea and vegetable traybake with feta,"Vegetarian, gluten-free and made on one tray.",dinner|lunch,4,15,40,oven,mediterranean,lowCalorie,,,,450,19,32,25,1
+chickpea-potato-hash,Spiced chickpea and potato hash,"Vegan and gluten-free, with cumin, spinach and lemon.",breakfast|lunch,2,15,20,stovetop,middle-eastern,lowCalorie|quick,,,,466,15,52,18,1
+chickpea-spinach-curry,Chickpea and spinach curry,A vegan store-cupboard curry with rice.,dinner|lunch,4,10,25,stovetop,indian,batchable|freezable|quick,3,,,636,18,77,26,1
+chickpea-tofu-salad-box,Chickpea and smoked tofu salad,"A vegan, gluten-free lunch box with 30 g of protein.",lunchbox|lunch,2,15,15,stovetop,mediterranean,highProtein|quick,,,,510,36,28,25,1
+chili-con-carne,Chili con carne with rice,"Beef, beans and peppers, even better the next day.",dinner|lunch,4,20,50,stovetop,mexican,batchable|freezable|highProtein,3,,,785,38,73,35,1
+coconut-chicken-curry,Coconut chicken curry,"Mild, creamy curry with spinach, served with rice.",dinner,4,15,35,stovetop,indian,highProtein,2,,,807,40,60,42,1
+cottage-cheese-berries,Cottage cheese with berries,"High protein, gluten-free, three minutes.",snack|breakfast,2,3,3,,international,lowCalorie|quick,,,,242,24,13,9,1
+cottage-cheese-chickpea-bowl,Cottage cheese and chickpea bowl,"No cooking, vegetarian and high in protein.",lunch|lunchbox,2,10,10,,mediterranean,highProtein|lowCalorie|quick,,,,431,34,28,19,1
+cottage-cheese-egg-plate,Boiled eggs with cottage cheese and cucumber,"A no-bread, high-protein plate that packs well.",breakfast|lunchbox,2,12,12,stovetop,nordic,highProtein|lowCalorie|quick,,,,391,40,10,20,1
+cottage-cheese-omelette-wrap,Omelette wrap with cottage cheese and spinach,The omelette is the wrap: gluten-free and high in protein.,breakfast|lunchbox,2,10,10,stovetop,international,lowCalorie|quick,,,,306,28,5,18,1
+cottage-pie,Cottage pie,"Beef and vegetables under a buttery mash, gluten-free.",dinner,4,30,60,oven|stovetop,british,kidFriendly|batchable|freezable|highProtein,3,,,704,34,50,37,1
+courgette-lasagne-beef,Courgette lasagne with beef,Lasagne without pasta: low-carb and gluten-free.,dinner,4,25,65,oven|stovetop,italian,freezable|highProtein,2,,,583,40,11,41,1
+creamy-chicken-leek-pasta,Creamy chicken and leek pasta,A weeknight pasta that works with the chicken deal.,dinner,4,20,30,stovetop,italian,kidFriendly|highProtein|quick,2,,,781,48,77,26,1
+creamy-mushroom-chicken-thighs,Chicken thighs in creamy mushroom sauce,"Keto and gluten-free, serve with a green salad.",dinner,4,15,30,stovetop,french,highProtein|quick,,,,564,41,3,41,1
+date-oat-energy-balls,Date and cocoa energy balls,"Vegan, no baking, keep for a week in the fridge.",snack,6,15,15,blender,international,kidFriendly|batchable|lowCalorie|quick,,,,212,6,31,7,1
+egg-chickpea-shakshuka,Chickpea shakshuka with feta,"A heartier shakshuka for dinner, vegetarian and gluten-free.",dinner|lunch,4,15,30,stovetop,middle-eastern,highProtein|quick,,,,526,30,34,27,1
+egg-curry-spinach,Egg and spinach curry,"Vegetarian, gluten-free, with rice or on its own.",dinner,4,15,30,stovetop,indian,lowCalorie|quick,,,,481,25,50,17,1
+egg-fried-quinoa,Egg fried quinoa with vegetables,"Gluten-free and dairy-free, with peas and carrots.",lunch|lunchbox,2,15,25,stovetop,asian,quick,,,,522,27,49,22,1
+egg-fried-rice,Vegetable egg fried rice,Best with yesterday’s rice; ready in fifteen minutes.,dinner|lunch,4,15,15,stovetop,asian,kidFriendly|lowCalorie|quick,,,,488,17,69,13,1
+egg-salad-sandwich,Egg salad sandwich,Creamy egg salad with chives on wholegrain bread.,lunch|lunchbox,2,15,15,stovetop,german,kidFriendly|lowCalorie|quick,,,,440,28,39,17,1
+egg-vegetable-frittata,Vegetable frittata,"Eggs, peppers, spinach and cheese: good warm or cold.",dinner|lunch|lunchbox,4,15,30,stovetop|oven,italian,kidFriendly|lowCalorie|quick,2,,,350,25,6,24,1
+frozen-yogurt-berry-bark,Frozen yoghurt berry bark,A cool snack made from Greek yoghurt and berries.,snack,4,10,130,,international,kidFriendly|freezable|lowCalorie,,,,214,7,15,14,1
+garlic-prawn-spaghetti,Garlic prawn spaghetti,"Prawns, garlic, chilli and lemon in twenty minutes.",dinner,4,15,20,stovetop,italian,highProtein|quick,,,,578,37,75,13,1
+gluten-free-oat-porridge,Gluten-free apple porridge,Certified gluten-free oats cooked with apple and cinnamon.,breakfast,2,8,8,stovetop,international,kidFriendly|lowCalorie|quick,,,,433,15,51,18,1
+gluten-free-spinach-pasta-bake,Gluten-free spinach and cheese pasta bake,A family bake made with gluten-free pasta.,dinner,4,15,40,oven|stovetop,italian,kidFriendly,,,,673,24,85,25,1
+gluten-free-toast-egg-avocado,Gluten-free toast with egg and tomato,Two eggs on gluten-free bread with tomatoes.,breakfast,2,10,10,stovetop,international,lowCalorie|quick,,,,403,18,40,18,1
+gnocchi-tomato-mozzarella-bake,Gnocchi bake with tomato and mozzarella,"Bubbling, cheesy and on the table in thirty minutes.",dinner,4,10,30,oven|stovetop,italian,kidFriendly|quick,,,,626,23,92,17,1
+greek-chicken-salad,Greek salad with grilled chicken,"Tomatoes, cucumber, feta, olives and lemony chicken.",lunch|lunchbox|dinner,2,15,20,stovetop,greek,highProtein|quick,,,,542,50,12,30,1
+greek-yogurt-honey-walnuts,Greek yoghurt with honey and walnuts,"Three ingredients, three minutes.",breakfast|snack,2,3,3,,greek,lowCalorie|quick,,,,342,10,24,25,1
+halloumi-couscous-bowl,Halloumi couscous bowl,"Golden halloumi, herby couscous, cucumber and tomatoes.",dinner|lunch,4,20,20,stovetop,mediterranean,highProtein|quick,,,,694,35,53,37,1
+halloumi-fajitas,Halloumi fajitas,"Vegetarian fajitas with black beans, high in protein.",dinner,4,20,20,stovetop,mexican,kidFriendly|highProtein|quick,,,,892,41,82,42,1
+halloumi-pea-curry,Halloumi and pea curry,"A vegetarian take on paneer curry, high in protein.",dinner,4,15,30,stovetop,indian,highProtein|quick,,,,704,36,60,34,1
+halloumi-vegetable-traybake,Halloumi and roasted vegetables,"Vegetarian, high in protein and gluten-free.",dinner,4,15,40,oven,mediterranean,highProtein,,,,721,41,16,53,1
+halloumi-wrap,Halloumi and pepper wrap,"Squeaky halloumi, peppers and yoghurt in a warm wrap.",lunch|lunchbox,2,10,10,stovetop,mediterranean,highProtein|quick,,,,611,32,39,36,1
+ham-cheese-rolls,Bread rolls with ham and cheese,"The classic German breakfast roll, with cucumber.",breakfast|lunchbox,2,5,5,,german,kidFriendly|highProtein|quick,,,,619,32,64,25,1
+ham-cheese-toastie,Ham and cheese toastie,"Golden, melty and ready in ten minutes.",lunch,2,10,10,stovetop,british,kidFriendly|lowCalorie|quick,,,,392,24,26,21,1
+ham-cucumber-rolls,Ham and cream cheese cucumber rolls,"Keto, gluten-free finger food.",snack|lunchbox,2,5,5,,international,kidFriendly|lowCalorie|quick,,,,143,12,4,8,1
+ham-egg-scramble,Scrambled eggs with ham and chives,"High-protein, dairy-free and gluten-free.",breakfast,2,8,8,stovetop,german,highProtein|lowCalorie|quick,,,,329,34,4,19,1
+hummus-veggie-box,Hummus and vegetable box,Vegan dipping box with crunchy vegetables and rice cakes.,lunchbox|snack,2,5,5,,middle-eastern,lowCalorie|quick,,,,405,11,35,22,1
+kids-pasta-veggie-box,Kids’ pasta box with ham and peas,A cold pasta lunchbox children like.,lunchbox,2,10,20,stovetop,italian,kidFriendly|lowCalorie|quick,,,,425,25,61,8,1
+lemon-dill-salmon-rice,Lemon dill salmon with rice and green beans,"Pan-fried salmon, gluten- and dairy-free.",dinner,4,15,25,stovetop,nordic,highProtein|quick,,,,638,37,54,27,1
+lentil-bolognese,Red lentil Bolognese,A vegan Bolognese that even meat lovers enjoy.,dinner|lunchbox,4,15,40,stovetop,italian,batchable|freezable|kidFriendly,3,,,660,29,113,6,1
+lentil-feta-salad,Warm lentil salad with feta,"Vegetarian and gluten-free, with peppers and herbs.",lunch|lunchbox,2,10,20,stovetop,mediterranean,quick,2,,,546,27,45,26,1
+lentil-halloumi-pan,Lentil and halloumi pan with tomatoes,"Vegetarian, gluten-free and high in protein.",dinner|lunch,4,20,25,stovetop,mediterranean,highProtein|quick,,,,679,43,39,36,1
+lentil-vegetable-soup,Lentil and vegetable soup,"The German Linseneintopf, made vegan with smoked paprika.",dinner|lunch|lunchbox,4,15,40,stovetop,german,batchable|freezable|lowCalorie,3,,,397,20,54,6,1
+mince-stuffed-courgettes,Courgettes stuffed with mince,"Low-carb, gluten-free and family friendly.",dinner,4,20,50,oven|stovetop,mediterranean,highProtein|lowCalorie,,,,476,33,12,32,1
+oven-fish-bites-wedges,Oven fish bites with potato wedges and peas,"Homemade fish fingers, crumbed in oats.",dinner,4,20,35,oven,british,kidFriendly|highProtein,,,,525,38,52,15,1
+overnight-oats-apple-cinnamon,Apple cinnamon overnight oats,"Soak tonight, eat tomorrow: oats, milk, apple and cinnamon.",breakfast,2,5,485,,international,kidFriendly|lowCalorie,,,,396,14,58,11,1
+paprika-chicken-rice-one-pot,One-pot paprika chicken and rice,"Chicken thighs, peppers and rice cooked together in one pot.",dinner|lunchbox,4,15,40,stovetop,hungarian,kidFriendly|highProtein,2,,,637,39,61,24,1
+pea-soup-ham,Pea soup with ham,"A thick, warming soup made from frozen peas.",dinner|lunch,4,10,35,stovetop|blender,german,batchable|freezable|kidFriendly|lowCalorie,3,,,319,22,38,6,1
+peanut-banana-smoothie,Peanut butter banana smoothie,"Vegan, thick and ready in five minutes.",breakfast|snack,2,5,5,blender,american,kidFriendly|lowCalorie|quick,,,,363,15,41,15,1
+peanut-tofu-noodles,Peanut tofu noodles,"Vegan, high in protein, with crunchy vegetables.",dinner|lunch,4,20,20,stovetop,asian,highProtein|quick,,,,740,41,64,36,1
+pesto-pasta-salad,Pesto pasta salad with mozzarella,A cold pasta salad that travels well.,lunch|lunchbox,2,10,20,stovetop,italian,kidFriendly|quick,2,,,597,24,62,27,1
+polenta-breakfast-bowl,Creamy polenta with berries,"A warm, gluten-free alternative to porridge.",breakfast,2,8,10,stovetop,italian,lowCalorie|quick,,,,398,13,54,14,1
+pollock-curry-coconut,Coconut fish curry,"Pollock in a mild coconut sauce, gluten- and dairy-free.",dinner,4,15,25,stovetop,thai,highProtein|quick,,,,651,43,61,24,1
+pollock-mustard-sauce,Pollock in mustard sauce with potatoes,A northern German classic with boiled potatoes and dill.,dinner,4,20,30,stovetop,german,highProtein|quick,,,,508,42,37,20,1
+pollock-vegetable-parcels,Pollock parcels with tomatoes and olives,"Light, gluten-free and dairy-free fish from the oven.",dinner,4,15,35,oven,mediterranean,highProtein|lowCalorie,,,,420,40,35,12,1
+pork-mushroom-cream-pan,Pork escalopes in mushroom cream sauce,"Jägerschnitzel-style, without breadcrumbs.",dinner,4,20,25,stovetop,german,highProtein|quick,,,,506,44,5,34,1
+pork-schnitzel-potato-salad,Pork schnitzel with potato salad,Crispy schnitzel with a tangy southern-German potato salad.,dinner,4,30,40,stovetop,german,kidFriendly|highProtein,,,,762,47,64,31,1
+potato-ham-gratin,Potato gratin with ham,Thin potato slices baked in cream with ham and cheese.,dinner,4,20,60,oven,german,kidFriendly,2,,,522,24,43,26,1
+potato-leek-soup,Potato and leek soup,"Creamy, cheap and comforting, with chives.",dinner|lunch|lunchbox,4,15,35,stovetop|blender,german,batchable|freezable|kidFriendly|lowCalorie,3,,,354,7,37,13,1
+potatoes-herb-quark,Jacket potatoes with herb quark,"A cheap German classic, vegetarian and high in protein.",dinner|lunch,4,10,25,stovetop,german,kidFriendly|highProtein|lowCalorie|quick,,,,449,37,50,9,1
+prawn-noodle-summer-bowl,Prawn and noodle summer bowl,"Gluten-free, dairy-free and fresh with lime and mint.",lunch|lunchbox,2,15,15,stovetop,asian,lowCalorie|quick,,,,430,28,56,9,1
+prawn-vegetable-rice-noodles,Prawn and vegetable rice noodles,"Gluten-free and dairy-free, with lime and coriander.",dinner,4,15,20,stovetop,asian,highProtein|lowCalorie|quick,,,,461,30,60,9,1
+protein-skyr-overnight-oats,Protein overnight oats with skyr,"Oats soaked in skyr and milk, topped with banana.",breakfast,2,5,485,,nordic,highProtein|lowCalorie,,,,414,32,48,8,1
+pumpkin-coconut-soup,Pumpkin and coconut soup,"Hokkaido pumpkin with ginger and coconut, no peeling needed.",dinner|lunch|lunchbox,4,15,35,stovetop|blender,international,batchable|freezable|lowCalorie,3,,,363,7,22,26,1
+quark-herb-dip-bread,Herb quark on wholegrain bread,Creamy herb quark with radishes on hearty bread.,breakfast|lunchbox,2,8,8,,german,lowCalorie|quick,,,,296,23,43,2,1
+quark-pancakes,Quark pancakes with berries,"Light, protein-rich pancakes made with quark and oats.",breakfast,2,15,15,stovetop,german,kidFriendly|lowCalorie|quick,,,,377,27,28,15,1
+quark-protein-mousse,Chocolate quark mousse,A dessert-like snack with 30 g of protein.,snack|breakfast,2,5,5,,german,highProtein|lowCalorie|quick,,,,264,33,25,3,1
+quark-stuffed-peppers,Peppers stuffed with quark and feta,"Vegetarian, gluten-free and high in protein.",dinner,4,15,45,oven,german,highProtein|lowCalorie,,,,387,33,17,20,1
+quinoa-chickpea-salad,Quinoa and chickpea salad,"Vegan, gluten-free and stays fresh for two days.",lunch|lunchbox,2,10,25,stovetop,mediterranean,quick,2,,,527,19,61,21,1
+red-lentil-dal,Red lentil dal with rice,"Cheap, vegan and comforting, ready in half an hour.",dinner|lunch,4,10,30,stovetop,indian,batchable|freezable|quick,3,,,748,27,98,24,1
+rice-cake-cottage-cheese,Rice cakes with cottage cheese and tomato,"Crunchy, light and gluten-free.",breakfast|snack,2,5,5,,international,lowCalorie|quick,,,,206,15,25,5,1
+rice-cakes-peanut-banana,Rice cakes with peanut butter and banana,"A vegan, gluten-free after-school snack.",snack,2,3,3,,international,kidFriendly|lowCalorie|quick,,,,205,6,27,8,1
+roasted-paprika-chickpeas,Crispy paprika chickpeas,"A vegan, gluten-free crunchy snack.",snack,4,5,30,oven,mediterranean,batchable|lowCalorie|quick,,,,170,8,17,6,1
+salmon-cauliflower-mash,Salmon with cauliflower mash and green beans,"Keto and gluten-free, and still a proper dinner.",dinner,4,20,25,stovetop|blender,nordic,highProtein|lowCalorie|quick,,,,482,35,8,30,1
+salmon-creamed-spinach,Salmon with creamed spinach,Low-carb and ready in twenty minutes.,dinner,4,15,20,stovetop,nordic,highProtein|lowCalorie|quick,,,,496,35,4,35,1
+salmon-potato-traybake,Salmon traybake with potatoes and broccoli,"One tray, lemon and dill: dinner with almost no washing up.",dinner,4,15,40,oven,nordic,highProtein,,,,579,38,34,27,1
+salmon-rice-box,Salmon rice box with cucumber,"Baked salmon, rice and cucumber: gluten- and dairy-free.",lunchbox|lunch,2,15,25,oven|stovetop,asian,highProtein|quick,,,,567,36,55,19,1
+salted-edamame,Salted edamame,"Vegan, gluten-free and full of protein.",snack,2,2,7,stovetop,japanese,lowCalorie|quick,,,,183,17,8,8,1
+shakshuka,Shakshuka,Eggs poached in a spiced pepper and tomato sauce.,breakfast|lunch|dinner,2,10,25,stovetop,middle-eastern,lowCalorie|quick,,,,345,19,19,19,1
+skyr-berry-bowl,Skyr berry bowl,"Thick skyr, berries and seeds: high protein in five minutes.",breakfast|snack,2,5,5,,nordic,kidFriendly|highProtein|lowCalorie|quick,,,,282,30,24,6,1
+skyr-chicken-salad-lettuce,Creamy chicken salad in lettuce cups,"Low-carb, gluten-free and very high in protein.",lunch|lunchbox,2,15,15,stovetop,international,highProtein|lowCalorie|quick,,,,320,57,10,4,1
+skyr-dip-veg-sticks,Herb skyr dip with vegetable sticks,"High-protein, low-carb and gluten-free.",snack|lunchbox,2,5,5,,nordic,lowCalorie|quick,,,,173,19,17,1,1
+smoked-salmon-avocado-plate,Smoked salmon and avocado plate,"Keto, gluten-free and dairy-free.",breakfast|lunch,2,5,5,,nordic,lowCalorie|quick,,,,339,28,4,21,1
+smoked-salmon-potato-salad,Potato salad with smoked salmon and dill,"Gluten-free, with a light yoghurt dressing.",lunch|lunchbox,2,10,25,stovetop,nordic,lowCalorie|quick,,,,270,16,35,4,1
+smoked-salmon-scrambled-eggs,Scrambled eggs with smoked salmon,"Soft eggs, salmon and dill: a weekend breakfast.",breakfast,2,8,8,stovetop,nordic,lowCalorie|quick,,,,314,28,1,21,1
+smoked-tofu-breakfast-wrap,Breakfast wrap with smoked tofu,"A vegan wrap with smoked tofu, spinach and hummus.",breakfast|lunchbox,2,10,10,stovetop,international,lowCalorie|quick,,,,493,26,38,25,1
+smoked-tofu-chickpea-curry,Smoked tofu and chickpea curry,"A vegan, gluten-free curry with lots of protein.",dinner,4,15,30,stovetop,indian,highProtein|quick,,,,568,37,28,31,1
+smoked-tofu-red-cabbage-potatoes,Smoked tofu with red cabbage and potatoes,A vegan take on a German Sunday plate.,dinner,4,20,35,stovetop,german,lowCalorie,,,,500,24,49,18,1
+soy-yogurt-granola-bowl,Soya yoghurt with quick granola,"Vegan yoghurt with oven-toasted oats, seeds and maple syrup.",breakfast|snack,2,15,15,oven,international,lowCalorie|quick,,,,368,14,46,12,1
+soy-yogurt-protein-bowl,Soya yoghurt bowl with peanut butter and seeds,"Vegan, gluten-free and dairy-free.",breakfast|snack,2,5,5,,international,lowCalorie|quick,,,,423,20,22,26,1
+spaghetti-bolognese,Spaghetti Bolognese,"The family classic, with carrots hidden in the sauce.",dinner,4,20,45,stovetop,italian,kidFriendly|batchable|freezable|highProtein,3,,,785,37,84,30,1
+spinach-feta-egg-bake,"Spinach, feta and egg bake","Vegetarian, keto and gluten-free.",dinner|lunch,4,10,35,oven,greek,highProtein|lowCalorie,,,,427,35,7,27,1
+spinach-feta-omelette,Spinach and feta omelette,"Eggs, spinach and salty feta: gluten-free and filling.",breakfast|lunch,2,12,12,stovetop,mediterranean,highProtein|lowCalorie|quick,,,,463,31,4,35,1
+stuffed-peppers-mince-rice,Stuffed peppers with mince and rice,"Baked in tomato sauce, gluten-free and filling.",dinner,4,20,55,oven|stovetop,german,kidFriendly|highProtein,2,,,569,33,39,30,1
+sweet-potato-black-bean-chili,Sweet potato and black bean chili,"A vegan, gluten-free chili that freezes well.",dinner|lunch,4,15,40,stovetop,mexican,batchable|freezable|lowCalorie,3,,,416,15,68,6,1
+sweet-potato-hash-eggs,Sweet potato hash with eggs,"Crispy sweet potato, peppers and fried eggs from one pan.",breakfast|lunch,2,15,25,stovetop,american,quick,,,,524,20,50,26,1
+sweet-potato-quinoa-bowl,Roasted sweet potato and quinoa bowl,"Vegan and gluten-free, with chickpeas and a tahini dressing.",dinner|lunch|lunchbox,4,15,35,oven|stovetop,international,,,,,548,17,73,20,1
+tofu-black-bean-chili,Tofu and black bean chili,"Vegan, gluten-free and over 30 g protein per plate.",dinner|lunchbox,4,15,40,stovetop,mexican,batchable|freezable|highProtein|lowCalorie,3,,,486,34,34,22,1
+tofu-black-bean-scramble,High-protein tofu and bean scramble,"Vegan, gluten-free and filling: tofu, black beans and peppers.",breakfast|lunch,2,15,15,stovetop,mexican,highProtein|lowCalorie|quick,,,,497,39,25,26,1
+tofu-bolognese,Tofu Bolognese,"Crumbled tofu and lentils make a vegan, high-protein sauce.",dinner,4,20,40,stovetop,italian,kidFriendly|batchable|freezable|highProtein,3,,,825,46,103,23,1
+tofu-chocolate-smoothie,Chocolate peanut protein smoothie,Vegan and high in protein thanks to tofu and soya drink.,breakfast|snack,2,5,5,blender,international,highProtein|lowCalorie|quick,,,,491,35,30,26,1
+tofu-coconut-vegetable-curry,Tofu and vegetable coconut curry,"Vegan, gluten-free and low-carb, without rice.",dinner,4,15,25,stovetop,thai,lowCalorie|quick,,,,498,29,13,36,1
+tofu-edamame-peanut-bowl,Tofu and edamame peanut bowl,"Vegan and high in protein: tofu, edamame, rice and peanut sauce.",dinner|lunch,4,20,25,stovetop,asian,highProtein|quick,,,,778,50,55,38,1
+tofu-edamame-stir-fry,"Tofu, edamame and broccoli stir-fry","Vegan, high in protein and low in carbs.",dinner|lunch,4,20,20,stovetop,asian,highProtein|quick,,,,532,46,15,31,1
+tofu-lentil-shepherds-pie,Vegan lentil and tofu shepherd’s pie,High-protein vegan comfort food under a potato crust.,dinner,4,30,60,oven|stovetop,british,batchable|freezable|highProtein,3,,,661,42,65,23,1
+tofu-quinoa-box,Smoked tofu quinoa box,"Vegan, gluten-free and high in protein.",lunchbox|lunch,2,15,25,stovetop,international,highProtein|quick,,,,709,50,45,34,1
+tofu-rice-lunch-bowl,Crispy tofu rice bowl,"Vegan, high in protein, with edamame and cucumber.",lunch|lunchbox,2,15,20,stovetop,asian,highProtein|quick,,,,732,47,63,30,1
+tofu-satay-lettuce-wraps,Tofu satay lettuce wraps,"Vegan and high in protein, with a peanut sauce.",lunch|dinner,2,15,15,stovetop,asian,highProtein|quick,,,,524,39,12,35,1
+tofu-scramble,Tofu scramble with spinach,"A vegan scramble with tomatoes and spinach, seasoned like eggs.",breakfast|lunch,2,12,12,stovetop,international,highProtein|lowCalorie|quick,,,,386,33,8,25,1
+tofu-spinach-scramble-high-protein,Big tofu scramble with beans,A vegan breakfast with over 30 g of protein.,breakfast,2,12,12,stovetop,international,highProtein|lowCalorie|quick,,,,487,39,23,26,1
+tofu-vegetable-noodles,Tofu stir-fry with rice noodles,"Crispy tofu, vegetables and noodles in a ginger soy sauce.",dinner|lunch,4,20,20,stovetop,asian,quick,,,,519,24,65,17,1
+tomato-soup-grilled-cheese,Tomato soup with cheese toast,A store-cupboard soup with a crunchy cheese toast.,lunch|dinner,2,15,25,stovetop|blender,american,kidFriendly|lowCalorie|quick,,,,437,15,32,25,1
+tuna-avocado-salad,"Tuna, egg and avocado salad","Keto, gluten-free and dairy-free.",lunch|dinner,2,10,10,,international,highProtein|lowCalorie|quick,,,,448,31,5,32,1
+tuna-bean-salad,Tuna and white bean salad,"No cooking, high protein, packs well.",lunch|lunchbox,2,10,10,,italian,lowCalorie|quick,,,,365,29,22,16,1
+tuna-tomato-pasta,Tuna and tomato pasta,A store-cupboard dinner from tins and pasta.,dinner|lunchbox,4,10,20,stovetop,italian,kidFriendly|highProtein|quick,2,,,537,35,81,6,1
+turkey-courgette-skillet,Turkey mince and courgette skillet,"Lean, low-carb and on the table in twenty minutes.",dinner|lunchbox,4,20,20,stovetop,mediterranean,highProtein|lowCalorie|quick,,,,459,47,9,25,1
+turkey-egg-muffins,Egg muffins with turkey and peppers,"Bake twelve on Sunday, grab two each morning.",breakfast|lunchbox|snack,4,10,30,oven,american,batchable|freezable|kidFriendly|lowCalorie|quick,3,,,347,29,4,23,1
+turkey-hummus-wrap,Turkey and hummus wrap,"Lean turkey, hummus and crunchy vegetables.",lunch|lunchbox,2,10,10,stovetop,middle-eastern,highProtein|quick,,,,526,46,39,19,1
+turkey-meatballs-polenta,Turkey meatballs in tomato sauce with polenta,"Lean, high-protein and gluten-free comfort food.",dinner,4,25,40,stovetop,italian,kidFriendly|highProtein,,,,659,52,49,28,1
+turkey-pepper-rice-pan,Turkey and pepper rice pan,"Lean turkey, colourful peppers and rice from one pan.",dinner|lunchbox,4,20,30,stovetop,german,kidFriendly|highProtein|lowCalorie|quick,2,,,477,42,60,6,1
+turkey-potato-breakfast-hash,Turkey and potato breakfast hash,"High-protein, dairy-free and gluten-free, with a fried egg.",breakfast|lunch,2,15,20,stovetop,american,highProtein|lowCalorie|quick,,,,486,37,29,23,1
+turkey-roll-ups,Turkey and cucumber roll-ups,"Keto, dairy-free and high in protein.",snack|lunchbox,2,10,10,stovetop,international,highProtein|lowCalorie|quick,,,,206,38,3,4,1
+turkey-steak-mediterranean-veg,Turkey steaks with Mediterranean vegetables,"Lean, keto-friendly and dairy-free.",dinner,4,20,25,stovetop,mediterranean,highProtein|lowCalorie|quick,,,,336,45,7,13,1
+turkey-veggie-omelette,Turkey and pepper omelette,"High-protein, dairy-free and gluten-free.",breakfast|lunch,2,12,12,stovetop,international,highProtein|lowCalorie|quick,,,,389,38,7,22,1
+vegan-banana-pancakes,Vegan banana pancakes,Egg-free pancakes sweetened with ripe banana.,breakfast,2,15,15,stovetop,american,kidFriendly|lowCalorie|quick,,,,491,12,87,10,1
+vegan-gluten-free-oat-bowl,Vegan gluten-free porridge with berries,"Gluten-free oats, soya drink, berries and seeds.",breakfast,2,8,8,stovetop,international,lowCalorie|quick,,,,362,15,46,10,1
+vegan-lentil-wrap,Spiced lentil and hummus wrap,A vegan lunchbox wrap with cumin lentils.,lunch|lunchbox,2,15,20,stovetop,middle-eastern,lowCalorie|quick,,,,491,22,63,14,1
+vegetable-lasagne,Vegetable lasagne,"Courgette, pepper and spinach layered with tomato and cheese.",dinner,4,30,75,oven|stovetop,italian,batchable|freezable|kidFriendly,3,,,669,29,72,27,1
+vegetable-rice-noodle-soup,Ginger vegetable noodle soup with tofu,"A vegan, warming broth with rice noodles.",dinner|lunch,4,15,25,stovetop,asian,lowCalorie|quick,,,,411,23,53,11,1
+white-bean-kale-stew,White bean and kale stew,"A vegan, gluten-free stew with tomatoes and herbs.",dinner|lunch|lunchbox,4,15,35,stovetop,italian,batchable|freezable|lowCalorie,3,,,326,16,35,9,1

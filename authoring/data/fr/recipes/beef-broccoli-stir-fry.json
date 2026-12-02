@@ -1,0 +1,102 @@
+{
+  "id": "beef-broccoli-stir-fry",
+  "title": {
+    "en": "Beef and broccoli stir-fry",
+    "de": "Rindfleisch-Brokkoli-Pfanne",
+    "es": "Salteado de ternera y brócoli",
+    "fr": "Bœuf sauté au brocoli"
+  },
+  "summary": {
+    "en": "Tender beef strips and broccoli in a glossy sauce, with rice.",
+    "de": "Zarte Rindfleischstreifen und Brokkoli in glänzender Soße, mit Reis.",
+    "es": "Tiras de ternera tiernas y brócoli en salsa brillante, con arroz.",
+    "fr": "Émincé de bœuf tendre et brocoli dans une sauce brillante, avec du riz."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "beef-strips",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "broccoli",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice. Mix {{qty:soy-sauce}} soy sauce, {{qty:honey}} honey, {{qty:cornflour}} cornflour and 100 ml water.",
+        "de": "Koche {{qty:rice}} Reis. Verrühre {{qty:soy-sauce}} Sojasauce, {{qty:honey}} Honig, {{qty:cornflour}} Stärke und 100 ml Wasser.",
+        "es": "Cuece {{qty:rice}} de arroz. Mezcla {{qty:soy-sauce}} de salsa de soja, {{qty:honey}} de miel, {{qty:cornflour}} de maicena y 100 ml de agua.",
+        "fr": "Faites cuire {{qty:rice}} de riz. Mélangez {{qty:soy-sauce}} de sauce soja, {{qty:honey}} de miel, {{qty:cornflour}} de maïzena et 100 ml d’eau."
+      }
+    },
+    {
+      "text": {
+        "en": "Sear {{qty:beef-strips}} beef in {{qty:vegetable-oil}} oil over high heat for {{time:3}}, then remove.",
+        "de": "Brate {{qty:beef-strips}} Rindfleisch in {{qty:vegetable-oil}} Öl bei starker Hitze {{time:3}} scharf an und nimm es heraus.",
+        "es": "Saltea {{qty:beef-strips}} de ternera en {{qty:vegetable-oil}} de aceite a fuego fuerte {{time:3}} y resérvala.",
+        "fr": "Saisissez {{qty:beef-strips}} de bœuf dans {{qty:vegetable-oil}} d’huile à feu vif {{time:3}}, puis réservez."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Stir-fry {{qty:broccoli}} broccoli, {{qty:garlic}} garlic and {{qty:ginger}} ginger for {{time:4}}. Add the beef and the sauce and cook until glossy.",
+        "de": "Brate {{qty:broccoli}} Brokkoli, {{qty:garlic}} Knoblauch und {{qty:ginger}} Ingwer {{time:4}}. Gib Fleisch und Soße dazu und koche alles, bis die Soße glänzt.",
+        "es": "Saltea {{qty:broccoli}} de brócoli, {{qty:garlic}} ajo y {{qty:ginger}} de jengibre {{time:4}}. Añade la carne y la salsa y cocina hasta que brille.",
+        "fr": "Faites sauter {{qty:broccoli}} de brocoli, {{qty:garlic}} ail et {{qty:ginger}} de gingembre {{time:4}}. Ajoutez la viande et la sauce et faites cuire jusqu’à ce qu’elle nappe."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

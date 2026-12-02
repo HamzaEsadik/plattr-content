@@ -1,0 +1,102 @@
+{
+  "id": "pork-mushroom-cream-pan",
+  "title": {
+    "en": "Pork escalopes in mushroom cream sauce",
+    "de": "Schnitzel in Champignon-Rahmsoße",
+    "es": "Escalopes de cerdo en salsa cremosa de champiñones",
+    "fr": "Escalopes de porc sauce crème-champignons"
+  },
+  "summary": {
+    "en": "Jägerschnitzel-style, without breadcrumbs.",
+    "de": "Wie Jägerschnitzel, nur ohne Panade.",
+    "es": "Al estilo Jägerschnitzel, sin empanar.",
+    "fr": "Façon Jägerschnitzel, sans panure."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "pork-schnitzel",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:pork-schnitzel}} escalopes and fry in {{qty:vegetable-oil}} oil for {{time:3}} on each side. Keep warm.",
+        "de": "Würze {{qty:pork-schnitzel}} Schnitzel und brate sie in {{qty:vegetable-oil}} Öl {{time:3}} pro Seite. Warm halten.",
+        "es": "Salpimienta {{qty:pork-schnitzel}} de escalopes y fríelos en {{qty:vegetable-oil}} de aceite {{time:3}} por cada lado. Mantenlos calientes.",
+        "fr": "Assaisonnez {{qty:pork-schnitzel}} d’escalopes et faites-les cuire dans {{qty:vegetable-oil}} d’huile {{time:3}} de chaque côté. Gardez au chaud."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion and {{qty:mushrooms}} sliced mushrooms for {{time:6}}. Add {{qty:cream}} cream, 100 ml water and {{qty:stock-cubes}} stock cube and simmer for {{time:4}}.",
+        "de": "Brate {{qty:onion}} Zwiebel und {{qty:mushrooms}} Champignons in Scheiben {{time:6}}. Gib {{qty:cream}} Sahne, 100 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:4}} köcheln.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:mushrooms}} de champiñones laminados {{time:6}}. Añade {{qty:cream}} de nata, 100 ml de agua y {{qty:stock-cubes}} pastilla de caldo y cuece {{time:4}}.",
+        "fr": "Faites revenir {{qty:onion}} oignon et {{qty:mushrooms}} de champignons émincés {{time:6}}. Ajoutez {{qty:cream}} de crème, 100 ml d’eau et {{qty:stock-cubes}} cube de bouillon et laissez mijoter {{time:4}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Pour the sauce over the escalopes and scatter with {{qty:parsley}} parsley.",
+        "de": "Gieße die Soße über die Schnitzel und bestreue alles mit {{qty:parsley}} Petersilie.",
+        "es": "Vierte la salsa sobre los escalopes y espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Nappez les escalopes de sauce et parsemez de {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

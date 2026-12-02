@@ -1,0 +1,99 @@
+{
+  "id": "mince-stuffed-courgettes",
+  "title": {
+    "en": "Courgettes stuffed with mince",
+    "de": "Gefüllte Zucchini mit Hackfleisch",
+    "es": "Calabacines rellenos de carne",
+    "fr": "Courgettes farcies à la viande"
+  },
+  "summary": {
+    "en": "Low-carb, gluten-free and family friendly.",
+    "de": "Low Carb, glutenfrei und familienfreundlich.",
+    "es": "Bajos en carbohidratos, sin gluten y para toda la familia.",
+    "fr": "Pauvres en glucides, sans gluten et pour toute la famille."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "courgette",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Halve {{qty:courgette}} courgettes lengthways and scoop out the middle. Chop it.",
+        "de": "Halbiere {{qty:courgette}} Zucchini längs und höhle sie aus. Hacke das Innere.",
+        "es": "Parte {{qty:courgette}} calabacines a lo largo y vacíalos. Pica la pulpa.",
+        "fr": "Coupez {{qty:courgette}} courgettes en deux dans la longueur et évidez-les. Hachez la chair."
+      }
+    },
+    {
+      "text": {
+        "en": "Brown {{qty:mixed-mince}} mince with {{qty:onion}} onion, {{qty:garlic}} garlic and the chopped courgette for {{time:8}}. Add {{qty:tomato-passata}} passata, {{qty:dried-herbs}} herbs and salt.",
+        "de": "Brate {{qty:mixed-mince}} Hackfleisch mit {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch und dem gehackten Zucchinifleisch {{time:8}} an. Gib {{qty:tomato-passata}} passierte Tomaten, {{qty:dried-herbs}} Kräuter und Salz dazu.",
+        "es": "Dora {{qty:mixed-mince}} de carne picada con {{qty:onion}} cebolla, {{qty:garlic}} ajo y la pulpa del calabacín {{time:8}}. Añade {{qty:tomato-passata}} de tomate, {{qty:dried-herbs}} de hierbas y sal.",
+        "fr": "Faites dorer {{qty:mixed-mince}} de viande hachée avec {{qty:onion}} oignon, {{qty:garlic}} ail et la chair de courgette {{time:8}}. Ajoutez {{qty:tomato-passata}} de coulis, {{qty:dried-herbs}} d’herbes et du sel."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Fill the courgettes, top with {{qty:grated-cheese}} cheese and bake at {{temp:190}} for {{time:25}}.",
+        "de": "Fülle die Zucchini, bestreue sie mit {{qty:grated-cheese}} Käse und backe sie bei {{temp:190}} {{time:25}}.",
+        "es": "Rellena los calabacines, cubre con {{qty:grated-cheese}} de queso y hornea a {{temp:190}} durante {{time:25}}.",
+        "fr": "Farcissez les courgettes, parsemez de {{qty:grated-cheese}} de fromage et enfournez à {{temp:190}} pendant {{time:25}}."
+      },
+      "timerMin": 25,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

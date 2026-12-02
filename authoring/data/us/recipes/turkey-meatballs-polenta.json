@@ -1,0 +1,104 @@
+{
+  "id": "turkey-meatballs-polenta",
+  "title": {
+    "en": "Turkey meatballs in tomato sauce with polenta",
+    "de": "Putenbällchen in Tomatensoße mit Polenta",
+    "es": "Albóndigas de pavo en salsa de tomate con polenta",
+    "fr": "Boulettes de dinde à la tomate et polenta"
+  },
+  "summary": {
+    "en": "Lean, high-protein and gluten-free comfort food.",
+    "de": "Mager, eiweißreich und glutenfrei, zum Wohlfühlen.",
+    "es": "Comida reconfortante, magra, rica en proteína y sin gluten.",
+    "fr": "Un plat réconfortant, maigre, riche en protéines et sans gluten."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "turkey-mince",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parmesan",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "polenta",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "basil",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:turkey-mince}} turkey mince, {{qty:eggs}} egg, {{qty:parmesan}} parmesan, {{qty:garlic}} garlic and salt and roll into small balls.",
+        "de": "Vermische {{qty:turkey-mince}} Putenhack, {{qty:eggs}} Ei, {{qty:parmesan}} Parmesan, {{qty:garlic}} Knoblauch und Salz und forme kleine Bällchen.",
+        "es": "Mezcla {{qty:turkey-mince}} de carne de pavo, {{qty:eggs}} huevo, {{qty:parmesan}} de parmesano, {{qty:garlic}} ajo y sal y forma bolitas.",
+        "fr": "Mélangez {{qty:turkey-mince}} de haché de dinde, {{qty:eggs}} œuf, {{qty:parmesan}} de parmesan, {{qty:garlic}} ail et du sel, puis formez de petites boulettes."
+      }
+    },
+    {
+      "text": {
+        "en": "Brown in {{qty:olive-oil}} oil for {{time:6}}, add {{qty:tomato-passata}} passata and simmer for {{time:15}}.",
+        "de": "Brate sie in {{qty:olive-oil}} Öl {{time:6}} an, gib {{qty:tomato-passata}} passierte Tomaten dazu und lass alles {{time:15}} köcheln.",
+        "es": "Dóralas en {{qty:olive-oil}} de aceite {{time:6}}, añade {{qty:tomato-passata}} de tomate y cuece {{time:15}}.",
+        "fr": "Faites-les dorer dans {{qty:olive-oil}} d’huile {{time:6}}, ajoutez {{qty:tomato-passata}} de coulis et laissez mijoter {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:polenta}} polenta into 800 ml boiling salted water and cook for {{time:5}}. Serve with the meatballs and {{qty:basil}} basil.",
+        "de": "Rühre {{qty:polenta}} Polenta in 800 ml kochendes Salzwasser und gare sie {{time:5}}. Serviere sie mit den Bällchen und {{qty:basil}} Basilikum.",
+        "es": "Añade {{qty:polenta}} de polenta a 800 ml de agua hirviendo con sal y cuece {{time:5}}. Sirve con las albóndigas y {{qty:basil}} de albahaca.",
+        "fr": "Versez {{qty:polenta}} de polenta dans 800 ml d’eau bouillante salée en fouettant et faites cuire {{time:5}}. Servez avec les boulettes et {{qty:basil}} de basilic."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,102 @@
+{
+  "id": "chicken-caesar-wrap",
+  "title": {
+    "en": "Chicken Caesar wrap",
+    "de": "Hähnchen-Caesar-Wrap",
+    "es": "Wrap César de pollo",
+    "fr": "Wrap César au poulet"
+  },
+  "summary": {
+    "en": "A lunchbox wrap with a light yoghurt Caesar dressing.",
+    "de": "Ein Lunchbox-Wrap mit leichtem Joghurt-Caesar-Dressing.",
+    "es": "Un wrap para el táper con aliño César ligero de yogur.",
+    "fr": "Un wrap pour la lunchbox, sauce César légère au yaourt."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "wraps",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "parmesan",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:chicken-breast}} chicken in {{qty:vegetable-oil}} oil with salt for {{time:6}} on each side, then slice.",
+        "de": "Brate {{qty:chicken-breast}} Hähnchen mit Salz in {{qty:vegetable-oil}} Öl {{time:6}} pro Seite und schneide es in Scheiben.",
+        "es": "Fríe {{qty:chicken-breast}} de pollo con sal en {{qty:vegetable-oil}} de aceite {{time:6}} por cada lado y córtalo.",
+        "fr": "Faites cuire {{qty:chicken-breast}} de poulet salé dans {{qty:vegetable-oil}} d’huile {{time:6}} de chaque côté, puis tranchez."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:natural-yogurt}} yoghurt, {{qty:mustard}} mustard, {{qty:parmesan}} parmesan and the juice of {{qty:lemon}} lemon.",
+        "de": "Verrühre {{qty:natural-yogurt}} Joghurt, {{qty:mustard}} Senf, {{qty:parmesan}} Parmesan und den Saft von {{qty:lemon}} Zitrone.",
+        "es": "Mezcla {{qty:natural-yogurt}} de yogur, {{qty:mustard}} de mostaza, {{qty:parmesan}} de parmesano y el zumo de {{qty:lemon}} limón.",
+        "fr": "Mélangez {{qty:natural-yogurt}} de yaourt, {{qty:mustard}} de moutarde, {{qty:parmesan}} de parmesan et le jus de {{qty:lemon}} citron."
+      }
+    },
+    {
+      "text": {
+        "en": "Fill {{qty:wraps}} wraps with {{qty:lettuce}} shredded lettuce, chicken and dressing, and roll tightly.",
+        "de": "Fülle {{qty:wraps}} Wraps mit {{qty:lettuce}} geschnittenem Salat, Hähnchen und Dressing und rolle sie fest ein.",
+        "es": "Rellena {{qty:wraps}} wraps con {{qty:lettuce}} lechuga en tiras, pollo y aliño, y enróllalos bien.",
+        "fr": "Garnissez {{qty:wraps}} wraps de {{qty:lettuce}} laitue émincée, de poulet et de sauce, puis roulez-les serré."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,86 @@
+{
+  "id": "egg-salad-sandwich",
+  "title": {
+    "en": "Egg salad sandwich",
+    "de": "Eiersalat-Sandwich",
+    "es": "Sándwich de ensalada de huevo",
+    "fr": "Sandwich à la salade d’œufs"
+  },
+  "summary": {
+    "en": "Creamy egg salad with chives on wholegrain bread.",
+    "de": "Cremiger Eiersalat mit Schnittlauch auf Vollkornbrot.",
+    "es": "Ensalada de huevo cremosa con cebollino sobre pan integral.",
+    "fr": "Salade d’œufs crémeuse à la ciboulette sur pain complet."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "chives",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:9}}, cool, peel and chop.",
+        "de": "Koche {{qty:eggs}} Eier {{time:9}}, schrecke sie ab, schäle und hacke sie.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:9}}, enfríalos, pélalos y pícalos.",
+        "fr": "Faites cuire {{qty:eggs}} œufs {{time:9}}, refroidissez-les, écalez-les et hachez-les."
+      },
+      "timerMin": 9
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:natural-yogurt}} yoghurt, {{qty:mustard}} mustard, {{qty:chives}} chives and salt. Fill {{qty:wholegrain-bread}} slices of bread with the salad and {{qty:lettuce}} lettuce.",
+        "de": "Vermische sie mit {{qty:natural-yogurt}} Joghurt, {{qty:mustard}} Senf, {{qty:chives}} Schnittlauch und Salz. Belege {{qty:wholegrain-bread}} Scheiben Brot mit dem Salat und {{qty:lettuce}} Kopfsalat.",
+        "es": "Mézclalos con {{qty:natural-yogurt}} de yogur, {{qty:mustard}} de mostaza, {{qty:chives}} de cebollino y sal. Rellena {{qty:wholegrain-bread}} rebanadas de pan con la ensalada y {{qty:lettuce}} lechuga.",
+        "fr": "Mélangez avec {{qty:natural-yogurt}} de yaourt, {{qty:mustard}} de moutarde, {{qty:chives}} de ciboulette et du sel. Garnissez {{qty:wholegrain-bread}} tranches de pain de salade et de {{qty:lettuce}} laitue."
+      }
+    }
+  ],
+  "version": 1
+}

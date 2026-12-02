@@ -1,0 +1,4092 @@
+[
+  {
+    "id": "onion",
+    "names": {
+      "en": "Onions",
+      "de": "Zwiebeln",
+      "es": "Cebollas",
+      "fr": "Oignons"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 40,
+      "proteinG": 1.1,
+      "carbsG": 4.9,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 1.19
+    },
+    "gramsPerPiece": 150,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "red-onion",
+    "names": {
+      "en": "Red onions",
+      "de": "Rote Zwiebeln",
+      "es": "Cebollas moradas",
+      "fr": "Oignons rouges"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 40,
+      "proteinG": 1.1,
+      "carbsG": 4.9,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerPiece": 150,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "garlic",
+    "names": {
+      "en": "Garlic",
+      "de": "Knoblauch",
+      "es": "Ajo",
+      "fr": "Ail"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 149,
+      "proteinG": 6.4,
+      "carbsG": 28,
+      "fatG": 0.5
+    },
+    "pack": {
+      "qty": 150,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerPiece": 5,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 13
+  },
+  {
+    "id": "potatoes",
+    "names": {
+      "en": "Potatoes",
+      "de": "Kartoffeln",
+      "es": "Patatas",
+      "fr": "Pommes de terre"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 77,
+      "proteinG": 2,
+      "carbsG": 15,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 2,
+      "unit": "kg",
+      "price": 2.1900000000000004
+    },
+    "gramsPerPiece": 170,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ]
+  },
+  {
+    "id": "sweet-potato",
+    "names": {
+      "en": "Sweet potatoes",
+      "de": "Süßkartoffeln",
+      "es": "Boniatos",
+      "fr": "Patates douces"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 86,
+      "proteinG": 1.6,
+      "carbsG": 20,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 2.1900000000000004
+    },
+    "gramsPerPiece": 300,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ]
+  },
+  {
+    "id": "carrots",
+    "names": {
+      "en": "Carrots",
+      "de": "Karotten",
+      "es": "Zanahorias",
+      "fr": "Carottes"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 41,
+      "proteinG": 0.9,
+      "carbsG": 4.8,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 0.89
+    },
+    "gramsPerPiece": 80,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "leek",
+    "names": {
+      "en": "Leek",
+      "de": "Lauch",
+      "es": "Puerro",
+      "fr": "Poireau"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 61,
+      "proteinG": 1.5,
+      "carbsG": 3.3,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.79
+    },
+    "gramsPerPiece": 200,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "courgette",
+    "names": {
+      "en": "Courgette",
+      "de": "Zucchini",
+      "es": "Calabacín",
+      "fr": "Courgette"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 17,
+      "proteinG": 1.2,
+      "carbsG": 2,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.69
+    },
+    "gramsPerPiece": 250,
+    "allergens": [],
+    "flags": [],
+    "oftenDislikedRank": 7
+  },
+  {
+    "id": "aubergine",
+    "names": {
+      "en": "Aubergine",
+      "de": "Aubergine",
+      "es": "Berenjena",
+      "fr": "Aubergine"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 25,
+      "proteinG": 1,
+      "carbsG": 2.5,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.89
+    },
+    "gramsPerPiece": 300,
+    "allergens": [],
+    "flags": [],
+    "oftenDislikedRank": 4
+  },
+  {
+    "id": "mushrooms",
+    "names": {
+      "en": "Mushrooms",
+      "de": "Champignons",
+      "es": "Champiñones",
+      "fr": "Champignons"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 22,
+      "proteinG": 3.1,
+      "carbsG": 0.6,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 1.59
+    },
+    "allergens": [],
+    "flags": [],
+    "oftenDislikedRank": 1
+  },
+  {
+    "id": "celery",
+    "names": {
+      "en": "Celery",
+      "de": "Staudensellerie",
+      "es": "Apio",
+      "fr": "Céleri branche"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 16,
+      "proteinG": 0.7,
+      "carbsG": 2,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.19
+    },
+    "gramsPerPiece": 50,
+    "allergens": [
+      "celery"
+    ],
+    "flags": [],
+    "oftenDislikedRank": 10
+  },
+  {
+    "id": "fennel",
+    "names": {
+      "en": "Fennel",
+      "de": "Fenchel",
+      "es": "Hinojo",
+      "fr": "Fenouil"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 31,
+      "proteinG": 1.2,
+      "carbsG": 2.8,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerPiece": 250,
+    "allergens": [],
+    "flags": [],
+    "oftenDislikedRank": 9
+  },
+  {
+    "id": "beetroot",
+    "names": {
+      "en": "Beetroot (cooked)",
+      "de": "Rote Bete (gekocht)",
+      "es": "Remolacha (cocida)",
+      "fr": "Betterave (cuite)"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 43,
+      "proteinG": 1.6,
+      "carbsG": 8,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.09
+    },
+    "allergens": [],
+    "flags": [],
+    "oftenDislikedRank": 8
+  },
+  {
+    "id": "coriander",
+    "names": {
+      "en": "Fresh coriander",
+      "de": "Frischer Koriander",
+      "es": "Cilantro fresco",
+      "fr": "Coriandre fraîche"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 23,
+      "proteinG": 2,
+      "carbsG": 1,
+      "fatG": 0.5
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.89
+    },
+    "gramsPerPiece": 30,
+    "allergens": [],
+    "flags": [],
+    "oftenDislikedRank": 3
+  },
+  {
+    "id": "parsley",
+    "names": {
+      "en": "Fresh parsley",
+      "de": "Frische Petersilie",
+      "es": "Perejil fresco",
+      "fr": "Persil frais"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 36,
+      "proteinG": 3,
+      "carbsG": 1.5,
+      "fatG": 0.8
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.79
+    },
+    "gramsPerPiece": 30,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "basil",
+    "names": {
+      "en": "Fresh basil",
+      "de": "Frisches Basilikum",
+      "es": "Albahaca fresca",
+      "fr": "Basilic frais"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 23,
+      "proteinG": 3,
+      "carbsG": 1,
+      "fatG": 0.6
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 1.29
+    },
+    "gramsPerPiece": 25,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "chives",
+    "names": {
+      "en": "Chives",
+      "de": "Schnittlauch",
+      "es": "Cebollino",
+      "fr": "Ciboulette"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 30,
+      "proteinG": 3,
+      "carbsG": 1.6,
+      "fatG": 0.7
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.79
+    },
+    "gramsPerPiece": 25,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "dill",
+    "names": {
+      "en": "Fresh dill",
+      "de": "Frischer Dill",
+      "es": "Eneldo fresco",
+      "fr": "Aneth frais"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 43,
+      "proteinG": 3.5,
+      "carbsG": 2.6,
+      "fatG": 1.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.79
+    },
+    "gramsPerPiece": 25,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "mint",
+    "names": {
+      "en": "Fresh mint",
+      "de": "Frische Minze",
+      "es": "Menta fresca",
+      "fr": "Menthe fraîche"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 70,
+      "proteinG": 3.8,
+      "carbsG": 5,
+      "fatG": 0.9
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 1.19
+    },
+    "gramsPerPiece": 25,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "spring-onions",
+    "names": {
+      "en": "Spring onions",
+      "de": "Frühlingszwiebeln",
+      "es": "Cebolletas",
+      "fr": "Oignons nouveaux"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 32,
+      "proteinG": 1.8,
+      "carbsG": 3.5,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.59
+    },
+    "gramsPerPiece": 100,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "red-pepper",
+    "names": {
+      "en": "Peppers",
+      "de": "Paprikaschoten",
+      "es": "Pimientos",
+      "fr": "Poivrons"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 31,
+      "proteinG": 1,
+      "carbsG": 6,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 3,
+      "unit": "pcs",
+      "price": 1.79
+    },
+    "gramsPerPiece": 160,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "tomatoes",
+    "names": {
+      "en": "Tomatoes",
+      "de": "Tomaten",
+      "es": "Tomates",
+      "fr": "Tomates"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 18,
+      "proteinG": 0.9,
+      "carbsG": 2.6,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerPiece": 100,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "cherry-tomatoes",
+    "names": {
+      "en": "Cherry tomatoes",
+      "de": "Kirschtomaten",
+      "es": "Tomates cherry",
+      "fr": "Tomates cerises"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 18,
+      "proteinG": 0.9,
+      "carbsG": 3,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 1.19
+    },
+    "gramsPerPiece": 15,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "cucumber",
+    "names": {
+      "en": "Cucumber",
+      "de": "Salatgurke",
+      "es": "Pepino",
+      "fr": "Concombre"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 15,
+      "proteinG": 0.7,
+      "carbsG": 1.8,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.59
+    },
+    "gramsPerPiece": 400,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "lettuce",
+    "names": {
+      "en": "Lettuce",
+      "de": "Kopfsalat",
+      "es": "Lechuga",
+      "fr": "Laitue"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 15,
+      "proteinG": 1.4,
+      "carbsG": 1.1,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.89
+    },
+    "gramsPerPiece": 300,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "rocket",
+    "names": {
+      "en": "Rocket",
+      "de": "Rucola",
+      "es": "Rúcula",
+      "fr": "Roquette"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 25,
+      "proteinG": 2.6,
+      "carbsG": 2,
+      "fatG": 0.7
+    },
+    "pack": {
+      "qty": 125,
+      "unit": "g",
+      "price": 1.09
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "baby-spinach",
+    "names": {
+      "en": "Baby spinach",
+      "de": "Babyspinat",
+      "es": "Espinacas baby",
+      "fr": "Pousses d’épinards"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 23,
+      "proteinG": 2.9,
+      "carbsG": 0.6,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.29
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "broccoli",
+    "names": {
+      "en": "Broccoli",
+      "de": "Brokkoli",
+      "es": "Brócoli",
+      "fr": "Brocoli"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 34,
+      "proteinG": 2.8,
+      "carbsG": 2.7,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerPiece": 400,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "cauliflower",
+    "names": {
+      "en": "Cauliflower",
+      "de": "Blumenkohl",
+      "es": "Coliflor",
+      "fr": "Chou-fleur"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 25,
+      "proteinG": 1.9,
+      "carbsG": 2.3,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 1.79
+    },
+    "gramsPerPiece": 600,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "white-cabbage",
+    "names": {
+      "en": "White cabbage",
+      "de": "Weißkohl",
+      "es": "Repollo",
+      "fr": "Chou blanc"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 25,
+      "proteinG": 1.3,
+      "carbsG": 4,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 0.89
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "red-cabbage",
+    "names": {
+      "en": "Red cabbage",
+      "de": "Rotkohl",
+      "es": "Lombarda",
+      "fr": "Chou rouge"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 31,
+      "proteinG": 1.4,
+      "carbsG": 3.5,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 1.09
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "green-beans",
+    "names": {
+      "en": "Green beans",
+      "de": "Grüne Bohnen",
+      "es": "Judías verdes",
+      "fr": "Haricots verts"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 31,
+      "proteinG": 1.8,
+      "carbsG": 3.3,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.79
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "avocado",
+    "names": {
+      "en": "Avocado",
+      "de": "Avocado",
+      "es": "Aguacate",
+      "fr": "Avocat"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 160,
+      "proteinG": 2,
+      "carbsG": 1.9,
+      "fatG": 15
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.89
+    },
+    "gramsPerPiece": 150,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "lemon",
+    "names": {
+      "en": "Lemons",
+      "de": "Zitronen",
+      "es": "Limones",
+      "fr": "Citrons"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 29,
+      "proteinG": 1.1,
+      "carbsG": 3.2,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 4,
+      "unit": "pcs",
+      "price": 1.19
+    },
+    "gramsPerPiece": 100,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "lime",
+    "names": {
+      "en": "Limes",
+      "de": "Limetten",
+      "es": "Limas",
+      "fr": "Citrons verts"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 30,
+      "proteinG": 0.7,
+      "carbsG": 1.9,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 4,
+      "unit": "pcs",
+      "price": 1.19
+    },
+    "gramsPerPiece": 60,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "apples",
+    "names": {
+      "en": "Apples",
+      "de": "Äpfel",
+      "es": "Manzanas",
+      "fr": "Pommes"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 52,
+      "proteinG": 0.3,
+      "carbsG": 11.4,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 1.79
+    },
+    "gramsPerPiece": 180,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "bananas",
+    "names": {
+      "en": "Bananas",
+      "de": "Bananen",
+      "es": "Plátanos",
+      "fr": "Bananes"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 89,
+      "proteinG": 1.1,
+      "carbsG": 20,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 1.29
+    },
+    "gramsPerPiece": 120,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "strawberries",
+    "names": {
+      "en": "Strawberries",
+      "de": "Erdbeeren",
+      "es": "Fresas",
+      "fr": "Fraises"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 32,
+      "proteinG": 0.7,
+      "carbsG": 5.5,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "blueberries",
+    "names": {
+      "en": "Blueberries",
+      "de": "Heidelbeeren",
+      "es": "Arándanos",
+      "fr": "Myrtilles"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 57,
+      "proteinG": 0.7,
+      "carbsG": 7.4,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 125,
+      "unit": "g",
+      "price": 1.29
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "oranges",
+    "names": {
+      "en": "Oranges",
+      "de": "Orangen",
+      "es": "Naranjas",
+      "fr": "Oranges"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 47,
+      "proteinG": 0.9,
+      "carbsG": 8.3,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 1.59
+    },
+    "gramsPerPiece": 200,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "ginger",
+    "names": {
+      "en": "Fresh ginger",
+      "de": "Frischer Ingwer",
+      "es": "Jengibre fresco",
+      "fr": "Gingembre frais"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 80,
+      "proteinG": 1.8,
+      "carbsG": 9,
+      "fatG": 0.8
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 0.89
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "chili",
+    "names": {
+      "en": "Fresh chillies",
+      "de": "Frische Chilischoten",
+      "es": "Guindillas frescas",
+      "fr": "Piments frais"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 40,
+      "proteinG": 1.9,
+      "carbsG": 6,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 5,
+      "unit": "pcs",
+      "price": 0.69
+    },
+    "gramsPerPiece": 15,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "pumpkin",
+    "names": {
+      "en": "Hokkaido pumpkin",
+      "de": "Hokkaido-Kürbis",
+      "es": "Calabaza Hokkaido",
+      "fr": "Potimarron"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 26,
+      "proteinG": 1,
+      "carbsG": 5,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1200,
+      "unit": "g",
+      "price": 1.79
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "kale",
+    "names": {
+      "en": "Kale",
+      "de": "Grünkohl",
+      "es": "Col rizada",
+      "fr": "Chou kale"
+    },
+    "aisle": "produce",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 49,
+      "proteinG": 4.3,
+      "carbsG": 2.5,
+      "fatG": 0.9
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 1.59
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "radishes",
+    "names": {
+      "en": "Radishes",
+      "de": "Radieschen",
+      "es": "Rábanos",
+      "fr": "Radis"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 16,
+      "proteinG": 0.7,
+      "carbsG": 2.1,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "pcs",
+      "price": 0.69
+    },
+    "gramsPerPiece": 150,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "pears",
+    "names": {
+      "en": "Pears",
+      "de": "Birnen",
+      "es": "Peras",
+      "fr": "Poires"
+    },
+    "aisle": "produce",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 57,
+      "proteinG": 0.4,
+      "carbsG": 12.4,
+      "fatG": 0.1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 2.0900000000000003
+    },
+    "gramsPerPiece": 180,
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "frozen-berries",
+    "names": {
+      "en": "Frozen berries",
+      "de": "TK-Beerenmischung",
+      "es": "Frutos rojos congelados",
+      "fr": "Fruits rouges surgelés"
+    },
+    "aisle": "frozen",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 45,
+      "proteinG": 0.8,
+      "carbsG": 6,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "frozen-peas",
+    "names": {
+      "en": "Frozen peas",
+      "de": "TK-Erbsen",
+      "es": "Guisantes congelados",
+      "fr": "Petits pois surgelés"
+    },
+    "aisle": "frozen",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 81,
+      "proteinG": 5.4,
+      "carbsG": 12.3,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 750,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "frozen-spinach",
+    "names": {
+      "en": "Frozen spinach",
+      "de": "TK-Blattspinat",
+      "es": "Espinacas congeladas",
+      "fr": "Épinards surgelés"
+    },
+    "aisle": "frozen",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 24,
+      "proteinG": 2.8,
+      "carbsG": 1.3,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 750,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "frozen-veg-mix",
+    "names": {
+      "en": "Frozen stir-fry vegetables",
+      "de": "TK-Pfannengemüse",
+      "es": "Verduras para saltear congeladas",
+      "fr": "Légumes à poêler surgelés"
+    },
+    "aisle": "frozen",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 40,
+      "proteinG": 2,
+      "carbsG": 5,
+      "fatG": 0.5
+    },
+    "pack": {
+      "qty": 750,
+      "unit": "g",
+      "price": 1.59
+    },
+    "allergens": [],
+    "flags": []
+  },
+  {
+    "id": "frozen-pollock",
+    "names": {
+      "en": "Frozen pollock fillets",
+      "de": "TK-Seelachsfilet",
+      "es": "Filetes de abadejo congelados",
+      "fr": "Filets de lieu surgelés"
+    },
+    "aisle": "frozen",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 77,
+      "proteinG": 17,
+      "carbsG": 0,
+      "fatG": 0.9
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 3.0900000000000003
+    },
+    "allergens": [
+      "fish"
+    ],
+    "flags": [
+      "fish"
+    ],
+    "proteinGroup": "fish"
+  },
+  {
+    "id": "prawns",
+    "names": {
+      "en": "Frozen prawns",
+      "de": "TK-Garnelen",
+      "es": "Gambas congeladas",
+      "fr": "Crevettes surgelées"
+    },
+    "aisle": "frozen",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 80,
+      "proteinG": 18,
+      "carbsG": 0,
+      "fatG": 1
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 3.99
+    },
+    "allergens": [
+      "crustaceans"
+    ],
+    "flags": [
+      "shellfish"
+    ],
+    "proteinGroup": "fish"
+  },
+  {
+    "id": "edamame",
+    "names": {
+      "en": "Frozen edamame",
+      "de": "TK-Edamame",
+      "es": "Edamame congelado",
+      "fr": "Edamame surgelés"
+    },
+    "aisle": "frozen",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 122,
+      "proteinG": 11,
+      "carbsG": 5,
+      "fatG": 5
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "allergens": [
+      "soy"
+    ],
+    "flags": [],
+    "proteinGroup": "legumes"
+  },
+  {
+    "id": "chicken-breast",
+    "names": {
+      "en": "Chicken breast",
+      "de": "Hähnchenbrust",
+      "es": "Pechuga de pollo",
+      "fr": "Blanc de poulet"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 110,
+      "proteinG": 23,
+      "carbsG": 0,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 600,
+      "unit": "g",
+      "price": 6.69
+    },
+    "allergens": [],
+    "flags": [
+      "poultry"
+    ],
+    "proteinGroup": "chicken"
+  },
+  {
+    "id": "chicken-thighs",
+    "names": {
+      "en": "Boneless chicken thighs",
+      "de": "Hähnchenschenkel ohne Knochen",
+      "es": "Contramuslos de pollo deshuesados",
+      "fr": "Hauts de cuisse de poulet désossés"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 177,
+      "proteinG": 18,
+      "carbsG": 0,
+      "fatG": 11
+    },
+    "pack": {
+      "qty": 600,
+      "unit": "g",
+      "price": 6.29
+    },
+    "allergens": [],
+    "flags": [
+      "poultry"
+    ],
+    "proteinGroup": "chicken"
+  },
+  {
+    "id": "turkey-mince",
+    "names": {
+      "en": "Turkey mince",
+      "de": "Putenhackfleisch",
+      "es": "Carne picada de pavo",
+      "fr": "Haché de dinde"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 150,
+      "proteinG": 20,
+      "carbsG": 0,
+      "fatG": 8
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 3.99
+    },
+    "allergens": [],
+    "flags": [
+      "poultry"
+    ],
+    "proteinGroup": "chicken"
+  },
+  {
+    "id": "turkey-steaks",
+    "names": {
+      "en": "Turkey steaks",
+      "de": "Putenschnitzel",
+      "es": "Filetes de pavo",
+      "fr": "Escalopes de dinde"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 107,
+      "proteinG": 24,
+      "carbsG": 0,
+      "fatG": 1
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 4.890000000000001
+    },
+    "allergens": [],
+    "flags": [
+      "poultry"
+    ],
+    "proteinGroup": "chicken"
+  },
+  {
+    "id": "minced-beef",
+    "names": {
+      "en": "Beef mince",
+      "de": "Rinderhackfleisch",
+      "es": "Carne picada de ternera",
+      "fr": "Bœuf haché"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 250,
+      "proteinG": 17,
+      "carbsG": 0,
+      "fatG": 20
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 4.49
+    },
+    "allergens": [],
+    "flags": [
+      "meat"
+    ],
+    "proteinGroup": "beef"
+  },
+  {
+    "id": "mixed-mince",
+    "names": {
+      "en": "Mixed mince (beef and pork)",
+      "de": "Gemischtes Hackfleisch",
+      "es": "Carne picada mixta",
+      "fr": "Haché mixte bœuf-porc"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 240,
+      "proteinG": 18,
+      "carbsG": 0,
+      "fatG": 19
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 3.5900000000000003
+    },
+    "allergens": [],
+    "flags": [
+      "meat",
+      "pork"
+    ],
+    "proteinGroup": "pork"
+  },
+  {
+    "id": "beef-strips",
+    "names": {
+      "en": "Beef strips",
+      "de": "Rindergeschnetzeltes",
+      "es": "Tiras de ternera",
+      "fr": "Émincé de bœuf"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 121,
+      "proteinG": 21,
+      "carbsG": 0,
+      "fatG": 4
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 6.29
+    },
+    "allergens": [],
+    "flags": [
+      "meat"
+    ],
+    "proteinGroup": "beef"
+  },
+  {
+    "id": "pork-schnitzel",
+    "names": {
+      "en": "Pork escalopes",
+      "de": "Schweineschnitzel",
+      "es": "Escalopes de cerdo",
+      "fr": "Escalopes de porc"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 143,
+      "proteinG": 22,
+      "carbsG": 0,
+      "fatG": 6
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 4.890000000000001
+    },
+    "allergens": [],
+    "flags": [
+      "meat",
+      "pork"
+    ],
+    "proteinGroup": "pork"
+  },
+  {
+    "id": "bacon",
+    "names": {
+      "en": "Diced bacon",
+      "de": "Speckwürfel",
+      "es": "Taquitos de bacon",
+      "fr": "Lardons"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 300,
+      "proteinG": 15,
+      "carbsG": 0.5,
+      "fatG": 26
+    },
+    "pack": {
+      "qty": 125,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [],
+    "flags": [
+      "meat",
+      "pork"
+    ],
+    "proteinGroup": "pork"
+  },
+  {
+    "id": "ham",
+    "names": {
+      "en": "Cooked ham",
+      "de": "Kochschinken",
+      "es": "Jamón cocido",
+      "fr": "Jambon blanc"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 110,
+      "proteinG": 19,
+      "carbsG": 1,
+      "fatG": 3.5
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.69
+    },
+    "allergens": [],
+    "flags": [
+      "meat",
+      "pork"
+    ],
+    "proteinGroup": "pork"
+  },
+  {
+    "id": "bratwurst",
+    "names": {
+      "en": "Bratwurst",
+      "de": "Bratwurst",
+      "es": "Salchichas bratwurst",
+      "fr": "Saucisses bratwurst"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 270,
+      "proteinG": 13,
+      "carbsG": 1,
+      "fatG": 24
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 2.6900000000000004
+    },
+    "gramsPerPiece": 100,
+    "allergens": [],
+    "flags": [
+      "meat",
+      "pork"
+    ],
+    "proteinGroup": "pork"
+  },
+  {
+    "id": "salmon-fillet",
+    "names": {
+      "en": "Salmon fillets",
+      "de": "Lachsfilet",
+      "es": "Filetes de salmón",
+      "fr": "Pavés de saumon"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 208,
+      "proteinG": 20,
+      "carbsG": 0,
+      "fatG": 13
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 4.29
+    },
+    "gramsPerPiece": 125,
+    "allergens": [
+      "fish"
+    ],
+    "flags": [
+      "fish"
+    ],
+    "proteinGroup": "fish"
+  },
+  {
+    "id": "smoked-salmon",
+    "names": {
+      "en": "Smoked salmon",
+      "de": "Räucherlachs",
+      "es": "Salmón ahumado",
+      "fr": "Saumon fumé"
+    },
+    "aisle": "meat-fish",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 117,
+      "proteinG": 18,
+      "carbsG": 0,
+      "fatG": 4.3
+    },
+    "pack": {
+      "qty": 100,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "allergens": [
+      "fish"
+    ],
+    "flags": [
+      "fish"
+    ],
+    "proteinGroup": "fish"
+  },
+  {
+    "id": "eggs",
+    "names": {
+      "en": "Eggs",
+      "de": "Eier",
+      "es": "Huevos",
+      "fr": "Œufs"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 143,
+      "proteinG": 12.6,
+      "carbsG": 0.7,
+      "fatG": 9.5
+    },
+    "pack": {
+      "qty": 10,
+      "unit": "pcs",
+      "price": 2.1900000000000004
+    },
+    "gramsPerPiece": 60,
+    "allergens": [
+      "eggs"
+    ],
+    "flags": [
+      "egg"
+    ],
+    "proteinGroup": "egg"
+  },
+  {
+    "id": "milk",
+    "names": {
+      "en": "Milk",
+      "de": "Milch",
+      "es": "Leche",
+      "fr": "Lait"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 64,
+      "proteinG": 3.4,
+      "carbsG": 4.8,
+      "fatG": 3.6
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "l",
+      "price": 0.89
+    },
+    "gramsPerMl": 1.03,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "cream",
+    "names": {
+      "en": "Cream",
+      "de": "Schlagsahne",
+      "es": "Nata para montar",
+      "fr": "Crème liquide"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 300,
+      "proteinG": 2.4,
+      "carbsG": 3,
+      "fatG": 31
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "ml",
+      "price": 0.79
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "creme-fraiche",
+    "names": {
+      "en": "Crème fraîche",
+      "de": "Crème fraîche",
+      "es": "Crème fraîche",
+      "fr": "Crème fraîche"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 292,
+      "proteinG": 2.4,
+      "carbsG": 2.6,
+      "fatG": 30
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "natural-yogurt",
+    "names": {
+      "en": "Natural yoghurt",
+      "de": "Naturjoghurt",
+      "es": "Yogur natural",
+      "fr": "Yaourt nature"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 61,
+      "proteinG": 3.5,
+      "carbsG": 4.7,
+      "fatG": 3.3
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.79
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "greek-yogurt",
+    "names": {
+      "en": "Greek-style yoghurt",
+      "de": "Joghurt nach griechischer Art",
+      "es": "Yogur griego",
+      "fr": "Yaourt à la grecque"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 120,
+      "proteinG": 5,
+      "carbsG": 4,
+      "fatG": 10
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.59
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "skyr",
+    "names": {
+      "en": "Skyr",
+      "de": "Skyr",
+      "es": "Skyr",
+      "fr": "Skyr"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 63,
+      "proteinG": 11,
+      "carbsG": 4,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 450,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "proteinGroup": "dairy"
+  },
+  {
+    "id": "quark",
+    "names": {
+      "en": "Low-fat quark",
+      "de": "Magerquark",
+      "es": "Queso quark desnatado",
+      "fr": "Fromage blanc 0 %"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 67,
+      "proteinG": 12,
+      "carbsG": 4,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.09
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "proteinGroup": "dairy"
+  },
+  {
+    "id": "cottage-cheese",
+    "names": {
+      "en": "Cottage cheese",
+      "de": "Hüttenkäse",
+      "es": "Queso cottage",
+      "fr": "Cottage cheese"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 98,
+      "proteinG": 12,
+      "carbsG": 3,
+      "fatG": 4.3
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 0.89
+    },
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "proteinGroup": "dairy"
+  },
+  {
+    "id": "butter",
+    "names": {
+      "en": "Butter",
+      "de": "Butter",
+      "es": "Mantequilla",
+      "fr": "Beurre"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 741,
+      "proteinG": 0.7,
+      "carbsG": 0.6,
+      "fatG": 82
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 1.99
+    },
+    "gramsPerMl": 0.96,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "pantryChipRank": 4
+  },
+  {
+    "id": "parmesan",
+    "names": {
+      "en": "Parmesan",
+      "de": "Parmesan",
+      "es": "Parmesano",
+      "fr": "Parmesan"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 392,
+      "proteinG": 35,
+      "carbsG": 0,
+      "fatG": 29
+    },
+    "pack": {
+      "qty": 150,
+      "unit": "g",
+      "price": 2.0900000000000003
+    },
+    "gramsPerMl": 0.4,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "mozzarella",
+    "names": {
+      "en": "Mozzarella",
+      "de": "Mozzarella",
+      "es": "Mozzarella",
+      "fr": "Mozzarella"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 254,
+      "proteinG": 18,
+      "carbsG": 1,
+      "fatG": 19.5
+    },
+    "pack": {
+      "qty": 125,
+      "unit": "g",
+      "price": 0.79
+    },
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "grated-cheese",
+    "names": {
+      "en": "Grated Gouda",
+      "de": "Geriebener Gouda",
+      "es": "Queso gouda rallado",
+      "fr": "Gouda râpé"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 356,
+      "proteinG": 25,
+      "carbsG": 0,
+      "fatG": 28
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.79
+    },
+    "gramsPerMl": 0.4,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "feta",
+    "names": {
+      "en": "Feta",
+      "de": "Feta",
+      "es": "Queso feta",
+      "fr": "Feta"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 264,
+      "proteinG": 14,
+      "carbsG": 4,
+      "fatG": 21
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.29
+    },
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "proteinGroup": "dairy"
+  },
+  {
+    "id": "halloumi",
+    "names": {
+      "en": "Halloumi",
+      "de": "Halloumi",
+      "es": "Halloumi",
+      "fr": "Halloumi"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 320,
+      "proteinG": 22,
+      "carbsG": 2,
+      "fatG": 25
+    },
+    "pack": {
+      "qty": 225,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "proteinGroup": "dairy"
+  },
+  {
+    "id": "cream-cheese",
+    "names": {
+      "en": "Cream cheese",
+      "de": "Frischkäse",
+      "es": "Queso crema",
+      "fr": "Fromage frais"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 240,
+      "proteinG": 6,
+      "carbsG": 4,
+      "fatG": 22
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 0.99
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "blue-cheese",
+    "names": {
+      "en": "Blue cheese",
+      "de": "Blauschimmelkäse",
+      "es": "Queso azul",
+      "fr": "Fromage bleu"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 353,
+      "proteinG": 21,
+      "carbsG": 2,
+      "fatG": 29
+    },
+    "pack": {
+      "qty": 100,
+      "unit": "g",
+      "price": 1.59
+    },
+    "allergens": [
+      "milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "oftenDislikedRank": 5
+  },
+  {
+    "id": "tofu",
+    "names": {
+      "en": "Firm tofu",
+      "de": "Tofu natur",
+      "es": "Tofu firme",
+      "fr": "Tofu ferme"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 145,
+      "proteinG": 15,
+      "carbsG": 2,
+      "fatG": 9
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.49
+    },
+    "allergens": [
+      "soy"
+    ],
+    "flags": [],
+    "proteinGroup": "tofu"
+  },
+  {
+    "id": "smoked-tofu",
+    "names": {
+      "en": "Smoked tofu",
+      "de": "Räuchertofu",
+      "es": "Tofu ahumado",
+      "fr": "Tofu fumé"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 170,
+      "proteinG": 17,
+      "carbsG": 2,
+      "fatG": 10
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.79
+    },
+    "allergens": [
+      "soy"
+    ],
+    "flags": [],
+    "proteinGroup": "tofu"
+  },
+  {
+    "id": "soy-yogurt",
+    "names": {
+      "en": "Plain soya yoghurt",
+      "de": "Soja-Joghurt natur",
+      "es": "Yogur de soja natural",
+      "fr": "Yaourt au soja nature"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 50,
+      "proteinG": 4,
+      "carbsG": 2,
+      "fatG": 2.3
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "soy"
+    ],
+    "flags": []
+  },
+  {
+    "id": "hummus",
+    "names": {
+      "en": "Hummus",
+      "de": "Hummus",
+      "es": "Hummus",
+      "fr": "Houmous"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 270,
+      "proteinG": 7,
+      "carbsG": 12,
+      "fatG": 21
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [
+      "sesame"
+    ],
+    "flags": []
+  },
+  {
+    "id": "pesto",
+    "names": {
+      "en": "Green pesto",
+      "de": "Grünes Pesto",
+      "es": "Pesto verde",
+      "fr": "Pesto vert"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 450,
+      "proteinG": 5,
+      "carbsG": 6,
+      "fatG": 45
+    },
+    "pack": {
+      "qty": 190,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "milk",
+      "nuts"
+    ],
+    "flags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "gnocchi",
+    "names": {
+      "en": "Gnocchi",
+      "de": "Gnocchi",
+      "es": "Ñoquis",
+      "fr": "Gnocchis"
+    },
+    "aisle": "dairy-eggs",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 150,
+      "proteinG": 3.5,
+      "carbsG": 32,
+      "fatG": 0.3
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ]
+  },
+  {
+    "id": "wholegrain-bread",
+    "names": {
+      "en": "Wholegrain bread",
+      "de": "Vollkornbrot",
+      "es": "Pan integral",
+      "fr": "Pain complet"
+    },
+    "aisle": "bakery",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 220,
+      "proteinG": 8,
+      "carbsG": 40,
+      "fatG": 2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerPiece": 45,
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ]
+  },
+  {
+    "id": "sandwich-bread",
+    "names": {
+      "en": "Sandwich bread",
+      "de": "Toastbrot",
+      "es": "Pan de molde",
+      "fr": "Pain de mie"
+    },
+    "aisle": "bakery",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 260,
+      "proteinG": 8,
+      "carbsG": 48,
+      "fatG": 3.5
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerPiece": 25,
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ]
+  },
+  {
+    "id": "bread-rolls",
+    "names": {
+      "en": "Bread rolls",
+      "de": "Brötchen",
+      "es": "Panecillos",
+      "fr": "Petits pains"
+    },
+    "aisle": "bakery",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 270,
+      "proteinG": 9,
+      "carbsG": 52,
+      "fatG": 2
+    },
+    "pack": {
+      "qty": 6,
+      "unit": "pcs",
+      "price": 1.09
+    },
+    "gramsPerPiece": 60,
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ]
+  },
+  {
+    "id": "wraps",
+    "names": {
+      "en": "Wheat tortillas",
+      "de": "Weizen-Tortillas",
+      "es": "Tortillas de trigo",
+      "fr": "Tortillas de blé"
+    },
+    "aisle": "bakery",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 300,
+      "proteinG": 8,
+      "carbsG": 50,
+      "fatG": 7
+    },
+    "pack": {
+      "qty": 6,
+      "unit": "pcs",
+      "price": 1.19
+    },
+    "gramsPerPiece": 60,
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ]
+  },
+  {
+    "id": "gluten-free-bread",
+    "names": {
+      "en": "Gluten-free bread",
+      "de": "Glutenfreies Brot",
+      "es": "Pan sin gluten",
+      "fr": "Pain sans gluten"
+    },
+    "aisle": "bakery",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 240,
+      "proteinG": 3,
+      "carbsG": 45,
+      "fatG": 5
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 2.6900000000000004
+    },
+    "gramsPerPiece": 40,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ]
+  },
+  {
+    "id": "corn-tortillas",
+    "names": {
+      "en": "Corn tortillas",
+      "de": "Mais-Tortillas",
+      "es": "Tortillas de maíz",
+      "fr": "Tortillas de maïs"
+    },
+    "aisle": "bakery",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 218,
+      "proteinG": 5.7,
+      "carbsG": 44,
+      "fatG": 2.9
+    },
+    "pack": {
+      "qty": 8,
+      "unit": "pcs",
+      "price": 1.79
+    },
+    "gramsPerPiece": 30,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ]
+  },
+  {
+    "id": "salt",
+    "names": {
+      "en": "Salt",
+      "de": "Salz",
+      "es": "Sal",
+      "fr": "Sel"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 0,
+      "proteinG": 0,
+      "carbsG": 0,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.29
+    },
+    "gramsPerMl": 1.2,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 1,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "black-pepper",
+    "names": {
+      "en": "Pepper",
+      "de": "Pfeffer",
+      "es": "Pimienta",
+      "fr": "Poivre"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 251,
+      "proteinG": 10,
+      "carbsG": 64,
+      "fatG": 3.3
+    },
+    "pack": {
+      "qty": 50,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerMl": 0.5,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 2,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "vegetable-oil",
+    "names": {
+      "en": "Oil",
+      "de": "Öl",
+      "es": "Aceite",
+      "fr": "Huile"
+    },
+    "aisle": "pantry",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 884,
+      "proteinG": 0,
+      "carbsG": 0,
+      "fatG": 100
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "l",
+      "price": 1.79
+    },
+    "gramsPerMl": 0.92,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 3,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "olive-oil",
+    "names": {
+      "en": "Olive oil",
+      "de": "Olivenöl",
+      "es": "Aceite de oliva",
+      "fr": "Huile d’olive"
+    },
+    "aisle": "pantry",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 884,
+      "proteinG": 0,
+      "carbsG": 0,
+      "fatG": 100
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "ml",
+      "price": 4.890000000000001
+    },
+    "gramsPerMl": 0.92,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "flour",
+    "names": {
+      "en": "Flour",
+      "de": "Mehl",
+      "es": "Harina",
+      "fr": "Farine"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 364,
+      "proteinG": 10,
+      "carbsG": 76,
+      "fatG": 1
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 0.59
+    },
+    "gramsPerMl": 0.55,
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ],
+    "pantryChipRank": 5,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "sugar",
+    "names": {
+      "en": "Sugar",
+      "de": "Zucker",
+      "es": "Azúcar",
+      "fr": "Sucre"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 400,
+      "proteinG": 0,
+      "carbsG": 100,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 0.89
+    },
+    "gramsPerMl": 0.85,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryChipRank": 6,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "dried-herbs",
+    "names": {
+      "en": "Dried herbs",
+      "de": "Getrocknete Kräuter",
+      "es": "Hierbas secas",
+      "fr": "Herbes séchées"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 270,
+      "proteinG": 9,
+      "carbsG": 55,
+      "fatG": 5
+    },
+    "pack": {
+      "qty": 20,
+      "unit": "g",
+      "price": 0.69
+    },
+    "gramsPerMl": 0.3,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 7,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "paprika",
+    "names": {
+      "en": "Paprika",
+      "de": "Paprikapulver",
+      "es": "Pimentón",
+      "fr": "Paprika"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 282,
+      "proteinG": 14,
+      "carbsG": 54,
+      "fatG": 13
+    },
+    "pack": {
+      "qty": 50,
+      "unit": "g",
+      "price": 0.69
+    },
+    "gramsPerMl": 0.45,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 8,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "chili-flakes",
+    "names": {
+      "en": "Chili flakes",
+      "de": "Chiliflocken",
+      "es": "Copos de guindilla",
+      "fr": "Piment en flocons"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 314,
+      "proteinG": 12,
+      "carbsG": 57,
+      "fatG": 17
+    },
+    "pack": {
+      "qty": 35,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerMl": 0.4,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 9,
+    "pantryDurable": true
+  },
+  {
+    "id": "stock-cubes",
+    "names": {
+      "en": "Vegetable stock cubes",
+      "de": "Gemüsebrühwürfel",
+      "es": "Pastillas de caldo de verduras",
+      "fr": "Bouillon de légumes en cubes"
+    },
+    "aisle": "pantry",
+    "unit": "pcs",
+    "nutrition": {
+      "kcal": 230,
+      "proteinG": 8,
+      "carbsG": 25,
+      "fatG": 12
+    },
+    "pack": {
+      "qty": 8,
+      "unit": "pcs",
+      "price": 0.69
+    },
+    "gramsPerPiece": 10,
+    "allergens": [
+      "celery"
+    ],
+    "flags": [],
+    "pantryChipRank": 10,
+    "defaultPantryStaple": true,
+    "pantryDurable": true
+  },
+  {
+    "id": "vinegar",
+    "names": {
+      "en": "Vinegar",
+      "de": "Essig",
+      "es": "Vinagre",
+      "fr": "Vinaigre"
+    },
+    "aisle": "pantry",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 20,
+      "proteinG": 0,
+      "carbsG": 0.6,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "ml",
+      "price": 0.59
+    },
+    "gramsPerMl": 1,
+    "allergens": [],
+    "flags": [],
+    "pantryChipRank": 11,
+    "pantryDurable": true
+  },
+  {
+    "id": "soy-sauce",
+    "names": {
+      "en": "Soy sauce",
+      "de": "Sojasauce",
+      "es": "Salsa de soja",
+      "fr": "Sauce soja"
+    },
+    "aisle": "pantry",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 53,
+      "proteinG": 8,
+      "carbsG": 5,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "ml",
+      "price": 1.19
+    },
+    "gramsPerMl": 1.1,
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "pantryChipRank": 12,
+    "pantryDurable": true
+  },
+  {
+    "id": "rice",
+    "names": {
+      "en": "Rice",
+      "de": "Reis",
+      "es": "Arroz",
+      "fr": "Riz"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 360,
+      "proteinG": 7,
+      "carbsG": 79,
+      "fatG": 0.6
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "kg",
+      "price": 1.29
+    },
+    "gramsPerMl": 0.85,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryChipRank": 14,
+    "pantryDurable": true
+  },
+  {
+    "id": "honey",
+    "names": {
+      "en": "Honey",
+      "de": "Honig",
+      "es": "Miel",
+      "fr": "Miel"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 304,
+      "proteinG": 0.3,
+      "carbsG": 82,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 3.0900000000000003
+    },
+    "gramsPerMl": 1.4,
+    "allergens": [],
+    "flags": [
+      "honey",
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "maple-syrup",
+    "names": {
+      "en": "Maple syrup",
+      "de": "Ahornsirup",
+      "es": "Sirope de arce",
+      "fr": "Sirop d’érable"
+    },
+    "aisle": "pantry",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 260,
+      "proteinG": 0,
+      "carbsG": 67,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "ml",
+      "price": 3.5900000000000003
+    },
+    "gramsPerMl": 1.32,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "mustard",
+    "names": {
+      "en": "Mustard",
+      "de": "Senf",
+      "es": "Mostaza",
+      "fr": "Moutarde"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 66,
+      "proteinG": 4,
+      "carbsG": 5,
+      "fatG": 4
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 0.69
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "mustard"
+    ],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "tomato-passata",
+    "names": {
+      "en": "Passata",
+      "de": "Passierte Tomaten",
+      "es": "Tomate triturado",
+      "fr": "Coulis de tomates"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 33,
+      "proteinG": 1.5,
+      "carbsG": 6,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.49
+    },
+    "gramsPerMl": 1.03,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "chopped-tomatoes",
+    "names": {
+      "en": "Chopped tomatoes (tin)",
+      "de": "Gehackte Tomaten (Dose)",
+      "es": "Tomate troceado (lata)",
+      "fr": "Tomates concassées (boîte)"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 21,
+      "proteinG": 1,
+      "carbsG": 3.5,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 0.49
+    },
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "tomato-paste",
+    "names": {
+      "en": "Tomato purée",
+      "de": "Tomatenmark",
+      "es": "Concentrado de tomate",
+      "fr": "Concentré de tomates"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 82,
+      "proteinG": 4.3,
+      "carbsG": 15,
+      "fatG": 0.5
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 0.69
+    },
+    "gramsPerMl": 1.1,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "coconut-milk",
+    "names": {
+      "en": "Coconut milk",
+      "de": "Kokosmilch",
+      "es": "Leche de coco",
+      "fr": "Lait de coco"
+    },
+    "aisle": "pantry",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 180,
+      "proteinG": 1.7,
+      "carbsG": 3,
+      "fatG": 18
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "ml",
+      "price": 1.09
+    },
+    "gramsPerMl": 1,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "chickpeas",
+    "names": {
+      "en": "Chickpeas (tin, drained)",
+      "de": "Kichererbsen (Dose, abgetropft)",
+      "es": "Garbanzos (lata, escurridos)",
+      "fr": "Pois chiches (boîte, égouttés)"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 114,
+      "proteinG": 6.7,
+      "carbsG": 14,
+      "fatG": 2.4
+    },
+    "pack": {
+      "qty": 240,
+      "unit": "g",
+      "price": 0.69
+    },
+    "allergens": [],
+    "flags": [],
+    "proteinGroup": "legumes",
+    "oftenDislikedRank": 12,
+    "pantryDurable": true
+  },
+  {
+    "id": "kidney-beans",
+    "names": {
+      "en": "Kidney beans (tin, drained)",
+      "de": "Kidneybohnen (Dose, abgetropft)",
+      "es": "Alubias rojas (lata, escurridas)",
+      "fr": "Haricots rouges (boîte, égouttés)"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 100,
+      "proteinG": 7,
+      "carbsG": 13,
+      "fatG": 0.5
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 0.59
+    },
+    "allergens": [],
+    "flags": [],
+    "proteinGroup": "legumes",
+    "oftenDislikedRank": 6,
+    "pantryDurable": true
+  },
+  {
+    "id": "white-beans",
+    "names": {
+      "en": "White beans (tin, drained)",
+      "de": "Weiße Bohnen (Dose, abgetropft)",
+      "es": "Alubias blancas (lata, escurridas)",
+      "fr": "Haricots blancs (boîte, égouttés)"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 90,
+      "proteinG": 6,
+      "carbsG": 13,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 0.69
+    },
+    "allergens": [],
+    "flags": [],
+    "proteinGroup": "legumes",
+    "pantryDurable": true
+  },
+  {
+    "id": "black-beans",
+    "names": {
+      "en": "Black beans (tin, drained)",
+      "de": "Schwarze Bohnen (Dose, abgetropft)",
+      "es": "Frijoles negros (lata, escurridos)",
+      "fr": "Haricots noirs (boîte, égouttés)"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 91,
+      "proteinG": 6,
+      "carbsG": 12,
+      "fatG": 0.5
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 0.89
+    },
+    "allergens": [],
+    "flags": [],
+    "proteinGroup": "legumes",
+    "pantryDurable": true
+  },
+  {
+    "id": "red-lentils",
+    "names": {
+      "en": "Red lentils",
+      "de": "Rote Linsen",
+      "es": "Lentejas rojas",
+      "fr": "Lentilles corail"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 340,
+      "proteinG": 25,
+      "carbsG": 50,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.29
+    },
+    "gramsPerMl": 0.8,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "proteinGroup": "legumes",
+    "pantryDurable": true
+  },
+  {
+    "id": "olives",
+    "names": {
+      "en": "Olives",
+      "de": "Oliven",
+      "es": "Aceitunas",
+      "fr": "Olives"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 145,
+      "proteinG": 1,
+      "carbsG": 4,
+      "fatG": 15
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [],
+    "flags": [],
+    "oftenDislikedRank": 2,
+    "pantryDurable": true
+  },
+  {
+    "id": "tuna",
+    "names": {
+      "en": "Tuna (tin, drained)",
+      "de": "Thunfisch (Dose, abgetropft)",
+      "es": "Atún (lata, escurrido)",
+      "fr": "Thon (boîte, égoutté)"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 116,
+      "proteinG": 26,
+      "carbsG": 0,
+      "fatG": 1
+    },
+    "pack": {
+      "qty": 150,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [
+      "fish"
+    ],
+    "flags": [
+      "fish"
+    ],
+    "proteinGroup": "fish",
+    "oftenDislikedRank": 11,
+    "pantryDurable": true
+  },
+  {
+    "id": "spaghetti",
+    "names": {
+      "en": "Spaghetti",
+      "de": "Spaghetti",
+      "es": "Espaguetis",
+      "fr": "Spaghettis"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 358,
+      "proteinG": 13,
+      "carbsG": 71,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.69
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "penne",
+    "names": {
+      "en": "Penne",
+      "de": "Penne",
+      "es": "Macarrones penne",
+      "fr": "Penne"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 358,
+      "proteinG": 13,
+      "carbsG": 71,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.69
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "lasagne-sheets",
+    "names": {
+      "en": "Lasagne sheets",
+      "de": "Lasagneplatten",
+      "es": "Placas de lasaña",
+      "fr": "Feuilles de lasagne"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 350,
+      "proteinG": 13,
+      "carbsG": 70,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.09
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "gluten-free-pasta",
+    "names": {
+      "en": "Gluten-free pasta",
+      "de": "Glutenfreie Nudeln",
+      "es": "Pasta sin gluten",
+      "fr": "Pâtes sans gluten"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 355,
+      "proteinG": 7,
+      "carbsG": 78,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.79
+    },
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "rice-noodles",
+    "names": {
+      "en": "Rice noodles",
+      "de": "Reisnudeln",
+      "es": "Fideos de arroz",
+      "fr": "Nouilles de riz"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 360,
+      "proteinG": 6,
+      "carbsG": 82,
+      "fatG": 0.6
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 1.29
+    },
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "egg-noodles",
+    "names": {
+      "en": "Egg noodles",
+      "de": "Eiernudeln",
+      "es": "Fideos al huevo",
+      "fr": "Nouilles aux œufs"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 384,
+      "proteinG": 14,
+      "carbsG": 71,
+      "fatG": 4.4
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "flags": [
+      "gluten",
+      "egg",
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "couscous",
+    "names": {
+      "en": "Couscous",
+      "de": "Couscous",
+      "es": "Cuscús",
+      "fr": "Couscous"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 370,
+      "proteinG": 13,
+      "carbsG": 72,
+      "fatG": 2
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.19
+    },
+    "gramsPerMl": 0.75,
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "quinoa",
+    "names": {
+      "en": "Quinoa",
+      "de": "Quinoa",
+      "es": "Quinoa",
+      "fr": "Quinoa"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 368,
+      "proteinG": 14,
+      "carbsG": 64,
+      "fatG": 6
+    },
+    "pack": {
+      "qty": 400,
+      "unit": "g",
+      "price": 2.0900000000000003
+    },
+    "gramsPerMl": 0.75,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "polenta",
+    "names": {
+      "en": "Polenta",
+      "de": "Polenta",
+      "es": "Polenta",
+      "fr": "Polenta"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 350,
+      "proteinG": 8,
+      "carbsG": 76,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 1.19
+    },
+    "gramsPerMl": 0.7,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "oats",
+    "names": {
+      "en": "Rolled oats",
+      "de": "Haferflocken",
+      "es": "Copos de avena",
+      "fr": "Flocons d’avoine"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 372,
+      "proteinG": 13.5,
+      "carbsG": 59,
+      "fatG": 7
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 0.49
+    },
+    "gramsPerMl": 0.4,
+    "allergens": [
+      "gluten"
+    ],
+    "flags": [
+      "gluten",
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "gluten-free-oats",
+    "names": {
+      "en": "Gluten-free oats",
+      "de": "Glutenfreie Haferflocken",
+      "es": "Copos de avena sin gluten",
+      "fr": "Flocons d’avoine sans gluten"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 372,
+      "proteinG": 13,
+      "carbsG": 59,
+      "fatG": 7
+    },
+    "pack": {
+      "qty": 500,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "gramsPerMl": 0.4,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "canned-corn",
+    "names": {
+      "en": "Sweetcorn (tin, drained)",
+      "de": "Mais (Dose, abgetropft)",
+      "es": "Maíz dulce (lata, escurrido)",
+      "fr": "Maïs doux (boîte, égoutté)"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 80,
+      "proteinG": 3,
+      "carbsG": 13,
+      "fatG": 1.5
+    },
+    "pack": {
+      "qty": 285,
+      "unit": "g",
+      "price": 0.69
+    },
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "peanut-butter",
+    "names": {
+      "en": "Peanut butter",
+      "de": "Erdnussbutter",
+      "es": "Crema de cacahuete",
+      "fr": "Beurre de cacahuète"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 600,
+      "proteinG": 25,
+      "carbsG": 14,
+      "fatG": 50
+    },
+    "pack": {
+      "qty": 350,
+      "unit": "g",
+      "price": 1.79
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "peanuts"
+    ],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "almonds",
+    "names": {
+      "en": "Almonds",
+      "de": "Mandeln",
+      "es": "Almendras",
+      "fr": "Amandes"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 600,
+      "proteinG": 24,
+      "carbsG": 5.7,
+      "fatG": 54
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "allergens": [
+      "nuts"
+    ],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "walnuts",
+    "names": {
+      "en": "Walnuts",
+      "de": "Walnüsse",
+      "es": "Nueces",
+      "fr": "Noix"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 654,
+      "proteinG": 15,
+      "carbsG": 7,
+      "fatG": 65
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 2.6900000000000004
+    },
+    "allergens": [
+      "nuts"
+    ],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "chia-seeds",
+    "names": {
+      "en": "Chia seeds",
+      "de": "Chiasamen",
+      "es": "Semillas de chía",
+      "fr": "Graines de chia"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 486,
+      "proteinG": 17,
+      "carbsG": 8,
+      "fatG": 31
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 2.1900000000000004
+    },
+    "gramsPerMl": 0.65,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "sunflower-seeds",
+    "names": {
+      "en": "Sunflower seeds",
+      "de": "Sonnenblumenkerne",
+      "es": "Pipas de girasol peladas",
+      "fr": "Graines de tournesol"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 585,
+      "proteinG": 21,
+      "carbsG": 12,
+      "fatG": 51
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 0.89
+    },
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "tahini",
+    "names": {
+      "en": "Tahini",
+      "de": "Tahin",
+      "es": "Tahini",
+      "fr": "Tahini"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 600,
+      "proteinG": 17,
+      "carbsG": 9,
+      "fatG": 54
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 2.49
+    },
+    "gramsPerMl": 1,
+    "allergens": [
+      "sesame"
+    ],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "cocoa-powder",
+    "names": {
+      "en": "Cocoa powder",
+      "de": "Kakaopulver",
+      "es": "Cacao en polvo",
+      "fr": "Cacao en poudre"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 355,
+      "proteinG": 20,
+      "carbsG": 11,
+      "fatG": 21
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 1.59
+    },
+    "gramsPerMl": 0.45,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "cinnamon",
+    "names": {
+      "en": "Ground cinnamon",
+      "de": "Zimt",
+      "es": "Canela molida",
+      "fr": "Cannelle"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 247,
+      "proteinG": 4,
+      "carbsG": 27,
+      "fatG": 1.2
+    },
+    "pack": {
+      "qty": 50,
+      "unit": "g",
+      "price": 0.79
+    },
+    "gramsPerMl": 0.5,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "cumin",
+    "names": {
+      "en": "Ground cumin",
+      "de": "Kreuzkümmel",
+      "es": "Comino molido",
+      "fr": "Cumin"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 375,
+      "proteinG": 18,
+      "carbsG": 34,
+      "fatG": 22
+    },
+    "pack": {
+      "qty": 50,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerMl": 0.5,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "curry-powder",
+    "names": {
+      "en": "Curry powder",
+      "de": "Currypulver",
+      "es": "Curry en polvo",
+      "fr": "Curry en poudre"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 325,
+      "proteinG": 13,
+      "carbsG": 25,
+      "fatG": 14
+    },
+    "pack": {
+      "qty": 50,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerMl": 0.5,
+    "allergens": [
+      "celery",
+      "mustard"
+    ],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "baking-powder",
+    "names": {
+      "en": "Baking powder",
+      "de": "Backpulver",
+      "es": "Levadura química",
+      "fr": "Levure chimique"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 53,
+      "proteinG": 0,
+      "carbsG": 26,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 60,
+      "unit": "g",
+      "price": 0.39
+    },
+    "gramsPerMl": 0.9,
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "cornflour",
+    "names": {
+      "en": "Cornflour",
+      "de": "Speisestärke",
+      "es": "Maicena",
+      "fr": "Maïzena"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 350,
+      "proteinG": 0.3,
+      "carbsG": 86,
+      "fatG": 0
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 0.89
+    },
+    "gramsPerMl": 0.6,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "dates",
+    "names": {
+      "en": "Dried dates",
+      "de": "Getrocknete Datteln",
+      "es": "Dátiles secos",
+      "fr": "Dattes séchées"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 282,
+      "proteinG": 2.5,
+      "carbsG": 63,
+      "fatG": 0.4
+    },
+    "pack": {
+      "qty": 200,
+      "unit": "g",
+      "price": 1.79
+    },
+    "gramsPerPiece": 8,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "rice-cakes",
+    "names": {
+      "en": "Rice cakes",
+      "de": "Reiswaffeln",
+      "es": "Tortitas de arroz",
+      "fr": "Galettes de riz"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 387,
+      "proteinG": 8,
+      "carbsG": 80,
+      "fatG": 3
+    },
+    "pack": {
+      "qty": 100,
+      "unit": "g",
+      "price": 0.59
+    },
+    "gramsPerPiece": 8,
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  },
+  {
+    "id": "sauerkraut",
+    "names": {
+      "en": "Sauerkraut",
+      "de": "Sauerkraut",
+      "es": "Chucrut",
+      "fr": "Choucroute"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 20,
+      "proteinG": 1.4,
+      "carbsG": 2,
+      "fatG": 0.2
+    },
+    "pack": {
+      "qty": 520,
+      "unit": "g",
+      "price": 0.89
+    },
+    "allergens": [],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "soy-drink",
+    "names": {
+      "en": "Soya drink",
+      "de": "Sojadrink",
+      "es": "Bebida de soja",
+      "fr": "Boisson au soja"
+    },
+    "aisle": "pantry",
+    "unit": "ml",
+    "nutrition": {
+      "kcal": 39,
+      "proteinG": 3.3,
+      "carbsG": 2.5,
+      "fatG": 1.8
+    },
+    "pack": {
+      "qty": 1,
+      "unit": "l",
+      "price": 1.09
+    },
+    "gramsPerMl": 1.03,
+    "allergens": [
+      "soy"
+    ],
+    "flags": [],
+    "pantryDurable": true
+  },
+  {
+    "id": "raisins",
+    "names": {
+      "en": "Raisins",
+      "de": "Rosinen",
+      "es": "Pasas",
+      "fr": "Raisins secs"
+    },
+    "aisle": "pantry",
+    "unit": "g",
+    "nutrition": {
+      "kcal": 299,
+      "proteinG": 3,
+      "carbsG": 79,
+      "fatG": 0.5
+    },
+    "pack": {
+      "qty": 250,
+      "unit": "g",
+      "price": 1.19
+    },
+    "allergens": [],
+    "flags": [
+      "highCarb"
+    ],
+    "pantryDurable": true
+  }
+]

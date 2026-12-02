@@ -1,0 +1,152 @@
+id,name,aisle,baseUnit,gramsPerPiece,gramsPerMl,allergens,flags,proteinGroup,pantryChipRank,defaultPantryStaple,oftenDislikedRank,pantryDurable
+onion,Onions,produce,g,150,,,,,,,,
+red-onion,Red onions,produce,g,150,,,,,,,,
+garlic,Garlic,produce,g,5,,,,,13,,,
+potatoes,Potatoes,produce,g,170,,,highCarb,,,,,
+sweet-potato,Sweet potatoes,produce,g,300,,,highCarb,,,,,
+carrots,Carrots,produce,g,80,,,,,,,,
+leek,Leek,produce,pcs,200,,,,,,,,
+courgette,Courgette,produce,pcs,250,,,,,,,7,
+aubergine,Aubergine,produce,pcs,300,,,,,,,4,
+mushrooms,Mushrooms,produce,g,,,,,,,,1,
+celery,Celery,produce,g,50,,celery,,,,,10,
+fennel,Fennel,produce,g,250,,,,,,,9,
+beetroot,Beetroot (cooked),produce,g,,,,,,,,8,
+coriander,Fresh coriander,produce,pcs,30,,,,,,,3,
+parsley,Fresh parsley,produce,pcs,30,,,,,,,,
+basil,Fresh basil,produce,pcs,25,,,,,,,,
+chives,Chives,produce,pcs,25,,,,,,,,
+dill,Fresh dill,produce,pcs,25,,,,,,,,
+mint,Fresh mint,produce,pcs,25,,,,,,,,
+spring-onions,Spring onions,produce,pcs,100,,,,,,,,
+red-pepper,Peppers,produce,pcs,160,,,,,,,,
+tomatoes,Tomatoes,produce,g,100,,,,,,,,
+cherry-tomatoes,Cherry tomatoes,produce,g,15,,,,,,,,
+cucumber,Cucumber,produce,pcs,400,,,,,,,,
+lettuce,Lettuce,produce,pcs,300,,,,,,,,
+rocket,Rocket,produce,g,,,,,,,,,
+baby-spinach,Baby spinach,produce,g,,,,,,,,,
+broccoli,Broccoli,produce,g,400,,,,,,,,
+cauliflower,Cauliflower,produce,pcs,600,,,,,,,,
+white-cabbage,White cabbage,produce,g,,,,,,,,,
+red-cabbage,Red cabbage,produce,g,,,,,,,,,
+green-beans,Green beans,produce,g,,,,,,,,,
+avocado,Avocado,produce,pcs,150,,,,,,,,
+lemon,Lemons,produce,pcs,100,,,,,,,,
+lime,Limes,produce,pcs,60,,,,,,,,
+apples,Apples,produce,pcs,180,,,,,,,,
+bananas,Bananas,produce,pcs,120,,,,,,,,
+strawberries,Strawberries,produce,g,,,,,,,,,
+blueberries,Blueberries,produce,g,,,,,,,,,
+oranges,Oranges,produce,pcs,200,,,,,,,,
+ginger,Fresh ginger,produce,g,,,,,,,,,
+chili,Fresh chillies,produce,pcs,15,,,,,,,,
+pumpkin,Hokkaido pumpkin,produce,g,,,,,,,,,
+kale,Kale,produce,g,,,,,,,,,
+radishes,Radishes,produce,pcs,150,,,,,,,,
+pears,Pears,produce,pcs,180,,,,,,,,
+frozen-berries,Frozen berries,frozen,g,,,,,,,,,
+frozen-peas,Frozen peas,frozen,g,,,,,,,,,
+frozen-spinach,Frozen spinach,frozen,g,,,,,,,,,
+frozen-veg-mix,Frozen stir-fry vegetables,frozen,g,,,,,,,,,
+frozen-pollock,Frozen pollock fillets,frozen,g,,,fish,fish,fish,,,,
+prawns,Frozen prawns,frozen,g,,,crustaceans,shellfish,fish,,,,
+edamame,Frozen edamame,frozen,g,,,soy,,legumes,,,,
+chicken-breast,Chicken breast,meat-fish,g,,,,poultry,chicken,,,,
+chicken-thighs,Boneless chicken thighs,meat-fish,g,,,,poultry,chicken,,,,
+turkey-mince,Turkey mince,meat-fish,g,,,,poultry,chicken,,,,
+turkey-steaks,Turkey steaks,meat-fish,g,,,,poultry,chicken,,,,
+minced-beef,Beef mince,meat-fish,g,,,,meat,beef,,,,
+mixed-mince,Mixed mince (beef and pork),meat-fish,g,,,,meat|pork,pork,,,,
+beef-strips,Beef strips,meat-fish,g,,,,meat,beef,,,,
+pork-schnitzel,Pork escalopes,meat-fish,g,,,,meat|pork,pork,,,,
+bacon,Diced bacon,meat-fish,g,,,,meat|pork,pork,,,,
+ham,Cooked ham,meat-fish,g,,,,meat|pork,pork,,,,
+bratwurst,Bratwurst,meat-fish,g,100,,,meat|pork,pork,,,,
+salmon-fillet,Salmon fillets,meat-fish,g,125,,fish,fish,fish,,,,
+smoked-salmon,Smoked salmon,meat-fish,g,,,fish,fish,fish,,,,
+eggs,Eggs,dairy-eggs,pcs,60,,eggs,egg,egg,,,,
+milk,Milk,dairy-eggs,ml,,1.03,milk,dairy,,,,,
+cream,Cream,dairy-eggs,ml,,1,milk,dairy,,,,,
+creme-fraiche,Crème fraîche,dairy-eggs,g,,1,milk,dairy,,,,,
+natural-yogurt,Natural yoghurt,dairy-eggs,g,,1,milk,dairy,,,,,
+greek-yogurt,Greek-style yoghurt,dairy-eggs,g,,1,milk,dairy,,,,,
+skyr,Skyr,dairy-eggs,g,,1,milk,dairy,dairy,,,,
+quark,Low-fat quark,dairy-eggs,g,,1,milk,dairy,dairy,,,,
+cottage-cheese,Cottage cheese,dairy-eggs,g,,,milk,dairy,dairy,,,,
+butter,Butter,dairy-eggs,g,,0.96,milk,dairy,,4,,,
+parmesan,Parmesan,dairy-eggs,g,,0.4,milk,dairy,,,,,
+mozzarella,Mozzarella,dairy-eggs,g,,,milk,dairy,,,,,
+grated-cheese,Grated Gouda,dairy-eggs,g,,0.4,milk,dairy,,,,,
+feta,Feta,dairy-eggs,g,,,milk,dairy,dairy,,,,
+halloumi,Halloumi,dairy-eggs,g,,,milk,dairy,dairy,,,,
+cream-cheese,Cream cheese,dairy-eggs,g,,1,milk,dairy,,,,,
+blue-cheese,Blue cheese,dairy-eggs,g,,,milk,dairy,,,,5,
+tofu,Firm tofu,dairy-eggs,g,,,soy,,tofu,,,,
+smoked-tofu,Smoked tofu,dairy-eggs,g,,,soy,,tofu,,,,
+soy-yogurt,Plain soya yoghurt,dairy-eggs,g,,1,soy,,,,,,
+hummus,Hummus,dairy-eggs,g,,,sesame,,,,,,
+pesto,Green pesto,dairy-eggs,g,,1,milk|nuts,dairy,,,,,
+gnocchi,Gnocchi,dairy-eggs,g,,,gluten,gluten|highCarb,,,,,
+wholegrain-bread,Wholegrain bread,bakery,g,45,,gluten,gluten|highCarb,,,,,
+sandwich-bread,Sandwich bread,bakery,g,25,,gluten,gluten|highCarb,,,,,
+bread-rolls,Bread rolls,bakery,pcs,60,,gluten,gluten|highCarb,,,,,
+wraps,Wheat tortillas,bakery,pcs,60,,gluten,gluten|highCarb,,,,,
+gluten-free-bread,Gluten-free bread,bakery,g,40,,,highCarb,,,,,
+corn-tortillas,Corn tortillas,bakery,pcs,30,,,highCarb,,,,,
+salt,Salt,pantry,g,,1.2,,,,1,TRUE,,TRUE
+black-pepper,Pepper,pantry,g,,0.5,,,,2,TRUE,,TRUE
+vegetable-oil,Oil,pantry,ml,,0.92,,,,3,TRUE,,TRUE
+olive-oil,Olive oil,pantry,ml,,0.92,,,,,,,TRUE
+flour,Flour,pantry,g,,0.55,gluten,gluten|highCarb,,5,TRUE,,TRUE
+sugar,Sugar,pantry,g,,0.85,,highCarb,,6,TRUE,,TRUE
+dried-herbs,Dried herbs,pantry,g,,0.3,,,,7,TRUE,,TRUE
+paprika,Paprika,pantry,g,,0.45,,,,8,TRUE,,TRUE
+chili-flakes,Chili flakes,pantry,g,,0.4,,,,9,,,TRUE
+stock-cubes,Vegetable stock cubes,pantry,pcs,10,,celery,,,10,TRUE,,TRUE
+vinegar,Vinegar,pantry,ml,,1,,,,11,,,TRUE
+soy-sauce,Soy sauce,pantry,ml,,1.1,soy|gluten,gluten,,12,,,TRUE
+rice,Rice,pantry,g,,0.85,,highCarb,,14,,,TRUE
+honey,Honey,pantry,g,,1.4,,honey|highCarb,,,,,TRUE
+maple-syrup,Maple syrup,pantry,ml,,1.32,,highCarb,,,,,TRUE
+mustard,Mustard,pantry,g,,1,mustard,,,,,,TRUE
+tomato-passata,Passata,pantry,g,,1.03,,,,,,,TRUE
+chopped-tomatoes,Chopped tomatoes (tin),pantry,g,,,,,,,,,TRUE
+tomato-paste,Tomato purée,pantry,g,,1.1,,,,,,,TRUE
+coconut-milk,Coconut milk,pantry,ml,,1,,,,,,,TRUE
+chickpeas,"Chickpeas (tin, drained)",pantry,g,,,,,legumes,,,12,TRUE
+kidney-beans,"Kidney beans (tin, drained)",pantry,g,,,,,legumes,,,6,TRUE
+white-beans,"White beans (tin, drained)",pantry,g,,,,,legumes,,,,TRUE
+black-beans,"Black beans (tin, drained)",pantry,g,,,,,legumes,,,,TRUE
+red-lentils,Red lentils,pantry,g,,0.8,,highCarb,legumes,,,,TRUE
+olives,Olives,pantry,g,,,,,,,,2,TRUE
+tuna,"Tuna (tin, drained)",pantry,g,,,fish,fish,fish,,,11,TRUE
+spaghetti,Spaghetti,pantry,g,,,gluten,gluten|highCarb,,,,,TRUE
+penne,Penne,pantry,g,,,gluten,gluten|highCarb,,,,,TRUE
+lasagne-sheets,Lasagne sheets,pantry,g,,,gluten,gluten|highCarb,,,,,TRUE
+gluten-free-pasta,Gluten-free pasta,pantry,g,,,,highCarb,,,,,TRUE
+rice-noodles,Rice noodles,pantry,g,,,,highCarb,,,,,TRUE
+egg-noodles,Egg noodles,pantry,g,,,gluten|eggs,gluten|egg|highCarb,,,,,TRUE
+couscous,Couscous,pantry,g,,0.75,gluten,gluten|highCarb,,,,,TRUE
+quinoa,Quinoa,pantry,g,,0.75,,highCarb,,,,,TRUE
+polenta,Polenta,pantry,g,,0.7,,highCarb,,,,,TRUE
+oats,Rolled oats,pantry,g,,0.4,gluten,gluten|highCarb,,,,,TRUE
+gluten-free-oats,Gluten-free oats,pantry,g,,0.4,,highCarb,,,,,TRUE
+canned-corn,"Sweetcorn (tin, drained)",pantry,g,,,,,,,,,TRUE
+peanut-butter,Peanut butter,pantry,g,,1,peanuts,,,,,,TRUE
+almonds,Almonds,pantry,g,,,nuts,,,,,,TRUE
+walnuts,Walnuts,pantry,g,,,nuts,,,,,,TRUE
+chia-seeds,Chia seeds,pantry,g,,0.65,,,,,,,TRUE
+sunflower-seeds,Sunflower seeds,pantry,g,,,,,,,,,TRUE
+tahini,Tahini,pantry,g,,1,sesame,,,,,,TRUE
+cocoa-powder,Cocoa powder,pantry,g,,0.45,,,,,,,TRUE
+cinnamon,Ground cinnamon,pantry,g,,0.5,,,,,,,TRUE
+cumin,Ground cumin,pantry,g,,0.5,,,,,,,TRUE
+curry-powder,Curry powder,pantry,g,,0.5,celery|mustard,,,,,,TRUE
+baking-powder,Baking powder,pantry,g,,0.9,,,,,,,TRUE
+cornflour,Cornflour,pantry,g,,0.6,,highCarb,,,,,TRUE
+dates,Dried dates,pantry,g,8,,,highCarb,,,,,TRUE
+rice-cakes,Rice cakes,pantry,g,8,,,highCarb,,,,,TRUE
+sauerkraut,Sauerkraut,pantry,g,,,,,,,,,TRUE
+soy-drink,Soya drink,pantry,ml,,1.03,soy,,,,,,TRUE
+raisins,Raisins,pantry,g,,,,highCarb,,,,,TRUE

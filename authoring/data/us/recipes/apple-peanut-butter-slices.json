@@ -1,0 +1,54 @@
+{
+  "id": "apple-peanut-butter-slices",
+  "title": {
+    "en": "Apple slices with peanut butter",
+    "de": "Apfelspalten mit Erdnussbutter",
+    "es": "Manzana en gajos con crema de cacahuete",
+    "fr": "Pomme en quartiers et beurre de cacahuète"
+  },
+  "summary": {
+    "en": "Crunchy, sweet and vegan.",
+    "de": "Knackig, süß und vegan.",
+    "es": "Crujiente, dulce y vegano.",
+    "fr": "Croquant, sucré et végan."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 3,
+  "totalMin": 3,
+  "equipment": [],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "apples",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "peanut-butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:apples}} apples and serve with {{qty:peanut-butter}} peanut butter dusted with {{qty:cinnamon}} cinnamon.",
+        "de": "Schneide {{qty:apples}} Äpfel in Spalten und serviere sie mit {{qty:peanut-butter}} Erdnussbutter, bestäubt mit {{qty:cinnamon}} Zimt.",
+        "es": "Corta {{qty:apples}} manzanas en gajos y sírvelas con {{qty:peanut-butter}} de crema de cacahuete espolvoreada con {{qty:cinnamon}} de canela.",
+        "fr": "Coupez {{qty:apples}} pommes en quartiers et servez avec {{qty:peanut-butter}} de beurre de cacahuète saupoudré de {{qty:cinnamon}} de cannelle."
+      }
+    }
+  ],
+  "version": 1
+}

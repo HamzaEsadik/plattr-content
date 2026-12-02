@@ -1,0 +1,95 @@
+{
+  "id": "vegetable-rice-noodle-soup",
+  "title": {
+    "en": "Ginger vegetable noodle soup with tofu",
+    "de": "Ingwer-Gemüse-Nudelsuppe mit Tofu",
+    "es": "Sopa de fideos con verduras, jengibre y tofu",
+    "fr": "Soupe de nouilles aux légumes, gingembre et tofu"
+  },
+  "summary": {
+    "en": "A vegan, warming broth with rice noodles.",
+    "de": "Eine vegane, wärmende Brühe mit Reisnudeln.",
+    "es": "Un caldo vegano y reconfortante con fideos de arroz.",
+    "fr": "Un bouillon végan et réconfortant aux nouilles de riz."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tofu",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "rice-noodles",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-veg-mix",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "ginger",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring 1.5 l water to the boil with {{qty:stock-cubes}} stock cubes, {{qty:ginger}} sliced ginger and {{qty:garlic}} garlic. Simmer for {{time:5}}.",
+        "de": "Bringe 1,5 l Wasser mit {{qty:stock-cubes}} Brühwürfeln, {{qty:ginger}} Ingwer in Scheiben und {{qty:garlic}} Knoblauch zum Kochen. {{time:5}} köcheln lassen.",
+        "es": "Lleva a ebullición 1,5 l de agua con {{qty:stock-cubes}} pastillas de caldo, {{qty:ginger}} de jengibre en láminas y {{qty:garlic}} ajo. Cuece {{time:5}}.",
+        "fr": "Portez 1,5 l d’eau à ébullition avec {{qty:stock-cubes}} cubes de bouillon, {{qty:ginger}} de gingembre émincé et {{qty:garlic}} ail. Laissez frémir {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:frozen-veg-mix}} vegetables, {{qty:tofu}} diced tofu and {{qty:rice-noodles}} noodles and cook for {{time:6}}. Season with {{qty:soy-sauce}} soy sauce and {{qty:lime}} lime, and top with {{qty:spring-onions}} spring onions.",
+        "de": "Gib {{qty:frozen-veg-mix}} Gemüse, {{qty:tofu}} gewürfelten Tofu und {{qty:rice-noodles}} Reisnudeln dazu und gare alles {{time:6}}. Mit {{qty:soy-sauce}} Sojasauce und {{qty:lime}} Limette abschmecken, mit {{qty:spring-onions}} Frühlingszwiebeln bestreuen.",
+        "es": "Añade {{qty:frozen-veg-mix}} de verduras, {{qty:tofu}} de tofu en dados y {{qty:rice-noodles}} de fideos y cuece {{time:6}}. Sazona con {{qty:soy-sauce}} de salsa de soja y {{qty:lime}} lima y añade {{qty:spring-onions}} de cebolleta.",
+        "fr": "Ajoutez {{qty:frozen-veg-mix}} de légumes, {{qty:tofu}} de tofu en dés et {{qty:rice-noodles}} de nouilles et faites cuire {{time:6}}. Assaisonnez avec {{qty:soy-sauce}} de sauce soja et {{qty:lime}} citron vert, et parsemez de {{qty:spring-onions}} d’oignons nouveaux."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

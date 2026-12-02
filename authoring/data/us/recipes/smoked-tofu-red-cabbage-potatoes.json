@@ -1,0 +1,94 @@
+{
+  "id": "smoked-tofu-red-cabbage-potatoes",
+  "title": {
+    "en": "Smoked tofu with red cabbage and potatoes",
+    "de": "Räuchertofu mit Rotkohl und Kartoffeln",
+    "es": "Tofu ahumado con lombarda y patatas",
+    "fr": "Tofu fumé, chou rouge et pommes de terre"
+  },
+  "summary": {
+    "en": "A vegan take on a German Sunday plate.",
+    "de": "Eine vegane Variante des deutschen Sonntagstellers.",
+    "es": "Una versión vegana del plato alemán de domingo.",
+    "fr": "Une version végane de l’assiette allemande du dimanche."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "smoked-tofu",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "red-cabbage",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion in half of {{qty:vegetable-oil}} oil, add {{qty:red-cabbage}} shredded red cabbage, {{qty:apples}} grated apple, {{qty:vinegar}} vinegar, {{qty:sugar}} sugar, salt and 100 ml water. Cook covered for {{time:25}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel in der Hälfte von {{qty:vegetable-oil}} Öl an, gib {{qty:red-cabbage}} Rotkohl in Streifen, {{qty:apples}} geriebenen Apfel, {{qty:vinegar}} Essig, {{qty:sugar}} Zucker, Salz und 100 ml Wasser dazu. Zugedeckt {{time:25}} garen.",
+        "es": "Sofríe {{qty:onion}} cebolla en la mitad de {{qty:vegetable-oil}} de aceite, añade {{qty:red-cabbage}} de lombarda en tiras, {{qty:apples}} manzana rallada, {{qty:vinegar}} de vinagre, {{qty:sugar}} de azúcar, sal y 100 ml de agua. Cuece tapado {{time:25}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon dans la moitié de {{qty:vegetable-oil}} d’huile, ajoutez {{qty:red-cabbage}} de chou rouge émincé, {{qty:apples}} pomme râpée, {{qty:vinegar}} de vinaigre, {{qty:sugar}} de sucre, du sel et 100 ml d’eau. Faites cuire à couvert {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}}. Fry {{qty:smoked-tofu}} sliced smoked tofu in the rest of the oil for {{time:5}}.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}}. Brate {{qty:smoked-tofu}} Räuchertofu in Scheiben im restlichen Öl {{time:5}}.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}}. Fríe {{qty:smoked-tofu}} de tofu ahumado en lonchas con el resto del aceite {{time:5}}.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}}. Faites dorer {{qty:smoked-tofu}} de tofu fumé en tranches dans le reste d’huile {{time:5}}."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

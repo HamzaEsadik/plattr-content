@@ -1,0 +1,71 @@
+{
+  "id": "quark-protein-mousse",
+  "title": {
+    "en": "Chocolate quark mousse",
+    "de": "Schoko-Quark-Creme",
+    "es": "Mousse de quark y chocolate",
+    "fr": "Mousse de fromage blanc au chocolat"
+  },
+  "summary": {
+    "en": "A dessert-like snack with 30 g of protein.",
+    "de": "Ein Snack wie ein Dessert, mit 30 g Eiweiß.",
+    "es": "Un snack como un postre, con 30 g de proteína.",
+    "fr": "Un en-cas comme un dessert, avec 30 g de protéines."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "quark",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "cocoa-powder",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "strawberries",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:quark}} quark, {{qty:milk}} milk, {{qty:cocoa-powder}} cocoa and {{qty:honey}} honey until fluffy.",
+        "de": "Schlage {{qty:quark}} Quark, {{qty:milk}} Milch, {{qty:cocoa-powder}} Kakao und {{qty:honey}} Honig luftig auf.",
+        "es": "Bate {{qty:quark}} de quark, {{qty:milk}} de leche, {{qty:cocoa-powder}} de cacao y {{qty:honey}} de miel hasta que quede esponjoso.",
+        "fr": "Fouettez {{qty:quark}} de fromage blanc, {{qty:milk}} de lait, {{qty:cocoa-powder}} de cacao et {{qty:honey}} de miel jusqu’à ce que ce soit mousseux."
+      }
+    },
+    {
+      "text": {
+        "en": "Serve with {{qty:strawberries}} sliced strawberries.",
+        "de": "Serviere die Creme mit {{qty:strawberries}} Erdbeeren in Scheiben.",
+        "es": "Sirve con {{qty:strawberries}} de fresas en láminas.",
+        "fr": "Servez avec {{qty:strawberries}} de fraises en tranches."
+      }
+    }
+  ],
+  "version": 1
+}

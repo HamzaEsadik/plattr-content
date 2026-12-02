@@ -1,0 +1,107 @@
+{
+  "id": "bunless-burger-salad",
+  "title": {
+    "en": "Bunless burger salad",
+    "de": "Burger-Salat ohne Brötchen",
+    "es": "Ensalada de hamburguesa sin pan",
+    "fr": "Salade burger sans pain"
+  },
+  "summary": {
+    "en": "Juicy beef patties on a crunchy salad with a mustard dressing.",
+    "de": "Saftige Rindfleisch-Patties auf knackigem Salat mit Senfdressing.",
+    "es": "Hamburguesas jugosas sobre ensalada crujiente con aliño de mostaza.",
+    "fr": "Steaks hachés juteux sur salade croquante, sauce moutarde."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Shape {{qty:minced-beef}} beef mince with salt into four patties and fry for {{time:4}} on each side. Top with {{qty:grated-cheese}} cheese to melt.",
+        "de": "Forme {{qty:minced-beef}} Rinderhack mit Salz zu vier Patties und brate sie {{time:4}} pro Seite. Lass {{qty:grated-cheese}} Käse darauf schmelzen.",
+        "es": "Forma cuatro hamburguesas con {{qty:minced-beef}} de carne picada y sal y fríelas {{time:4}} por cada lado. Pon {{qty:grated-cheese}} de queso encima para que se funda.",
+        "fr": "Façonnez quatre steaks avec {{qty:minced-beef}} de bœuf haché et du sel, et faites-les cuire {{time:4}} de chaque côté. Faites fondre {{qty:grated-cheese}} de fromage dessus."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Chop {{qty:lettuce}} lettuce, {{qty:tomatoes}} tomatoes, {{qty:cucumber}} cucumber and {{qty:red-onion}} onion. Whisk {{qty:mustard}} mustard, {{qty:olive-oil}} oil and {{qty:vinegar}} vinegar.",
+        "de": "Schneide {{qty:lettuce}} Salat, {{qty:tomatoes}} Tomaten, {{qty:cucumber}} Gurke und {{qty:red-onion}} Zwiebel klein. Verrühre {{qty:mustard}} Senf, {{qty:olive-oil}} Öl und {{qty:vinegar}} Essig.",
+        "es": "Corta {{qty:lettuce}} lechuga, {{qty:tomatoes}} tomates, {{qty:cucumber}} pepino y {{qty:red-onion}} cebolla. Mezcla {{qty:mustard}} de mostaza, {{qty:olive-oil}} de aceite y {{qty:vinegar}} de vinagre.",
+        "fr": "Coupez {{qty:lettuce}} laitue, {{qty:tomatoes}} tomates, {{qty:cucumber}} concombre et {{qty:red-onion}} oignon. Fouettez {{qty:mustard}} de moutarde, {{qty:olive-oil}} d’huile et {{qty:vinegar}} de vinaigre."
+      }
+    },
+    {
+      "text": {
+        "en": "Serve the patties sliced on the dressed salad.",
+        "de": "Serviere die Patties in Scheiben auf dem angemachten Salat.",
+        "es": "Sirve las hamburguesas en tiras sobre la ensalada aliñada.",
+        "fr": "Servez les steaks tranchés sur la salade assaisonnée."
+      }
+    }
+  ],
+  "version": 1
+}

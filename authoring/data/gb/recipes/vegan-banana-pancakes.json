@@ -1,0 +1,80 @@
+{
+  "id": "vegan-banana-pancakes",
+  "title": {
+    "en": "Vegan banana pancakes",
+    "de": "Vegane Bananenpfannkuchen",
+    "es": "Tortitas veganas de plátano",
+    "fr": "Pancakes véganes à la banane"
+  },
+  "summary": {
+    "en": "Egg-free pancakes sweetened with ripe banana.",
+    "de": "Pfannkuchen ohne Ei, gesüßt mit reifer Banane.",
+    "es": "Tortitas sin huevo endulzadas con plátano maduro.",
+    "fr": "Des pancakes sans œuf, sucrés à la banane mûre."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "bananas",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "soy-drink",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mash {{qty:bananas}} banana and whisk with {{qty:flour}} flour, {{qty:soy-drink}} soya drink and {{qty:baking-powder}} baking powder.",
+        "de": "Zerdrücke {{qty:bananas}} Banane und verrühre sie mit {{qty:flour}} Mehl, {{qty:soy-drink}} Sojadrink und {{qty:baking-powder}} Backpulver.",
+        "es": "Machaca {{qty:bananas}} plátano y mézclalo con {{qty:flour}} de harina, {{qty:soy-drink}} de bebida de soja y {{qty:baking-powder}} de levadura.",
+        "fr": "Écrasez {{qty:bananas}} banane et fouettez-la avec {{qty:flour}} de farine, {{qty:soy-drink}} de boisson au soja et {{qty:baking-powder}} de levure."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry small pancakes in {{qty:vegetable-oil}} oil for {{time:2}} on each side and serve with {{qty:maple-syrup}} maple syrup.",
+        "de": "Brate kleine Pfannkuchen in {{qty:vegetable-oil}} Öl {{time:2}} pro Seite und serviere sie mit {{qty:maple-syrup}} Ahornsirup.",
+        "es": "Fríe tortitas pequeñas en {{qty:vegetable-oil}} de aceite {{time:2}} por lado y sírvelas con {{qty:maple-syrup}} de sirope de arce.",
+        "fr": "Faites cuire de petits pancakes dans {{qty:vegetable-oil}} d’huile {{time:2}} de chaque côté et servez avec {{qty:maple-syrup}} de sirop d’érable."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

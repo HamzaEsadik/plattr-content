@@ -1,0 +1,99 @@
+{
+  "id": "chicken-broccoli-cheese-bake",
+  "title": {
+    "en": "Chicken and broccoli cheese bake",
+    "de": "Hähnchen-Brokkoli-Auflauf",
+    "es": "Gratinado de pollo y brócoli",
+    "fr": "Gratin de poulet et brocoli"
+  },
+  "summary": {
+    "en": "Creamy, cheesy and keto-friendly.",
+    "de": "Cremig, mit Käse überbacken und ketogeeignet.",
+    "es": "Cremoso, con queso y apto para dieta cetogénica.",
+    "fr": "Crémeux, gratiné et compatible céto."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "broccoli",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "cream-cheese",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:chicken-breast}} chicken into cubes and {{qty:broccoli}} broccoli into florets. Put both in a dish.",
+        "de": "Schneide {{qty:chicken-breast}} Hähnchen in Würfel und {{qty:broccoli}} Brokkoli in Röschen. Gib beides in eine Form.",
+        "es": "Corta {{qty:chicken-breast}} de pollo en dados y {{qty:broccoli}} de brócoli en ramitos. Ponlos en una fuente.",
+        "fr": "Coupez {{qty:chicken-breast}} de poulet en dés et {{qty:broccoli}} de brocoli en fleurettes. Mettez le tout dans un plat."
+      }
+    },
+    {
+      "text": {
+        "en": "Stir {{qty:cream-cheese}} cream cheese, {{qty:cream}} cream, {{qty:garlic}} garlic, salt and pepper together and pour over.",
+        "de": "Verrühre {{qty:cream-cheese}} Frischkäse, {{qty:cream}} Sahne, {{qty:garlic}} Knoblauch, Salz und Pfeffer und gieße alles darüber.",
+        "es": "Mezcla {{qty:cream-cheese}} de queso crema, {{qty:cream}} de nata, {{qty:garlic}} ajo, sal y pimienta y viértelo por encima.",
+        "fr": "Mélangez {{qty:cream-cheese}} de fromage frais, {{qty:cream}} de crème, {{qty:garlic}} ail, sel et poivre, puis versez sur le plat."
+      }
+    },
+    {
+      "text": {
+        "en": "Top with {{qty:grated-cheese}} cheese and bake at {{temp:200}} for {{time:25}}.",
+        "de": "Bestreue alles mit {{qty:grated-cheese}} Käse und backe es bei {{temp:200}} {{time:25}}.",
+        "es": "Cubre con {{qty:grated-cheese}} de queso y hornea a {{temp:200}} durante {{time:25}}.",
+        "fr": "Parsemez de {{qty:grated-cheese}} de fromage et enfournez à {{temp:200}} pendant {{time:25}}."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

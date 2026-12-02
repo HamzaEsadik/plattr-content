@@ -1,0 +1,94 @@
+{
+  "id": "sweet-potato-hash-eggs",
+  "title": {
+    "en": "Sweet potato hash with eggs",
+    "de": "Süßkartoffel-Hash mit Eiern",
+    "es": "Salteado de boniato con huevos",
+    "fr": "Poêlée de patate douce aux œufs"
+  },
+  "summary": {
+    "en": "Crispy sweet potato, peppers and fried eggs from one pan.",
+    "de": "Knusprige Süßkartoffel, Paprika und Spiegeleier aus einer Pfanne.",
+    "es": "Boniato crujiente, pimiento y huevos fritos en una sola sartén.",
+    "fr": "Patate douce croustillante, poivron et œufs au plat dans une seule poêle."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "sweet-potato",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Dice {{qty:sweet-potato}} sweet potato and fry in {{qty:vegetable-oil}} oil for {{time:10}}.",
+        "de": "Würfle {{qty:sweet-potato}} Süßkartoffel und brate sie in {{qty:vegetable-oil}} Öl {{time:10}}.",
+        "es": "Corta {{qty:sweet-potato}} de boniato en dados y fríelo en {{qty:vegetable-oil}} de aceite durante {{time:10}}.",
+        "fr": "Coupez {{qty:sweet-potato}} de patate douce en dés et faites-la dorer dans {{qty:vegetable-oil}} d’huile pendant {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:red-pepper}} pepper, {{qty:red-onion}} onion, {{qty:paprika}} paprika and salt and fry for {{time:5}}.",
+        "de": "Gib {{qty:red-pepper}} Paprika, {{qty:red-onion}} Zwiebel, {{qty:paprika}} Paprikapulver und Salz dazu und brate alles {{time:5}}.",
+        "es": "Añade {{qty:red-pepper}} pimiento, {{qty:red-onion}} cebolla, {{qty:paprika}} de pimentón y sal y fríe {{time:5}}.",
+        "fr": "Ajoutez {{qty:red-pepper}} poivron, {{qty:red-onion}} oignon, {{qty:paprika}} de paprika et du sel, puis faites revenir {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Crack in {{qty:eggs}} eggs, cover and cook for {{time:4}}.",
+        "de": "Schlage {{qty:eggs}} Eier hinein, decke die Pfanne ab und gare sie {{time:4}}.",
+        "es": "Casca {{qty:eggs}} huevos encima, tapa y cuece {{time:4}}.",
+        "fr": "Cassez {{qty:eggs}} œufs dessus, couvrez et laissez cuire {{time:4}}."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

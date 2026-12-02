@@ -1,0 +1,112 @@
+{
+  "id": "chickpea-spinach-curry",
+  "title": {
+    "en": "Chickpea and spinach curry",
+    "de": "Kichererbsen-Spinat-Curry",
+    "es": "Curry de garbanzos y espinacas",
+    "fr": "Curry de pois chiches aux épinards"
+  },
+  "summary": {
+    "en": "A vegan store-cupboard curry with rice.",
+    "de": "Ein veganes Vorratscurry mit Reis.",
+    "es": "Un curry vegano de despensa con arroz.",
+    "fr": "Un curry végan de placard, servi avec du riz."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "indian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chickpeas",
+      "qty": 480,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-spinach",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion and {{qty:garlic}} garlic in {{qty:vegetable-oil}} oil for {{time:4}}, add {{qty:curry-powder}} curry powder.",
+        "de": "Brate {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in {{qty:vegetable-oil}} Öl {{time:4}} an und gib {{qty:curry-powder}} Currypulver dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:garlic}} ajo en {{qty:vegetable-oil}} de aceite {{time:4}} y añade {{qty:curry-powder}} de curry.",
+        "fr": "Faites revenir {{qty:onion}} oignon et {{qty:garlic}} ail dans {{qty:vegetable-oil}} d’huile {{time:4}}, puis ajoutez {{qty:curry-powder}} de curry."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Add {{qty:chickpeas}} chickpeas, {{qty:chopped-tomatoes}} tomatoes, {{qty:coconut-milk}} coconut milk and {{qty:frozen-spinach}} spinach. Simmer for {{time:15}} and salt.",
+        "de": "Gib {{qty:chickpeas}} Kichererbsen, {{qty:chopped-tomatoes}} Tomaten, {{qty:coconut-milk}} Kokosmilch und {{qty:frozen-spinach}} Spinat dazu. {{time:15}} köcheln lassen und salzen.",
+        "es": "Añade {{qty:chickpeas}} de garbanzos, {{qty:chopped-tomatoes}} de tomate, {{qty:coconut-milk}} de leche de coco y {{qty:frozen-spinach}} de espinacas. Cuece {{time:15}} y sala.",
+        "fr": "Ajoutez {{qty:chickpeas}} de pois chiches, {{qty:chopped-tomatoes}} de tomates, {{qty:coconut-milk}} de lait de coco et {{qty:frozen-spinach}} d’épinards. Laissez mijoter {{time:15}} et salez."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Serve with {{qty:rice}} cooked rice.",
+        "de": "Serviere das Curry mit {{qty:rice}} gekochtem Reis.",
+        "es": "Sirve con {{qty:rice}} de arroz cocido.",
+        "fr": "Servez avec {{qty:rice}} de riz cuit."
+      }
+    }
+  ],
+  "version": 1
+}

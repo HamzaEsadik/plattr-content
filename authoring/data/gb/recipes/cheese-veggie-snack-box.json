@@ -1,0 +1,65 @@
+{
+  "id": "cheese-veggie-snack-box",
+  "title": {
+    "en": "Cheese and vegetable snack box",
+    "de": "Käse-Gemüse-Snackbox",
+    "es": "Táper de queso y verduras",
+    "fr": "Boîte à goûter fromage et légumes"
+  },
+  "summary": {
+    "en": "Cheese cubes, veggie sticks and apple: no cooking.",
+    "de": "Käsewürfel, Gemüsesticks und Apfel: ohne Kochen.",
+    "es": "Dados de queso, bastones de verdura y manzana, sin cocinar.",
+    "fr": "Dés de fromage, bâtonnets de légumes et pomme, sans cuisson."
+  },
+  "slots": [
+    "lunchbox",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "mozzarella",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:mozzarella}} mozzarella, {{qty:cucumber}} cucumber, {{qty:carrots}} carrots and {{qty:apples}} apple into bite-size pieces and pack with {{qty:cherry-tomatoes}} tomatoes.",
+        "de": "Schneide {{qty:mozzarella}} Mozzarella, {{qty:cucumber}} Gurke, {{qty:carrots}} Karotten und {{qty:apples}} Apfel in mundgerechte Stücke und packe sie mit {{qty:cherry-tomatoes}} Tomaten ein.",
+        "es": "Corta {{qty:mozzarella}} de mozzarella, {{qty:cucumber}} pepino, {{qty:carrots}} zanahorias y {{qty:apples}} manzana en trocitos y guárdalos con {{qty:cherry-tomatoes}} de tomates.",
+        "fr": "Coupez {{qty:mozzarella}} de mozzarella, {{qty:cucumber}} concombre, {{qty:carrots}} carottes et {{qty:apples}} pomme en bouchées et emballez avec {{qty:cherry-tomatoes}} de tomates."
+      }
+    }
+  ],
+  "version": 1
+}

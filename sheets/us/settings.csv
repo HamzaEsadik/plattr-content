@@ -1,0 +1,8 @@
+key,value
+country,US
+enabled,FALSE
+currency,USD
+languages,en|de|es|fr
+adultMealCost,4.50
+kidMealCost,2.80
+dealsWeek,2026-12-07

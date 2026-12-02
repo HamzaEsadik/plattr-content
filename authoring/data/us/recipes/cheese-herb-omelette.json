@@ -1,0 +1,89 @@
+{
+  "id": "cheese-herb-omelette",
+  "title": {
+    "en": "Cheese and herb omelette",
+    "de": "Käse-Kräuter-Omelett",
+    "es": "Tortilla francesa de queso y hierbas",
+    "fr": "Omelette au fromage et aux fines herbes"
+  },
+  "summary": {
+    "en": "Fluffy eggs with Gouda and chives, ready in ten minutes.",
+    "de": "Lockere Eier mit Gouda und Schnittlauch, in zehn Minuten fertig.",
+    "es": "Huevos esponjosos con gouda y cebollino, listos en diez minutos.",
+    "fr": "Des œufs moelleux au gouda et à la ciboulette, prêts en dix minutes."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 10,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with salt and pepper. Chop {{qty:chives}} chives.",
+        "de": "Verquirle {{qty:eggs}} Eier mit Salz und Pfeffer. Hacke {{qty:chives}} Schnittlauch.",
+        "es": "Bate {{qty:eggs}} huevos con sal y pimienta. Pica {{qty:chives}} de cebollino.",
+        "fr": "Battez {{qty:eggs}} œufs avec le sel et le poivre. Ciselez {{qty:chives}} de ciboulette."
+      }
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter in a pan, pour in half the eggs and cook for {{time:2}}.",
+        "de": "Schmilz {{qty:butter}} Butter in einer Pfanne, gib die Hälfte der Eier hinein und gare sie {{time:2}}.",
+        "es": "Derrite {{qty:butter}} de mantequilla en una sartén, vierte la mitad del huevo y cuaja {{time:2}}.",
+        "fr": "Faites fondre {{qty:butter}} de beurre dans une poêle, versez la moitié des œufs et laissez cuire {{time:2}}."
+      },
+      "timerMin": 2
+    },
+    {
+      "text": {
+        "en": "Scatter over half of {{qty:grated-cheese}} cheese and the chives, fold and slide onto a plate. Repeat.",
+        "de": "Streue die Hälfte von {{qty:grated-cheese}} Käse und Schnittlauch darüber, klappe das Omelett zu und gleite es auf einen Teller. Wiederhole das.",
+        "es": "Esparce la mitad de {{qty:grated-cheese}} de queso y el cebollino, dobla y pásala a un plato. Repite.",
+        "fr": "Parsemez la moitié de {{qty:grated-cheese}} de fromage et de ciboulette, pliez et faites glisser sur une assiette. Recommencez."
+      }
+    }
+  ],
+  "version": 1
+}

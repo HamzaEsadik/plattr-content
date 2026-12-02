@@ -1,0 +1,107 @@
+{
+  "id": "beef-goulash",
+  "title": {
+    "en": "Beef goulash with potatoes",
+    "de": "Rindergulasch mit Kartoffeln",
+    "es": "Gulash de ternera con patatas",
+    "fr": "Goulasch de bœuf aux pommes de terre"
+  },
+  "summary": {
+    "en": "Slow-simmered beef with onions and paprika.",
+    "de": "Langsam geschmortes Rindfleisch mit Zwiebeln und Paprika.",
+    "es": "Ternera guisada a fuego lento con cebolla y pimentón.",
+    "fr": "Bœuf mijoté longuement aux oignons et au paprika."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 90,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "hungarian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-strips",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:beef-strips}} beef in {{qty:vegetable-oil}} oil for {{time:6}}. Add {{qty:onion}} sliced onions and cook for {{time:8}}.",
+        "de": "Brate {{qty:beef-strips}} Rindfleisch in {{qty:vegetable-oil}} Öl {{time:6}} an. Gib {{qty:onion}} Zwiebeln in Streifen dazu und brate sie {{time:8}}.",
+        "es": "Dora {{qty:beef-strips}} de ternera en {{qty:vegetable-oil}} de aceite {{time:6}}. Añade {{qty:onion}} cebollas en juliana y cocina {{time:8}}.",
+        "fr": "Faites dorer {{qty:beef-strips}} de bœuf dans {{qty:vegetable-oil}} d’huile {{time:6}}. Ajoutez {{qty:onion}} oignons émincés et faites cuire {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:paprika}} paprika and {{qty:tomato-paste}} tomato purée, add 600 ml water and {{qty:stock-cubes}} stock cube and simmer covered for {{time:60}}.",
+        "de": "Rühre {{qty:paprika}} Paprikapulver und {{qty:tomato-paste}} Tomatenmark ein, gib 600 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu und schmore alles zugedeckt {{time:60}}.",
+        "es": "Añade {{qty:paprika}} de pimentón y {{qty:tomato-paste}} de concentrado, 600 ml de agua y {{qty:stock-cubes}} pastilla de caldo y cuece tapado {{time:60}}.",
+        "fr": "Incorporez {{qty:paprika}} de paprika et {{qty:tomato-paste}} de concentré, ajoutez 600 ml d’eau et {{qty:stock-cubes}} cube de bouillon et laissez mijoter à couvert {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Add {{qty:red-pepper}} peppers for the last {{time:15}}. Boil {{qty:potatoes}} potatoes and serve together.",
+        "de": "Gib {{qty:red-pepper}} Paprika für die letzten {{time:15}} dazu. Koche {{qty:potatoes}} Kartoffeln und serviere alles zusammen.",
+        "es": "Añade {{qty:red-pepper}} pimientos en los últimos {{time:15}}. Cuece {{qty:potatoes}} de patatas y sirve todo junto.",
+        "fr": "Ajoutez {{qty:red-pepper}} poivrons pour les dernières {{time:15}}. Faites cuire {{qty:potatoes}} de pommes de terre et servez ensemble."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

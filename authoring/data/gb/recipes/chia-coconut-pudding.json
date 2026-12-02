@@ -1,0 +1,80 @@
+{
+  "id": "chia-coconut-pudding",
+  "title": {
+    "en": "Coconut chia pudding with berries",
+    "de": "Kokos-Chia-Pudding mit Beeren",
+    "es": "Pudin de chía y coco con frutos rojos",
+    "fr": "Pudding chia-coco aux fruits rouges"
+  },
+  "summary": {
+    "en": "Vegan and gluten-free; make it the evening before.",
+    "de": "Vegan und glutenfrei; am Vorabend zubereiten.",
+    "es": "Vegano y sin gluten; prepáralo la noche anterior.",
+    "fr": "Végan et sans gluten ; à préparer la veille."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 245,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chia-seeds",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "soy-drink",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Stir {{qty:chia-seeds}} chia seeds into {{qty:coconut-milk}} coconut milk, {{qty:soy-drink}} soya drink and {{qty:maple-syrup}} maple syrup.",
+        "de": "Rühre {{qty:chia-seeds}} Chiasamen in {{qty:coconut-milk}} Kokosmilch, {{qty:soy-drink}} Sojadrink und {{qty:maple-syrup}} Ahornsirup.",
+        "es": "Mezcla {{qty:chia-seeds}} de chía con {{qty:coconut-milk}} de leche de coco, {{qty:soy-drink}} de bebida de soja y {{qty:maple-syrup}} de sirope de arce.",
+        "fr": "Mélangez {{qty:chia-seeds}} de graines de chia avec {{qty:coconut-milk}} de lait de coco, {{qty:soy-drink}} de boisson au soja et {{qty:maple-syrup}} de sirop d’érable."
+      }
+    },
+    {
+      "text": {
+        "en": "Stir again after {{time:10}}, then chill for at least {{time:240}}.",
+        "de": "Rühre nach {{time:10}} noch einmal um und stelle alles mindestens {{time:240}} kalt.",
+        "es": "Remueve de nuevo a los {{time:10}} y refrigera al menos {{time:240}}.",
+        "fr": "Remuez à nouveau après {{time:10}}, puis réfrigérez au moins {{time:240}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Serve topped with {{qty:frozen-berries}} thawed berries.",
+        "de": "Serviere den Pudding mit {{qty:frozen-berries}} aufgetauten Beeren.",
+        "es": "Sirve con {{qty:frozen-berries}} de frutos rojos descongelados por encima.",
+        "fr": "Servez avec {{qty:frozen-berries}} de fruits rouges décongelés."
+      }
+    }
+  ],
+  "version": 1
+}

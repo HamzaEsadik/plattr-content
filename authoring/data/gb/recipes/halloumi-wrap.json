@@ -1,0 +1,84 @@
+{
+  "id": "halloumi-wrap",
+  "title": {
+    "en": "Halloumi and pepper wrap",
+    "de": "Halloumi-Paprika-Wrap",
+    "es": "Wrap de halloumi y pimiento",
+    "fr": "Wrap halloumi-poivron"
+  },
+  "summary": {
+    "en": "Squeaky halloumi, peppers and yoghurt in a warm wrap.",
+    "de": "Halloumi, Paprika und Joghurt in einem warmen Wrap.",
+    "es": "Halloumi, pimiento y yogur en un wrap caliente.",
+    "fr": "Halloumi, poivron et yaourt dans un wrap chaud."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "halloumi",
+      "qty": 225,
+      "unit": "g"
+    },
+    {
+      "id": "wraps",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rocket",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "mint",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:halloumi}} sliced halloumi and {{qty:red-pepper}} pepper strips in {{qty:vegetable-oil}} oil for {{time:5}}.",
+        "de": "Brate {{qty:halloumi}} Halloumi in Scheiben und {{qty:red-pepper}} Paprika in Streifen in {{qty:vegetable-oil}} Öl {{time:5}}.",
+        "es": "Fríe {{qty:halloumi}} de halloumi en lonchas y {{qty:red-pepper}} pimiento en tiras en {{qty:vegetable-oil}} de aceite {{time:5}}.",
+        "fr": "Faites dorer {{qty:halloumi}} de halloumi en tranches et {{qty:red-pepper}} poivron en lanières dans {{qty:vegetable-oil}} d’huile {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:natural-yogurt}} yoghurt with {{qty:mint}} chopped mint. Fill {{qty:wraps}} wraps with {{qty:rocket}} rocket, halloumi, peppers and the yoghurt.",
+        "de": "Verrühre {{qty:natural-yogurt}} Joghurt mit {{qty:mint}} gehackter Minze. Fülle {{qty:wraps}} Wraps mit {{qty:rocket}} Rucola, Halloumi, Paprika und dem Joghurt.",
+        "es": "Mezcla {{qty:natural-yogurt}} de yogur con {{qty:mint}} de menta picada. Rellena {{qty:wraps}} wraps con {{qty:rocket}} de rúcula, halloumi, pimiento y el yogur.",
+        "fr": "Mélangez {{qty:natural-yogurt}} de yaourt avec {{qty:mint}} de menthe ciselée. Garnissez {{qty:wraps}} wraps de {{qty:rocket}} de roquette, halloumi, poivron et yaourt."
+      }
+    }
+  ],
+  "version": 1
+}

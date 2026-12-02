@@ -1,0 +1,97 @@
+{
+  "id": "pea-soup-ham",
+  "title": {
+    "en": "Pea soup with ham",
+    "de": "Erbsensuppe mit Schinken",
+    "es": "Sopa de guisantes con jamón",
+    "fr": "Soupe de petits pois au jambon"
+  },
+  "summary": {
+    "en": "A thick, warming soup made from frozen peas.",
+    "de": "Eine sämige, wärmende Suppe aus TK-Erbsen.",
+    "es": "Una sopa espesa y reconfortante con guisantes congelados.",
+    "fr": "Une soupe épaisse et réconfortante aux petits pois surgelés."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable",
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "frozen-peas",
+      "qty": 750,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "mint",
+      "qty": 0.25,
+      "unit": "pcs",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion in {{qty:butter}} butter, add {{qty:potatoes}} diced potatoes, 1 l water and {{qty:stock-cubes}} stock cubes and simmer for {{time:15}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel in {{qty:butter}} Butter an, gib {{qty:potatoes}} gewürfelte Kartoffeln, 1 l Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:15}} köcheln.",
+        "es": "Sofríe {{qty:onion}} cebolla en {{qty:butter}} de mantequilla, añade {{qty:potatoes}} de patatas en dados, 1 l de agua y {{qty:stock-cubes}} pastillas de caldo y cuece {{time:15}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon dans {{qty:butter}} de beurre, ajoutez {{qty:potatoes}} de pommes de terre en dés, 1 l d’eau et {{qty:stock-cubes}} cubes de bouillon et laissez mijoter {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Add {{qty:frozen-peas}} peas and cook for {{time:5}}. Blend, then stir in {{qty:ham}} diced ham and {{qty:mint}} mint.",
+        "de": "Gib {{qty:frozen-peas}} Erbsen dazu und gare sie {{time:5}}. Püriere die Suppe und rühre {{qty:ham}} gewürfelten Schinken und {{qty:mint}} Minze unter.",
+        "es": "Añade {{qty:frozen-peas}} de guisantes y cuece {{time:5}}. Tritura y añade {{qty:ham}} de jamón en dados y {{qty:mint}} de menta.",
+        "fr": "Ajoutez {{qty:frozen-peas}} de petits pois et faites cuire {{time:5}}. Mixez, puis ajoutez {{qty:ham}} de jambon en dés et {{qty:mint}} de menthe."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

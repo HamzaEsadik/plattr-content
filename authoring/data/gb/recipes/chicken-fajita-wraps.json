@@ -1,0 +1,108 @@
+{
+  "id": "chicken-fajita-wraps",
+  "title": {
+    "en": "Chicken fajita wraps",
+    "de": "Hähnchen-Fajita-Wraps",
+    "es": "Wraps de fajitas de pollo",
+    "fr": "Wraps fajitas au poulet"
+  },
+  "summary": {
+    "en": "Spiced chicken and peppers that everyone wraps at the table.",
+    "de": "Würziges Hähnchen mit Paprika, das jeder am Tisch selbst einrollt.",
+    "es": "Pollo especiado con pimientos para que cada uno haga su wrap.",
+    "fr": "Poulet épicé et poivrons, que chacun roule à table."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "wraps",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:chicken-breast}} chicken strips with {{qty:paprika}} paprika, {{qty:cumin}} cumin and salt.",
+        "de": "Mische {{qty:chicken-breast}} Hähnchenstreifen mit {{qty:paprika}} Paprikapulver, {{qty:cumin}} Kreuzkümmel und Salz.",
+        "es": "Mezcla {{qty:chicken-breast}} de pollo en tiras con {{qty:paprika}} de pimentón, {{qty:cumin}} de comino y sal.",
+        "fr": "Mélangez {{qty:chicken-breast}} de poulet en lanières avec {{qty:paprika}} de paprika, {{qty:cumin}} de cumin et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry in {{qty:vegetable-oil}} oil for {{time:6}}, add {{qty:red-pepper}} sliced peppers and {{qty:red-onion}} onion and fry for {{time:5}}. Squeeze over {{qty:lime}} lime.",
+        "de": "Brate alles in {{qty:vegetable-oil}} Öl {{time:6}}, gib {{qty:red-pepper}} Paprika in Streifen und {{qty:red-onion}} Zwiebel dazu und brate {{time:5}} weiter. Mit {{qty:lime}} Limette beträufeln.",
+        "es": "Fríe en {{qty:vegetable-oil}} de aceite {{time:6}}, añade {{qty:red-pepper}} pimientos en tiras y {{qty:red-onion}} cebolla y fríe {{time:5}}. Exprime {{qty:lime}} lima por encima.",
+        "fr": "Faites cuire dans {{qty:vegetable-oil}} d’huile {{time:6}}, ajoutez {{qty:red-pepper}} poivrons en lanières et {{qty:red-onion}} oignon et poursuivez {{time:5}}. Arrosez de {{qty:lime}} citron vert."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:wraps}} wraps and fill them with the chicken and {{qty:natural-yogurt}} yoghurt.",
+        "de": "Erwärme {{qty:wraps}} Wraps und fülle sie mit dem Hähnchen und {{qty:natural-yogurt}} Joghurt.",
+        "es": "Calienta {{qty:wraps}} wraps y rellénalos con el pollo y {{qty:natural-yogurt}} de yogur.",
+        "fr": "Réchauffez {{qty:wraps}} wraps et garnissez-les de poulet et de {{qty:natural-yogurt}} de yaourt."
+      }
+    }
+  ],
+  "version": 1
+}

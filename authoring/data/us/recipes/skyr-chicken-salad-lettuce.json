@@ -1,0 +1,89 @@
+{
+  "id": "skyr-chicken-salad-lettuce",
+  "title": {
+    "en": "Creamy chicken salad in lettuce cups",
+    "de": "Cremiger Hähnchensalat im Salatblatt",
+    "es": "Ensalada cremosa de pollo en hojas de lechuga",
+    "fr": "Salade de poulet crémeuse en feuilles de laitue"
+  },
+  "summary": {
+    "en": "Low-carb, gluten-free and very high in protein.",
+    "de": "Low Carb, glutenfrei und sehr eiweißreich.",
+    "es": "Baja en carbohidratos, sin gluten y muy rica en proteína.",
+    "fr": "Pauvre en glucides, sans gluten et très riche en protéines."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "skyr",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "apples",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chives",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Poach {{qty:chicken-breast}} chicken in salted water for {{time:12}}, cool and dice.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchen {{time:12}} in Salzwasser, lass es abkühlen und würfle es.",
+        "es": "Cuece {{qty:chicken-breast}} de pollo en agua con sal {{time:12}}, déjalo enfriar y córtalo en dados.",
+        "fr": "Faites pocher {{qty:chicken-breast}} de poulet dans l’eau salée {{time:12}}, laissez refroidir et coupez en dés."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:skyr}} skyr, {{qty:mustard}} mustard, {{qty:apples}} diced apple, {{qty:celery}} celery, {{qty:chives}} chives and salt. Spoon into leaves of {{qty:lettuce}} lettuce.",
+        "de": "Vermische es mit {{qty:skyr}} Skyr, {{qty:mustard}} Senf, {{qty:apples}} gewürfeltem Apfel, {{qty:celery}} Sellerie, {{qty:chives}} Schnittlauch und Salz. In Blätter von {{qty:lettuce}} Kopfsalat füllen.",
+        "es": "Mézclalo con {{qty:skyr}} de skyr, {{qty:mustard}} de mostaza, {{qty:apples}} manzana en dados, {{qty:celery}} de apio, {{qty:chives}} de cebollino y sal. Sírvelo en hojas de {{qty:lettuce}} lechuga.",
+        "fr": "Mélangez avec {{qty:skyr}} de skyr, {{qty:mustard}} de moutarde, {{qty:apples}} pomme en dés, {{qty:celery}} de céleri, {{qty:chives}} de ciboulette et du sel. Servez dans des feuilles de {{qty:lettuce}} laitue."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,118 @@
+{
+  "pricesUpdatedAt": "2026-12-01",
+  "dealsWeek": "2026-12-07",
+  "stores": [
+    {
+      "id": "fr-e-leclerc",
+      "name": "E.Leclerc",
+      "rank": 1,
+      "factor": 1,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "fr-carrefour",
+      "name": "Carrefour",
+      "rank": 2,
+      "factor": 1.04,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "fr-intermarche",
+      "name": "Intermarché",
+      "rank": 3,
+      "factor": 1.03,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "fr-auchan",
+      "name": "Auchan",
+      "rank": 4,
+      "factor": 1.02,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "fr-super-u",
+      "name": "Super U",
+      "rank": 5,
+      "factor": 1.03,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "fr-lidl",
+      "name": "Lidl",
+      "rank": 6,
+      "factor": 0.96,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "fr-aldi",
+      "name": "Aldi",
+      "rank": 7,
+      "factor": 0.95,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "fr-monoprix",
+      "name": "Monoprix",
+      "rank": 8,
+      "factor": 1.2,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    }
+  ]
+}

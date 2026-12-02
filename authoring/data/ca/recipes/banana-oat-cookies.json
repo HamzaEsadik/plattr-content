@@ -1,0 +1,73 @@
+{
+  "id": "banana-oat-cookies",
+  "title": {
+    "en": "Banana oat cookies",
+    "de": "Bananen-Hafer-Kekse",
+    "es": "Galletas de plátano y avena",
+    "fr": "Cookies banane-avoine"
+  },
+  "summary": {
+    "en": "Vegan cookies sweetened only with banana and raisins.",
+    "de": "Vegane Kekse, nur mit Banane und Rosinen gesüßt.",
+    "es": "Galletas veganas endulzadas solo con plátano y pasas.",
+    "fr": "Des cookies véganes sucrés uniquement à la banane et aux raisins."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly",
+    "batchable"
+  ],
+  "ingredients": [
+    {
+      "id": "bananas",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "oats",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "raisins",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mash {{qty:bananas}} bananas and mix with {{qty:oats}} oats, {{qty:raisins}} raisins and {{qty:cinnamon}} cinnamon.",
+        "de": "Zerdrücke {{qty:bananas}} Bananen und vermische sie mit {{qty:oats}} Haferflocken, {{qty:raisins}} Rosinen und {{qty:cinnamon}} Zimt.",
+        "es": "Machaca {{qty:bananas}} plátanos y mézclalos con {{qty:oats}} de avena, {{qty:raisins}} de pasas y {{qty:cinnamon}} de canela.",
+        "fr": "Écrasez {{qty:bananas}} bananes et mélangez avec {{qty:oats}} d’avoine, {{qty:raisins}} de raisins secs et {{qty:cinnamon}} de cannelle."
+      }
+    },
+    {
+      "text": {
+        "en": "Shape 12 cookies on a tray and bake at {{temp:180}} for {{time:15}}.",
+        "de": "Forme 12 Kekse auf einem Blech und backe sie bei {{temp:180}} {{time:15}}.",
+        "es": "Forma 12 galletas en una bandeja y hornéalas a {{temp:180}} durante {{time:15}}.",
+        "fr": "Formez 12 cookies sur une plaque et enfournez à {{temp:180}} pendant {{time:15}}."
+      },
+      "timerMin": 15,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

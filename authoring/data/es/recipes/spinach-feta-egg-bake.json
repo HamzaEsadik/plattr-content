@@ -1,0 +1,80 @@
+{
+  "id": "spinach-feta-egg-bake",
+  "title": {
+    "en": "Spinach, feta and egg bake",
+    "de": "Spinat-Feta-Eier-Auflauf",
+    "es": "Horneado de espinacas, feta y huevo",
+    "fr": "Gratin d’œufs, épinards et feta"
+  },
+  "summary": {
+    "en": "Vegetarian, keto and gluten-free.",
+    "de": "Vegetarisch, ketogeeignet und glutenfrei.",
+    "es": "Vegetariano, cetogénico y sin gluten.",
+    "fr": "Végétarien, céto et sans gluten."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 35,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "greek",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 10,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-spinach",
+      "qty": 450,
+      "unit": "g"
+    },
+    {
+      "id": "feta",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "cottage-cheese",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Squeeze {{qty:frozen-spinach}} thawed spinach dry. Whisk {{qty:eggs}} eggs with {{qty:cottage-cheese}} cottage cheese, {{qty:spring-onions}} spring onions and pepper.",
+        "de": "Drücke {{qty:frozen-spinach}} aufgetauten Spinat gut aus. Verquirle {{qty:eggs}} Eier mit {{qty:cottage-cheese}} Hüttenkäse, {{qty:spring-onions}} Frühlingszwiebeln und Pfeffer.",
+        "es": "Escurre bien {{qty:frozen-spinach}} de espinacas descongeladas. Bate {{qty:eggs}} huevos con {{qty:cottage-cheese}} de queso cottage, {{qty:spring-onions}} de cebolleta y pimienta.",
+        "fr": "Essorez {{qty:frozen-spinach}} d’épinards décongelés. Battez {{qty:eggs}} œufs avec {{qty:cottage-cheese}} de cottage cheese, {{qty:spring-onions}} d’oignons nouveaux et du poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Mix in the spinach and {{qty:feta}} crumbled feta, pour into a dish and bake at {{temp:180}} for {{time:25}}.",
+        "de": "Mische Spinat und {{qty:feta}} zerbröckelten Feta unter, gib alles in eine Form und backe es bei {{temp:180}} {{time:25}}.",
+        "es": "Añade las espinacas y {{qty:feta}} de feta desmenuzado, vierte en una fuente y hornea a {{temp:180}} durante {{time:25}}.",
+        "fr": "Incorporez les épinards et {{qty:feta}} de feta émiettée, versez dans un plat et enfournez à {{temp:180}} pendant {{time:25}}."
+      },
+      "timerMin": 25,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,102 @@
+{
+  "id": "chicken-noodle-soup",
+  "title": {
+    "en": "Chicken noodle soup",
+    "de": "Hühnersuppe mit Nudeln",
+    "es": "Sopa de pollo con fideos",
+    "fr": "Soupe de poulet aux nouilles"
+  },
+  "summary": {
+    "en": "Clear broth with chicken, vegetables and egg noodles.",
+    "de": "Klare Brühe mit Hähnchen, Gemüse und Eiernudeln.",
+    "es": "Caldo claro con pollo, verduras y fideos al huevo.",
+    "fr": "Bouillon clair au poulet, légumes et nouilles aux œufs."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "egg-noodles",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:chicken-breast}} chicken in 1.5 l water with {{qty:stock-cubes}} stock cubes for {{time:15}}. Remove and shred.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchen in 1,5 l Wasser mit {{qty:stock-cubes}} Brühwürfeln {{time:15}}. Herausnehmen und zerzupfen.",
+        "es": "Cuece {{qty:chicken-breast}} de pollo en 1,5 l de agua con {{qty:stock-cubes}} pastillas de caldo {{time:15}}. Sácalo y desmenúzalo.",
+        "fr": "Faites pocher {{qty:chicken-breast}} de poulet dans 1,5 l d’eau avec {{qty:stock-cubes}} cubes de bouillon {{time:15}}. Retirez et effilochez."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Add {{qty:carrots}} carrots, {{qty:leek}} leek and {{qty:celery}} celery in slices and cook for {{time:8}}. Add {{qty:egg-noodles}} noodles for {{time:6}}.",
+        "de": "Gib {{qty:carrots}} Karotten, {{qty:leek}} Lauch und {{qty:celery}} Sellerie in Scheiben dazu und gare sie {{time:8}}. Gib {{qty:egg-noodles}} Nudeln für {{time:6}} dazu.",
+        "es": "Añade {{qty:carrots}} zanahorias, {{qty:leek}} puerro y {{qty:celery}} de apio en rodajas y cuece {{time:8}}. Añade {{qty:egg-noodles}} de fideos {{time:6}}.",
+        "fr": "Ajoutez {{qty:carrots}} carottes, {{qty:leek}} poireau et {{qty:celery}} de céleri en rondelles et faites cuire {{time:8}}. Ajoutez {{qty:egg-noodles}} de nouilles pendant {{time:6}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Return the chicken, season and add {{qty:parsley}} parsley.",
+        "de": "Gib das Hähnchen zurück, schmecke ab und streue {{qty:parsley}} Petersilie darüber.",
+        "es": "Devuelve el pollo, sazona y añade {{qty:parsley}} de perejil.",
+        "fr": "Remettez le poulet, assaisonnez et ajoutez {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

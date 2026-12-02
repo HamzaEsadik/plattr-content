@@ -1,0 +1,118 @@
+{
+  "pricesUpdatedAt": "2026-12-01",
+  "dealsWeek": "2026-12-07",
+  "stores": [
+    {
+      "id": "ca-loblaws",
+      "name": "Loblaws",
+      "rank": 1,
+      "factor": 1.1,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "ca-sobeys",
+      "name": "Sobeys",
+      "rank": 2,
+      "factor": 1.12,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "ca-metro",
+      "name": "Metro",
+      "rank": 3,
+      "factor": 1.1,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "ca-walmart",
+      "name": "Walmart",
+      "rank": 4,
+      "factor": 1,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "ca-no-frills",
+      "name": "No Frills",
+      "rank": 5,
+      "factor": 0.95,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "ca-costco",
+      "name": "Costco",
+      "rank": 6,
+      "factor": 0.9,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "ca-freshco",
+      "name": "FreshCo",
+      "rank": 7,
+      "factor": 0.95,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "ca-food-basics",
+      "name": "Food Basics",
+      "rank": 8,
+      "factor": 0.95,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    }
+  ]
+}

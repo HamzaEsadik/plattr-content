@@ -1,0 +1,96 @@
+{
+  "id": "potatoes-herb-quark",
+  "title": {
+    "en": "Jacket potatoes with herb quark",
+    "de": "Pellkartoffeln mit Kräuterquark",
+    "es": "Patatas con piel y quark de hierbas",
+    "fr": "Pommes de terre en robe des champs et fromage blanc aux herbes"
+  },
+  "summary": {
+    "en": "A cheap German classic, vegetarian and high in protein.",
+    "de": "Ein günstiger Klassiker, vegetarisch und eiweißreich.",
+    "es": "Un clásico alemán barato, vegetariano y rico en proteína.",
+    "fr": "Un classique allemand économique, végétarien et protéiné."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "quark",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "radishes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes in their skins for {{time:20}}.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln mit Schale {{time:20}}.",
+        "es": "Cuece {{qty:potatoes}} de patatas con piel {{time:20}}.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre avec la peau {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Stir {{qty:quark}} quark with {{qty:milk}} milk, {{qty:chives}} chives, {{qty:parsley}} parsley, {{qty:garlic}} garlic and salt. Serve with the potatoes, {{qty:radishes}} radishes and a drizzle of {{qty:vegetable-oil}} oil.",
+        "de": "Rühre {{qty:quark}} Quark mit {{qty:milk}} Milch, {{qty:chives}} Schnittlauch, {{qty:parsley}} Petersilie, {{qty:garlic}} Knoblauch und Salz glatt. Serviere ihn mit den Kartoffeln, {{qty:radishes}} Radieschen und etwas {{qty:vegetable-oil}} Öl.",
+        "es": "Mezcla {{qty:quark}} de quark con {{qty:milk}} de leche, {{qty:chives}} de cebollino, {{qty:parsley}} de perejil, {{qty:garlic}} ajo y sal. Sirve con las patatas, {{qty:radishes}} rábanos y un chorrito de {{qty:vegetable-oil}} de aceite.",
+        "fr": "Mélangez {{qty:quark}} de fromage blanc avec {{qty:milk}} de lait, {{qty:chives}} de ciboulette, {{qty:parsley}} de persil, {{qty:garlic}} ail et du sel. Servez avec les pommes de terre, {{qty:radishes}} radis et un filet de {{qty:vegetable-oil}} d’huile."
+      }
+    }
+  ],
+  "version": 1
+}

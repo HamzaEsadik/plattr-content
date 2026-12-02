@@ -1,0 +1,102 @@
+{
+  "id": "garlic-prawn-spaghetti",
+  "title": {
+    "en": "Garlic prawn spaghetti",
+    "de": "Knoblauch-Garnelen-Spaghetti",
+    "es": "Espaguetis con gambas al ajillo",
+    "fr": "Spaghettis aux crevettes et à l’ail"
+  },
+  "summary": {
+    "en": "Prawns, garlic, chilli and lemon in twenty minutes.",
+    "de": "Garnelen, Knoblauch, Chili und Zitrone in zwanzig Minuten.",
+    "es": "Gambas, ajo, guindilla y limón en veinte minutos.",
+    "fr": "Crevettes, ail, piment et citron en vingt minutes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "spaghetti",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "prawns",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:spaghetti}} spaghetti for {{time:9}}.",
+        "de": "Koche {{qty:spaghetti}} Spaghetti {{time:9}}.",
+        "es": "Cuece {{qty:spaghetti}} de espaguetis {{time:9}}.",
+        "fr": "Faites cuire {{qty:spaghetti}} de spaghettis {{time:9}}."
+      },
+      "timerMin": 9
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:garlic}} sliced garlic and {{qty:chili-flakes}} chili in {{qty:olive-oil}} oil for {{time:1}}. Add {{qty:prawns}} thawed prawns and {{qty:cherry-tomatoes}} tomatoes and cook for {{time:4}}.",
+        "de": "Brate {{qty:garlic}} Knoblauch in Scheiben und {{qty:chili-flakes}} Chili in {{qty:olive-oil}} Öl {{time:1}}. Gib {{qty:prawns}} aufgetaute Garnelen und {{qty:cherry-tomatoes}} Tomaten dazu und gare alles {{time:4}}.",
+        "es": "Sofríe {{qty:garlic}} ajo laminado y {{qty:chili-flakes}} de guindilla en {{qty:olive-oil}} de aceite {{time:1}}. Añade {{qty:prawns}} de gambas descongeladas y {{qty:cherry-tomatoes}} de tomates y cocina {{time:4}}.",
+        "fr": "Faites revenir {{qty:garlic}} ail émincé et {{qty:chili-flakes}} de piment dans {{qty:olive-oil}} d’huile {{time:1}}. Ajoutez {{qty:prawns}} de crevettes décongelées et {{qty:cherry-tomatoes}} de tomates et faites cuire {{time:4}}."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Toss with the pasta, the zest and juice of {{qty:lemon}} lemon and {{qty:parsley}} parsley.",
+        "de": "Mische alles mit den Nudeln, Schale und Saft von {{qty:lemon}} Zitrone und {{qty:parsley}} Petersilie.",
+        "es": "Mezcla con la pasta, la ralladura y el zumo de {{qty:lemon}} limón y {{qty:parsley}} de perejil.",
+        "fr": "Mélangez avec les pâtes, le zeste et le jus de {{qty:lemon}} citron et {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

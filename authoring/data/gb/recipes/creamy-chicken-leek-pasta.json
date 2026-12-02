@@ -1,0 +1,114 @@
+{
+  "id": "creamy-chicken-leek-pasta",
+  "title": {
+    "en": "Creamy chicken and leek pasta",
+    "de": "Cremige Hähnchen-Lauch-Pasta",
+    "es": "Pasta cremosa con pollo y puerro",
+    "fr": "Pâtes crémeuses au poulet et poireau"
+  },
+  "summary": {
+    "en": "A weeknight pasta that works with the chicken deal.",
+    "de": "Feierabend-Pasta, perfekt fürs Hähnchen-Angebot.",
+    "es": "Una pasta para diario que aprovecha la oferta de pollo.",
+    "fr": "Des pâtes de semaine qui profitent de la promo sur le poulet."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "penne",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "chicken-breast",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "parmesan",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:penne}} penne in salted water for {{time:11}}.",
+        "de": "Koche {{qty:penne}} Penne {{time:11}} in Salzwasser.",
+        "es": "Cuece {{qty:penne}} de penne en agua con sal durante {{time:11}}.",
+        "fr": "Faites cuire {{qty:penne}} de penne dans l’eau salée pendant {{time:11}}."
+      },
+      "timerMin": 11
+    },
+    {
+      "text": {
+        "en": "Brown {{qty:chicken-breast}} chicken in strips in {{qty:vegetable-oil}} oil for {{time:6}}.",
+        "de": "Brate {{qty:chicken-breast}} Hähnchen in Streifen in {{qty:vegetable-oil}} Öl {{time:6}} an.",
+        "es": "Dora {{qty:chicken-breast}} de pollo en tiras en {{qty:vegetable-oil}} de aceite durante {{time:6}}.",
+        "fr": "Faites dorer {{qty:chicken-breast}} de poulet en lanières dans {{qty:vegetable-oil}} d’huile pendant {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Add {{qty:leek}} sliced leeks and {{qty:garlic}} garlic and soften for {{time:5}}.",
+        "de": "Gib {{qty:leek}} Lauch in Ringen und {{qty:garlic}} Knoblauch dazu und dünste alles {{time:5}}.",
+        "es": "Añade {{qty:leek}} puerros en rodajas y {{qty:garlic}} ajo y sofríe {{time:5}}.",
+        "fr": "Ajoutez {{qty:leek}} poireaux émincés et {{qty:garlic}} ail et laissez fondre {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:cream}} cream, stir in the pasta and {{qty:parmesan}} parmesan, and season.",
+        "de": "Gieße {{qty:cream}} Sahne an, mische Nudeln und {{qty:parmesan}} Parmesan unter und würze alles.",
+        "es": "Vierte {{qty:cream}} de nata, mezcla la pasta y {{qty:parmesan}} de parmesano y salpimienta.",
+        "fr": "Versez {{qty:cream}} de crème, mélangez avec les pâtes et {{qty:parmesan}} de parmesan, puis assaisonnez."
+      }
+    }
+  ],
+  "version": 1
+}

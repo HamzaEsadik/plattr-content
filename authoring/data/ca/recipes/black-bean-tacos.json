@@ -1,0 +1,113 @@
+{
+  "id": "black-bean-tacos",
+  "title": {
+    "en": "Black bean tacos",
+    "de": "Tacos mit schwarzen Bohnen",
+    "es": "Tacos de frijoles negros",
+    "fr": "Tacos aux haricots noirs"
+  },
+  "summary": {
+    "en": "Vegan, gluten-free corn tacos with avocado and lime.",
+    "de": "Vegane, glutenfreie Mais-Tacos mit Avocado und Limette.",
+    "es": "Tacos de maíz veganos y sin gluten con aguacate y lima.",
+    "fr": "Tacos de maïs véganes et sans gluten, avocat et citron vert."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "black-beans",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "corn-tortillas",
+      "qty": 12,
+      "unit": "pcs"
+    },
+    {
+      "id": "avocado",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lime",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "coriander",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry half of {{qty:red-onion}} onion in {{qty:vegetable-oil}} oil, add {{qty:black-beans}} beans, {{qty:cumin}} cumin, {{qty:paprika}} paprika and salt and lightly mash for {{time:5}}.",
+        "de": "Brate die Hälfte von {{qty:red-onion}} Zwiebel in {{qty:vegetable-oil}} Öl, gib {{qty:black-beans}} Bohnen, {{qty:cumin}} Kreuzkümmel, {{qty:paprika}} Paprikapulver und Salz dazu und zerdrücke alles leicht, {{time:5}}.",
+        "es": "Sofríe la mitad de {{qty:red-onion}} cebolla en {{qty:vegetable-oil}} de aceite, añade {{qty:black-beans}} de frijoles, {{qty:cumin}} de comino, {{qty:paprika}} de pimentón y sal y aplástalos un poco durante {{time:5}}.",
+        "fr": "Faites revenir la moitié de {{qty:red-onion}} oignon dans {{qty:vegetable-oil}} d’huile, ajoutez {{qty:black-beans}} de haricots, {{qty:cumin}} de cumin, {{qty:paprika}} de paprika et du sel, puis écrasez légèrement pendant {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Mash {{qty:avocado}} avocados with the juice of one of {{qty:lime}} limes. Dice {{qty:tomatoes}} tomatoes with the rest of the onion.",
+        "de": "Zerdrücke {{qty:avocado}} Avocados mit dem Saft einer von {{qty:lime}} Limetten. Würfle {{qty:tomatoes}} Tomaten mit der restlichen Zwiebel.",
+        "es": "Machaca {{qty:avocado}} aguacates con el zumo de una de {{qty:lime}} limas. Pica {{qty:tomatoes}} tomates con el resto de la cebolla.",
+        "fr": "Écrasez {{qty:avocado}} avocats avec le jus d’un des {{qty:lime}} citrons verts. Coupez {{qty:tomatoes}} tomates en dés avec le reste de l’oignon."
+      }
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:corn-tortillas}} tortillas and fill with beans, avocado, tomato and {{qty:coriander}} coriander.",
+        "de": "Erwärme {{qty:corn-tortillas}} Tortillas und fülle sie mit Bohnen, Avocado, Tomate und {{qty:coriander}} Koriander.",
+        "es": "Calienta {{qty:corn-tortillas}} tortillas y rellénalas con frijoles, aguacate, tomate y {{qty:coriander}} de cilantro.",
+        "fr": "Réchauffez {{qty:corn-tortillas}} tortillas et garnissez-les de haricots, avocat, tomate et {{qty:coriander}} de coriandre."
+      }
+    }
+  ],
+  "version": 1
+}

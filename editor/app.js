@@ -481,7 +481,43 @@ async function removeIngredient() {
 
 // Stores
 
+function settingsPanel() {
+  const settings = clone(data.settings);
+  return h('div', { class: 'panel', style: 'max-width:900px;margin-bottom:20px' },
+    h('h2', {}, `Country: ${settings.country}`),
+    h('label', { class: 'checks', style: 'font-size:15px' },
+      h('input', { type: 'checkbox', checked: settings.enabled, onChange: (event) => (settings.enabled = event.target.checked) }),
+      h('strong', {}, 'Available in the app')),
+    h('p', { class: 'hint' }, settings.enabled
+      ? 'Users in this country can plan with this content.'
+      : 'Off: users in this country see “not available yet” and the app never downloads it. Switch it on when the stores, prices and recipes are ready, then publish.'),
+    h('div', { class: 'grid cols-4', style: 'margin-top:10px' },
+      field(`Budget guide per adult meal ${sym()}`, number(settings.adultMealCost, (value) => (settings.adultMealCost = value), '0.05')),
+      field(`Per child meal ${sym()}`, number(settings.kidMealCost, (value) => (settings.kidMealCost = value), '0.05')),
+      field('Currency', h('input', { value: settings.currency, disabled: true })),
+      field('Languages', h('input', { value: settings.languages.join(', '), disabled: true }))),
+    h('div', { class: 'actions' }, h('button', {
+      class: 'btn primary',
+      onClick: async () => {
+        try {
+          await call('PUT', '/api/settings', settings);
+          await reload();
+          countries = await (await fetch('/api/countries')).json();
+          document.getElementById('country').replaceChildren(...countries.map((item) => h('option', { value: item.code, selected: item.code === country }, `${item.settings.country} · ${item.settings.currency}${item.settings.enabled ? '' : ' (off)'}`)));
+          render();
+          toast('Saved');
+        } catch (error) {
+          toast(error.message.split('\n')[0]);
+        }
+      },
+    }, 'Save country settings')));
+}
+
 function storesView() {
+  return h('div', {}, settingsPanel(), storesPanel());
+}
+
+function storesPanel() {
   const stores = clone(data.stores);
   const realCount = (store) => data.ingredients.filter((item) => item.storePrices?.[store.id] !== undefined).length;
   return h('div', { class: 'panel', style: 'max-width:900px' },
@@ -671,9 +707,9 @@ document.getElementById('tabs').addEventListener('click', (event) => {
 
 countries = await (await fetch('/api/countries')).json();
 const savedCountry = localStorage.getItem('plattr-editor-country');
-country = countries.some((item) => item.code === savedCountry) ? savedCountry : countries[0]?.code;
+country = countries.some((item) => item.code === savedCountry) ? savedCountry : (countries.find((item) => item.settings.enabled) ?? countries[0])?.code;
 const picker = document.getElementById('country');
-picker.replaceChildren(...countries.map((item) => h('option', { value: item.code, selected: item.code === country }, `${item.settings.country} · ${item.settings.currency}`)));
+picker.replaceChildren(...countries.map((item) => h('option', { value: item.code, selected: item.code === country }, `${item.settings.country} · ${item.settings.currency}${item.settings.enabled ? '' : ' (off)'}`)));
 picker.addEventListener('change', async () => {
   country = picker.value;
   localStorage.setItem('plattr-editor-country', country);

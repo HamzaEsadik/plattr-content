@@ -1,0 +1,92 @@
+{
+  "id": "avocado-egg-toast",
+  "title": {
+    "en": "Avocado toast with fried egg",
+    "de": "Avocado-Toast mit Spiegelei",
+    "es": "Tostada de aguacate con huevo",
+    "fr": "Tartine avocat et œuf au plat"
+  },
+  "summary": {
+    "en": "Wholegrain toast, crushed avocado and a runny egg.",
+    "de": "Vollkornbrot, zerdrückte Avocado und ein weiches Spiegelei.",
+    "es": "Pan integral, aguacate machacado y un huevo con la yema líquida.",
+    "fr": "Pain complet, avocat écrasé et œuf au jaune coulant."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "avocado",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toast {{qty:wholegrain-bread}} slices of bread. Mash {{qty:avocado}} avocado with the juice of {{qty:lemon}} lemon and salt.",
+        "de": "Toaste {{qty:wholegrain-bread}} Scheiben Brot. Zerdrücke {{qty:avocado}} Avocado mit dem Saft von {{qty:lemon}} Zitrone und Salz.",
+        "es": "Tuesta {{qty:wholegrain-bread}} rebanadas de pan. Machaca {{qty:avocado}} aguacate con el zumo de {{qty:lemon}} limón y sal.",
+        "fr": "Faites griller {{qty:wholegrain-bread}} tranches de pain. Écrasez {{qty:avocado}} avocat avec le jus de {{qty:lemon}} citron et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:eggs}} eggs in {{qty:vegetable-oil}} oil for {{time:3}}.",
+        "de": "Brate {{qty:eggs}} Eier in {{qty:vegetable-oil}} Öl {{time:3}}.",
+        "es": "Fríe {{qty:eggs}} huevos en {{qty:vegetable-oil}} de aceite durante {{time:3}}.",
+        "fr": "Faites cuire {{qty:eggs}} œufs au plat dans {{qty:vegetable-oil}} d’huile pendant {{time:3}}."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Spread the avocado on the toast, add the eggs and finish with {{qty:chili-flakes}} chili flakes.",
+        "de": "Streiche die Avocado aufs Brot, lege die Eier darauf und bestreue alles mit {{qty:chili-flakes}} Chiliflocken.",
+        "es": "Unta el aguacate en el pan, pon los huevos encima y termina con {{qty:chili-flakes}} de guindilla.",
+        "fr": "Tartinez l’avocat sur le pain, ajoutez les œufs et terminez avec {{qty:chili-flakes}} de piment."
+      }
+    }
+  ],
+  "version": 1
+}

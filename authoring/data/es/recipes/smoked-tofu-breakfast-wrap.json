@@ -1,0 +1,79 @@
+{
+  "id": "smoked-tofu-breakfast-wrap",
+  "title": {
+    "en": "Breakfast wrap with smoked tofu",
+    "de": "Frühstückswrap mit Räuchertofu",
+    "es": "Wrap de desayuno con tofu ahumado",
+    "fr": "Wrap du matin au tofu fumé"
+  },
+  "summary": {
+    "en": "A vegan wrap with smoked tofu, spinach and hummus.",
+    "de": "Ein veganer Wrap mit Räuchertofu, Spinat und Hummus.",
+    "es": "Un wrap vegano con tofu ahumado, espinacas y hummus.",
+    "fr": "Un wrap végan au tofu fumé, épinards et houmous."
+  },
+  "slots": [
+    "breakfast",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "wraps",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-tofu",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "hummus",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:smoked-tofu}} smoked tofu and fry in {{qty:vegetable-oil}} oil for {{time:4}}.",
+        "de": "Schneide {{qty:smoked-tofu}} Räuchertofu in Scheiben und brate ihn in {{qty:vegetable-oil}} Öl {{time:4}}.",
+        "es": "Corta {{qty:smoked-tofu}} de tofu ahumado y fríelo en {{qty:vegetable-oil}} de aceite durante {{time:4}}.",
+        "fr": "Tranchez {{qty:smoked-tofu}} de tofu fumé et faites-le dorer dans {{qty:vegetable-oil}} d’huile pendant {{time:4}}."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Spread {{qty:hummus}} hummus on {{qty:wraps}} wraps, add {{qty:baby-spinach}} spinach, {{qty:tomatoes}} sliced tomato and the tofu, and roll up.",
+        "de": "Bestreiche {{qty:wraps}} Wraps mit {{qty:hummus}} Hummus, belege sie mit {{qty:baby-spinach}} Spinat, {{qty:tomatoes}} Tomate in Scheiben und dem Tofu und rolle sie auf.",
+        "es": "Unta {{qty:hummus}} de hummus en {{qty:wraps}} wraps, añade {{qty:baby-spinach}} de espinacas, {{qty:tomatoes}} tomate en rodajas y el tofu, y enróllalos.",
+        "fr": "Tartinez {{qty:hummus}} de houmous sur {{qty:wraps}} wraps, ajoutez {{qty:baby-spinach}} d’épinards, {{qty:tomatoes}} tomate en tranches et le tofu, puis roulez."
+      }
+    }
+  ],
+  "version": 1
+}

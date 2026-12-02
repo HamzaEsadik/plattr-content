@@ -1,0 +1,97 @@
+{
+  "id": "pollock-mustard-sauce",
+  "title": {
+    "en": "Pollock in mustard sauce with potatoes",
+    "de": "Seelachs in Senfsoße mit Kartoffeln",
+    "es": "Abadejo en salsa de mostaza con patatas",
+    "fr": "Lieu sauce moutarde et pommes de terre"
+  },
+  "summary": {
+    "en": "A northern German classic with boiled potatoes and dill.",
+    "de": "Ein norddeutscher Klassiker mit Salzkartoffeln und Dill.",
+    "es": "Un clásico del norte de Alemania con patatas cocidas y eneldo.",
+    "fr": "Un classique du nord de l’Allemagne, avec pommes vapeur et aneth."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "frozen-pollock",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} peeled potatoes in salted water for {{time:20}}.",
+        "de": "Koche {{qty:potatoes}} geschälte Kartoffeln {{time:20}} in Salzwasser.",
+        "es": "Cuece {{qty:potatoes}} de patatas peladas en agua con sal durante {{time:20}}.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre épluchées dans l’eau salée pendant {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Bring {{qty:cream}} cream and {{qty:milk}} milk to the boil, stir in {{qty:mustard}} mustard and thicken with {{qty:cornflour}} cornflour mixed with a little water.",
+        "de": "Bringe {{qty:cream}} Sahne und {{qty:milk}} Milch zum Kochen, rühre {{qty:mustard}} Senf ein und binde alles mit {{qty:cornflour}} Stärke, angerührt mit etwas Wasser.",
+        "es": "Lleva a ebullición {{qty:cream}} de nata y {{qty:milk}} de leche, añade {{qty:mustard}} de mostaza y espesa con {{qty:cornflour}} de maicena disuelta en un poco de agua.",
+        "fr": "Portez à ébullition {{qty:cream}} de crème et {{qty:milk}} de lait, incorporez {{qty:mustard}} de moutarde et liez avec {{qty:cornflour}} de maïzena délayée dans un peu d’eau."
+      }
+    },
+    {
+      "text": {
+        "en": "Lay {{qty:frozen-pollock}} thawed pollock in the sauce and simmer gently, covered, for {{time:10}}. Finish with {{qty:dill}} dill.",
+        "de": "Lege {{qty:frozen-pollock}} aufgetauten Seelachs in die Soße und lass ihn zugedeckt {{time:10}} sanft garen. Mit {{qty:dill}} Dill bestreuen.",
+        "es": "Coloca {{qty:frozen-pollock}} de abadejo descongelado en la salsa y cuece tapado a fuego suave {{time:10}}. Termina con {{qty:dill}} de eneldo.",
+        "fr": "Déposez {{qty:frozen-pollock}} de lieu décongelé dans la sauce et laissez frémir à couvert {{time:10}}. Parsemez de {{qty:dill}} d’aneth."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

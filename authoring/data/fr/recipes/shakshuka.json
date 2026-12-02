@@ -1,0 +1,111 @@
+{
+  "id": "shakshuka",
+  "title": {
+    "en": "Shakshuka",
+    "de": "Shakshuka",
+    "es": "Shakshuka",
+    "fr": "Chakchouka"
+  },
+  "summary": {
+    "en": "Eggs poached in a spiced pepper and tomato sauce.",
+    "de": "Eier, pochiert in würziger Paprika-Tomaten-Soße.",
+    "es": "Huevos escalfados en una salsa especiada de pimiento y tomate.",
+    "fr": "Des œufs pochés dans une sauce épicée aux poivrons et tomates."
+  },
+  "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "middle-eastern",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:red-pepper}} pepper and {{qty:garlic}} garlic in {{qty:olive-oil}} oil for {{time:6}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl {{time:6}} an.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:red-pepper}} pimiento y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite durante {{time:6}}.",
+        "fr": "Faites revenir {{qty:onion}} oignon, {{qty:red-pepper}} poivron et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile pendant {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:cumin}} cumin, {{qty:paprika}} paprika and {{qty:chopped-tomatoes}} tomatoes and simmer for {{time:8}}.",
+        "de": "Rühre {{qty:cumin}} Kreuzkümmel, {{qty:paprika}} Paprikapulver und {{qty:chopped-tomatoes}} Tomaten ein und köchle alles {{time:8}}.",
+        "es": "Añade {{qty:cumin}} de comino, {{qty:paprika}} de pimentón y {{qty:chopped-tomatoes}} de tomate y cuece {{time:8}}.",
+        "fr": "Ajoutez {{qty:cumin}} de cumin, {{qty:paprika}} de paprika et {{qty:chopped-tomatoes}} de tomates, puis laissez mijoter {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Make four hollows, crack in {{qty:eggs}} eggs, cover and cook for {{time:6}}. Top with {{qty:parsley}} parsley.",
+        "de": "Drücke vier Mulden hinein, schlage {{qty:eggs}} Eier hinein, decke die Pfanne ab und gare sie {{time:6}}. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Haz cuatro huecos, casca {{qty:eggs}} huevos, tapa y cuece {{time:6}}. Decora con {{qty:parsley}} de perejil.",
+        "fr": "Creusez quatre puits, cassez-y {{qty:eggs}} œufs, couvrez et laissez cuire {{time:6}}. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

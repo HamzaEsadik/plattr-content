@@ -1,0 +1,9 @@
+id,name,rank,aisleOrder
+gb-tesco,Tesco,1,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+gb-sainsbury-s,Sainsbury’s,2,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+gb-asda,Asda,3,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+gb-aldi,Aldi,4,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+gb-morrisons,Morrisons,5,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+gb-lidl,Lidl,6,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+gb-co-op,Co-op,7,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+gb-waitrose,Waitrose,8,produce|bakery|dairy-eggs|meat-fish|pantry|frozen

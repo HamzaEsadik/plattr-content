@@ -1,0 +1,78 @@
+{
+  "id": "gluten-free-toast-egg-avocado",
+  "title": {
+    "en": "Gluten-free toast with egg and tomato",
+    "de": "Glutenfreier Toast mit Ei und Tomate",
+    "es": "Tostada sin gluten con huevo y tomate",
+    "fr": "Toast sans gluten, œuf et tomate"
+  },
+  "summary": {
+    "en": "Two eggs on gluten-free bread with tomatoes.",
+    "de": "Zwei Eier auf glutenfreiem Brot mit Tomaten.",
+    "es": "Dos huevos sobre pan sin gluten con tomate.",
+    "fr": "Deux œufs sur pain sans gluten, avec des tomates."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "gluten-free-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toast {{qty:gluten-free-bread}} slices of bread and slice {{qty:tomatoes}} tomatoes.",
+        "de": "Toaste {{qty:gluten-free-bread}} Scheiben Brot und schneide {{qty:tomatoes}} Tomaten in Scheiben.",
+        "es": "Tuesta {{qty:gluten-free-bread}} rebanadas de pan y corta {{qty:tomatoes}} tomates en rodajas.",
+        "fr": "Faites griller {{qty:gluten-free-bread}} tranches de pain et coupez {{qty:tomatoes}} tomates en rondelles."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:eggs}} eggs in {{qty:vegetable-oil}} oil for {{time:3}} and serve on the toast with the tomatoes, salt and pepper.",
+        "de": "Brate {{qty:eggs}} Eier in {{qty:vegetable-oil}} Öl {{time:3}} und serviere sie mit Tomaten, Salz und Pfeffer auf dem Toast.",
+        "es": "Fríe {{qty:eggs}} huevos en {{qty:vegetable-oil}} de aceite {{time:3}} y sírvelos sobre el pan con el tomate, sal y pimienta.",
+        "fr": "Faites cuire {{qty:eggs}} œufs dans {{qty:vegetable-oil}} d’huile {{time:3}} et servez sur le pain avec les tomates, sel et poivre."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

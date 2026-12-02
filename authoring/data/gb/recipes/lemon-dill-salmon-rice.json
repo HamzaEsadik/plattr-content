@@ -1,0 +1,92 @@
+{
+  "id": "lemon-dill-salmon-rice",
+  "title": {
+    "en": "Lemon dill salmon with rice and green beans",
+    "de": "Zitronen-Dill-Lachs mit Reis und grünen Bohnen",
+    "es": "Salmón al limón y eneldo con arroz y judías verdes",
+    "fr": "Saumon citron-aneth, riz et haricots verts"
+  },
+  "summary": {
+    "en": "Pan-fried salmon, gluten- and dairy-free.",
+    "de": "Lachs aus der Pfanne, gluten- und laktosefrei.",
+    "es": "Salmón a la plancha, sin gluten ni lactosa.",
+    "fr": "Saumon poêlé, sans gluten ni lactose."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "salmon-fillet",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "green-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice. Boil {{qty:green-beans}} green beans for {{time:7}}.",
+        "de": "Koche {{qty:rice}} Reis. Gare {{qty:green-beans}} grüne Bohnen {{time:7}} in Salzwasser.",
+        "es": "Cuece {{qty:rice}} de arroz. Hierve {{qty:green-beans}} de judías verdes {{time:7}}.",
+        "fr": "Faites cuire {{qty:rice}} de riz. Faites bouillir {{qty:green-beans}} de haricots verts {{time:7}}."
+      },
+      "timerMin": 7
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:salmon-fillet}} salmon skin-side down in {{qty:olive-oil}} oil for {{time:5}}, turn and cook for {{time:3}}.",
+        "de": "Brate {{qty:salmon-fillet}} Lachs auf der Hautseite in {{qty:olive-oil}} Öl {{time:5}}, wende ihn und gare ihn {{time:3}}.",
+        "es": "Fríe {{qty:salmon-fillet}} de salmón por el lado de la piel en {{qty:olive-oil}} de aceite {{time:5}}, dale la vuelta y cocina {{time:3}}.",
+        "fr": "Faites cuire {{qty:salmon-fillet}} de saumon côté peau dans {{qty:olive-oil}} d’huile {{time:5}}, retournez et poursuivez {{time:3}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Finish with the juice of {{qty:lemon}} lemon, chopped {{qty:dill}} dill and salt.",
+        "de": "Beträufle alles mit dem Saft von {{qty:lemon}} Zitrone und bestreue es mit gehacktem {{qty:dill}} Dill und Salz.",
+        "es": "Termina con el zumo de {{qty:lemon}} limón, {{qty:dill}} de eneldo picado y sal.",
+        "fr": "Terminez avec le jus de {{qty:lemon}} citron, {{qty:dill}} d’aneth ciselé et du sel."
+      }
+    }
+  ],
+  "version": 1
+}

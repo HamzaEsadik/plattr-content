@@ -1,0 +1,9 @@
+id,name,rank,aisleOrder
+es-mercadona,Mercadona,1,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+es-carrefour,Carrefour,2,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+es-lidl,Lidl,3,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+es-dia,Dia,4,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+es-alcampo,Alcampo,5,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+es-eroski,Eroski,6,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+es-aldi,Aldi,7,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+es-consum,Consum,8,produce|bakery|dairy-eggs|meat-fish|pantry|frozen

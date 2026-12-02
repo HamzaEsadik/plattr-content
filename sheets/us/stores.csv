@@ -1,0 +1,9 @@
+id,name,rank,aisleOrder
+us-walmart,Walmart,1,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+us-kroger,Kroger,2,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+us-costco,Costco,3,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+us-aldi,Aldi,4,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+us-target,Target,5,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+us-safeway,Safeway,6,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+us-trader-joe-s,Trader Joe’s,7,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+us-whole-foods,Whole Foods,8,produce|bakery|dairy-eggs|meat-fish|pantry|frozen

@@ -1,0 +1,102 @@
+{
+  "id": "oven-fish-bites-wedges",
+  "title": {
+    "en": "Oven fish bites with potato wedges and peas",
+    "de": "Fischhappen aus dem Ofen mit Kartoffelspalten und Erbsen",
+    "es": "Bocaditos de pescado al horno con patatas y guisantes",
+    "fr": "Bouchées de poisson au four, pommes de terre et petits pois"
+  },
+  "summary": {
+    "en": "Homemade fish fingers, crumbed in oats.",
+    "de": "Selbst gemachte Fischstäbchen in Haferflocken-Panade.",
+    "es": "Palitos de pescado caseros rebozados con avena.",
+    "fr": "Des bâtonnets de poisson maison, panés à l’avoine."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 35,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "frozen-pollock",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "oats",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:potatoes}} potato wedges with two thirds of {{qty:vegetable-oil}} oil and salt and roast at {{temp:220}} for {{time:15}}.",
+        "de": "Mische {{qty:potatoes}} Kartoffelspalten mit zwei Dritteln von {{qty:vegetable-oil}} Öl und Salz und röste sie bei {{temp:220}} {{time:15}}.",
+        "es": "Mezcla {{qty:potatoes}} de patatas en gajos con dos tercios de {{qty:vegetable-oil}} de aceite y sal y ásalas a {{temp:220}} durante {{time:15}}.",
+        "fr": "Mélangez {{qty:potatoes}} de pommes de terre en quartiers avec les deux tiers de {{qty:vegetable-oil}} d’huile et du sel, et rôtissez à {{temp:220}} pendant {{time:15}}."
+      },
+      "timerMin": 15,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Cut {{qty:frozen-pollock}} thawed pollock into strips, dip in {{qty:eggs}} beaten egg and then {{qty:oats}} blitzed oats. Add to the tray, drizzle with the rest of the oil and bake for {{time:15}}.",
+        "de": "Schneide {{qty:frozen-pollock}} aufgetauten Seelachs in Streifen, wende sie in {{qty:eggs}} verquirltem Ei und dann in {{qty:oats}} gemahlenen Haferflocken. Lege sie aufs Blech, beträufle sie mit dem restlichen Öl und backe alles {{time:15}}.",
+        "es": "Corta {{qty:frozen-pollock}} de abadejo descongelado en tiras, pásalas por {{qty:eggs}} huevo batido y luego por {{qty:oats}} de avena triturada. Ponlas en la bandeja, rocía con el resto del aceite y hornea {{time:15}}.",
+        "fr": "Coupez {{qty:frozen-pollock}} de lieu décongelé en bâtonnets, passez-les dans {{qty:eggs}} œuf battu puis dans {{qty:oats}} d’avoine mixée. Ajoutez-les sur la plaque, arrosez du reste d’huile et enfournez {{time:15}}."
+      },
+      "timerMin": 15,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:frozen-peas}} peas for {{time:3}} and serve with lemon wedges from {{qty:lemon}} lemon.",
+        "de": "Gare {{qty:frozen-peas}} Erbsen {{time:3}} und serviere alles mit Spalten von {{qty:lemon}} Zitrone.",
+        "es": "Hierve {{qty:frozen-peas}} de guisantes {{time:3}} y sirve con gajos de {{qty:lemon}} limón.",
+        "fr": "Faites cuire {{qty:frozen-peas}} de petits pois {{time:3}} et servez avec des quartiers de {{qty:lemon}} citron."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

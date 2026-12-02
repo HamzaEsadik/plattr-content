@@ -1,0 +1,122 @@
+{
+  "id": "sweet-potato-black-bean-chili",
+  "title": {
+    "en": "Sweet potato and black bean chili",
+    "de": "Süßkartoffel-Chili mit schwarzen Bohnen",
+    "es": "Chili de boniato y frijoles negros",
+    "fr": "Chili de patate douce aux haricots noirs"
+  },
+  "summary": {
+    "en": "A vegan, gluten-free chili that freezes well.",
+    "de": "Ein veganes, glutenfreies Chili, das sich gut einfrieren lässt.",
+    "es": "Un chili vegano y sin gluten que se congela bien.",
+    "fr": "Un chili végan et sans gluten qui se congèle bien."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "sweet-potato",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "black-beans",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "canned-corn",
+      "qty": 285,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion, {{qty:garlic}} garlic and {{qty:red-pepper}} pepper in {{qty:vegetable-oil}} oil for {{time:5}}. Add {{qty:cumin}} cumin and {{qty:paprika}} paprika.",
+        "de": "Brate {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch und {{qty:red-pepper}} Paprika in {{qty:vegetable-oil}} Öl {{time:5}}. Gib {{qty:cumin}} Kreuzkümmel und {{qty:paprika}} Paprikapulver dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:garlic}} ajo y {{qty:red-pepper}} pimiento en {{qty:vegetable-oil}} de aceite {{time:5}}. Añade {{qty:cumin}} de comino y {{qty:paprika}} de pimentón.",
+        "fr": "Faites revenir {{qty:onion}} oignon, {{qty:garlic}} ail et {{qty:red-pepper}} poivron dans {{qty:vegetable-oil}} d’huile {{time:5}}. Ajoutez {{qty:cumin}} de cumin et {{qty:paprika}} de paprika."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:sweet-potato}} diced sweet potato and {{qty:chopped-tomatoes}} tomatoes with 200 ml water. Simmer for {{time:25}}.",
+        "de": "Gib {{qty:sweet-potato}} gewürfelte Süßkartoffel und {{qty:chopped-tomatoes}} Tomaten mit 200 ml Wasser dazu. {{time:25}} köcheln lassen.",
+        "es": "Añade {{qty:sweet-potato}} de boniato en dados y {{qty:chopped-tomatoes}} de tomate con 200 ml de agua. Cuece {{time:25}}.",
+        "fr": "Ajoutez {{qty:sweet-potato}} de patate douce en dés et {{qty:chopped-tomatoes}} de tomates avec 200 ml d’eau. Laissez mijoter {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:black-beans}} beans and {{qty:canned-corn}} corn, heat through, then add the juice of {{qty:lime}} lime and salt.",
+        "de": "Rühre {{qty:black-beans}} Bohnen und {{qty:canned-corn}} Mais ein, erhitze alles und würze mit dem Saft von {{qty:lime}} Limette und Salz.",
+        "es": "Incorpora {{qty:black-beans}} de frijoles y {{qty:canned-corn}} de maíz, calienta y añade el zumo de {{qty:lime}} lima y sal.",
+        "fr": "Incorporez {{qty:black-beans}} de haricots et {{qty:canned-corn}} de maïs, réchauffez, puis ajoutez le jus de {{qty:lime}} citron vert et du sel."
+      }
+    }
+  ],
+  "version": 1
+}

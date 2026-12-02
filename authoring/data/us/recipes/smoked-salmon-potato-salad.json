@@ -1,0 +1,89 @@
+{
+  "id": "smoked-salmon-potato-salad",
+  "title": {
+    "en": "Potato salad with smoked salmon and dill",
+    "de": "Kartoffelsalat mit Räucherlachs und Dill",
+    "es": "Ensalada de patata con salmón ahumado y eneldo",
+    "fr": "Salade de pommes de terre au saumon fumé et aneth"
+  },
+  "summary": {
+    "en": "Gluten-free, with a light yoghurt dressing.",
+    "de": "Glutenfrei, mit leichtem Joghurtdressing.",
+    "es": "Sin gluten, con un aliño ligero de yogur.",
+    "fr": "Sans gluten, sauce légère au yaourt."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-salmon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:18}}, cool and slice.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:18}}, lass sie abkühlen und schneide sie in Scheiben.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:18}}, deja que se enfríen y córtalas.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:18}}, laissez refroidir et tranchez."
+      },
+      "timerMin": 18
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:natural-yogurt}} yoghurt, {{qty:mustard}} mustard, the juice of {{qty:lemon}} lemon, {{qty:dill}} dill and salt. Toss with the potatoes, {{qty:cucumber}} cucumber and {{qty:smoked-salmon}} salmon.",
+        "de": "Verrühre {{qty:natural-yogurt}} Joghurt, {{qty:mustard}} Senf, den Saft von {{qty:lemon}} Zitrone, {{qty:dill}} Dill und Salz. Mische alles mit den Kartoffeln, {{qty:cucumber}} Gurke und {{qty:smoked-salmon}} Lachs.",
+        "es": "Mezcla {{qty:natural-yogurt}} de yogur, {{qty:mustard}} de mostaza, el zumo de {{qty:lemon}} limón, {{qty:dill}} de eneldo y sal. Añade las patatas, {{qty:cucumber}} pepino y {{qty:smoked-salmon}} de salmón.",
+        "fr": "Mélangez {{qty:natural-yogurt}} de yaourt, {{qty:mustard}} de moutarde, le jus de {{qty:lemon}} citron, {{qty:dill}} d’aneth et du sel. Ajoutez les pommes de terre, {{qty:cucumber}} concombre et {{qty:smoked-salmon}} de saumon."
+      }
+    }
+  ],
+  "version": 1
+}

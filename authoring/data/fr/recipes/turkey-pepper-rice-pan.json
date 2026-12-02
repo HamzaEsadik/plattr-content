@@ -1,0 +1,108 @@
+{
+  "id": "turkey-pepper-rice-pan",
+  "title": {
+    "en": "Turkey and pepper rice pan",
+    "de": "Puten-Paprika-Reispfanne",
+    "es": "Sartén de arroz con pavo y pimiento",
+    "fr": "Poêlée de riz à la dinde et aux poivrons"
+  },
+  "summary": {
+    "en": "Lean turkey, colourful peppers and rice from one pan.",
+    "de": "Mageres Putenfleisch, bunte Paprika und Reis aus einer Pfanne.",
+    "es": "Pavo magro, pimientos de colores y arroz en una sola sartén.",
+    "fr": "Dinde maigre, poivrons colorés et riz dans une seule poêle."
+  },
+  "slots": [
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "turkey-steaks",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:turkey-steaks}} turkey into strips and brown in {{qty:vegetable-oil}} oil for {{time:5}}. Set aside.",
+        "de": "Schneide {{qty:turkey-steaks}} Pute in Streifen und brate sie in {{qty:vegetable-oil}} Öl {{time:5}} an. Herausnehmen.",
+        "es": "Corta {{qty:turkey-steaks}} de pavo en tiras y dóralas en {{qty:vegetable-oil}} de aceite {{time:5}}. Resérvalas.",
+        "fr": "Coupez {{qty:turkey-steaks}} de dinde en lanières et faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:5}}. Réservez."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion and {{qty:red-pepper}} diced peppers for {{time:4}}. Add {{qty:rice}} rice, {{qty:paprika}} paprika, 600 ml water and {{qty:stock-cubes}} stock cube.",
+        "de": "Brate {{qty:onion}} Zwiebel und {{qty:red-pepper}} gewürfelte Paprika {{time:4}}. Gib {{qty:rice}} Reis, {{qty:paprika}} Paprikapulver, 600 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:red-pepper}} pimientos en dados {{time:4}}. Añade {{qty:rice}} de arroz, {{qty:paprika}} de pimentón, 600 ml de agua y {{qty:stock-cubes}} pastilla de caldo.",
+        "fr": "Faites revenir {{qty:onion}} oignon et {{qty:red-pepper}} poivrons en dés {{time:4}}. Ajoutez {{qty:rice}} de riz, {{qty:paprika}} de paprika, 600 ml d’eau et {{qty:stock-cubes}} cube de bouillon."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Cover and simmer for {{time:18}}, then stir in the turkey and {{qty:parsley}} parsley.",
+        "de": "Zugedeckt {{time:18}} köcheln lassen, dann die Pute und {{qty:parsley}} Petersilie unterheben.",
+        "es": "Tapa y cuece {{time:18}}; luego incorpora el pavo y {{qty:parsley}} de perejil.",
+        "fr": "Couvrez et laissez mijoter {{time:18}}, puis incorporez la dinde et {{qty:parsley}} de persil."
+      },
+      "timerMin": 18
+    }
+  ],
+  "version": 1
+}

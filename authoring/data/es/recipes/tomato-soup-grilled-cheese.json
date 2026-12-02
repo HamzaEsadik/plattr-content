@@ -1,0 +1,97 @@
+{
+  "id": "tomato-soup-grilled-cheese",
+  "title": {
+    "en": "Tomato soup with cheese toast",
+    "de": "Tomatensuppe mit Käsetoast",
+    "es": "Sopa de tomate con tostada de queso",
+    "fr": "Soupe de tomates et toast au fromage"
+  },
+  "summary": {
+    "en": "A store-cupboard soup with a crunchy cheese toast.",
+    "de": "Eine Vorratssuppe mit knusprigem Käsetoast.",
+    "es": "Una sopa de despensa con tostada de queso crujiente.",
+    "fr": "Une soupe de placard avec un toast au fromage croustillant."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chopped-tomatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "sandwich-bread",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion and {{qty:garlic}} garlic in {{qty:olive-oil}} oil. Add {{qty:chopped-tomatoes}} tomatoes, 300 ml water and {{qty:stock-cubes}} stock cube and simmer for {{time:15}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl an. Gib {{qty:chopped-tomatoes}} Tomaten, 300 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:15}} köcheln.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite. Añade {{qty:chopped-tomatoes}} de tomate, 300 ml de agua y {{qty:stock-cubes}} pastilla de caldo y cuece {{time:15}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile. Ajoutez {{qty:chopped-tomatoes}} de tomates, 300 ml d’eau et {{qty:stock-cubes}} cube de bouillon et laissez mijoter {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Blend with {{qty:cream}} cream and salt. Top {{qty:sandwich-bread}} slices of bread with {{qty:grated-cheese}} cheese and toast them under the grill or in a pan until melted.",
+        "de": "Püriere die Suppe mit {{qty:cream}} Sahne und Salz. Bestreue {{qty:sandwich-bread}} Scheiben Toast mit {{qty:grated-cheese}} Käse und röste sie unter dem Grill oder in der Pfanne, bis er schmilzt.",
+        "es": "Tritura con {{qty:cream}} de nata y sal. Cubre {{qty:sandwich-bread}} rebanadas de pan con {{qty:grated-cheese}} de queso y tuéstalas al grill o en sartén hasta que se funda.",
+        "fr": "Mixez avec {{qty:cream}} de crème et du sel. Couvrez {{qty:sandwich-bread}} tranches de pain de {{qty:grated-cheese}} de fromage et faites-les gratiner au gril ou à la poêle."
+      }
+    }
+  ],
+  "version": 1
+}

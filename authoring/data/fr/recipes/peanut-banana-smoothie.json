@@ -1,0 +1,76 @@
+{
+  "id": "peanut-banana-smoothie",
+  "title": {
+    "en": "Peanut butter banana smoothie",
+    "de": "Erdnuss-Bananen-Smoothie",
+    "es": "Batido de plátano y cacahuete",
+    "fr": "Smoothie banane-cacahuète"
+  },
+  "summary": {
+    "en": "Vegan, thick and ready in five minutes.",
+    "de": "Vegan, cremig und in fünf Minuten fertig.",
+    "es": "Vegano, espeso y listo en cinco minutos.",
+    "fr": "Végan, épais et prêt en cinq minutes."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [
+    "blender"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "bananas",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "soy-drink",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "peanut-butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "oats",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "cocoa-powder",
+      "qty": 1,
+      "unit": "tbsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Blend {{qty:bananas}} bananas, {{qty:soy-drink}} soya drink, {{qty:peanut-butter}} peanut butter and {{qty:oats}} oats until smooth.",
+        "de": "Püriere {{qty:bananas}} Bananen, {{qty:soy-drink}} Sojadrink, {{qty:peanut-butter}} Erdnussbutter und {{qty:oats}} Haferflocken glatt.",
+        "es": "Tritura {{qty:bananas}} plátanos, {{qty:soy-drink}} de bebida de soja, {{qty:peanut-butter}} de crema de cacahuete y {{qty:oats}} de avena hasta que quede fino.",
+        "fr": "Mixez {{qty:bananas}} bananes, {{qty:soy-drink}} de boisson au soja, {{qty:peanut-butter}} de beurre de cacahuète et {{qty:oats}} d’avoine jusqu’à obtenir un mélange lisse."
+      }
+    },
+    {
+      "text": {
+        "en": "Add {{qty:cocoa-powder}} cocoa if you like and blend again.",
+        "de": "Gib nach Belieben {{qty:cocoa-powder}} Kakao dazu und püriere noch einmal.",
+        "es": "Añade {{qty:cocoa-powder}} de cacao si quieres y vuelve a triturar.",
+        "fr": "Ajoutez {{qty:cocoa-powder}} de cacao si vous le souhaitez et mixez à nouveau."
+      }
+    }
+  ],
+  "version": 1
+}

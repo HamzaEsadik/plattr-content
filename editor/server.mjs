@@ -17,6 +17,7 @@ import {
   saveDeals,
   saveIngredients,
   saveRecipe,
+  saveSettings,
   saveStores,
 } from '../authoring/store.mjs';
 
@@ -207,6 +208,16 @@ async function api(request, response, parts, country) {
     if (problems.length > 0) return send(response, 422, { problems });
     saveStores(country, stores);
     return send(response, 200, { stores });
+  }
+
+  if (resource === 'settings' && request.method === 'PUT') {
+    const { enabled, adultMealCost, kidMealCost } = await body(request);
+    const problems = [];
+    if (!(adultMealCost > 0) || !(kidMealCost > 0)) problems.push('Meal costs must be above 0.');
+    if (enabled === true && data.recipes.length === 0) problems.push('A country needs recipes before it can be switched on.');
+    if (problems.length > 0) return send(response, 422, { problems });
+    saveSettings(country, { ...data.settings, enabled: enabled === true, adultMealCost, kidMealCost });
+    return send(response, 200, {});
   }
 
   if (resource === 'deals' && request.method === 'PUT') {

@@ -1,0 +1,88 @@
+{
+  "id": "gnocchi-tomato-mozzarella-bake",
+  "title": {
+    "en": "Gnocchi bake with tomato and mozzarella",
+    "de": "Gnocchi-Auflauf mit Tomate und Mozzarella",
+    "es": "Ñoquis gratinados con tomate y mozzarella",
+    "fr": "Gratin de gnocchis tomate-mozzarella"
+  },
+  "summary": {
+    "en": "Bubbling, cheesy and on the table in thirty minutes.",
+    "de": "Goldbraun überbacken und in dreißig Minuten auf dem Tisch.",
+    "es": "Gratinado, con mucho queso y listo en treinta minutos.",
+    "fr": "Gratiné, fondant et prêt en trente minutes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 30,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "gnocchi",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "mozzarella",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "basil",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Warm {{qty:garlic}} garlic in {{qty:olive-oil}} oil, add {{qty:tomato-passata}} passata and salt and simmer for {{time:5}}.",
+        "de": "Erwärme {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl, gib {{qty:tomato-passata}} passierte Tomaten und Salz dazu und lass alles {{time:5}} köcheln.",
+        "es": "Calienta {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite, añade {{qty:tomato-passata}} de tomate y sal y cuece {{time:5}}.",
+        "fr": "Faites chauffer {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile, ajoutez {{qty:tomato-passata}} de coulis et du sel et laissez mijoter {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:gnocchi}} gnocchi in a dish, top with {{qty:mozzarella}} torn mozzarella and bake at {{temp:200}} for {{time:20}}. Add {{qty:basil}} basil.",
+        "de": "Mische die Soße mit {{qty:gnocchi}} Gnocchi in einer Form, belege alles mit {{qty:mozzarella}} zerzupftem Mozzarella und backe es bei {{temp:200}} {{time:20}}. Mit {{qty:basil}} Basilikum bestreuen.",
+        "es": "Mezcla con {{qty:gnocchi}} de ñoquis en una fuente, cubre con {{qty:mozzarella}} de mozzarella troceada y hornea a {{temp:200}} durante {{time:20}}. Añade {{qty:basil}} de albahaca.",
+        "fr": "Mélangez avec {{qty:gnocchi}} de gnocchis dans un plat, couvrez de {{qty:mozzarella}} de mozzarella déchirée et enfournez à {{temp:200}} pendant {{time:20}}. Ajoutez {{qty:basil}} de basilic."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,97 @@
+{
+  "id": "salmon-creamed-spinach",
+  "title": {
+    "en": "Salmon with creamed spinach",
+    "de": "Lachs mit Rahmspinat",
+    "es": "Salmón con espinacas a la crema",
+    "fr": "Saumon aux épinards à la crème"
+  },
+  "summary": {
+    "en": "Low-carb and ready in twenty minutes.",
+    "de": "Low Carb und in zwanzig Minuten fertig.",
+    "es": "Bajo en carbohidratos y listo en veinte minutos.",
+    "fr": "Pauvre en glucides et prêt en vingt minutes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "salmon-fillet",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-spinach",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:salmon-fillet}} salmon in {{qty:butter}} butter for {{time:4}} on each side.",
+        "de": "Brate {{qty:salmon-fillet}} Lachs in {{qty:butter}} Butter {{time:4}} pro Seite.",
+        "es": "Fríe {{qty:salmon-fillet}} de salmón en {{qty:butter}} de mantequilla {{time:4}} por cada lado.",
+        "fr": "Faites cuire {{qty:salmon-fillet}} de saumon dans {{qty:butter}} de beurre {{time:4}} de chaque côté."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "In another pan heat {{qty:frozen-spinach}} spinach with {{qty:garlic}} garlic for {{time:6}}, add {{qty:cream}} cream, salt and pepper.",
+        "de": "Erhitze in einer zweiten Pfanne {{qty:frozen-spinach}} Spinat mit {{qty:garlic}} Knoblauch {{time:6}} und gib {{qty:cream}} Sahne, Salz und Pfeffer dazu.",
+        "es": "En otra sartén calienta {{qty:frozen-spinach}} de espinacas con {{qty:garlic}} ajo {{time:6}} y añade {{qty:cream}} de nata, sal y pimienta.",
+        "fr": "Dans une autre poêle, faites chauffer {{qty:frozen-spinach}} d’épinards avec {{qty:garlic}} ail {{time:6}}, puis ajoutez {{qty:cream}} de crème, sel et poivre."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Serve the salmon on the spinach with the juice of {{qty:lemon}} lemon.",
+        "de": "Serviere den Lachs auf dem Spinat und beträufle ihn mit dem Saft von {{qty:lemon}} Zitrone.",
+        "es": "Sirve el salmón sobre las espinacas con el zumo de {{qty:lemon}} limón.",
+        "fr": "Servez le saumon sur les épinards, arrosé du jus de {{qty:lemon}} citron."
+      }
+    }
+  ],
+  "version": 1
+}

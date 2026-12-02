@@ -1,0 +1,99 @@
+{
+  "id": "salmon-potato-traybake",
+  "title": {
+    "en": "Salmon traybake with potatoes and broccoli",
+    "de": "Lachs vom Blech mit Kartoffeln und Brokkoli",
+    "es": "Salmón al horno con patatas y brócoli",
+    "fr": "Saumon, pommes de terre et brocoli au four"
+  },
+  "summary": {
+    "en": "One tray, lemon and dill: dinner with almost no washing up.",
+    "de": "Ein Blech, Zitrone und Dill: Abendessen fast ohne Abwasch.",
+    "es": "Una bandeja, limón y eneldo: cena casi sin fregar.",
+    "fr": "Une plaque, citron et aneth : un dîner presque sans vaisselle."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "salmon-fillet",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "broccoli",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:potatoes}} potatoes into wedges, toss with half of {{qty:olive-oil}} oil and salt and roast at {{temp:200}} for {{time:20}}.",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln in Spalten, mische sie mit der Hälfte von {{qty:olive-oil}} Öl und Salz und röste sie bei {{temp:200}} {{time:20}}.",
+        "es": "Corta {{qty:potatoes}} de patatas en gajos, mézclalas con la mitad de {{qty:olive-oil}} de aceite y sal y ásalas a {{temp:200}} durante {{time:20}}.",
+        "fr": "Coupez {{qty:potatoes}} de pommes de terre en quartiers, mélangez avec la moitié de {{qty:olive-oil}} d’huile et du sel, et rôtissez à {{temp:200}} pendant {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    },
+    {
+      "text": {
+        "en": "Add {{qty:broccoli}} broccoli florets and {{qty:salmon-fillet}} salmon, drizzle with the rest of the oil and lemon slices from {{qty:lemon}} lemon. Roast for {{time:15}}.",
+        "de": "Gib {{qty:broccoli}} Brokkoliröschen und {{qty:salmon-fillet}} Lachs dazu, beträufle alles mit dem restlichen Öl und belege es mit Scheiben von {{qty:lemon}} Zitrone. {{time:15}} weiterrösten.",
+        "es": "Añade {{qty:broccoli}} de brócoli en ramitos y {{qty:salmon-fillet}} de salmón, rocía con el resto del aceite y rodajas de {{qty:lemon}} limón. Asa {{time:15}} más.",
+        "fr": "Ajoutez {{qty:broccoli}} de brocoli en fleurettes et {{qty:salmon-fillet}} de saumon, arrosez du reste d’huile et couvrez de rondelles de {{qty:lemon}} citron. Rôtissez {{time:15}}."
+      },
+      "timerMin": 15,
+      "tempC": 200
+    },
+    {
+      "text": {
+        "en": "Scatter over chopped {{qty:dill}} dill and pepper.",
+        "de": "Streue gehackten {{qty:dill}} Dill und Pfeffer darüber.",
+        "es": "Esparce {{qty:dill}} de eneldo picado y pimienta.",
+        "fr": "Parsemez de {{qty:dill}} d’aneth ciselé et de poivre."
+      }
+    }
+  ],
+  "version": 1
+}

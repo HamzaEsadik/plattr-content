@@ -1,0 +1,78 @@
+{
+  "id": "ham-egg-scramble",
+  "title": {
+    "en": "Scrambled eggs with ham and chives",
+    "de": "Rührei mit Schinken und Schnittlauch",
+    "es": "Huevos revueltos con jamón y cebollino",
+    "fr": "Œufs brouillés au jambon et à la ciboulette"
+  },
+  "summary": {
+    "en": "High-protein, dairy-free and gluten-free.",
+    "de": "Eiweißreich, laktose- und glutenfrei.",
+    "es": "Rico en proteína, sin lactosa y sin gluten.",
+    "fr": "Riche en protéines, sans lactose ni gluten."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 8,
+  "totalMin": 8,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:ham}} diced ham in {{qty:vegetable-oil}} oil for {{time:2}}. Add {{qty:eggs}} beaten eggs and stir over low heat for {{time:3}}.",
+        "de": "Brate {{qty:ham}} gewürfelten Schinken in {{qty:vegetable-oil}} Öl {{time:2}}. Gib {{qty:eggs}} verquirlte Eier dazu und rühre alles bei niedriger Hitze {{time:3}}.",
+        "es": "Fríe {{qty:ham}} de jamón en dados en {{qty:vegetable-oil}} de aceite {{time:2}}. Añade {{qty:eggs}} huevos batidos y remueve a fuego bajo {{time:3}}.",
+        "fr": "Faites revenir {{qty:ham}} de jambon en dés dans {{qty:vegetable-oil}} d’huile {{time:2}}. Ajoutez {{qty:eggs}} œufs battus et remuez à feu doux {{time:3}}."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Finish with {{qty:chives}} chives and pepper and serve with {{qty:cherry-tomatoes}} tomatoes.",
+        "de": "Bestreue alles mit {{qty:chives}} Schnittlauch und Pfeffer und serviere es mit {{qty:cherry-tomatoes}} Tomaten.",
+        "es": "Termina con {{qty:chives}} de cebollino y pimienta y sirve con {{qty:cherry-tomatoes}} de tomates.",
+        "fr": "Terminez avec {{qty:chives}} de ciboulette et du poivre et servez avec {{qty:cherry-tomatoes}} de tomates."
+      }
+    }
+  ],
+  "version": 1
+}

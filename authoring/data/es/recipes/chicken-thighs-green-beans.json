@@ -1,0 +1,89 @@
+{
+  "id": "chicken-thighs-green-beans",
+  "title": {
+    "en": "Garlic chicken thighs with green beans",
+    "de": "Knoblauch-Hähnchenschenkel mit grünen Bohnen",
+    "es": "Contramuslos al ajo con judías verdes",
+    "fr": "Hauts de cuisse à l’ail et haricots verts"
+  },
+  "summary": {
+    "en": "Gluten-free, dairy-free and low-carb from the oven.",
+    "de": "Glutenfrei, laktosefrei und Low Carb aus dem Ofen.",
+    "es": "Al horno, sin gluten, sin lactosa y bajo en carbohidratos.",
+    "fr": "Au four, sans gluten, sans lactose et pauvre en glucides."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "green-beans",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:chicken-thighs}} chicken with {{qty:olive-oil}} oil, {{qty:garlic}} crushed garlic, {{qty:dried-herbs}} herbs, salt and the zest of {{qty:lemon}} lemon.",
+        "de": "Mische {{qty:chicken-thighs}} Hähnchen mit {{qty:olive-oil}} Öl, {{qty:garlic}} zerdrücktem Knoblauch, {{qty:dried-herbs}} Kräutern, Salz und der Schale von {{qty:lemon}} Zitrone.",
+        "es": "Mezcla {{qty:chicken-thighs}} de pollo con {{qty:olive-oil}} de aceite, {{qty:garlic}} ajo machacado, {{qty:dried-herbs}} de hierbas, sal y la ralladura de {{qty:lemon}} limón.",
+        "fr": "Mélangez {{qty:chicken-thighs}} de poulet avec {{qty:olive-oil}} d’huile, {{qty:garlic}} ail écrasé, {{qty:dried-herbs}} d’herbes, du sel et le zeste de {{qty:lemon}} citron."
+      }
+    },
+    {
+      "text": {
+        "en": "Roast at {{temp:200}} for {{time:15}}, add {{qty:green-beans}} beans and {{qty:cherry-tomatoes}} tomatoes and roast for {{time:15}}. Squeeze over the lemon juice.",
+        "de": "Röste alles bei {{temp:200}} {{time:15}}, gib {{qty:green-beans}} Bohnen und {{qty:cherry-tomatoes}} Tomaten dazu und röste {{time:15}} weiter. Mit dem Zitronensaft beträufeln.",
+        "es": "Asa a {{temp:200}} durante {{time:15}}, añade {{qty:green-beans}} de judías y {{qty:cherry-tomatoes}} de tomates y asa {{time:15}} más. Exprime el limón por encima.",
+        "fr": "Rôtissez à {{temp:200}} pendant {{time:15}}, ajoutez {{qty:green-beans}} de haricots et {{qty:cherry-tomatoes}} de tomates et poursuivez {{time:15}}. Arrosez de jus de citron."
+      },
+      "timerMin": 15,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

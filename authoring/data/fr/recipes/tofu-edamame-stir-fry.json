@@ -1,0 +1,90 @@
+{
+  "id": "tofu-edamame-stir-fry",
+  "title": {
+    "en": "Tofu, edamame and broccoli stir-fry",
+    "de": "Tofu-Edamame-Brokkoli-Pfanne",
+    "es": "Salteado de tofu, edamame y brócoli",
+    "fr": "Sauté de tofu, edamame et brocoli"
+  },
+  "summary": {
+    "en": "Vegan, high in protein and low in carbs.",
+    "de": "Vegan, eiweißreich und kohlenhydratarm.",
+    "es": "Vegano, rico en proteína y bajo en carbohidratos.",
+    "fr": "Végan, riche en protéines et pauvre en glucides."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tofu",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "edamame",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "broccoli",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:tofu}} diced tofu in {{qty:vegetable-oil}} oil for {{time:8}} until golden.",
+        "de": "Brate {{qty:tofu}} gewürfelten Tofu in {{qty:vegetable-oil}} Öl {{time:8}} goldbraun.",
+        "es": "Fríe {{qty:tofu}} de tofu en dados en {{qty:vegetable-oil}} de aceite {{time:8}} hasta dorarlo.",
+        "fr": "Faites dorer {{qty:tofu}} de tofu en dés dans {{qty:vegetable-oil}} d’huile {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:broccoli}} broccoli, {{qty:edamame}} edamame, {{qty:garlic}} garlic, {{qty:ginger}} ginger and {{qty:chili-flakes}} chili and stir-fry for {{time:5}}. Add {{qty:soy-sauce}} soy sauce.",
+        "de": "Gib {{qty:broccoli}} Brokkoli, {{qty:edamame}} Edamame, {{qty:garlic}} Knoblauch, {{qty:ginger}} Ingwer und {{qty:chili-flakes}} Chili dazu und brate alles {{time:5}}. Mit {{qty:soy-sauce}} Sojasauce ablöschen.",
+        "es": "Añade {{qty:broccoli}} de brócoli, {{qty:edamame}} de edamame, {{qty:garlic}} ajo, {{qty:ginger}} de jengibre y {{qty:chili-flakes}} de guindilla y saltea {{time:5}}. Añade {{qty:soy-sauce}} de salsa de soja.",
+        "fr": "Ajoutez {{qty:broccoli}} de brocoli, {{qty:edamame}} d’edamame, {{qty:garlic}} ail, {{qty:ginger}} de gingembre et {{qty:chili-flakes}} de piment, et faites sauter {{time:5}}. Ajoutez {{qty:soy-sauce}} de sauce soja."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,53 @@
+{
+  "id": "cottage-cheese-berries",
+  "title": {
+    "en": "Cottage cheese with berries",
+    "de": "Hüttenkäse mit Beeren",
+    "es": "Queso cottage con frutos rojos",
+    "fr": "Cottage cheese aux fruits rouges"
+  },
+  "summary": {
+    "en": "High protein, gluten-free, three minutes.",
+    "de": "Eiweißreich, glutenfrei, drei Minuten.",
+    "es": "Rico en proteína, sin gluten, tres minutos.",
+    "fr": "Riche en protéines, sans gluten, trois minutes."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 3,
+  "totalMin": 3,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "cottage-cheese",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "blueberries",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Divide {{qty:cottage-cheese}} cottage cheese between two bowls, top with {{qty:blueberries}} blueberries and {{qty:honey}} honey.",
+        "de": "Verteile {{qty:cottage-cheese}} Hüttenkäse auf zwei Schalen und gib {{qty:blueberries}} Heidelbeeren und {{qty:honey}} Honig darauf.",
+        "es": "Reparte {{qty:cottage-cheese}} de queso cottage en dos boles y cubre con {{qty:blueberries}} de arándanos y {{qty:honey}} de miel.",
+        "fr": "Répartissez {{qty:cottage-cheese}} de cottage cheese dans deux bols et garnissez de {{qty:blueberries}} de myrtilles et {{qty:honey}} de miel."
+      }
+    }
+  ],
+  "version": 1
+}

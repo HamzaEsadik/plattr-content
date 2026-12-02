@@ -1,0 +1,74 @@
+{
+  "id": "spinach-feta-omelette",
+  "title": {
+    "en": "Spinach and feta omelette",
+    "de": "Spinat-Feta-Omelett",
+    "es": "Tortilla de espinacas y feta",
+    "fr": "Omelette épinards-feta"
+  },
+  "summary": {
+    "en": "Eggs, spinach and salty feta: gluten-free and filling.",
+    "de": "Eier, Spinat und würziger Feta: glutenfrei und sättigend.",
+    "es": "Huevos, espinacas y feta: sin gluten y saciante.",
+    "fr": "Œufs, épinards et feta : sans gluten et rassasiant."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 12,
+  "totalMin": 12,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "feta",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Wilt {{qty:baby-spinach}} spinach in {{qty:olive-oil}} oil for {{time:1}}.",
+        "de": "Lass {{qty:baby-spinach}} Spinat in {{qty:olive-oil}} Öl {{time:1}} zusammenfallen.",
+        "es": "Saltea {{qty:baby-spinach}} de espinacas en {{qty:olive-oil}} de aceite durante {{time:1}}.",
+        "fr": "Faites tomber {{qty:baby-spinach}} d’épinards dans {{qty:olive-oil}} d’huile pendant {{time:1}}."
+      }
+    },
+    {
+      "text": {
+        "en": "Pour over {{qty:eggs}} beaten eggs, crumble in {{qty:feta}} feta, add pepper and cook covered for {{time:5}}.",
+        "de": "Gieße {{qty:eggs}} verquirlte Eier darüber, bröckle {{qty:feta}} Feta hinein, pfeffere und gare alles zugedeckt {{time:5}}.",
+        "es": "Vierte {{qty:eggs}} huevos batidos, desmenuza {{qty:feta}} de feta, añade pimienta y cuece tapado {{time:5}}.",
+        "fr": "Versez {{qty:eggs}} œufs battus, émiettez {{qty:feta}} de feta, poivrez et laissez cuire à couvert {{time:5}}."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

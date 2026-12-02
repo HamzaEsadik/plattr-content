@@ -1,0 +1,63 @@
+{
+  "id": "hummus-veggie-box",
+  "title": {
+    "en": "Hummus and vegetable box",
+    "de": "Hummus-Gemüse-Box",
+    "es": "Táper de hummus y verduras",
+    "fr": "Boîte houmous et légumes"
+  },
+  "summary": {
+    "en": "Vegan dipping box with crunchy vegetables and rice cakes.",
+    "de": "Vegane Dip-Box mit knackigem Gemüse und Reiswaffeln.",
+    "es": "Táper vegano para mojar, con verduras crujientes y tortitas de arroz.",
+    "fr": "Boîte végane à tremper, légumes croquants et galettes de riz."
+  },
+  "slots": [
+    "lunchbox",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "middle-eastern",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "hummus",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice-cakes",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:carrots}} carrots, {{qty:cucumber}} cucumber and {{qty:red-pepper}} pepper into sticks and pack with {{qty:hummus}} hummus and {{qty:rice-cakes}} rice cakes.",
+        "de": "Schneide {{qty:carrots}} Karotten, {{qty:cucumber}} Gurke und {{qty:red-pepper}} Paprika in Sticks und packe sie mit {{qty:hummus}} Hummus und {{qty:rice-cakes}} Reiswaffeln ein.",
+        "es": "Corta {{qty:carrots}} zanahorias, {{qty:cucumber}} pepino y {{qty:red-pepper}} pimiento en bastones y guárdalos con {{qty:hummus}} de hummus y {{qty:rice-cakes}} tortitas de arroz.",
+        "fr": "Coupez {{qty:carrots}} carottes, {{qty:cucumber}} concombre et {{qty:red-pepper}} poivron en bâtonnets et emballez avec {{qty:hummus}} de houmous et {{qty:rice-cakes}} galettes de riz."
+      }
+    }
+  ],
+  "version": 1
+}

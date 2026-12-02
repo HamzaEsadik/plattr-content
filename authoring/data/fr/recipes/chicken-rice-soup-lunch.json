@@ -1,0 +1,92 @@
+{
+  "id": "chicken-rice-soup-lunch",
+  "title": {
+    "en": "Lemon chicken and rice soup",
+    "de": "Zitronen-Hühnersuppe mit Reis",
+    "es": "Sopa de pollo y arroz al limón",
+    "fr": "Soupe de poulet au riz et citron"
+  },
+  "summary": {
+    "en": "Light, gluten-free and warming.",
+    "de": "Leicht, glutenfrei und wärmend.",
+    "es": "Ligera, sin gluten y reconfortante.",
+    "fr": "Légère, sans gluten et réconfortante."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "rice",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:chicken-breast}} chicken, {{qty:carrots}} diced carrot and {{qty:celery}} celery in 800 ml water with {{qty:stock-cubes}} stock cube for {{time:12}}. Remove and shred the chicken.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchen, {{qty:carrots}} gewürfelte Karotte und {{qty:celery}} Sellerie in 800 ml Wasser mit {{qty:stock-cubes}} Brühwürfel {{time:12}}. Das Hähnchen herausnehmen und zerzupfen.",
+        "es": "Cuece {{qty:chicken-breast}} de pollo, {{qty:carrots}} zanahoria en dados y {{qty:celery}} de apio en 800 ml de agua con {{qty:stock-cubes}} pastilla de caldo {{time:12}}. Saca el pollo y desmenúzalo.",
+        "fr": "Faites pocher {{qty:chicken-breast}} de poulet, {{qty:carrots}} carotte en dés et {{qty:celery}} de céleri dans 800 ml d’eau avec {{qty:stock-cubes}} cube de bouillon {{time:12}}. Retirez et effilochez le poulet."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Add {{qty:rice}} rice and cook for {{time:12}}. Return the chicken and add the juice of {{qty:lemon}} lemon and {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:rice}} Reis dazu und gare ihn {{time:12}}. Gib das Hähnchen zurück und würze mit dem Saft von {{qty:lemon}} Zitrone und {{qty:parsley}} Petersilie.",
+        "es": "Añade {{qty:rice}} de arroz y cuece {{time:12}}. Devuelve el pollo y añade el zumo de {{qty:lemon}} limón y {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez {{qty:rice}} de riz et faites cuire {{time:12}}. Remettez le poulet, puis ajoutez le jus de {{qty:lemon}} citron et {{qty:parsley}} de persil."
+      },
+      "timerMin": 12
+    }
+  ],
+  "version": 1
+}

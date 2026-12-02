@@ -1,0 +1,90 @@
+{
+  "id": "salmon-cauliflower-mash",
+  "title": {
+    "en": "Salmon with cauliflower mash and green beans",
+    "de": "Lachs mit Blumenkohlpüree und grünen Bohnen",
+    "es": "Salmón con puré de coliflor y judías verdes",
+    "fr": "Saumon, purée de chou-fleur et haricots verts"
+  },
+  "summary": {
+    "en": "Keto and gluten-free, and still a proper dinner.",
+    "de": "Ketogeeignet, glutenfrei und trotzdem ein richtiges Abendessen.",
+    "es": "Cetogénico, sin gluten y una cena completa.",
+    "fr": "Céto, sans gluten et un vrai dîner."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "salmon-fillet",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "cauliflower",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:cauliflower}} cauliflower florets for {{time:10}} and blend with {{qty:butter}} butter, {{qty:cream}} cream and salt.",
+        "de": "Gare {{qty:cauliflower}} Blumenkohlröschen {{time:10}} und püriere sie mit {{qty:butter}} Butter, {{qty:cream}} Sahne und Salz.",
+        "es": "Cuece {{qty:cauliflower}} coliflor en ramitos {{time:10}} y tritúrala con {{qty:butter}} de mantequilla, {{qty:cream}} de nata y sal.",
+        "fr": "Faites cuire {{qty:cauliflower}} chou-fleur en fleurettes {{time:10}} et mixez avec {{qty:butter}} de beurre, {{qty:cream}} de crème et du sel."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:green-beans}} beans for {{time:7}}. Fry {{qty:salmon-fillet}} salmon for {{time:4}} on each side and finish with {{qty:lemon}} lemon and pepper.",
+        "de": "Gare {{qty:green-beans}} Bohnen {{time:7}}. Brate {{qty:salmon-fillet}} Lachs {{time:4}} pro Seite und beträufle ihn mit {{qty:lemon}} Zitrone, dazu Pfeffer.",
+        "es": "Hierve {{qty:green-beans}} de judías {{time:7}}. Fríe {{qty:salmon-fillet}} de salmón {{time:4}} por cada lado y termina con {{qty:lemon}} limón y pimienta.",
+        "fr": "Faites bouillir {{qty:green-beans}} de haricots {{time:7}}. Faites cuire {{qty:salmon-fillet}} de saumon {{time:4}} de chaque côté et terminez avec {{qty:lemon}} citron et du poivre."
+      },
+      "timerMin": 7
+    }
+  ],
+  "version": 1
+}

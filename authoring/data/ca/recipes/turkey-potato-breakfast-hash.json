@@ -1,0 +1,99 @@
+{
+  "id": "turkey-potato-breakfast-hash",
+  "title": {
+    "en": "Turkey and potato breakfast hash",
+    "de": "Frühstückspfanne mit Pute und Kartoffeln",
+    "es": "Salteado de desayuno con pavo y patata",
+    "fr": "Poêlée du matin à la dinde et aux pommes de terre"
+  },
+  "summary": {
+    "en": "High-protein, dairy-free and gluten-free, with a fried egg.",
+    "de": "Eiweißreich, laktose- und glutenfrei, mit Spiegelei.",
+    "es": "Rico en proteína, sin lactosa ni gluten, con huevo frito.",
+    "fr": "Riche en protéines, sans lactose ni gluten, avec un œuf au plat."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "turkey-mince",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:potatoes}} finely diced potatoes in {{qty:vegetable-oil}} oil for {{time:10}}.",
+        "de": "Brate {{qty:potatoes}} fein gewürfelte Kartoffeln in {{qty:vegetable-oil}} Öl {{time:10}}.",
+        "es": "Fríe {{qty:potatoes}} de patatas en dados pequeños en {{qty:vegetable-oil}} de aceite {{time:10}}.",
+        "fr": "Faites dorer {{qty:potatoes}} de pommes de terre en petits dés dans {{qty:vegetable-oil}} d’huile {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:turkey-mince}} turkey mince, {{qty:red-pepper}} pepper, {{qty:paprika}} paprika and salt and fry for {{time:6}}.",
+        "de": "Gib {{qty:turkey-mince}} Putenhack, {{qty:red-pepper}} Paprika, {{qty:paprika}} Paprikapulver und Salz dazu und brate alles {{time:6}}.",
+        "es": "Añade {{qty:turkey-mince}} de pavo picado, {{qty:red-pepper}} pimiento, {{qty:paprika}} de pimentón y sal y fríe {{time:6}}.",
+        "fr": "Ajoutez {{qty:turkey-mince}} de haché de dinde, {{qty:red-pepper}} poivron, {{qty:paprika}} de paprika et du sel, et faites revenir {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Make two hollows, crack in {{qty:eggs}} eggs, cover and cook for {{time:3}}. Top with {{qty:spring-onions}} spring onions.",
+        "de": "Drücke zwei Mulden hinein, schlage {{qty:eggs}} Eier hinein, decke die Pfanne ab und gare sie {{time:3}}. Mit {{qty:spring-onions}} Frühlingszwiebeln bestreuen.",
+        "es": "Haz dos huecos, casca {{qty:eggs}} huevos, tapa y cuece {{time:3}}. Termina con {{qty:spring-onions}} de cebolleta.",
+        "fr": "Creusez deux puits, cassez-y {{qty:eggs}} œufs, couvrez et laissez cuire {{time:3}}. Parsemez de {{qty:spring-onions}} d’oignons nouveaux."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

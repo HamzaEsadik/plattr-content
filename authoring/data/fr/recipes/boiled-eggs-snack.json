@@ -1,0 +1,56 @@
+{
+  "id": "boiled-eggs-snack",
+  "title": {
+    "en": "Boiled eggs with paprika salt",
+    "de": "Gekochte Eier mit Paprikasalz",
+    "es": "Huevos cocidos con sal de pimentón",
+    "fr": "Œufs durs au sel paprika"
+  },
+  "summary": {
+    "en": "A keto, gluten-free snack to keep in the fridge.",
+    "de": "Ein ketogeeigneter, glutenfreier Snack für den Kühlschrank.",
+    "es": "Un snack cetogénico y sin gluten para tener en la nevera.",
+    "fr": "Un en-cas céto et sans gluten à garder au frais."
+  },
+  "slots": [
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 2,
+  "totalMin": 12,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:9}}, cool in cold water and peel. Serve with {{qty:paprika}} paprika mixed with salt.",
+        "de": "Koche {{qty:eggs}} Eier {{time:9}}, schrecke sie kalt ab und schäle sie. Serviere sie mit {{qty:paprika}} Paprikapulver, gemischt mit Salz.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:9}}, enfríalos en agua fría y pélalos. Sírvelos con {{qty:paprika}} de pimentón mezclado con sal.",
+        "fr": "Faites cuire {{qty:eggs}} œufs {{time:9}}, refroidissez-les à l’eau froide et écalez-les. Servez avec {{qty:paprika}} de paprika mélangé au sel."
+      },
+      "timerMin": 9
+    }
+  ],
+  "version": 1
+}

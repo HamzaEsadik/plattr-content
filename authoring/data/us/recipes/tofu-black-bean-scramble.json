@@ -1,0 +1,91 @@
+{
+  "id": "tofu-black-bean-scramble",
+  "title": {
+    "en": "High-protein tofu and bean scramble",
+    "de": "Proteinreiche Tofu-Bohnen-Pfanne",
+    "es": "Revuelto proteico de tofu y alubias",
+    "fr": "Poêlée protéinée de tofu et haricots"
+  },
+  "summary": {
+    "en": "Vegan, gluten-free and filling: tofu, black beans and peppers.",
+    "de": "Vegan, glutenfrei und sättigend: Tofu, schwarze Bohnen und Paprika.",
+    "es": "Vegano, sin gluten y saciante: tofu, frijoles negros y pimiento.",
+    "fr": "Végan, sans gluten et rassasiant : tofu, haricots noirs et poivron."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tofu",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "black-beans",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "coriander",
+      "qty": 0.5,
+      "unit": "pcs",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:red-pepper}} diced pepper in {{qty:vegetable-oil}} oil for {{time:3}}, then crumble in {{qty:tofu}} tofu.",
+        "de": "Brate {{qty:red-pepper}} gewürfelte Paprika in {{qty:vegetable-oil}} Öl {{time:3}} und bröckle {{qty:tofu}} Tofu hinein.",
+        "es": "Fríe {{qty:red-pepper}} pimiento en dados en {{qty:vegetable-oil}} de aceite {{time:3}} y desmenuza {{qty:tofu}} de tofu encima.",
+        "fr": "Faites revenir {{qty:red-pepper}} poivron en dés dans {{qty:vegetable-oil}} d’huile {{time:3}}, puis émiettez {{qty:tofu}} de tofu."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Add {{qty:black-beans}} beans, {{qty:cumin}} cumin, {{qty:paprika}} paprika and salt and fry for {{time:5}}. Top with {{qty:coriander}} coriander.",
+        "de": "Gib {{qty:black-beans}} Bohnen, {{qty:cumin}} Kreuzkümmel, {{qty:paprika}} Paprikapulver und Salz dazu und brate alles {{time:5}}. Mit {{qty:coriander}} Koriander bestreuen.",
+        "es": "Añade {{qty:black-beans}} de frijoles, {{qty:cumin}} de comino, {{qty:paprika}} de pimentón y sal y saltea {{time:5}}. Decora con {{qty:coriander}} de cilantro.",
+        "fr": "Ajoutez {{qty:black-beans}} de haricots, {{qty:cumin}} de cumin, {{qty:paprika}} de paprika et du sel, et faites revenir {{time:5}}. Parsemez de {{qty:coriander}} de coriandre."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

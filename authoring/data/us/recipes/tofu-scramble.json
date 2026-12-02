@@ -1,0 +1,97 @@
+{
+  "id": "tofu-scramble",
+  "title": {
+    "en": "Tofu scramble with spinach",
+    "de": "Rührtofu mit Spinat",
+    "es": "Revuelto de tofu con espinacas",
+    "fr": "Brouillade de tofu aux épinards"
+  },
+  "summary": {
+    "en": "A vegan scramble with tomatoes and spinach, seasoned like eggs.",
+    "de": "Veganes Rührei-Gefühl mit Tomaten und Spinat.",
+    "es": "Un revuelto vegano con tomate y espinacas.",
+    "fr": "Une brouillade végane aux tomates et épinards."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 12,
+  "totalMin": 12,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tofu",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Crumble {{qty:tofu}} tofu with a fork and slice {{qty:spring-onions}} spring onions.",
+        "de": "Zerdrücke {{qty:tofu}} Tofu mit einer Gabel und schneide {{qty:spring-onions}} Frühlingszwiebeln in Ringe.",
+        "es": "Desmenuza {{qty:tofu}} de tofu con un tenedor y corta {{qty:spring-onions}} de cebolleta.",
+        "fr": "Émiettez {{qty:tofu}} de tofu à la fourchette et émincez {{qty:spring-onions}} d’oignons nouveaux."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry the tofu in {{qty:vegetable-oil}} oil with {{qty:paprika}} paprika, salt and pepper for {{time:5}}.",
+        "de": "Brate den Tofu in {{qty:vegetable-oil}} Öl mit {{qty:paprika}} Paprikapulver, Salz und Pfeffer {{time:5}}.",
+        "es": "Saltea el tofu en {{qty:vegetable-oil}} de aceite con {{qty:paprika}} de pimentón, sal y pimienta durante {{time:5}}.",
+        "fr": "Faites sauter le tofu dans {{qty:vegetable-oil}} d’huile avec {{qty:paprika}} de paprika, sel et poivre pendant {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:cherry-tomatoes}} halved tomatoes, {{qty:baby-spinach}} spinach and the spring onions and stir until the spinach wilts.",
+        "de": "Gib {{qty:cherry-tomatoes}} halbierte Tomaten, {{qty:baby-spinach}} Spinat und die Frühlingszwiebeln dazu und rühre, bis der Spinat zusammenfällt.",
+        "es": "Añade {{qty:cherry-tomatoes}} de tomates partidos, {{qty:baby-spinach}} de espinacas y la cebolleta y remueve hasta que las espinacas se ablanden.",
+        "fr": "Ajoutez {{qty:cherry-tomatoes}} de tomates coupées en deux, {{qty:baby-spinach}} d’épinards et les oignons, et remuez jusqu’à ce que les épinards tombent."
+      }
+    }
+  ],
+  "version": 1
+}

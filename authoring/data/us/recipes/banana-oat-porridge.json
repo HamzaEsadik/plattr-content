@@ -1,0 +1,75 @@
+{
+  "id": "banana-oat-porridge",
+  "title": {
+    "en": "Banana porridge with peanut butter",
+    "de": "Bananen-Porridge mit Erdnussbutter",
+    "es": "Porridge de plátano con crema de cacahuete",
+    "fr": "Porridge banane et beurre de cacahuète"
+  },
+  "summary": {
+    "en": "Warm, creamy oats with banana and a spoon of peanut butter.",
+    "de": "Warme, cremige Haferflocken mit Banane und einem Löffel Erdnussbutter.",
+    "es": "Avena caliente y cremosa con plátano y una cucharada de crema de cacahuete.",
+    "fr": "Avoine chaude et crémeuse, banane et une cuillère de beurre de cacahuète."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 8,
+  "totalMin": 8,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "oats",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "bananas",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "peanut-butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:oats}} oats and {{qty:milk}} milk to the boil and simmer for {{time:5}}, stirring.",
+        "de": "Bringe {{qty:oats}} Haferflocken und {{qty:milk}} Milch zum Kochen und köchle sie unter Rühren {{time:5}}.",
+        "es": "Lleva a ebullición {{qty:oats}} de avena y {{qty:milk}} de leche y cuece {{time:5}} sin dejar de remover.",
+        "fr": "Portez à ébullition {{qty:oats}} d’avoine et {{qty:milk}} de lait, puis laissez cuire {{time:5}} en remuant."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Slice {{qty:bananas}} banana and serve on the porridge with {{qty:peanut-butter}} peanut butter and {{qty:cinnamon}} cinnamon.",
+        "de": "Schneide {{qty:bananas}} Banane in Scheiben und serviere sie mit {{qty:peanut-butter}} Erdnussbutter und {{qty:cinnamon}} Zimt auf dem Porridge.",
+        "es": "Corta {{qty:bananas}} plátano en rodajas y sírvelo sobre el porridge con {{qty:peanut-butter}} de crema de cacahuete y {{qty:cinnamon}} de canela.",
+        "fr": "Coupez {{qty:bananas}} banane en rondelles et servez sur le porridge avec {{qty:peanut-butter}} de beurre de cacahuète et {{qty:cinnamon}} de cannelle."
+      }
+    }
+  ],
+  "version": 1
+}

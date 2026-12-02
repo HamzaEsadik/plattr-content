@@ -1,0 +1,128 @@
+{
+  "id": "spaghetti-bolognese",
+  "title": {
+    "en": "Spaghetti Bolognese",
+    "de": "Spaghetti Bolognese",
+    "es": "Espaguetis a la boloñesa",
+    "fr": "Spaghettis bolognaise"
+  },
+  "summary": {
+    "en": "The family classic, with carrots hidden in the sauce.",
+    "de": "Der Familienklassiker, mit Karotten in der Soße.",
+    "es": "El clásico familiar, con zanahoria escondida en la salsa.",
+    "fr": "Le classique familial, avec des carottes cachées dans la sauce."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly",
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "spaghetti",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "minced-beef",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parmesan",
+      "qty": 30,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion, {{qty:carrots}} grated carrots and {{qty:garlic}} garlic in {{qty:olive-oil}} oil for {{time:5}}.",
+        "de": "Brate {{qty:onion}} Zwiebel, {{qty:carrots}} geriebene Karotten und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl {{time:5}}.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:carrots}} zanahorias ralladas y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite durante {{time:5}}.",
+        "fr": "Faites revenir {{qty:onion}} oignon, {{qty:carrots}} carottes râpées et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile pendant {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:minced-beef}} beef mince and brown it for {{time:6}}. Stir in {{qty:tomato-paste}} tomato purée.",
+        "de": "Gib {{qty:minced-beef}} Rinderhack dazu und brate es {{time:6}} krümelig. Rühre {{qty:tomato-paste}} Tomatenmark ein.",
+        "es": "Añade {{qty:minced-beef}} de carne picada y dórala {{time:6}}. Incorpora {{qty:tomato-paste}} de concentrado de tomate.",
+        "fr": "Ajoutez {{qty:minced-beef}} de bœuf haché et faites-le dorer {{time:6}}. Incorporez {{qty:tomato-paste}} de concentré de tomates."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:tomato-passata}} passata, add {{qty:dried-herbs}} herbs and salt and simmer for {{time:25}}.",
+        "de": "Gieße {{qty:tomato-passata}} passierte Tomaten an, würze mit {{qty:dried-herbs}} Kräutern und Salz und lass alles {{time:25}} köcheln.",
+        "es": "Vierte {{qty:tomato-passata}} de tomate triturado, añade {{qty:dried-herbs}} de hierbas y sal y cuece {{time:25}}.",
+        "fr": "Versez {{qty:tomato-passata}} de coulis, ajoutez {{qty:dried-herbs}} d’herbes et du sel et laissez mijoter {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Cook {{qty:spaghetti}} spaghetti for {{time:9}} and serve with the sauce and {{qty:parmesan}} parmesan.",
+        "de": "Koche {{qty:spaghetti}} Spaghetti {{time:9}} und serviere sie mit der Soße und {{qty:parmesan}} Parmesan.",
+        "es": "Cuece {{qty:spaghetti}} de espaguetis {{time:9}} y sírvelos con la salsa y {{qty:parmesan}} de parmesano.",
+        "fr": "Faites cuire {{qty:spaghetti}} de spaghettis {{time:9}} et servez avec la sauce et {{qty:parmesan}} de parmesan."
+      },
+      "timerMin": 9
+    }
+  ],
+  "version": 1
+}

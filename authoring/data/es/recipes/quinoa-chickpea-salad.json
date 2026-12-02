@@ -1,0 +1,95 @@
+{
+  "id": "quinoa-chickpea-salad",
+  "title": {
+    "en": "Quinoa and chickpea salad",
+    "de": "Quinoa-Kichererbsen-Salat",
+    "es": "Ensalada de quinoa y garbanzos",
+    "fr": "Salade de quinoa aux pois chiches"
+  },
+  "summary": {
+    "en": "Vegan, gluten-free and stays fresh for two days.",
+    "de": "Vegan, glutenfrei und zwei Tage frisch.",
+    "es": "Vegana, sin gluten y se conserva dos días.",
+    "fr": "Végane, sans gluten et se garde deux jours."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "quinoa",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 240,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "mint",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:quinoa}} quinoa for {{time:15}} and let it cool.",
+        "de": "Koche {{qty:quinoa}} Quinoa {{time:15}} und lass sie abkühlen.",
+        "es": "Cuece {{qty:quinoa}} de quinoa {{time:15}} y deja que se enfríe.",
+        "fr": "Faites cuire {{qty:quinoa}} de quinoa {{time:15}} et laissez refroidir."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:chickpeas}} chickpeas, {{qty:cucumber}} diced cucumber, {{qty:cherry-tomatoes}} tomatoes, {{qty:parsley}} parsley and {{qty:mint}} mint. Dress with {{qty:olive-oil}} oil, the juice of {{qty:lemon}} lemon and salt.",
+        "de": "Mische sie mit {{qty:chickpeas}} Kichererbsen, {{qty:cucumber}} gewürfelter Gurke, {{qty:cherry-tomatoes}} Tomaten, {{qty:parsley}} Petersilie und {{qty:mint}} Minze. Mit {{qty:olive-oil}} Öl, dem Saft von {{qty:lemon}} Zitrone und Salz anmachen.",
+        "es": "Mézclala con {{qty:chickpeas}} de garbanzos, {{qty:cucumber}} pepino en dados, {{qty:cherry-tomatoes}} de tomates, {{qty:parsley}} de perejil y {{qty:mint}} de menta. Aliña con {{qty:olive-oil}} de aceite, el zumo de {{qty:lemon}} limón y sal.",
+        "fr": "Mélangez avec {{qty:chickpeas}} de pois chiches, {{qty:cucumber}} concombre en dés, {{qty:cherry-tomatoes}} de tomates, {{qty:parsley}} de persil et {{qty:mint}} de menthe. Assaisonnez avec {{qty:olive-oil}} d’huile, le jus de {{qty:lemon}} citron et du sel."
+      }
+    }
+  ],
+  "version": 1
+}

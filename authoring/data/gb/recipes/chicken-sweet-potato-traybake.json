@@ -1,0 +1,86 @@
+{
+  "id": "chicken-sweet-potato-traybake",
+  "title": {
+    "en": "Chicken and sweet potato traybake",
+    "de": "Hähnchen mit Süßkartoffeln vom Blech",
+    "es": "Pollo con boniato al horno",
+    "fr": "Poulet et patates douces au four"
+  },
+  "summary": {
+    "en": "Gluten- and dairy-free, with paprika and red onion.",
+    "de": "Gluten- und laktosefrei, mit Paprikapulver und roter Zwiebel.",
+    "es": "Sin gluten ni lactosa, con pimentón y cebolla morada.",
+    "fr": "Sans gluten ni lactose, au paprika et à l’oignon rouge."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "sweet-potato",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "red-onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "broccoli",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:sweet-potato}} sweet potato in chunks, {{qty:red-onion}} onions and {{qty:chicken-thighs}} chicken with {{qty:olive-oil}} oil, {{qty:paprika}} paprika and salt.",
+        "de": "Mische {{qty:sweet-potato}} Süßkartoffel in Stücken, {{qty:red-onion}} Zwiebeln und {{qty:chicken-thighs}} Hähnchen mit {{qty:olive-oil}} Öl, {{qty:paprika}} Paprikapulver und Salz.",
+        "es": "Mezcla {{qty:sweet-potato}} de boniato en trozos, {{qty:red-onion}} cebollas y {{qty:chicken-thighs}} de pollo con {{qty:olive-oil}} de aceite, {{qty:paprika}} de pimentón y sal.",
+        "fr": "Mélangez {{qty:sweet-potato}} de patate douce en morceaux, {{qty:red-onion}} oignons et {{qty:chicken-thighs}} de poulet avec {{qty:olive-oil}} d’huile, {{qty:paprika}} de paprika et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Roast at {{temp:200}} for {{time:20}}, add {{qty:broccoli}} broccoli and roast for {{time:12}}.",
+        "de": "Röste alles bei {{temp:200}} {{time:20}}, gib {{qty:broccoli}} Brokkoli dazu und röste {{time:12}} weiter.",
+        "es": "Asa a {{temp:200}} durante {{time:20}}, añade {{qty:broccoli}} de brócoli y asa {{time:12}} más.",
+        "fr": "Rôtissez à {{temp:200}} pendant {{time:20}}, ajoutez {{qty:broccoli}} de brocoli et poursuivez {{time:12}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

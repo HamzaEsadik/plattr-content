@@ -1,0 +1,95 @@
+{
+  "id": "egg-fried-rice",
+  "title": {
+    "en": "Vegetable egg fried rice",
+    "de": "Gebratener Reis mit Ei und Gemüse",
+    "es": "Arroz frito con huevo y verduras",
+    "fr": "Riz sauté aux œufs et légumes"
+  },
+  "summary": {
+    "en": "Best with yesterday’s rice; ready in fifteen minutes.",
+    "de": "Am besten mit Reis vom Vortag; in fünfzehn Minuten fertig.",
+    "es": "Mejor con arroz del día anterior; listo en quince minutos.",
+    "fr": "Idéal avec le riz de la veille ; prêt en quinze minutes."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice and let it cool, ideally the day before.",
+        "de": "Koche {{qty:rice}} Reis und lass ihn abkühlen, am besten am Vortag.",
+        "es": "Cuece {{qty:rice}} de arroz y déjalo enfriar, mejor el día anterior.",
+        "fr": "Faites cuire {{qty:rice}} de riz et laissez-le refroidir, idéalement la veille."
+      }
+    },
+    {
+      "text": {
+        "en": "Stir-fry {{qty:carrots}} diced carrots and {{qty:frozen-peas}} peas in {{qty:vegetable-oil}} oil for {{time:4}}. Push aside and scramble {{qty:eggs}} eggs.",
+        "de": "Brate {{qty:carrots}} gewürfelte Karotten und {{qty:frozen-peas}} Erbsen in {{qty:vegetable-oil}} Öl {{time:4}}. Schiebe sie zur Seite und stocke {{qty:eggs}} Eier als Rührei.",
+        "es": "Saltea {{qty:carrots}} zanahorias en dados y {{qty:frozen-peas}} de guisantes en {{qty:vegetable-oil}} de aceite {{time:4}}. Apártalas y haz un revuelto con {{qty:eggs}} huevos.",
+        "fr": "Faites sauter {{qty:carrots}} carottes en dés et {{qty:frozen-peas}} de petits pois dans {{qty:vegetable-oil}} d’huile {{time:4}}. Poussez-les sur le côté et brouillez {{qty:eggs}} œufs."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Add the rice and {{qty:soy-sauce}} soy sauce and fry for {{time:4}}. Top with {{qty:spring-onions}} spring onions.",
+        "de": "Gib den Reis und {{qty:soy-sauce}} Sojasauce dazu und brate alles {{time:4}}. Mit {{qty:spring-onions}} Frühlingszwiebeln bestreuen.",
+        "es": "Añade el arroz y {{qty:soy-sauce}} de salsa de soja y saltea {{time:4}}. Termina con {{qty:spring-onions}} de cebolleta.",
+        "fr": "Ajoutez le riz et {{qty:soy-sauce}} de sauce soja et faites sauter {{time:4}}. Parsemez de {{qty:spring-onions}} d’oignons nouveaux."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,89 @@
+{
+  "id": "turkey-steak-mediterranean-veg",
+  "title": {
+    "en": "Turkey steaks with Mediterranean vegetables",
+    "de": "Putensteaks mit Mittelmeergemüse",
+    "es": "Filetes de pavo con verduras mediterráneas",
+    "fr": "Escalopes de dinde aux légumes du soleil"
+  },
+  "summary": {
+    "en": "Lean, keto-friendly and dairy-free.",
+    "de": "Mager, ketogeeignet und laktosefrei.",
+    "es": "Magro, apto para dieta cetogénica y sin lactosa.",
+    "fr": "Maigre, compatible céto et sans lactose."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "turkey-steaks",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "aubergine",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:aubergine}} diced aubergine and {{qty:courgette}} courgettes in two thirds of {{qty:olive-oil}} oil for {{time:10}}. Add {{qty:cherry-tomatoes}} tomatoes, {{qty:garlic}} garlic, {{qty:dried-herbs}} herbs and salt.",
+        "de": "Brate {{qty:aubergine}} gewürfelte Aubergine und {{qty:courgette}} Zucchini in zwei Dritteln von {{qty:olive-oil}} Öl {{time:10}}. Gib {{qty:cherry-tomatoes}} Tomaten, {{qty:garlic}} Knoblauch, {{qty:dried-herbs}} Kräuter und Salz dazu.",
+        "es": "Fríe {{qty:aubergine}} berenjena y {{qty:courgette}} calabacines en dados en dos tercios de {{qty:olive-oil}} de aceite {{time:10}}. Añade {{qty:cherry-tomatoes}} de tomates, {{qty:garlic}} ajo, {{qty:dried-herbs}} de hierbas y sal.",
+        "fr": "Faites revenir {{qty:aubergine}} aubergine et {{qty:courgette}} courgettes en dés dans les deux tiers de {{qty:olive-oil}} d’huile {{time:10}}. Ajoutez {{qty:cherry-tomatoes}} de tomates, {{qty:garlic}} ail, {{qty:dried-herbs}} d’herbes et du sel."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:turkey-steaks}} turkey steaks in the rest of the oil for {{time:4}} on each side and serve on the vegetables.",
+        "de": "Brate {{qty:turkey-steaks}} Putensteaks im restlichen Öl {{time:4}} pro Seite und serviere sie auf dem Gemüse.",
+        "es": "Fríe {{qty:turkey-steaks}} de filetes de pavo en el resto del aceite {{time:4}} por cada lado y sírvelos sobre las verduras.",
+        "fr": "Faites cuire {{qty:turkey-steaks}} d’escalopes de dinde dans le reste d’huile {{time:4}} de chaque côté et servez sur les légumes."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

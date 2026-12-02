@@ -1,0 +1,68 @@
+{
+  "id": "skyr-berry-bowl",
+  "title": {
+    "en": "Skyr berry bowl",
+    "de": "Skyr-Beeren-Bowl",
+    "es": "Bol de skyr con frutos rojos",
+    "fr": "Bol de skyr aux fruits rouges"
+  },
+  "summary": {
+    "en": "Thick skyr, berries and seeds: high protein in five minutes.",
+    "de": "Cremiger Skyr mit Beeren und Kernen: viel Eiweiß in fünf Minuten.",
+    "es": "Skyr cremoso con frutos rojos y semillas: mucha proteína en cinco minutos.",
+    "fr": "Skyr onctueux, fruits rouges et graines : plein de protéines en cinq minutes."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "nordic",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "skyr",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "sunflower-seeds",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Thaw {{qty:frozen-berries}} berries for a few minutes or warm them briefly in a pan.",
+        "de": "Lass {{qty:frozen-berries}} Beeren kurz antauen oder erwärme sie kurz in einer Pfanne.",
+        "es": "Deja descongelar {{qty:frozen-berries}} de frutos rojos unos minutos o caliéntalos brevemente en una sartén.",
+        "fr": "Laissez décongeler {{qty:frozen-berries}} de fruits rouges quelques minutes ou réchauffez-les brièvement à la poêle."
+      }
+    },
+    {
+      "text": {
+        "en": "Divide {{qty:skyr}} skyr between two bowls, top with the berries, {{qty:sunflower-seeds}} seeds and {{qty:honey}} honey.",
+        "de": "Verteile {{qty:skyr}} Skyr auf zwei Schalen und gib die Beeren, {{qty:sunflower-seeds}} Kerne und {{qty:honey}} Honig darauf.",
+        "es": "Reparte {{qty:skyr}} de skyr en dos boles y cubre con los frutos rojos, {{qty:sunflower-seeds}} de pipas y {{qty:honey}} de miel.",
+        "fr": "Répartissez {{qty:skyr}} de skyr dans deux bols, ajoutez les fruits, {{qty:sunflower-seeds}} de graines et {{qty:honey}} de miel."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,69 @@
+{
+  "id": "frozen-yogurt-berry-bark",
+  "title": {
+    "en": "Frozen yoghurt berry bark",
+    "de": "Gefrorene Joghurt-Beeren-Tafel",
+    "es": "Láminas de yogur helado con frutos rojos",
+    "fr": "Écorces de yaourt glacé aux fruits rouges"
+  },
+  "summary": {
+    "en": "A cool snack made from Greek yoghurt and berries.",
+    "de": "Ein kühler Snack aus griechischem Joghurt und Beeren.",
+    "es": "Un snack fresco de yogur griego y frutos rojos.",
+    "fr": "Un en-cas frais au yaourt à la grecque et aux fruits rouges."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 130,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "greek-yogurt",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "honey",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "almonds",
+      "qty": 30,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Stir {{qty:honey}} honey into {{qty:greek-yogurt}} yoghurt and spread on a lined tray about 1 cm thick.",
+        "de": "Rühre {{qty:honey}} Honig unter {{qty:greek-yogurt}} Joghurt und streiche ihn etwa 1 cm dick auf ein mit Backpapier belegtes Blech.",
+        "es": "Mezcla {{qty:honey}} de miel con {{qty:greek-yogurt}} de yogur y extiéndelo en una bandeja con papel, de 1 cm de grosor.",
+        "fr": "Mélangez {{qty:honey}} de miel avec {{qty:greek-yogurt}} de yaourt et étalez sur une plaque recouverte de papier, sur environ 1 cm."
+      }
+    },
+    {
+      "text": {
+        "en": "Scatter over {{qty:frozen-berries}} berries and {{qty:almonds}} chopped almonds and freeze for {{time:120}}. Break into pieces.",
+        "de": "Streue {{qty:frozen-berries}} Beeren und {{qty:almonds}} gehackte Mandeln darüber und friere alles {{time:120}} ein. In Stücke brechen.",
+        "es": "Esparce {{qty:frozen-berries}} de frutos rojos y {{qty:almonds}} de almendras picadas y congela {{time:120}}. Rómpelo en trozos.",
+        "fr": "Parsemez de {{qty:frozen-berries}} de fruits rouges et {{qty:almonds}} d’amandes concassées et congelez {{time:120}}. Cassez en morceaux."
+      },
+      "timerMin": 120
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,87 @@
+{
+  "id": "tuna-avocado-salad",
+  "title": {
+    "en": "Tuna, egg and avocado salad",
+    "de": "Thunfisch-Ei-Avocado-Salat",
+    "es": "Ensalada de atún, huevo y aguacate",
+    "fr": "Salade thon, œuf et avocat"
+  },
+  "summary": {
+    "en": "Keto, gluten-free and dairy-free.",
+    "de": "Ketogeeignet, glutenfrei und laktosefrei.",
+    "es": "Cetogénica, sin gluten y sin lactosa.",
+    "fr": "Céto, sans gluten et sans lactose."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tuna",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "avocado",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:9}}, cool and quarter.",
+        "de": "Koche {{qty:eggs}} Eier {{time:9}}, schrecke sie ab und viertle sie.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:9}}, enfríalos y córtalos en cuartos.",
+        "fr": "Faites cuire {{qty:eggs}} œufs {{time:9}}, refroidissez-les et coupez-les en quartiers."
+      },
+      "timerMin": 9
+    },
+    {
+      "text": {
+        "en": "Toss {{qty:lettuce}} lettuce, {{qty:cucumber}} cucumber, {{qty:avocado}} avocado and {{qty:tuna}} tuna with {{qty:olive-oil}} oil, the juice of {{qty:lemon}} lemon and salt. Add the eggs.",
+        "de": "Mische {{qty:lettuce}} Salat, {{qty:cucumber}} Gurke, {{qty:avocado}} Avocado und {{qty:tuna}} Thunfisch mit {{qty:olive-oil}} Öl, dem Saft von {{qty:lemon}} Zitrone und Salz. Die Eier dazugeben.",
+        "es": "Mezcla {{qty:lettuce}} lechuga, {{qty:cucumber}} pepino, {{qty:avocado}} aguacate y {{qty:tuna}} de atún con {{qty:olive-oil}} de aceite, el zumo de {{qty:lemon}} limón y sal. Añade los huevos.",
+        "fr": "Mélangez {{qty:lettuce}} laitue, {{qty:cucumber}} concombre, {{qty:avocado}} avocat et {{qty:tuna}} de thon avec {{qty:olive-oil}} d’huile, le jus de {{qty:lemon}} citron et du sel. Ajoutez les œufs."
+      }
+    }
+  ],
+  "version": 1
+}

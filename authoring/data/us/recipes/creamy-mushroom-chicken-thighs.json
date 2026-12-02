@@ -1,0 +1,89 @@
+{
+  "id": "creamy-mushroom-chicken-thighs",
+  "title": {
+    "en": "Chicken thighs in creamy mushroom sauce",
+    "de": "Hähnchenschenkel in Champignonrahm",
+    "es": "Contramuslos en salsa cremosa de champiñones",
+    "fr": "Hauts de cuisse sauce crème-champignons"
+  },
+  "summary": {
+    "en": "Keto and gluten-free, serve with a green salad.",
+    "de": "Ketogeeignet und glutenfrei, dazu grüner Salat.",
+    "es": "Cetogénico y sin gluten; sírvelo con ensalada verde.",
+    "fr": "Céto et sans gluten, à servir avec une salade verte."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-thighs}} chicken and brown in {{qty:butter}} butter for {{time:6}} on each side. Set aside.",
+        "de": "Würze {{qty:chicken-thighs}} Hähnchen und brate es in {{qty:butter}} Butter {{time:6}} pro Seite an. Herausnehmen.",
+        "es": "Salpimienta {{qty:chicken-thighs}} de pollo y dóralo en {{qty:butter}} de mantequilla {{time:6}} por cada lado. Resérvalo.",
+        "fr": "Assaisonnez {{qty:chicken-thighs}} de poulet et faites-le dorer dans {{qty:butter}} de beurre {{time:6}} de chaque côté. Réservez."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:mushrooms}} mushrooms and {{qty:garlic}} garlic for {{time:5}}. Add {{qty:cream}} cream, the chicken and {{qty:baby-spinach}} spinach and simmer for {{time:8}}.",
+        "de": "Brate {{qty:mushrooms}} Champignons und {{qty:garlic}} Knoblauch {{time:5}}. Gib {{qty:cream}} Sahne, das Hähnchen und {{qty:baby-spinach}} Spinat dazu und lass alles {{time:8}} köcheln.",
+        "es": "Sofríe {{qty:mushrooms}} de champiñones y {{qty:garlic}} ajo {{time:5}}. Añade {{qty:cream}} de nata, el pollo y {{qty:baby-spinach}} de espinacas y cuece {{time:8}}.",
+        "fr": "Faites revenir {{qty:mushrooms}} de champignons et {{qty:garlic}} ail {{time:5}}. Ajoutez {{qty:cream}} de crème, le poulet et {{qty:baby-spinach}} d’épinards et laissez mijoter {{time:8}}."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,103 @@
+{
+  "id": "pumpkin-coconut-soup",
+  "title": {
+    "en": "Pumpkin and coconut soup",
+    "de": "Kürbis-Kokos-Suppe",
+    "es": "Crema de calabaza y coco",
+    "fr": "Velouté de potimarron au coco"
+  },
+  "summary": {
+    "en": "Hokkaido pumpkin with ginger and coconut, no peeling needed.",
+    "de": "Hokkaido-Kürbis mit Ingwer und Kokos, ganz ohne Schälen.",
+    "es": "Calabaza Hokkaido con jengibre y coco, sin pelar.",
+    "fr": "Potimarron au gingembre et au coco, sans épluchage."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "pumpkin",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sunflower-seeds",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion and {{qty:ginger}} ginger in {{qty:vegetable-oil}} oil. Add {{qty:pumpkin}} diced pumpkin, 800 ml water and {{qty:stock-cubes}} stock cubes.",
+        "de": "Dünste {{qty:onion}} Zwiebel und {{qty:ginger}} Ingwer in {{qty:vegetable-oil}} Öl an. Gib {{qty:pumpkin}} gewürfelten Kürbis, 800 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:ginger}} de jengibre en {{qty:vegetable-oil}} de aceite. Añade {{qty:pumpkin}} de calabaza en dados, 800 ml de agua y {{qty:stock-cubes}} pastillas de caldo.",
+        "fr": "Faites fondre {{qty:onion}} oignon et {{qty:ginger}} de gingembre dans {{qty:vegetable-oil}} d’huile. Ajoutez {{qty:pumpkin}} de potimarron en dés, 800 ml d’eau et {{qty:stock-cubes}} cubes de bouillon."
+      }
+    },
+    {
+      "text": {
+        "en": "Simmer for {{time:20}}, add {{qty:coconut-milk}} coconut milk and blend smooth.",
+        "de": "Lass alles {{time:20}} köcheln, gib {{qty:coconut-milk}} Kokosmilch dazu und püriere die Suppe fein.",
+        "es": "Cuece {{time:20}}, añade {{qty:coconut-milk}} de leche de coco y tritura hasta que quede fina.",
+        "fr": "Laissez mijoter {{time:20}}, ajoutez {{qty:coconut-milk}} de lait de coco et mixez finement."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Toast {{qty:sunflower-seeds}} seeds in a dry pan and scatter over.",
+        "de": "Röste {{qty:sunflower-seeds}} Kerne in einer trockenen Pfanne und streue sie darüber.",
+        "es": "Tuesta {{qty:sunflower-seeds}} de pipas en una sartén sin aceite y espárcelas por encima.",
+        "fr": "Faites griller {{qty:sunflower-seeds}} de graines à sec et parsemez-en le velouté."
+      }
+    }
+  ],
+  "version": 1
+}

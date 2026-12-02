@@ -1,0 +1,100 @@
+{
+  "id": "potato-ham-gratin",
+  "title": {
+    "en": "Potato gratin with ham",
+    "de": "Kartoffelgratin mit Schinken",
+    "es": "Gratén de patata con jamón",
+    "fr": "Gratin de pommes de terre au jambon"
+  },
+  "summary": {
+    "en": "Thin potato slices baked in cream with ham and cheese.",
+    "de": "Dünne Kartoffelscheiben, in Sahne mit Schinken und Käse gebacken.",
+    "es": "Láminas de patata horneadas en nata con jamón y queso.",
+    "fr": "Fines tranches de pommes de terre cuites à la crème, jambon et fromage."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:potatoes}} potatoes thinly and layer them in a dish with {{qty:ham}} diced ham.",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln in dünne Scheiben und schichte sie mit {{qty:ham}} gewürfeltem Schinken in eine Form.",
+        "es": "Corta {{qty:potatoes}} de patatas en láminas finas y colócalas en una fuente con {{qty:ham}} de jamón en dados.",
+        "fr": "Coupez {{qty:potatoes}} de pommes de terre en fines tranches et disposez-les dans un plat avec {{qty:ham}} de jambon en dés."
+      }
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:cream}} cream and {{qty:milk}} milk with {{qty:garlic}} garlic, salt and pepper and pour over.",
+        "de": "Erwärme {{qty:cream}} Sahne und {{qty:milk}} Milch mit {{qty:garlic}} Knoblauch, Salz und Pfeffer und gieße alles darüber.",
+        "es": "Calienta {{qty:cream}} de nata y {{qty:milk}} de leche con {{qty:garlic}} ajo, sal y pimienta y viértelo por encima.",
+        "fr": "Faites chauffer {{qty:cream}} de crème et {{qty:milk}} de lait avec {{qty:garlic}} ail, sel et poivre, et versez sur les pommes de terre."
+      }
+    },
+    {
+      "text": {
+        "en": "Top with {{qty:grated-cheese}} cheese and bake at {{temp:180}} for {{time:45}}.",
+        "de": "Bestreue alles mit {{qty:grated-cheese}} Käse und backe es bei {{temp:180}} {{time:45}}.",
+        "es": "Cubre con {{qty:grated-cheese}} de queso y hornea a {{temp:180}} durante {{time:45}}.",
+        "fr": "Parsemez de {{qty:grated-cheese}} de fromage et enfournez à {{temp:180}} pendant {{time:45}}."
+      },
+      "timerMin": 45,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

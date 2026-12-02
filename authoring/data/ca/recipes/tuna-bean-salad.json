@@ -1,0 +1,91 @@
+{
+  "id": "tuna-bean-salad",
+  "title": {
+    "en": "Tuna and white bean salad",
+    "de": "Thunfisch-Bohnen-Salat",
+    "es": "Ensalada de atún y alubias blancas",
+    "fr": "Salade de thon aux haricots blancs"
+  },
+  "summary": {
+    "en": "No cooking, high protein, packs well.",
+    "de": "Ohne Kochen, eiweißreich, gut zum Mitnehmen.",
+    "es": "Sin cocinar, rica en proteína y fácil de llevar.",
+    "fr": "Sans cuisson, riche en protéines, facile à emporter."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "italian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tuna",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "white-beans",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "rocket",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:tuna}} tuna, {{qty:white-beans}} beans, {{qty:cherry-tomatoes}} halved tomatoes, {{qty:red-onion}} sliced onion and {{qty:parsley}} parsley.",
+        "de": "Mische {{qty:tuna}} Thunfisch, {{qty:white-beans}} Bohnen, {{qty:cherry-tomatoes}} halbierte Tomaten, {{qty:red-onion}} Zwiebel in Ringen und {{qty:parsley}} Petersilie.",
+        "es": "Mezcla {{qty:tuna}} de atún, {{qty:white-beans}} de alubias, {{qty:cherry-tomatoes}} de tomates partidos, {{qty:red-onion}} cebolla en aros y {{qty:parsley}} de perejil.",
+        "fr": "Mélangez {{qty:tuna}} de thon, {{qty:white-beans}} de haricots, {{qty:cherry-tomatoes}} de tomates coupées, {{qty:red-onion}} oignon émincé et {{qty:parsley}} de persil."
+      }
+    },
+    {
+      "text": {
+        "en": "Dress with {{qty:olive-oil}} oil, the juice of {{qty:lemon}} lemon and salt, and serve on {{qty:rocket}} rocket.",
+        "de": "Mache alles mit {{qty:olive-oil}} Öl, dem Saft von {{qty:lemon}} Zitrone und Salz an und serviere es auf {{qty:rocket}} Rucola.",
+        "es": "Aliña con {{qty:olive-oil}} de aceite, el zumo de {{qty:lemon}} limón y sal, y sirve sobre {{qty:rocket}} de rúcula.",
+        "fr": "Assaisonnez avec {{qty:olive-oil}} d’huile, le jus de {{qty:lemon}} citron et du sel, et servez sur {{qty:rocket}} de roquette."
+      }
+    }
+  ],
+  "version": 1
+}

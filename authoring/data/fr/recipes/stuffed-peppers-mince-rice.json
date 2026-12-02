@@ -1,0 +1,102 @@
+{
+  "id": "stuffed-peppers-mince-rice",
+  "title": {
+    "en": "Stuffed peppers with mince and rice",
+    "de": "Gefüllte Paprika mit Hack und Reis",
+    "es": "Pimientos rellenos de carne y arroz",
+    "fr": "Poivrons farcis à la viande et au riz"
+  },
+  "summary": {
+    "en": "Baked in tomato sauce, gluten-free and filling.",
+    "de": "In Tomatensoße gebacken, glutenfrei und sättigend.",
+    "es": "Horneados en salsa de tomate, sin gluten y saciantes.",
+    "fr": "Cuits au four dans une sauce tomate, sans gluten et copieux."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 55,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "red-pepper",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "rice",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice for {{time:12}}. Mix with {{qty:mixed-mince}} mince, {{qty:onion}} chopped onion, {{qty:paprika}} paprika and salt.",
+        "de": "Koche {{qty:rice}} Reis {{time:12}}. Mische ihn mit {{qty:mixed-mince}} Hackfleisch, {{qty:onion}} gehackter Zwiebel, {{qty:paprika}} Paprikapulver und Salz.",
+        "es": "Cuece {{qty:rice}} de arroz {{time:12}}. Mézclalo con {{qty:mixed-mince}} de carne picada, {{qty:onion}} cebolla picada, {{qty:paprika}} de pimentón y sal.",
+        "fr": "Faites cuire {{qty:rice}} de riz {{time:12}}. Mélangez avec {{qty:mixed-mince}} de viande hachée, {{qty:onion}} oignon haché, {{qty:paprika}} de paprika et du sel."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Halve {{qty:red-pepper}} peppers, fill them and set them in a dish on {{qty:tomato-passata}} passata.",
+        "de": "Halbiere {{qty:red-pepper}} Paprika, fülle sie und setze sie in einer Form auf {{qty:tomato-passata}} passierte Tomaten.",
+        "es": "Parte {{qty:red-pepper}} pimientos por la mitad, rellénalos y colócalos en una fuente sobre {{qty:tomato-passata}} de tomate.",
+        "fr": "Coupez {{qty:red-pepper}} poivrons en deux, farcissez-les et posez-les dans un plat sur {{qty:tomato-passata}} de coulis."
+      }
+    },
+    {
+      "text": {
+        "en": "Cover with {{qty:grated-cheese}} cheese and bake at {{temp:190}} for {{time:35}}.",
+        "de": "Bestreue sie mit {{qty:grated-cheese}} Käse und backe sie bei {{temp:190}} {{time:35}}.",
+        "es": "Cubre con {{qty:grated-cheese}} de queso y hornea a {{temp:190}} durante {{time:35}}.",
+        "fr": "Parsemez de {{qty:grated-cheese}} de fromage et enfournez à {{temp:190}} pendant {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

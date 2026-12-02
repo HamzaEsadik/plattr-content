@@ -1,0 +1,114 @@
+{
+  "id": "pork-schnitzel-potato-salad",
+  "title": {
+    "en": "Pork schnitzel with potato salad",
+    "de": "Schweineschnitzel mit Kartoffelsalat",
+    "es": "Escalope de cerdo con ensalada de patata",
+    "fr": "Escalope de porc et salade de pommes de terre"
+  },
+  "summary": {
+    "en": "Crispy schnitzel with a tangy southern-German potato salad.",
+    "de": "Knuspriges Schnitzel mit süddeutschem Kartoffelsalat.",
+    "es": "Escalope crujiente con ensalada de patata al estilo del sur de Alemania.",
+    "fr": "Escalope croustillante et salade de pommes de terre à la bavaroise."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "pork-schnitzel",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "oats",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes in their skins for {{time:20}}, peel and slice. Pour over 250 ml hot stock from {{qty:stock-cubes}} stock cube, {{qty:vinegar}} vinegar and {{qty:onion}} chopped onion. Leave to soak.",
+        "de": "Koche {{qty:potatoes}} Pellkartoffeln {{time:20}}, schäle sie und schneide sie in Scheiben. Übergieße sie mit 250 ml heißer Brühe aus {{qty:stock-cubes}} Brühwürfel, {{qty:vinegar}} Essig und {{qty:onion}} gehackter Zwiebel. Ziehen lassen.",
+        "es": "Cuece {{qty:potatoes}} de patatas con piel {{time:20}}, pélalas y córtalas. Vierte 250 ml de caldo caliente con {{qty:stock-cubes}} pastilla, {{qty:vinegar}} de vinagre y {{qty:onion}} cebolla picada. Deja reposar.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en robe des champs {{time:20}}, épluchez-les et tranchez-les. Arrosez de 250 ml de bouillon chaud ({{qty:stock-cubes}} cube), de {{qty:vinegar}} de vinaigre et de {{qty:onion}} oignon haché. Laissez reposer."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Dip {{qty:pork-schnitzel}} escalopes in {{qty:flour}} flour, then {{qty:eggs}} beaten eggs, then {{qty:oats}} blitzed oats.",
+        "de": "Wende {{qty:pork-schnitzel}} Schnitzel in {{qty:flour}} Mehl, dann in {{qty:eggs}} verquirlten Eiern und dann in {{qty:oats}} fein gemahlenen Haferflocken.",
+        "es": "Pasa {{qty:pork-schnitzel}} de escalopes por {{qty:flour}} de harina, luego por {{qty:eggs}} huevos batidos y después por {{qty:oats}} de avena triturada.",
+        "fr": "Passez {{qty:pork-schnitzel}} d’escalopes dans {{qty:flour}} de farine, puis dans {{qty:eggs}} œufs battus et enfin dans {{qty:oats}} d’avoine mixée."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry in {{qty:vegetable-oil}} oil for {{time:3}} on each side. Serve with lemon wedges from {{qty:lemon}} lemon.",
+        "de": "Brate sie in {{qty:vegetable-oil}} Öl {{time:3}} pro Seite. Serviere sie mit Spalten von {{qty:lemon}} Zitrone.",
+        "es": "Fríelas en {{qty:vegetable-oil}} de aceite {{time:3}} por cada lado. Sirve con gajos de {{qty:lemon}} limón.",
+        "fr": "Faites-les frire dans {{qty:vegetable-oil}} d’huile {{time:3}} de chaque côté. Servez avec des quartiers de {{qty:lemon}} citron."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

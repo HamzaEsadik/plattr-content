@@ -1,0 +1,9 @@
+id,name,rank,aisleOrder
+ca-loblaws,Loblaws,1,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+ca-sobeys,Sobeys,2,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+ca-metro,Metro,3,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+ca-walmart,Walmart,4,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+ca-no-frills,No Frills,5,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+ca-costco,Costco,6,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+ca-freshco,FreshCo,7,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+ca-food-basics,Food Basics,8,produce|bakery|dairy-eggs|meat-fish|pantry|frozen

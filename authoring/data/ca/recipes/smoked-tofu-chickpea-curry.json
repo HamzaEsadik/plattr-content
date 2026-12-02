@@ -1,0 +1,104 @@
+{
+  "id": "smoked-tofu-chickpea-curry",
+  "title": {
+    "en": "Smoked tofu and chickpea curry",
+    "de": "Räuchertofu-Kichererbsen-Curry",
+    "es": "Curry de tofu ahumado y garbanzos",
+    "fr": "Curry de tofu fumé et pois chiches"
+  },
+  "summary": {
+    "en": "A vegan, gluten-free curry with lots of protein.",
+    "de": "Ein veganes, glutenfreies Curry mit viel Eiweiß.",
+    "es": "Un curry vegano y sin gluten con mucha proteína.",
+    "fr": "Un curry végan et sans gluten, riche en protéines."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "indian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "smoked-tofu",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 480,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:smoked-tofu}} diced smoked tofu in {{qty:vegetable-oil}} oil for {{time:5}}. Add {{qty:onion}} onion, {{qty:garlic}} garlic, {{qty:ginger}} ginger and {{qty:curry-powder}} curry powder for {{time:3}}.",
+        "de": "Brate {{qty:smoked-tofu}} gewürfelten Räuchertofu in {{qty:vegetable-oil}} Öl {{time:5}}. Gib {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch, {{qty:ginger}} Ingwer und {{qty:curry-powder}} Currypulver für {{time:3}} dazu.",
+        "es": "Fríe {{qty:smoked-tofu}} de tofu ahumado en dados en {{qty:vegetable-oil}} de aceite {{time:5}}. Añade {{qty:onion}} cebolla, {{qty:garlic}} ajo, {{qty:ginger}} de jengibre y {{qty:curry-powder}} de curry durante {{time:3}}.",
+        "fr": "Faites dorer {{qty:smoked-tofu}} de tofu fumé en dés dans {{qty:vegetable-oil}} d’huile {{time:5}}. Ajoutez {{qty:onion}} oignon, {{qty:garlic}} ail, {{qty:ginger}} de gingembre et {{qty:curry-powder}} de curry pendant {{time:3}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:chickpeas}} chickpeas, {{qty:chopped-tomatoes}} tomatoes and {{qty:coconut-milk}} coconut milk and simmer for {{time:15}}. Stir in {{qty:baby-spinach}} spinach and salt.",
+        "de": "Gib {{qty:chickpeas}} Kichererbsen, {{qty:chopped-tomatoes}} Tomaten und {{qty:coconut-milk}} Kokosmilch dazu und lass alles {{time:15}} köcheln. Rühre {{qty:baby-spinach}} Spinat und Salz unter.",
+        "es": "Añade {{qty:chickpeas}} de garbanzos, {{qty:chopped-tomatoes}} de tomate y {{qty:coconut-milk}} de leche de coco y cuece {{time:15}}. Incorpora {{qty:baby-spinach}} de espinacas y sal.",
+        "fr": "Ajoutez {{qty:chickpeas}} de pois chiches, {{qty:chopped-tomatoes}} de tomates et {{qty:coconut-milk}} de lait de coco et laissez mijoter {{time:15}}. Incorporez {{qty:baby-spinach}} d’épinards et du sel."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

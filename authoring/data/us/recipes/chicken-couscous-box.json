@@ -1,0 +1,98 @@
+{
+  "id": "chicken-couscous-box",
+  "title": {
+    "en": "Chicken couscous lunch box",
+    "de": "Hähnchen-Couscous-Box",
+    "es": "Táper de cuscús con pollo",
+    "fr": "Boîte couscous au poulet"
+  },
+  "summary": {
+    "en": "High protein, eaten cold, ready the night before.",
+    "de": "Eiweißreich, kalt gegessen, am Vorabend vorbereitet.",
+    "es": "Rico en proteína, se come frío y se prepara la noche antes.",
+    "fr": "Riche en protéines, se mange froid, préparé la veille."
+  },
+  "slots": [
+    "lunchbox",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "couscous",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Pour 150 ml boiling water over {{qty:couscous}} couscous with salt and leave for {{time:5}}.",
+        "de": "Übergieße {{qty:couscous}} Couscous mit 150 ml kochendem Salzwasser und lass ihn {{time:5}} quellen.",
+        "es": "Vierte 150 ml de agua hirviendo con sal sobre {{qty:couscous}} de cuscús y deja reposar {{time:5}}.",
+        "fr": "Versez 150 ml d’eau bouillante salée sur {{qty:couscous}} de couscous et laissez gonfler {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Season {{qty:chicken-breast}} chicken with {{qty:paprika}} paprika and fry in {{qty:olive-oil}} oil for {{time:6}} on each side. Slice.",
+        "de": "Würze {{qty:chicken-breast}} Hähnchen mit {{qty:paprika}} Paprikapulver und brate es in {{qty:olive-oil}} Öl {{time:6}} pro Seite. In Scheiben schneiden.",
+        "es": "Sazona {{qty:chicken-breast}} de pollo con {{qty:paprika}} de pimentón y fríelo en {{qty:olive-oil}} de aceite {{time:6}} por cada lado. Córtalo.",
+        "fr": "Assaisonnez {{qty:chicken-breast}} de poulet avec {{qty:paprika}} de paprika et faites cuire dans {{qty:olive-oil}} d’huile {{time:6}} de chaque côté. Tranchez."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Mix the couscous with {{qty:red-pepper}} diced pepper, {{qty:cucumber}} cucumber and the juice of {{qty:lemon}} lemon, and top with the chicken.",
+        "de": "Mische den Couscous mit {{qty:red-pepper}} gewürfelter Paprika, {{qty:cucumber}} Gurke und dem Saft von {{qty:lemon}} Zitrone und lege das Hähnchen darauf.",
+        "es": "Mezcla el cuscús con {{qty:red-pepper}} pimiento en dados, {{qty:cucumber}} pepino y el zumo de {{qty:lemon}} limón, y pon el pollo encima.",
+        "fr": "Mélangez le couscous avec {{qty:red-pepper}} poivron en dés, {{qty:cucumber}} concombre et le jus de {{qty:lemon}} citron, puis ajoutez le poulet."
+      }
+    }
+  ],
+  "version": 1
+}

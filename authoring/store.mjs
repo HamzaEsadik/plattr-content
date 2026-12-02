@@ -73,6 +73,10 @@ export function saveIngredients(country, ingredients) {
   writeJson(path.join(countryDir(country), 'ingredients.json'), [...ingredients].sort((a, b) => (a.id < b.id ? -1 : 1)));
 }
 
+export function saveSettings(country, settings) {
+  writeJson(path.join(countryDir(country), 'settings.json'), settings);
+}
+
 export function saveStores(country, stores) {
   const ordered = { ...stores, stores: [...stores.stores].sort((a, b) => a.rank - b.rank) };
   writeJson(path.join(countryDir(country), 'stores.json'), ordered);

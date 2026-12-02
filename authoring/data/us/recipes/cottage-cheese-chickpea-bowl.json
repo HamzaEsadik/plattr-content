@@ -1,0 +1,86 @@
+{
+  "id": "cottage-cheese-chickpea-bowl",
+  "title": {
+    "en": "Cottage cheese and chickpea bowl",
+    "de": "Hüttenkäse-Kichererbsen-Bowl",
+    "es": "Bol de queso cottage y garbanzos",
+    "fr": "Bol cottage cheese et pois chiches"
+  },
+  "summary": {
+    "en": "No cooking, vegetarian and high in protein.",
+    "de": "Ohne Kochen, vegetarisch und eiweißreich.",
+    "es": "Sin cocinar, vegetariano y rico en proteína.",
+    "fr": "Sans cuisson, végétarien et riche en protéines."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "cottage-cheese",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 240,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Divide {{qty:cottage-cheese}} cottage cheese between two bowls.",
+        "de": "Verteile {{qty:cottage-cheese}} Hüttenkäse auf zwei Schalen.",
+        "es": "Reparte {{qty:cottage-cheese}} de queso cottage en dos boles.",
+        "fr": "Répartissez {{qty:cottage-cheese}} de cottage cheese dans deux bols."
+      }
+    },
+    {
+      "text": {
+        "en": "Top with {{qty:chickpeas}} chickpeas, {{qty:cucumber}} cucumber, {{qty:cherry-tomatoes}} tomatoes and {{qty:red-onion}} onion. Drizzle with {{qty:olive-oil}} oil and dust with {{qty:paprika}} paprika and salt.",
+        "de": "Gib {{qty:chickpeas}} Kichererbsen, {{qty:cucumber}} Gurke, {{qty:cherry-tomatoes}} Tomaten und {{qty:red-onion}} Zwiebel darauf. Mit {{qty:olive-oil}} Öl beträufeln und mit {{qty:paprika}} Paprikapulver und Salz bestreuen.",
+        "es": "Cubre con {{qty:chickpeas}} de garbanzos, {{qty:cucumber}} pepino, {{qty:cherry-tomatoes}} de tomates y {{qty:red-onion}} cebolla. Rocía con {{qty:olive-oil}} de aceite y espolvorea {{qty:paprika}} de pimentón y sal.",
+        "fr": "Garnissez de {{qty:chickpeas}} de pois chiches, {{qty:cucumber}} concombre, {{qty:cherry-tomatoes}} de tomates et {{qty:red-onion}} oignon. Arrosez de {{qty:olive-oil}} d’huile et saupoudrez de {{qty:paprika}} de paprika et de sel."
+      }
+    }
+  ],
+  "version": 1
+}

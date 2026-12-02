@@ -1,0 +1,107 @@
+{
+  "id": "courgette-lasagne-beef",
+  "title": {
+    "en": "Courgette lasagne with beef",
+    "de": "Zucchini-Lasagne mit Rinderhack",
+    "es": "Lasaña de calabacín con carne",
+    "fr": "Lasagnes de courgettes au bœuf"
+  },
+  "summary": {
+    "en": "Lasagne without pasta: low-carb and gluten-free.",
+    "de": "Lasagne ohne Nudeln: Low Carb und glutenfrei.",
+    "es": "Lasaña sin pasta: baja en carbohidratos y sin gluten.",
+    "fr": "Des lasagnes sans pâtes : pauvres en glucides et sans gluten."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 65,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "courgette",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "minced-beef",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mozzarella",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "parmesan",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:minced-beef}} beef with {{qty:onion}} onion and {{qty:garlic}} garlic for {{time:8}}. Add {{qty:chopped-tomatoes}} tomatoes, {{qty:dried-herbs}} herbs and salt and simmer for {{time:10}}.",
+        "de": "Brate {{qty:minced-beef}} Rinderhack mit {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch {{time:8}} an. Gib {{qty:chopped-tomatoes}} Tomaten, {{qty:dried-herbs}} Kräuter und Salz dazu und lass alles {{time:10}} köcheln.",
+        "es": "Dora {{qty:minced-beef}} de carne con {{qty:onion}} cebolla y {{qty:garlic}} ajo {{time:8}}. Añade {{qty:chopped-tomatoes}} de tomate, {{qty:dried-herbs}} de hierbas y sal y cuece {{time:10}}.",
+        "fr": "Faites dorer {{qty:minced-beef}} de bœuf avec {{qty:onion}} oignon et {{qty:garlic}} ail {{time:8}}. Ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:dried-herbs}} d’herbes et du sel et laissez mijoter {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Slice {{qty:courgette}} courgettes lengthways and layer with the sauce and {{qty:mozzarella}} mozzarella in a dish. Top with {{qty:parmesan}} parmesan.",
+        "de": "Schneide {{qty:courgette}} Zucchini längs in Scheiben und schichte sie mit Soße und {{qty:mozzarella}} Mozzarella in eine Form. Mit {{qty:parmesan}} Parmesan bestreuen.",
+        "es": "Corta {{qty:courgette}} calabacines a lo largo y alterna capas con la salsa y {{qty:mozzarella}} de mozzarella en una fuente. Cubre con {{qty:parmesan}} de parmesano.",
+        "fr": "Tranchez {{qty:courgette}} courgettes dans la longueur et alternez avec la sauce et {{qty:mozzarella}} de mozzarella dans un plat. Parsemez de {{qty:parmesan}} de parmesan."
+      }
+    },
+    {
+      "text": {
+        "en": "Bake at {{temp:190}} for {{time:35}}.",
+        "de": "Backe alles bei {{temp:190}} {{time:35}}.",
+        "es": "Hornea a {{temp:190}} durante {{time:35}}.",
+        "fr": "Enfournez à {{temp:190}} pendant {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

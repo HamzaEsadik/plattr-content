@@ -1,0 +1,75 @@
+{
+  "id": "kids-pasta-veggie-box",
+  "title": {
+    "en": "Kids’ pasta box with ham and peas",
+    "de": "Kinder-Nudelbox mit Schinken und Erbsen",
+    "es": "Táper infantil de pasta con jamón y guisantes",
+    "fr": "Boîte de pâtes pour enfants, jambon et petits pois"
+  },
+  "summary": {
+    "en": "A cold pasta lunchbox children like.",
+    "de": "Eine kalte Nudel-Lunchbox, die Kinder mögen.",
+    "es": "Un táper de pasta fría que gusta a los niños.",
+    "fr": "Une boîte de pâtes froides que les enfants aiment."
+  },
+  "slots": [
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "penne",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 30,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:penne}} penne for {{time:11}}, adding {{qty:frozen-peas}} peas for the last {{time:3}}. Rinse cold.",
+        "de": "Koche {{qty:penne}} Penne {{time:11}} und gib {{qty:frozen-peas}} Erbsen für die letzten {{time:3}} dazu. Kalt abspülen.",
+        "es": "Cuece {{qty:penne}} de penne {{time:11}} y añade {{qty:frozen-peas}} de guisantes en los últimos {{time:3}}. Enjuaga con agua fría.",
+        "fr": "Faites cuire {{qty:penne}} de penne {{time:11}} en ajoutant {{qty:frozen-peas}} de petits pois pendant les {{time:3}} dernières. Rincez à l’eau froide."
+      },
+      "timerMin": 11
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:ham}} diced ham, {{qty:natural-yogurt}} yoghurt and {{qty:grated-cheese}} cheese.",
+        "de": "Mische alles mit {{qty:ham}} gewürfeltem Schinken, {{qty:natural-yogurt}} Joghurt und {{qty:grated-cheese}} Käse.",
+        "es": "Mézclalo con {{qty:ham}} de jamón en dados, {{qty:natural-yogurt}} de yogur y {{qty:grated-cheese}} de queso.",
+        "fr": "Mélangez avec {{qty:ham}} de jambon en dés, {{qty:natural-yogurt}} de yaourt et {{qty:grated-cheese}} de fromage."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,124 @@
+{
+  "id": "vegetable-lasagne",
+  "title": {
+    "en": "Vegetable lasagne",
+    "de": "Gemüselasagne",
+    "es": "Lasaña de verduras",
+    "fr": "Lasagnes aux légumes"
+  },
+  "summary": {
+    "en": "Courgette, pepper and spinach layered with tomato and cheese.",
+    "de": "Zucchini, Paprika und Spinat in Schichten mit Tomate und Käse.",
+    "es": "Calabacín, pimiento y espinacas en capas con tomate y queso.",
+    "fr": "Courgette, poivron et épinards en couches avec tomate et fromage."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 75,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "batchable",
+    "freezable",
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "lasagne-sheets",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-spinach",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "cream-cheese",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion, {{qty:garlic}} garlic, {{qty:courgette}} diced courgettes and {{qty:red-pepper}} peppers in {{qty:olive-oil}} oil for {{time:8}}. Add {{qty:tomato-passata}} passata, {{qty:dried-herbs}} herbs and salt.",
+        "de": "Brate {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch, {{qty:courgette}} gewürfelte Zucchini und {{qty:red-pepper}} Paprika in {{qty:olive-oil}} Öl {{time:8}}. Gib {{qty:tomato-passata}} passierte Tomaten, {{qty:dried-herbs}} Kräuter und Salz dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:garlic}} ajo, {{qty:courgette}} calabacines y {{qty:red-pepper}} pimientos en dados en {{qty:olive-oil}} de aceite {{time:8}}. Añade {{qty:tomato-passata}} de tomate, {{qty:dried-herbs}} de hierbas y sal.",
+        "fr": "Faites revenir {{qty:onion}} oignon, {{qty:garlic}} ail, {{qty:courgette}} courgettes et {{qty:red-pepper}} poivrons en dés dans {{qty:olive-oil}} d’huile {{time:8}}. Ajoutez {{qty:tomato-passata}} de coulis, {{qty:dried-herbs}} d’herbes et du sel."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:frozen-spinach}} thawed spinach with {{qty:cream-cheese}} cream cheese.",
+        "de": "Mische {{qty:frozen-spinach}} aufgetauten Spinat mit {{qty:cream-cheese}} Frischkäse.",
+        "es": "Mezcla {{qty:frozen-spinach}} de espinacas descongeladas con {{qty:cream-cheese}} de queso crema.",
+        "fr": "Mélangez {{qty:frozen-spinach}} d’épinards décongelés avec {{qty:cream-cheese}} de fromage frais."
+      }
+    },
+    {
+      "text": {
+        "en": "Layer sauce, {{qty:lasagne-sheets}} lasagne sheets and spinach in a dish, finishing with sauce and {{qty:grated-cheese}} cheese. Bake at {{temp:180}} for {{time:40}}.",
+        "de": "Schichte Soße, {{qty:lasagne-sheets}} Lasagneplatten und Spinat in eine Form, zuletzt Soße und {{qty:grated-cheese}} Käse. Backe alles bei {{temp:180}} {{time:40}}.",
+        "es": "Alterna capas de salsa, {{qty:lasagne-sheets}} de placas y espinacas en una fuente, terminando con salsa y {{qty:grated-cheese}} de queso. Hornea a {{temp:180}} durante {{time:40}}.",
+        "fr": "Alternez sauce, {{qty:lasagne-sheets}} de feuilles de lasagne et épinards dans un plat, en finissant par la sauce et {{qty:grated-cheese}} de fromage. Enfournez à {{temp:180}} pendant {{time:40}}."
+      },
+      "timerMin": 40,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

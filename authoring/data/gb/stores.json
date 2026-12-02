@@ -1,0 +1,118 @@
+{
+  "pricesUpdatedAt": "2026-12-01",
+  "dealsWeek": "2026-12-07",
+  "stores": [
+    {
+      "id": "gb-tesco",
+      "name": "Tesco",
+      "rank": 1,
+      "factor": 1,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "gb-sainsbury-s",
+      "name": "Sainsbury’s",
+      "rank": 2,
+      "factor": 1.05,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "gb-asda",
+      "name": "Asda",
+      "rank": 3,
+      "factor": 0.97,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "gb-aldi",
+      "name": "Aldi",
+      "rank": 4,
+      "factor": 0.88,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "gb-morrisons",
+      "name": "Morrisons",
+      "rank": 5,
+      "factor": 1.03,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "gb-lidl",
+      "name": "Lidl",
+      "rank": 6,
+      "factor": 0.88,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "gb-co-op",
+      "name": "Co-op",
+      "rank": 7,
+      "factor": 1.15,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "gb-waitrose",
+      "name": "Waitrose",
+      "rank": 8,
+      "factor": 1.25,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "berry-quark-cream",
+  "title": {
+    "en": "Berry quark cream",
+    "de": "Beeren-Quarkcreme",
+    "es": "Crema de quark con frutos rojos",
+    "fr": "Crème de fromage blanc aux fruits rouges"
+  },
+  "summary": {
+    "en": "Quark whipped with berries and a little honey.",
+    "de": "Quark, mit Beeren und etwas Honig cremig gerührt.",
+    "es": "Quark batido con frutos rojos y un poco de miel.",
+    "fr": "Fromage blanc fouetté avec des fruits rouges et un peu de miel."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "quark",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Stir {{qty:quark}} quark with {{qty:milk}} milk until creamy.",
+        "de": "Rühre {{qty:quark}} Quark mit {{qty:milk}} Milch cremig.",
+        "es": "Bate {{qty:quark}} de quark con {{qty:milk}} de leche hasta que esté cremoso.",
+        "fr": "Fouettez {{qty:quark}} de fromage blanc avec {{qty:milk}} de lait jusqu’à ce qu’il soit crémeux."
+      }
+    },
+    {
+      "text": {
+        "en": "Fold in {{qty:frozen-berries}} thawed berries and {{qty:honey}} honey.",
+        "de": "Hebe {{qty:frozen-berries}} aufgetaute Beeren und {{qty:honey}} Honig unter.",
+        "es": "Incorpora {{qty:frozen-berries}} de frutos rojos descongelados y {{qty:honey}} de miel.",
+        "fr": "Incorporez {{qty:frozen-berries}} de fruits rouges décongelés et {{qty:honey}} de miel."
+      }
+    }
+  ],
+  "version": 1
+}

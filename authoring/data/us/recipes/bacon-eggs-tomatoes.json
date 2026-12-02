@@ -1,0 +1,74 @@
+{
+  "id": "bacon-eggs-tomatoes",
+  "title": {
+    "en": "Bacon, eggs and grilled tomatoes",
+    "de": "Speck, Eier und gebratene Tomaten",
+    "es": "Bacon, huevos y tomates a la plancha",
+    "fr": "Lardons, œufs et tomates poêlées"
+  },
+  "summary": {
+    "en": "A keto, dairy-free cooked breakfast.",
+    "de": "Ein ketogeeignetes, laktosefreies warmes Frühstück.",
+    "es": "Un desayuno caliente cetogénico y sin lactosa.",
+    "fr": "Un petit-déjeuner chaud, céto et sans lactose."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} bacon for {{time:4}}. Add {{qty:tomatoes}} halved tomatoes cut side down.",
+        "de": "Brate {{qty:bacon}} Speck {{time:4}}. Lege {{qty:tomatoes}} halbierte Tomaten mit der Schnittfläche nach unten dazu.",
+        "es": "Fríe {{qty:bacon}} de bacon {{time:4}}. Añade {{qty:tomatoes}} tomates partidos con el corte hacia abajo.",
+        "fr": "Faites dorer {{qty:bacon}} de lardons {{time:4}}. Ajoutez {{qty:tomatoes}} tomates coupées en deux, côté coupé vers le bas."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Crack in {{qty:eggs}} eggs and cook for {{time:3}}. Wilt {{qty:baby-spinach}} spinach alongside and season with pepper.",
+        "de": "Schlage {{qty:eggs}} Eier hinein und gare sie {{time:3}}. Lass {{qty:baby-spinach}} Spinat daneben zusammenfallen und pfeffere alles.",
+        "es": "Casca {{qty:eggs}} huevos y cuécelos {{time:3}}. Saltea {{qty:baby-spinach}} de espinacas al lado y añade pimienta.",
+        "fr": "Cassez {{qty:eggs}} œufs et faites cuire {{time:3}}. Faites tomber {{qty:baby-spinach}} d’épinards à côté et poivrez."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

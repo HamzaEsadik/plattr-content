@@ -1,0 +1,9 @@
+id,name,rank,aisleOrder
+fr-e-leclerc,E.Leclerc,1,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+fr-carrefour,Carrefour,2,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+fr-intermarche,Intermarché,3,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+fr-auchan,Auchan,4,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+fr-super-u,Super U,5,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+fr-lidl,Lidl,6,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+fr-aldi,Aldi,7,produce|bakery|dairy-eggs|meat-fish|pantry|frozen
+fr-monoprix,Monoprix,8,produce|bakery|dairy-eggs|meat-fish|pantry|frozen

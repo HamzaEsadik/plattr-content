@@ -1,0 +1,118 @@
+{
+  "pricesUpdatedAt": "2026-12-01",
+  "dealsWeek": "2026-12-07",
+  "stores": [
+    {
+      "id": "us-walmart",
+      "name": "Walmart",
+      "rank": 1,
+      "factor": 1,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "us-kroger",
+      "name": "Kroger",
+      "rank": 2,
+      "factor": 1.06,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "us-costco",
+      "name": "Costco",
+      "rank": 3,
+      "factor": 0.92,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "us-aldi",
+      "name": "Aldi",
+      "rank": 4,
+      "factor": 0.9,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "us-target",
+      "name": "Target",
+      "rank": 5,
+      "factor": 1.05,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "us-safeway",
+      "name": "Safeway",
+      "rank": 6,
+      "factor": 1.15,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "us-trader-joe-s",
+      "name": "Trader Joe’s",
+      "rank": 7,
+      "factor": 1.05,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    },
+    {
+      "id": "us-whole-foods",
+      "name": "Whole Foods",
+      "rank": 8,
+      "factor": 1.3,
+      "aisleOrder": [
+        "produce",
+        "bakery",
+        "dairy-eggs",
+        "meat-fish",
+        "pantry",
+        "frozen"
+      ]
+    }
+  ]
+}

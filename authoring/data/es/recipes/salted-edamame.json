@@ -1,0 +1,56 @@
+{
+  "id": "salted-edamame",
+  "title": {
+    "en": "Salted edamame",
+    "de": "Gesalzene Edamame",
+    "es": "Edamame con sal",
+    "fr": "Edamame salés"
+  },
+  "summary": {
+    "en": "Vegan, gluten-free and full of protein.",
+    "de": "Vegan, glutenfrei und voller Eiweiß.",
+    "es": "Vegano, sin gluten y lleno de proteína.",
+    "fr": "Végan, sans gluten et plein de protéines."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 2,
+  "totalMin": 7,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "japanese",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "edamame",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.25,
+      "unit": "tsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:edamame}} edamame for {{time:5}}, drain and sprinkle with salt and {{qty:chili-flakes}} chili.",
+        "de": "Koche {{qty:edamame}} Edamame {{time:5}}, gieße sie ab und bestreue sie mit Salz und {{qty:chili-flakes}} Chili.",
+        "es": "Hierve {{qty:edamame}} de edamame {{time:5}}, escúrrelos y espolvorea sal y {{qty:chili-flakes}} de guindilla.",
+        "fr": "Faites bouillir {{qty:edamame}} d’edamame {{time:5}}, égouttez et saupoudrez de sel et de {{qty:chili-flakes}} de piment."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

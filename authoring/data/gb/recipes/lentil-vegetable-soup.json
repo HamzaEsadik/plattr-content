@@ -1,0 +1,113 @@
+{
+  "id": "lentil-vegetable-soup",
+  "title": {
+    "en": "Lentil and vegetable soup",
+    "de": "Linseneintopf",
+    "es": "Potaje de lentejas y verduras",
+    "fr": "Soupe de lentilles aux légumes"
+  },
+  "summary": {
+    "en": "The German Linseneintopf, made vegan with smoked paprika.",
+    "de": "Der klassische Linseneintopf, vegan mit Paprikapulver.",
+    "es": "El clásico potaje alemán, en versión vegana con pimentón.",
+    "fr": "Le Linseneintopf allemand, en version végane au paprika."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "red-lentils",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:leek}} leek and {{qty:carrots}} carrots in {{qty:vegetable-oil}} oil for {{time:5}}. Add {{qty:paprika}} paprika.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:leek}} Lauch und {{qty:carrots}} Karotten in {{qty:vegetable-oil}} Öl {{time:5}} an. Gib {{qty:paprika}} Paprikapulver dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:leek}} puerro y {{qty:carrots}} zanahorias en {{qty:vegetable-oil}} de aceite {{time:5}}. Añade {{qty:paprika}} de pimentón.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:leek}} poireau et {{qty:carrots}} carottes dans {{qty:vegetable-oil}} d’huile {{time:5}}. Ajoutez {{qty:paprika}} de paprika."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:red-lentils}} lentils, {{qty:potatoes}} diced potatoes, 1.2 l water and {{qty:stock-cubes}} stock cubes. Simmer for {{time:25}}.",
+        "de": "Gib {{qty:red-lentils}} Linsen, {{qty:potatoes}} gewürfelte Kartoffeln, 1,2 l Wasser und {{qty:stock-cubes}} Brühwürfel dazu. {{time:25}} köcheln lassen.",
+        "es": "Añade {{qty:red-lentils}} de lentejas, {{qty:potatoes}} de patatas en dados, 1,2 l de agua y {{qty:stock-cubes}} pastillas de caldo. Cuece {{time:25}}.",
+        "fr": "Ajoutez {{qty:red-lentils}} de lentilles, {{qty:potatoes}} de pommes de terre en dés, 1,2 l d’eau et {{qty:stock-cubes}} cubes de bouillon. Laissez mijoter {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Season with {{qty:vinegar}} vinegar and salt.",
+        "de": "Schmecke den Eintopf mit {{qty:vinegar}} Essig und Salz ab.",
+        "es": "Sazona con {{qty:vinegar}} de vinagre y sal.",
+        "fr": "Assaisonnez avec {{qty:vinegar}} de vinaigre et du sel."
+      }
+    }
+  ],
+  "version": 1
+}

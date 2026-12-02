@@ -1,0 +1,13 @@
+{
+  "country": "GB",
+  "enabled": false,
+  "currency": "GBP",
+  "languages": [
+    "en",
+    "de",
+    "es",
+    "fr"
+  ],
+  "adultMealCost": 3,
+  "kidMealCost": 1.9
+}

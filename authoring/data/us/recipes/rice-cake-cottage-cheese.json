@@ -1,0 +1,71 @@
+{
+  "id": "rice-cake-cottage-cheese",
+  "title": {
+    "en": "Rice cakes with cottage cheese and tomato",
+    "de": "Reiswaffeln mit Hüttenkäse und Tomate",
+    "es": "Tortitas de arroz con queso cottage y tomate",
+    "fr": "Galettes de riz, cottage cheese et tomate"
+  },
+  "summary": {
+    "en": "Crunchy, light and gluten-free.",
+    "de": "Knusprig, leicht und glutenfrei.",
+    "es": "Crujiente, ligero y sin gluten.",
+    "fr": "Croustillant, léger et sans gluten."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "rice-cakes",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "cottage-cheese",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Spread {{qty:cottage-cheese}} cottage cheese on {{qty:rice-cakes}} rice cakes.",
+        "de": "Verteile {{qty:cottage-cheese}} Hüttenkäse auf {{qty:rice-cakes}} Reiswaffeln.",
+        "es": "Reparte {{qty:cottage-cheese}} de queso cottage sobre {{qty:rice-cakes}} tortitas de arroz.",
+        "fr": "Étalez {{qty:cottage-cheese}} de cottage cheese sur {{qty:rice-cakes}} galettes de riz."
+      }
+    },
+    {
+      "text": {
+        "en": "Top with {{qty:cherry-tomatoes}} halved tomatoes, {{qty:chives}} chives and pepper.",
+        "de": "Belege sie mit {{qty:cherry-tomatoes}} halbierten Tomaten, {{qty:chives}} Schnittlauch und Pfeffer.",
+        "es": "Cubre con {{qty:cherry-tomatoes}} de tomates partidos, {{qty:chives}} de cebollino y pimienta.",
+        "fr": "Garnissez de {{qty:cherry-tomatoes}} de tomates coupées, {{qty:chives}} de ciboulette et de poivre."
+      }
+    }
+  ],
+  "version": 1
+}

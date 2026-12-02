@@ -1,0 +1,73 @@
+{
+  "id": "ham-cheese-rolls",
+  "title": {
+    "en": "Bread rolls with ham and cheese",
+    "de": "Brötchen mit Schinken und Käse",
+    "es": "Panecillos de jamón y queso",
+    "fr": "Petits pains jambon-fromage"
+  },
+  "summary": {
+    "en": "The classic German breakfast roll, with cucumber.",
+    "de": "Das klassische Frühstücksbrötchen, mit Gurke.",
+    "es": "El clásico panecillo alemán del desayuno, con pepino.",
+    "fr": "Le petit pain allemand classique du matin, avec du concombre."
+  },
+  "slots": [
+    "breakfast",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "bread-rolls",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "mozzarella",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.25,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Halve {{qty:bread-rolls}} rolls and spread with {{qty:butter}} butter.",
+        "de": "Halbiere {{qty:bread-rolls}} Brötchen und bestreiche sie mit {{qty:butter}} Butter.",
+        "es": "Abre {{qty:bread-rolls}} panecillos y úntalos con {{qty:butter}} de mantequilla.",
+        "fr": "Coupez {{qty:bread-rolls}} petits pains en deux et beurrez-les avec {{qty:butter}} de beurre."
+      }
+    },
+    {
+      "text": {
+        "en": "Fill with {{qty:ham}} ham, {{qty:mozzarella}} sliced mozzarella and {{qty:cucumber}} cucumber.",
+        "de": "Belege sie mit {{qty:ham}} Schinken, {{qty:mozzarella}} Mozzarella in Scheiben und {{qty:cucumber}} Gurke.",
+        "es": "Rellena con {{qty:ham}} de jamón, {{qty:mozzarella}} de mozzarella en rodajas y {{qty:cucumber}} pepino.",
+        "fr": "Garnissez de {{qty:ham}} de jambon, {{qty:mozzarella}} de mozzarella en tranches et {{qty:cucumber}} concombre."
+      }
+    }
+  ],
+  "version": 1
+}

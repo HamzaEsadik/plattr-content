@@ -1,0 +1,104 @@
+{
+  "id": "tofu-coconut-vegetable-curry",
+  "title": {
+    "en": "Tofu and vegetable coconut curry",
+    "de": "Tofu-Gemüse-Kokoscurry",
+    "es": "Curry de tofu y verduras con coco",
+    "fr": "Curry de tofu et légumes au coco"
+  },
+  "summary": {
+    "en": "Vegan, gluten-free and low-carb, without rice.",
+    "de": "Vegan, glutenfrei und Low Carb, ohne Reis.",
+    "es": "Vegano, sin gluten y bajo en carbohidratos, sin arroz.",
+    "fr": "Végan, sans gluten et pauvre en glucides, sans riz."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "thai",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tofu",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "broccoli",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:tofu}} diced tofu in {{qty:vegetable-oil}} oil for {{time:6}}. Add {{qty:garlic}} garlic, {{qty:ginger}} ginger and {{qty:curry-powder}} curry powder.",
+        "de": "Brate {{qty:tofu}} gewürfelten Tofu in {{qty:vegetable-oil}} Öl {{time:6}}. Gib {{qty:garlic}} Knoblauch, {{qty:ginger}} Ingwer und {{qty:curry-powder}} Currypulver dazu.",
+        "es": "Fríe {{qty:tofu}} de tofu en dados en {{qty:vegetable-oil}} de aceite {{time:6}}. Añade {{qty:garlic}} ajo, {{qty:ginger}} de jengibre y {{qty:curry-powder}} de curry.",
+        "fr": "Faites dorer {{qty:tofu}} de tofu en dés dans {{qty:vegetable-oil}} d’huile {{time:6}}. Ajoutez {{qty:garlic}} ail, {{qty:ginger}} de gingembre et {{qty:curry-powder}} de curry."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:coconut-milk}} coconut milk, add {{qty:broccoli}} broccoli and {{qty:red-pepper}} pepper and simmer for {{time:8}}. Stir in {{qty:baby-spinach}} spinach, salt and the juice of {{qty:lime}} lime.",
+        "de": "Gieße {{qty:coconut-milk}} Kokosmilch an, gib {{qty:broccoli}} Brokkoli und {{qty:red-pepper}} Paprika dazu und lass alles {{time:8}} köcheln. Rühre {{qty:baby-spinach}} Spinat, Salz und den Saft von {{qty:lime}} Limette ein.",
+        "es": "Vierte {{qty:coconut-milk}} de leche de coco, añade {{qty:broccoli}} de brócoli y {{qty:red-pepper}} pimiento y cuece {{time:8}}. Incorpora {{qty:baby-spinach}} de espinacas, sal y el zumo de {{qty:lime}} lima.",
+        "fr": "Versez {{qty:coconut-milk}} de lait de coco, ajoutez {{qty:broccoli}} de brocoli et {{qty:red-pepper}} poivron et laissez mijoter {{time:8}}. Incorporez {{qty:baby-spinach}} d’épinards, du sel et le jus de {{qty:lime}} citron vert."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

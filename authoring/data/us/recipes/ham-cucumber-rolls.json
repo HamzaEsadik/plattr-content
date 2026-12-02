@@ -1,0 +1,60 @@
+{
+  "id": "ham-cucumber-rolls",
+  "title": {
+    "en": "Ham and cream cheese cucumber rolls",
+    "de": "Schinken-Frischkäse-Gurkenröllchen",
+    "es": "Rollitos de jamón, queso crema y pepino",
+    "fr": "Roulés jambon, fromage frais et concombre"
+  },
+  "summary": {
+    "en": "Keto, gluten-free finger food.",
+    "de": "Ketogeeignetes, glutenfreies Fingerfood.",
+    "es": "Bocados cetogénicos y sin gluten.",
+    "fr": "Des bouchées céto et sans gluten."
+  },
+  "slots": [
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "ham",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "cream-cheese",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "chives",
+      "qty": 0.25,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Spread {{qty:cream-cheese}} cream cheese on {{qty:ham}} slices of ham, sprinkle with {{qty:chives}} chives, add a stick of {{qty:cucumber}} cucumber to each and roll up.",
+        "de": "Bestreiche {{qty:ham}} Schinkenscheiben mit {{qty:cream-cheese}} Frischkäse, bestreue sie mit {{qty:chives}} Schnittlauch, lege je einen Stick von {{qty:cucumber}} Gurke darauf und rolle sie auf.",
+        "es": "Unta {{qty:cream-cheese}} de queso crema sobre {{qty:ham}} de lonchas de jamón, espolvorea {{qty:chives}} de cebollino, pon un bastón de {{qty:cucumber}} pepino en cada una y enrolla.",
+        "fr": "Tartinez {{qty:cream-cheese}} de fromage frais sur {{qty:ham}} de tranches de jambon, parsemez de {{qty:chives}} de ciboulette, ajoutez un bâtonnet de {{qty:cucumber}} concombre et roulez."
+      }
+    }
+  ],
+  "version": 1
+}

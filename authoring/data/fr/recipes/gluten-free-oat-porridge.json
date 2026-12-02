@@ -1,0 +1,75 @@
+{
+  "id": "gluten-free-oat-porridge",
+  "title": {
+    "en": "Gluten-free apple porridge",
+    "de": "Glutenfreies Apfel-Porridge",
+    "es": "Porridge de manzana sin gluten",
+    "fr": "Porridge aux pommes sans gluten"
+  },
+  "summary": {
+    "en": "Certified gluten-free oats cooked with apple and cinnamon.",
+    "de": "Glutenfreie Haferflocken, gekocht mit Apfel und Zimt.",
+    "es": "Avena sin gluten cocida con manzana y canela.",
+    "fr": "Flocons d’avoine sans gluten cuits avec pomme et cannelle."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 8,
+  "totalMin": 8,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "gluten-free-oats",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "walnuts",
+      "qty": 20,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Grate {{qty:apples}} apple and cook it with {{qty:gluten-free-oats}} oats and {{qty:milk}} milk for {{time:5}}.",
+        "de": "Reibe {{qty:apples}} Apfel und koche ihn mit {{qty:gluten-free-oats}} Haferflocken und {{qty:milk}} Milch {{time:5}}.",
+        "es": "Ralla {{qty:apples}} manzana y cuécela con {{qty:gluten-free-oats}} de avena y {{qty:milk}} de leche durante {{time:5}}.",
+        "fr": "Râpez {{qty:apples}} pomme et faites-la cuire avec {{qty:gluten-free-oats}} d’avoine et {{qty:milk}} de lait pendant {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:cinnamon}} cinnamon and top with {{qty:walnuts}} chopped walnuts.",
+        "de": "Rühre {{qty:cinnamon}} Zimt ein und streue {{qty:walnuts}} gehackte Walnüsse darüber.",
+        "es": "Añade {{qty:cinnamon}} de canela y cubre con {{qty:walnuts}} de nueces picadas.",
+        "fr": "Ajoutez {{qty:cinnamon}} de cannelle et parsemez de {{qty:walnuts}} de noix concassées."
+      }
+    }
+  ],
+  "version": 1
+}

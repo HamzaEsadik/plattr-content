@@ -1,0 +1,107 @@
+{
+  "id": "prawn-vegetable-rice-noodles",
+  "title": {
+    "en": "Prawn and vegetable rice noodles",
+    "de": "Reisnudeln mit Garnelen und Gemüse",
+    "es": "Fideos de arroz con gambas y verduras",
+    "fr": "Nouilles de riz aux crevettes et légumes"
+  },
+  "summary": {
+    "en": "Gluten-free and dairy-free, with lime and coriander.",
+    "de": "Gluten- und laktosefrei, mit Limette und Koriander.",
+    "es": "Sin gluten ni lactosa, con lima y cilantro.",
+    "fr": "Sans gluten ni lactose, au citron vert et à la coriandre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "prawns",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "rice-noodles",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-veg-mix",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "coriander",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:rice-noodles}} noodles in boiling water for {{time:5}} and drain.",
+        "de": "Weiche {{qty:rice-noodles}} Reisnudeln {{time:5}} in kochendem Wasser ein und gieße sie ab.",
+        "es": "Remoja {{qty:rice-noodles}} de fideos en agua hirviendo {{time:5}} y escúrrelos.",
+        "fr": "Faites tremper {{qty:rice-noodles}} de nouilles dans l’eau bouillante {{time:5}} et égouttez."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Stir-fry {{qty:frozen-veg-mix}} vegetables, {{qty:garlic}} garlic, {{qty:ginger}} ginger and {{qty:chili}} chilli in {{qty:vegetable-oil}} oil for {{time:4}}. Add {{qty:prawns}} prawns and cook for {{time:4}}.",
+        "de": "Brate {{qty:frozen-veg-mix}} Gemüse, {{qty:garlic}} Knoblauch, {{qty:ginger}} Ingwer und {{qty:chili}} Chili in {{qty:vegetable-oil}} Öl {{time:4}}. Gib {{qty:prawns}} Garnelen dazu und gare sie {{time:4}}.",
+        "es": "Saltea {{qty:frozen-veg-mix}} de verduras, {{qty:garlic}} ajo, {{qty:ginger}} de jengibre y {{qty:chili}} guindilla en {{qty:vegetable-oil}} de aceite {{time:4}}. Añade {{qty:prawns}} de gambas y cocina {{time:4}}.",
+        "fr": "Faites sauter {{qty:frozen-veg-mix}} de légumes, {{qty:garlic}} ail, {{qty:ginger}} de gingembre et {{qty:chili}} piment dans {{qty:vegetable-oil}} d’huile {{time:4}}. Ajoutez {{qty:prawns}} de crevettes et faites cuire {{time:4}}."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Toss in the noodles, the juice of {{qty:lime}} lime, salt and {{qty:coriander}} coriander.",
+        "de": "Mische die Nudeln, den Saft von {{qty:lime}} Limette, Salz und {{qty:coriander}} Koriander unter.",
+        "es": "Incorpora los fideos, el zumo de {{qty:lime}} lima, sal y {{qty:coriander}} de cilantro.",
+        "fr": "Ajoutez les nouilles, le jus de {{qty:lime}} citron vert, du sel et {{qty:coriander}} de coriandre."
+      }
+    }
+  ],
+  "version": 1
+}

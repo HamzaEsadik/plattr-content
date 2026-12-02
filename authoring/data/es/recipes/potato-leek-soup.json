@@ -1,0 +1,105 @@
+{
+  "id": "potato-leek-soup",
+  "title": {
+    "en": "Potato and leek soup",
+    "de": "Kartoffel-Lauch-Suppe",
+    "es": "Sopa de patata y puerro",
+    "fr": "Soupe poireaux-pommes de terre"
+  },
+  "summary": {
+    "en": "Creamy, cheap and comforting, with chives.",
+    "de": "Cremig, günstig und wärmend, mit Schnittlauch.",
+    "es": "Cremosa, barata y reconfortante, con cebollino.",
+    "fr": "Onctueuse, économique et réconfortante, à la ciboulette."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable",
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion and {{qty:leek}} sliced leeks in {{qty:butter}} butter for {{time:5}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel und {{qty:leek}} Lauch in Ringen in {{qty:butter}} Butter {{time:5}} an.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:leek}} puerros en rodajas en {{qty:butter}} de mantequilla {{time:5}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon et {{qty:leek}} poireaux émincés dans {{qty:butter}} de beurre {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} diced potatoes, 1 l water and {{qty:stock-cubes}} stock cubes and simmer for {{time:20}}.",
+        "de": "Gib {{qty:potatoes}} gewürfelte Kartoffeln, 1 l Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:20}} köcheln.",
+        "es": "Añade {{qty:potatoes}} de patatas en dados, 1 l de agua y {{qty:stock-cubes}} pastillas de caldo y cuece {{time:20}}.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre en dés, 1 l d’eau et {{qty:stock-cubes}} cubes de bouillon et laissez mijoter {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Blend, stir in {{qty:cream}} cream and top with {{qty:chives}} chives.",
+        "de": "Püriere die Suppe, rühre {{qty:cream}} Sahne ein und bestreue sie mit {{qty:chives}} Schnittlauch.",
+        "es": "Tritura, añade {{qty:cream}} de nata y espolvorea {{qty:chives}} de cebollino.",
+        "fr": "Mixez, incorporez {{qty:cream}} de crème et parsemez de {{qty:chives}} de ciboulette."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,96 @@
+{
+  "id": "egg-vegetable-frittata",
+  "title": {
+    "en": "Vegetable frittata",
+    "de": "Gemüse-Frittata",
+    "es": "Frittata de verduras",
+    "fr": "Frittata aux légumes"
+  },
+  "summary": {
+    "en": "Eggs, peppers, spinach and cheese: good warm or cold.",
+    "de": "Eier, Paprika, Spinat und Käse: warm oder kalt gut.",
+    "es": "Huevos, pimiento, espinacas y queso: buena caliente o fría.",
+    "fr": "Œufs, poivron, épinards et fromage : bonne chaude ou froide."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop",
+    "oven"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 10,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion and {{qty:red-pepper}} diced pepper in {{qty:olive-oil}} oil in an ovenproof pan for {{time:5}}. Add {{qty:baby-spinach}} spinach.",
+        "de": "Brate {{qty:onion}} Zwiebel und {{qty:red-pepper}} gewürfelte Paprika in {{qty:olive-oil}} Öl in einer ofenfesten Pfanne {{time:5}}. Gib {{qty:baby-spinach}} Spinat dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:red-pepper}} pimiento en dados en {{qty:olive-oil}} de aceite en una sartén apta para horno {{time:5}}. Añade {{qty:baby-spinach}} de espinacas.",
+        "fr": "Faites revenir {{qty:onion}} oignon et {{qty:red-pepper}} poivron en dés dans {{qty:olive-oil}} d’huile dans une poêle allant au four {{time:5}}. Ajoutez {{qty:baby-spinach}} d’épinards."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Pour over {{qty:eggs}} eggs beaten with salt, pepper and {{qty:grated-cheese}} cheese. Cook for {{time:4}}, then bake at {{temp:180}} for {{time:12}}.",
+        "de": "Gieße {{qty:eggs}} Eier, verquirlt mit Salz, Pfeffer und {{qty:grated-cheese}} Käse, darüber. {{time:4}} stocken lassen und bei {{temp:180}} {{time:12}} backen.",
+        "es": "Vierte {{qty:eggs}} huevos batidos con sal, pimienta y {{qty:grated-cheese}} de queso. Cuaja {{time:4}} y hornea a {{temp:180}} durante {{time:12}}.",
+        "fr": "Versez {{qty:eggs}} œufs battus avec sel, poivre et {{qty:grated-cheese}} de fromage. Laissez prendre {{time:4}}, puis enfournez à {{temp:180}} pendant {{time:12}}."
+      },
+      "timerMin": 12,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,73 @@
+{
+  "id": "smoked-salmon-scrambled-eggs",
+  "title": {
+    "en": "Scrambled eggs with smoked salmon",
+    "de": "Rührei mit Räucherlachs",
+    "es": "Huevos revueltos con salmón ahumado",
+    "fr": "Œufs brouillés au saumon fumé"
+  },
+  "summary": {
+    "en": "Soft eggs, salmon and dill: a weekend breakfast.",
+    "de": "Cremiges Rührei mit Lachs und Dill: ein Wochenendfrühstück.",
+    "es": "Huevos cremosos con salmón y eneldo: un desayuno de fin de semana.",
+    "fr": "Œufs crémeux, saumon et aneth : un petit-déjeuner du week-end."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 8,
+  "totalMin": 8,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-salmon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 10,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs and cook slowly in {{qty:butter}} butter over low heat for {{time:4}}, stirring.",
+        "de": "Verquirle {{qty:eggs}} Eier und gare sie in {{qty:butter}} Butter bei niedriger Hitze unter Rühren {{time:4}}.",
+        "es": "Bate {{qty:eggs}} huevos y cuájalos despacio en {{qty:butter}} de mantequilla a fuego bajo durante {{time:4}}, removiendo.",
+        "fr": "Battez {{qty:eggs}} œufs et faites-les cuire doucement dans {{qty:butter}} de beurre à feu doux pendant {{time:4}}, en remuant."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Fold in {{qty:smoked-salmon}} salmon in strips, then add chopped {{qty:dill}} dill and pepper.",
+        "de": "Hebe {{qty:smoked-salmon}} Lachs in Streifen unter und gib gehackten {{qty:dill}} Dill und Pfeffer dazu.",
+        "es": "Incorpora {{qty:smoked-salmon}} de salmón en tiras y añade {{qty:dill}} de eneldo picado y pimienta.",
+        "fr": "Incorporez {{qty:smoked-salmon}} de saumon en lanières, puis ajoutez {{qty:dill}} d’aneth ciselé et du poivre."
+      }
+    }
+  ],
+  "version": 1
+}

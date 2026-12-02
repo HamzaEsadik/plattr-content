@@ -1,0 +1,63 @@
+{
+  "id": "soy-yogurt-protein-bowl",
+  "title": {
+    "en": "Soya yoghurt bowl with peanut butter and seeds",
+    "de": "Soja-Joghurt-Bowl mit Erdnussbutter und Kernen",
+    "es": "Bol de yogur de soja con crema de cacahuete y semillas",
+    "fr": "Bol de yaourt au soja, beurre de cacahuète et graines"
+  },
+  "summary": {
+    "en": "Vegan, gluten-free and dairy-free.",
+    "de": "Vegan, glutenfrei und laktosefrei.",
+    "es": "Vegano, sin gluten y sin lactosa.",
+    "fr": "Végan, sans gluten et sans lactose."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "soy-yogurt",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "peanut-butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "sunflower-seeds",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "chia-seeds",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "bananas",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Divide {{qty:soy-yogurt}} yoghurt between two bowls. Add {{qty:bananas}} sliced banana, {{qty:peanut-butter}} peanut butter, {{qty:sunflower-seeds}} sunflower seeds and {{qty:chia-seeds}} chia seeds.",
+        "de": "Verteile {{qty:soy-yogurt}} Joghurt auf zwei Schalen. Gib {{qty:bananas}} Banane in Scheiben, {{qty:peanut-butter}} Erdnussbutter, {{qty:sunflower-seeds}} Sonnenblumenkerne und {{qty:chia-seeds}} Chiasamen darauf.",
+        "es": "Reparte {{qty:soy-yogurt}} de yogur en dos boles. Añade {{qty:bananas}} plátano en rodajas, {{qty:peanut-butter}} de crema de cacahuete, {{qty:sunflower-seeds}} de pipas y {{qty:chia-seeds}} de chía.",
+        "fr": "Répartissez {{qty:soy-yogurt}} de yaourt dans deux bols. Ajoutez {{qty:bananas}} banane en rondelles, {{qty:peanut-butter}} de beurre de cacahuète, {{qty:sunflower-seeds}} de graines de tournesol et {{qty:chia-seeds}} de chia."
+      }
+    }
+  ],
+  "version": 1
+}

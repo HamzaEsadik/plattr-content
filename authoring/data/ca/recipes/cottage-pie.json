@@ -1,0 +1,120 @@
+{
+  "id": "cottage-pie",
+  "title": {
+    "en": "Cottage pie",
+    "de": "Cottage Pie mit Rinderhack",
+    "es": "Pastel de carne y puré",
+    "fr": "Hachis parmentier"
+  },
+  "summary": {
+    "en": "Beef and vegetables under a buttery mash, gluten-free.",
+    "de": "Rinderhack und Gemüse unter einer Haube aus Kartoffelpüree, glutenfrei.",
+    "es": "Carne y verduras bajo un puré cremoso, sin gluten.",
+    "fr": "Bœuf et légumes sous une purée onctueuse, sans gluten."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} peeled potatoes for {{time:20}} and mash with {{qty:milk}} milk, {{qty:butter}} butter and salt.",
+        "de": "Koche {{qty:potatoes}} geschälte Kartoffeln {{time:20}} und stampfe sie mit {{qty:milk}} Milch, {{qty:butter}} Butter und Salz.",
+        "es": "Cuece {{qty:potatoes}} de patatas peladas {{time:20}} y hazlas puré con {{qty:milk}} de leche, {{qty:butter}} de mantequilla y sal.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre épluchées {{time:20}} et écrasez-les avec {{qty:milk}} de lait, {{qty:butter}} de beurre et du sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Brown {{qty:minced-beef}} beef with {{qty:onion}} onion and {{qty:carrots}} diced carrots for {{time:8}}. Add {{qty:tomato-paste}} tomato purée, 200 ml water, {{qty:stock-cubes}} stock cube and {{qty:frozen-peas}} peas. Simmer for {{time:10}}.",
+        "de": "Brate {{qty:minced-beef}} Rinderhack mit {{qty:onion}} Zwiebel und {{qty:carrots}} gewürfelten Karotten {{time:8}} an. Gib {{qty:tomato-paste}} Tomatenmark, 200 ml Wasser, {{qty:stock-cubes}} Brühwürfel und {{qty:frozen-peas}} Erbsen dazu. {{time:10}} köcheln lassen.",
+        "es": "Dora {{qty:minced-beef}} de carne con {{qty:onion}} cebolla y {{qty:carrots}} zanahorias en dados {{time:8}}. Añade {{qty:tomato-paste}} de concentrado, 200 ml de agua, {{qty:stock-cubes}} pastilla de caldo y {{qty:frozen-peas}} de guisantes. Cuece {{time:10}}.",
+        "fr": "Faites dorer {{qty:minced-beef}} de bœuf avec {{qty:onion}} oignon et {{qty:carrots}} carottes en dés {{time:8}}. Ajoutez {{qty:tomato-paste}} de concentré, 200 ml d’eau, {{qty:stock-cubes}} cube de bouillon et {{qty:frozen-peas}} de petits pois. Laissez mijoter {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Spread the mince in a dish, cover with the mash and {{qty:grated-cheese}} cheese, and bake at {{temp:200}} for {{time:20}}.",
+        "de": "Verteile das Hack in einer Form, bedecke es mit dem Püree und {{qty:grated-cheese}} Käse und backe es bei {{temp:200}} {{time:20}}.",
+        "es": "Extiende la carne en una fuente, cúbrela con el puré y {{qty:grated-cheese}} de queso y hornea a {{temp:200}} durante {{time:20}}.",
+        "fr": "Étalez la viande dans un plat, couvrez de purée et de {{qty:grated-cheese}} de fromage, puis enfournez à {{temp:200}} pendant {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

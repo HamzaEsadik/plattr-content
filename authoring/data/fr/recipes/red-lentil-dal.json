@@ -1,0 +1,122 @@
+{
+  "id": "red-lentil-dal",
+  "title": {
+    "en": "Red lentil dal with rice",
+    "de": "Rote-Linsen-Dal mit Reis",
+    "es": "Dal de lentejas rojas con arroz",
+    "fr": "Dal de lentilles corail et riz"
+  },
+  "summary": {
+    "en": "Cheap, vegan and comforting, ready in half an hour.",
+    "de": "Günstig, vegan und wärmend, in einer halben Stunde fertig.",
+    "es": "Barato, vegano y reconfortante, listo en media hora.",
+    "fr": "Économique, végan et réconfortant, prêt en une demi-heure."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "indian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "red-lentils",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:garlic}} garlic and {{qty:ginger}} ginger in {{qty:vegetable-oil}} oil for {{time:4}}, then add {{qty:curry-powder}} curry powder and {{qty:cumin}} cumin.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch und {{qty:ginger}} Ingwer in {{qty:vegetable-oil}} Öl {{time:4}} an und gib {{qty:curry-powder}} Currypulver und {{qty:cumin}} Kreuzkümmel dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:garlic}} ajo y {{qty:ginger}} de jengibre en {{qty:vegetable-oil}} de aceite durante {{time:4}} y añade {{qty:curry-powder}} de curry y {{qty:cumin}} de comino.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:garlic}} ail et {{qty:ginger}} de gingembre dans {{qty:vegetable-oil}} d’huile pendant {{time:4}}, puis ajoutez {{qty:curry-powder}} de curry et {{qty:cumin}} de cumin."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Add {{qty:red-lentils}} lentils, {{qty:chopped-tomatoes}} tomatoes, {{qty:coconut-milk}} coconut milk and 500 ml water. Simmer for {{time:20}}, stirring.",
+        "de": "Gib {{qty:red-lentils}} Linsen, {{qty:chopped-tomatoes}} Tomaten, {{qty:coconut-milk}} Kokosmilch und 500 ml Wasser dazu. Lass alles unter Rühren {{time:20}} köcheln.",
+        "es": "Añade {{qty:red-lentils}} de lentejas, {{qty:chopped-tomatoes}} de tomate, {{qty:coconut-milk}} de leche de coco y 500 ml de agua. Cuece {{time:20}} removiendo.",
+        "fr": "Ajoutez {{qty:red-lentils}} de lentilles, {{qty:chopped-tomatoes}} de tomates, {{qty:coconut-milk}} de lait de coco et 500 ml d’eau. Laissez mijoter {{time:20}} en remuant."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Season with salt and the juice of {{qty:lemon}} lemon. Serve with {{qty:rice}} cooked rice.",
+        "de": "Würze mit Salz und dem Saft von {{qty:lemon}} Zitrone. Serviere das Dal mit {{qty:rice}} gekochtem Reis.",
+        "es": "Sazona con sal y el zumo de {{qty:lemon}} limón. Sirve con {{qty:rice}} de arroz cocido.",
+        "fr": "Assaisonnez avec du sel et le jus de {{qty:lemon}} citron. Servez avec {{qty:rice}} de riz cuit."
+      }
+    }
+  ],
+  "version": 1
+}

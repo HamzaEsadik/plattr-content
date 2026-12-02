@@ -1,0 +1,123 @@
+{
+  "id": "chili-con-carne",
+  "title": {
+    "en": "Chili con carne with rice",
+    "de": "Chili con Carne mit Reis",
+    "es": "Chili con carne con arroz",
+    "fr": "Chili con carne et riz"
+  },
+  "summary": {
+    "en": "Beef, beans and peppers, even better the next day.",
+    "de": "Rind, Bohnen und Paprika, am nächsten Tag noch besser.",
+    "es": "Ternera, alubias y pimiento; al día siguiente, aún mejor.",
+    "fr": "Bœuf, haricots et poivrons, encore meilleur le lendemain."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "kidney-beans",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:minced-beef}} beef mince with {{qty:onion}} onion and {{qty:garlic}} garlic in {{qty:vegetable-oil}} oil for {{time:8}}.",
+        "de": "Brate {{qty:minced-beef}} Rinderhack mit {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in {{qty:vegetable-oil}} Öl {{time:8}} an.",
+        "es": "Dora {{qty:minced-beef}} de carne picada con {{qty:onion}} cebolla y {{qty:garlic}} ajo en {{qty:vegetable-oil}} de aceite durante {{time:8}}.",
+        "fr": "Faites dorer {{qty:minced-beef}} de bœuf haché avec {{qty:onion}} oignon et {{qty:garlic}} ail dans {{qty:vegetable-oil}} d’huile pendant {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:red-pepper}} diced peppers, {{qty:cumin}} cumin, {{qty:paprika}} paprika, {{qty:chili-flakes}} chili and {{qty:chopped-tomatoes}} tomatoes. Simmer for {{time:25}}.",
+        "de": "Gib {{qty:red-pepper}} gewürfelte Paprika, {{qty:cumin}} Kreuzkümmel, {{qty:paprika}} Paprikapulver, {{qty:chili-flakes}} Chili und {{qty:chopped-tomatoes}} Tomaten dazu. Lass alles {{time:25}} köcheln.",
+        "es": "Añade {{qty:red-pepper}} pimientos en dados, {{qty:cumin}} de comino, {{qty:paprika}} de pimentón, {{qty:chili-flakes}} de guindilla y {{qty:chopped-tomatoes}} de tomate. Cuece {{time:25}}.",
+        "fr": "Ajoutez {{qty:red-pepper}} poivrons en dés, {{qty:cumin}} de cumin, {{qty:paprika}} de paprika, {{qty:chili-flakes}} de piment et {{qty:chopped-tomatoes}} de tomates. Laissez mijoter {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:kidney-beans}} beans and heat for {{time:5}}. Meanwhile cook {{qty:rice}} rice.",
+        "de": "Rühre {{qty:kidney-beans}} Bohnen ein und erhitze alles {{time:5}}. Koche währenddessen {{qty:rice}} Reis.",
+        "es": "Añade {{qty:kidney-beans}} de alubias y calienta {{time:5}}. Mientras tanto, cuece {{qty:rice}} de arroz.",
+        "fr": "Incorporez {{qty:kidney-beans}} de haricots et réchauffez {{time:5}}. Pendant ce temps, faites cuire {{qty:rice}} de riz."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

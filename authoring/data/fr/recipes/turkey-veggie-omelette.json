@@ -1,0 +1,80 @@
+{
+  "id": "turkey-veggie-omelette",
+  "title": {
+    "en": "Turkey and pepper omelette",
+    "de": "Omelett mit Pute und Paprika",
+    "es": "Tortilla de pavo y pimiento",
+    "fr": "Omelette à la dinde et au poivron"
+  },
+  "summary": {
+    "en": "High-protein, dairy-free and gluten-free.",
+    "de": "Eiweißreich, laktose- und glutenfrei.",
+    "es": "Rica en proteína, sin lactosa y sin gluten.",
+    "fr": "Riche en protéines, sans lactose ni gluten."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 12,
+  "totalMin": 12,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "international",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "turkey-steaks",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:turkey-steaks}} diced turkey and {{qty:red-pepper}} pepper in {{qty:vegetable-oil}} oil for {{time:5}}.",
+        "de": "Brate {{qty:turkey-steaks}} gewürfelte Pute und {{qty:red-pepper}} Paprika in {{qty:vegetable-oil}} Öl {{time:5}}.",
+        "es": "Fríe {{qty:turkey-steaks}} de pavo en dados y {{qty:red-pepper}} pimiento en {{qty:vegetable-oil}} de aceite {{time:5}}.",
+        "fr": "Faites revenir {{qty:turkey-steaks}} de dinde en dés et {{qty:red-pepper}} poivron dans {{qty:vegetable-oil}} d’huile {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Pour over {{qty:eggs}} eggs beaten with salt and {{qty:spring-onions}} spring onions, cover and cook for {{time:4}}.",
+        "de": "Gieße {{qty:eggs}} Eier, verquirlt mit Salz und {{qty:spring-onions}} Frühlingszwiebeln, darüber und gare alles zugedeckt {{time:4}}.",
+        "es": "Vierte {{qty:eggs}} huevos batidos con sal y {{qty:spring-onions}} de cebolleta, tapa y cuece {{time:4}}.",
+        "fr": "Versez {{qty:eggs}} œufs battus avec du sel et {{qty:spring-onions}} d’oignons nouveaux, couvrez et laissez cuire {{time:4}}."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

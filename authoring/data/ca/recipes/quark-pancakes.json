@@ -1,0 +1,88 @@
+{
+  "id": "quark-pancakes",
+  "title": {
+    "en": "Quark pancakes with berries",
+    "de": "Quarkpfannkuchen mit Beeren",
+    "es": "Tortitas de quark con frutos rojos",
+    "fr": "Pancakes au fromage blanc et fruits rouges"
+  },
+  "summary": {
+    "en": "Light, protein-rich pancakes made with quark and oats.",
+    "de": "Leichte, eiweißreiche Pfannkuchen aus Quark und Haferflocken.",
+    "es": "Tortitas ligeras y ricas en proteína con quark y avena.",
+    "fr": "Des pancakes légers et riches en protéines, au fromage blanc et à l’avoine."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "quark",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "oats",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Blend or whisk {{qty:quark}} quark, {{qty:eggs}} eggs, {{qty:oats}} oats and {{qty:baking-powder}} baking powder into a thick batter.",
+        "de": "Mixe oder verrühre {{qty:quark}} Quark, {{qty:eggs}} Eier, {{qty:oats}} Haferflocken und {{qty:baking-powder}} Backpulver zu einem dicken Teig.",
+        "es": "Bate {{qty:quark}} de quark, {{qty:eggs}} huevos, {{qty:oats}} de avena y {{qty:baking-powder}} de levadura hasta obtener una masa espesa.",
+        "fr": "Mixez ou fouettez {{qty:quark}} de fromage blanc, {{qty:eggs}} œufs, {{qty:oats}} d’avoine et {{qty:baking-powder}} de levure en une pâte épaisse."
+      }
+    },
+    {
+      "text": {
+        "en": "Heat {{qty:vegetable-oil}} oil and fry small pancakes for {{time:2}} on each side.",
+        "de": "Erhitze {{qty:vegetable-oil}} Öl und brate kleine Pfannkuchen {{time:2}} pro Seite.",
+        "es": "Calienta {{qty:vegetable-oil}} de aceite y fríe tortitas pequeñas {{time:2}} por cada lado.",
+        "fr": "Chauffez {{qty:vegetable-oil}} d’huile et faites cuire de petits pancakes {{time:2}} de chaque côté."
+      },
+      "timerMin": 2
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:frozen-berries}} berries in the pan and serve them on top.",
+        "de": "Erwärme {{qty:frozen-berries}} Beeren in der Pfanne und gib sie darüber.",
+        "es": "Calienta {{qty:frozen-berries}} de frutos rojos en la sartén y sírvelos por encima.",
+        "fr": "Réchauffez {{qty:frozen-berries}} de fruits rouges dans la poêle et servez-les dessus."
+      }
+    }
+  ],
+  "version": 1
+}

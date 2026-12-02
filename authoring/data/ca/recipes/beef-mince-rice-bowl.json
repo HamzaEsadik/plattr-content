@@ -1,0 +1,97 @@
+{
+  "id": "beef-mince-rice-bowl",
+  "title": {
+    "en": "Ginger beef mince rice bowl",
+    "de": "Reisbowl mit Ingwer-Rinderhack",
+    "es": "Bol de arroz con carne picada al jengibre",
+    "fr": "Bol de riz au bœuf haché et gingembre"
+  },
+  "summary": {
+    "en": "A quick, high-protein bowl with broccoli.",
+    "de": "Eine schnelle, eiweißreiche Bowl mit Brokkoli.",
+    "es": "Un bol rápido y rico en proteína con brócoli.",
+    "fr": "Un bol rapide et riche en protéines, avec du brocoli."
+  },
+  "slots": [
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "broccoli",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice, steaming {{qty:broccoli}} broccoli on top for the last {{time:5}}.",
+        "de": "Koche {{qty:rice}} Reis und dämpfe {{qty:broccoli}} Brokkoli die letzten {{time:5}} darüber.",
+        "es": "Cuece {{qty:rice}} de arroz y cuece al vapor {{qty:broccoli}} de brócoli encima los últimos {{time:5}}.",
+        "fr": "Faites cuire {{qty:rice}} de riz en faisant cuire {{qty:broccoli}} de brocoli à la vapeur dessus pendant les {{time:5}} dernières."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Brown {{qty:minced-beef}} beef in {{qty:vegetable-oil}} oil for {{time:7}}. Add {{qty:ginger}} ginger, {{qty:garlic}} garlic, {{qty:soy-sauce}} soy sauce and {{qty:honey}} honey. Serve on the rice with {{qty:spring-onions}} spring onions.",
+        "de": "Brate {{qty:minced-beef}} Rinderhack in {{qty:vegetable-oil}} Öl {{time:7}} an. Gib {{qty:ginger}} Ingwer, {{qty:garlic}} Knoblauch, {{qty:soy-sauce}} Sojasauce und {{qty:honey}} Honig dazu. Auf dem Reis mit {{qty:spring-onions}} Frühlingszwiebeln servieren.",
+        "es": "Dora {{qty:minced-beef}} de carne en {{qty:vegetable-oil}} de aceite {{time:7}}. Añade {{qty:ginger}} de jengibre, {{qty:garlic}} ajo, {{qty:soy-sauce}} de salsa de soja y {{qty:honey}} de miel. Sirve sobre el arroz con {{qty:spring-onions}} de cebolleta.",
+        "fr": "Faites dorer {{qty:minced-beef}} de bœuf dans {{qty:vegetable-oil}} d’huile {{time:7}}. Ajoutez {{qty:ginger}} de gingembre, {{qty:garlic}} ail, {{qty:soy-sauce}} de sauce soja et {{qty:honey}} de miel. Servez sur le riz avec {{qty:spring-onions}} d’oignons nouveaux."
+      },
+      "timerMin": 7
+    }
+  ],
+  "version": 1
+}

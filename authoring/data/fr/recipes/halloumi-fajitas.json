@@ -1,0 +1,100 @@
+{
+  "id": "halloumi-fajitas",
+  "title": {
+    "en": "Halloumi fajitas",
+    "de": "Halloumi-Fajitas",
+    "es": "Fajitas de halloumi",
+    "fr": "Fajitas au halloumi"
+  },
+  "summary": {
+    "en": "Vegetarian fajitas with black beans, high in protein.",
+    "de": "Vegetarische Fajitas mit schwarzen Bohnen, eiweißreich.",
+    "es": "Fajitas vegetarianas con frijoles negros, ricas en proteína.",
+    "fr": "Fajitas végétariennes aux haricots noirs, riches en protéines."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mexican",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "halloumi",
+      "qty": 450,
+      "unit": "g"
+    },
+    {
+      "id": "black-beans",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "wraps",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:halloumi}} halloumi strips in {{qty:vegetable-oil}} oil for {{time:4}}. Add {{qty:red-pepper}} peppers, {{qty:red-onion}} onion, {{qty:paprika}} paprika and {{qty:cumin}} cumin and fry for {{time:6}}.",
+        "de": "Brate {{qty:halloumi}} Halloumi in Streifen in {{qty:vegetable-oil}} Öl {{time:4}}. Gib {{qty:red-pepper}} Paprika, {{qty:red-onion}} Zwiebel, {{qty:paprika}} Paprikapulver und {{qty:cumin}} Kreuzkümmel dazu und brate alles {{time:6}}.",
+        "es": "Fríe {{qty:halloumi}} de halloumi en tiras en {{qty:vegetable-oil}} de aceite {{time:4}}. Añade {{qty:red-pepper}} pimientos, {{qty:red-onion}} cebolla, {{qty:paprika}} de pimentón y {{qty:cumin}} de comino y fríe {{time:6}}.",
+        "fr": "Faites dorer {{qty:halloumi}} de halloumi en lanières dans {{qty:vegetable-oil}} d’huile {{time:4}}. Ajoutez {{qty:red-pepper}} poivrons, {{qty:red-onion}} oignon, {{qty:paprika}} de paprika et {{qty:cumin}} de cumin et faites revenir {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:black-beans}} beans with the juice of {{qty:lime}} lime. Fill {{qty:wraps}} wraps with everything and {{qty:natural-yogurt}} yoghurt.",
+        "de": "Erwärme {{qty:black-beans}} Bohnen mit dem Saft von {{qty:lime}} Limette. Fülle {{qty:wraps}} Wraps mit allem und {{qty:natural-yogurt}} Joghurt.",
+        "es": "Calienta {{qty:black-beans}} de frijoles con el zumo de {{qty:lime}} lima. Rellena {{qty:wraps}} wraps con todo y {{qty:natural-yogurt}} de yogur.",
+        "fr": "Réchauffez {{qty:black-beans}} de haricots avec le jus de {{qty:lime}} citron vert. Garnissez {{qty:wraps}} wraps de tout cela et de {{qty:natural-yogurt}} de yaourt."
+      }
+    }
+  ],
+  "version": 1
+}

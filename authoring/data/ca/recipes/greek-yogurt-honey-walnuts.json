@@ -1,0 +1,53 @@
+{
+  "id": "greek-yogurt-honey-walnuts",
+  "title": {
+    "en": "Greek yoghurt with honey and walnuts",
+    "de": "Griechischer Joghurt mit Honig und Walnüssen",
+    "es": "Yogur griego con miel y nueces",
+    "fr": "Yaourt à la grecque, miel et noix"
+  },
+  "summary": {
+    "en": "Three ingredients, three minutes.",
+    "de": "Drei Zutaten, drei Minuten.",
+    "es": "Tres ingredientes, tres minutos.",
+    "fr": "Trois ingrédients, trois minutes."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 3,
+  "totalMin": 3,
+  "equipment": [],
+  "cuisine": "greek",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "greek-yogurt",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "honey",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "walnuts",
+      "qty": 30,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Divide {{qty:greek-yogurt}} yoghurt between two bowls, drizzle with {{qty:honey}} honey and scatter over {{qty:walnuts}} walnuts.",
+        "de": "Verteile {{qty:greek-yogurt}} Joghurt auf zwei Schalen, beträufle ihn mit {{qty:honey}} Honig und streue {{qty:walnuts}} Walnüsse darüber.",
+        "es": "Reparte {{qty:greek-yogurt}} de yogur en dos boles, añade {{qty:honey}} de miel y esparce {{qty:walnuts}} de nueces.",
+        "fr": "Répartissez {{qty:greek-yogurt}} de yaourt dans deux bols, arrosez de {{qty:honey}} de miel et parsemez de {{qty:walnuts}} de noix."
+      }
+    }
+  ],
+  "version": 1
+}

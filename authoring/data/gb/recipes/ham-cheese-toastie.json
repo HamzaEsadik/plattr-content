@@ -1,0 +1,75 @@
+{
+  "id": "ham-cheese-toastie",
+  "title": {
+    "en": "Ham and cheese toastie",
+    "de": "Schinken-Käse-Toast",
+    "es": "Sándwich caliente de jamón y queso",
+    "fr": "Croque-monsieur express"
+  },
+  "summary": {
+    "en": "Golden, melty and ready in ten minutes.",
+    "de": "Goldbraun, mit geschmolzenem Käse, in zehn Minuten fertig.",
+    "es": "Dorado, con queso fundido y listo en diez minutos.",
+    "fr": "Doré, fondant et prêt en dix minutes."
+  },
+  "slots": [
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "sandwich-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fill {{qty:sandwich-bread}} slices of bread with {{qty:ham}} ham, {{qty:grated-cheese}} cheese and {{qty:tomatoes}} sliced tomato. Butter the outsides with {{qty:butter}} butter.",
+        "de": "Belege {{qty:sandwich-bread}} Scheiben Toast mit {{qty:ham}} Schinken, {{qty:grated-cheese}} Käse und {{qty:tomatoes}} Tomatenscheiben. Bestreiche die Außenseiten mit {{qty:butter}} Butter.",
+        "es": "Rellena {{qty:sandwich-bread}} rebanadas de pan con {{qty:ham}} de jamón, {{qty:grated-cheese}} de queso y {{qty:tomatoes}} tomate en rodajas. Unta el exterior con {{qty:butter}} de mantequilla.",
+        "fr": "Garnissez {{qty:sandwich-bread}} tranches de pain de {{qty:ham}} de jambon, {{qty:grated-cheese}} de fromage et {{qty:tomatoes}} tomate en rondelles. Beurrez l’extérieur avec {{qty:butter}} de beurre."
+      }
+    },
+    {
+      "text": {
+        "en": "Toast in a pan for {{time:3}} on each side until the cheese melts.",
+        "de": "Röste sie in einer Pfanne {{time:3}} pro Seite, bis der Käse schmilzt.",
+        "es": "Tuéstalos en una sartén {{time:3}} por cada lado hasta que se funda el queso.",
+        "fr": "Faites dorer à la poêle {{time:3}} de chaque côté jusqu’à ce que le fromage fonde."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

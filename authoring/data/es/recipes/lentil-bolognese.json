@@ -1,0 +1,114 @@
+{
+  "id": "lentil-bolognese",
+  "title": {
+    "en": "Red lentil Bolognese",
+    "de": "Linsen-Bolognese",
+    "es": "Boloñesa de lentejas rojas",
+    "fr": "Bolognaise aux lentilles corail"
+  },
+  "summary": {
+    "en": "A vegan Bolognese that even meat lovers enjoy.",
+    "de": "Eine vegane Bolognese, die auch Fleischfans schmeckt.",
+    "es": "Una boloñesa vegana que gusta hasta a los carnívoros.",
+    "fr": "Une bolognaise végane qui plaît même aux amateurs de viande."
+  },
+  "slots": [
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "batchable",
+    "freezable",
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "red-lentils",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "spaghetti",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion, {{qty:carrots}} grated carrots and {{qty:garlic}} garlic in {{qty:olive-oil}} oil for {{time:5}}. Stir in {{qty:tomato-paste}} tomato purée.",
+        "de": "Brate {{qty:onion}} Zwiebel, {{qty:carrots}} geriebene Karotten und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl {{time:5}}. Rühre {{qty:tomato-paste}} Tomatenmark ein.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:carrots}} zanahorias ralladas y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite {{time:5}}. Añade {{qty:tomato-paste}} de concentrado.",
+        "fr": "Faites revenir {{qty:onion}} oignon, {{qty:carrots}} carottes râpées et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile {{time:5}}. Incorporez {{qty:tomato-paste}} de concentré."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:red-lentils}} lentils, {{qty:tomato-passata}} passata, 400 ml water, {{qty:dried-herbs}} herbs and salt. Simmer for {{time:20}}.",
+        "de": "Gib {{qty:red-lentils}} Linsen, {{qty:tomato-passata}} passierte Tomaten, 400 ml Wasser, {{qty:dried-herbs}} Kräuter und Salz dazu. {{time:20}} köcheln lassen.",
+        "es": "Añade {{qty:red-lentils}} de lentejas, {{qty:tomato-passata}} de tomate, 400 ml de agua, {{qty:dried-herbs}} de hierbas y sal. Cuece {{time:20}}.",
+        "fr": "Ajoutez {{qty:red-lentils}} de lentilles, {{qty:tomato-passata}} de coulis, 400 ml d’eau, {{qty:dried-herbs}} d’herbes et du sel. Laissez mijoter {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Cook {{qty:spaghetti}} spaghetti for {{time:9}} and serve with the sauce.",
+        "de": "Koche {{qty:spaghetti}} Spaghetti {{time:9}} und serviere sie mit der Soße.",
+        "es": "Cuece {{qty:spaghetti}} de espaguetis {{time:9}} y sírvelos con la salsa.",
+        "fr": "Faites cuire {{qty:spaghetti}} de spaghettis {{time:9}} et servez avec la sauce."
+      },
+      "timerMin": 9
+    }
+  ],
+  "version": 1
+}

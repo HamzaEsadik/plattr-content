@@ -1,0 +1,90 @@
+{
+  "id": "egg-fried-quinoa",
+  "title": {
+    "en": "Egg fried quinoa with vegetables",
+    "de": "Gebratene Quinoa mit Ei und Gemüse",
+    "es": "Quinoa salteada con huevo y verduras",
+    "fr": "Quinoa sautée aux œufs et légumes"
+  },
+  "summary": {
+    "en": "Gluten-free and dairy-free, with peas and carrots.",
+    "de": "Gluten- und laktosefrei, mit Erbsen und Karotten.",
+    "es": "Sin gluten ni lactosa, con guisantes y zanahoria.",
+    "fr": "Sans gluten ni lactose, aux petits pois et carottes."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "quinoa",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 10,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:quinoa}} quinoa for {{time:15}} and drain well.",
+        "de": "Koche {{qty:quinoa}} Quinoa {{time:15}} und lass sie gut abtropfen.",
+        "es": "Cuece {{qty:quinoa}} de quinoa {{time:15}} y escúrrela bien.",
+        "fr": "Faites cuire {{qty:quinoa}} de quinoa {{time:15}} et égouttez bien."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Stir-fry {{qty:carrots}} carrot, {{qty:frozen-peas}} peas and {{qty:ginger}} ginger in {{qty:vegetable-oil}} oil for {{time:3}}. Scramble in {{qty:eggs}} eggs, add the quinoa, salt and {{qty:spring-onions}} spring onions.",
+        "de": "Brate {{qty:carrots}} Karotte, {{qty:frozen-peas}} Erbsen und {{qty:ginger}} Ingwer in {{qty:vegetable-oil}} Öl {{time:3}}. Stocke {{qty:eggs}} Eier darin, gib Quinoa, Salz und {{qty:spring-onions}} Frühlingszwiebeln dazu.",
+        "es": "Saltea {{qty:carrots}} zanahoria, {{qty:frozen-peas}} de guisantes y {{qty:ginger}} de jengibre en {{qty:vegetable-oil}} de aceite {{time:3}}. Añade {{qty:eggs}} huevos revueltos, la quinoa, sal y {{qty:spring-onions}} de cebolleta.",
+        "fr": "Faites sauter {{qty:carrots}} carotte, {{qty:frozen-peas}} de petits pois et {{qty:ginger}} de gingembre dans {{qty:vegetable-oil}} d’huile {{time:3}}. Brouillez {{qty:eggs}} œufs, puis ajoutez le quinoa, du sel et {{qty:spring-onions}} d’oignons nouveaux."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}
