@@ -1,0 +1,109 @@
+{
+  "id": "mushroom-goulash",
+  "title": {
+    "en": "Mushroom goulash with potatoes",
+    "de": "Pilzgulasch mit Kartoffeln",
+    "es": "Gulash de champiñones con patatas",
+    "fr": "Goulasch de champignons et pommes de terre"
+  },
+  "summary": {
+    "en": "A vegan take on goulash: mushrooms, onions and plenty of paprika.",
+    "de": "Gulasch in vegan: Pilze, Zwiebeln und viel Paprika.",
+    "es": "Un gulash vegano: champiñones, cebolla y mucho pimentón.",
+    "fr": "Un goulasch végan : champignons, oignons et beaucoup de paprika."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "hungarian",
+  "tags": [
+    "batchable"
+  ],
+  "ingredients": [
+    {
+      "id": "mushrooms",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}}. Meanwhile fry {{qty:onion}} sliced onions in {{qty:vegetable-oil}} oil for {{time:8}}.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}}. Brate währenddessen {{qty:onion}} Zwiebeln in Streifen in {{qty:vegetable-oil}} Öl {{time:8}}.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}}. Mientras, fríe {{qty:onion}} cebollas en juliana en {{qty:vegetable-oil}} de aceite {{time:8}}.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}}. Pendant ce temps, faites revenir {{qty:onion}} oignons émincés dans {{qty:vegetable-oil}} d’huile {{time:8}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Add {{qty:mushrooms}} quartered mushrooms and {{qty:red-pepper}} peppers and fry for {{time:8}}. Stir in {{qty:paprika}} paprika and {{qty:tomato-paste}} tomato purée, add 300 ml water and {{qty:stock-cubes}} stock cube and simmer for {{time:12}}.",
+        "de": "Gib {{qty:mushrooms}} geviertelte Pilze und {{qty:red-pepper}} Paprika dazu und brate alles {{time:8}}. Rühre {{qty:paprika}} Paprikapulver und {{qty:tomato-paste}} Tomatenmark ein, gib 300 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:12}} köcheln.",
+        "es": "Añade {{qty:mushrooms}} de champiñones en cuartos y {{qty:red-pepper}} pimientos y saltea {{time:8}}. Incorpora {{qty:paprika}} de pimentón y {{qty:tomato-paste}} de concentrado, 300 ml de agua y {{qty:stock-cubes}} pastilla de caldo y cuece {{time:12}}.",
+        "fr": "Ajoutez {{qty:mushrooms}} de champignons en quartiers et {{qty:red-pepper}} poivrons et poursuivez {{time:8}}. Incorporez {{qty:paprika}} de paprika et {{qty:tomato-paste}} de concentré, 300 ml d’eau et {{qty:stock-cubes}} cube de bouillon, puis laissez mijoter {{time:12}}."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Season, scatter with {{qty:parsley}} parsley and serve with the potatoes.",
+        "de": "Abschmecken, mit {{qty:parsley}} Petersilie bestreuen und mit den Kartoffeln servieren.",
+        "es": "Sazona, espolvorea {{qty:parsley}} de perejil y sirve con las patatas.",
+        "fr": "Assaisonnez, parsemez de {{qty:parsley}} de persil et servez avec les pommes de terre."
+      }
+    }
+  ],
+  "version": 1
+}

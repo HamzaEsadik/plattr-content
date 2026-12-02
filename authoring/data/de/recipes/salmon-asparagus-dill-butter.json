@@ -1,0 +1,83 @@
+{
+  "id": "salmon-asparagus-dill-butter",
+  "title": {
+    "en": "Salmon with asparagus and dill butter",
+    "de": "Lachs mit grünem Spargel und Dillbutter",
+    "es": "Salmón con espárragos y mantequilla de eneldo",
+    "fr": "Saumon, asperges vertes et beurre à l’aneth"
+  },
+  "summary": {
+    "en": "A spring dinner that is keto and gluten-free.",
+    "de": "Ein Frühlingsessen, ketogeeignet und glutenfrei.",
+    "es": "Una cena de primavera cetogénica y sin gluten.",
+    "fr": "Un dîner de printemps céto et sans gluten."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "salmon-fillet",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "asparagus",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:salmon-fillet}} salmon in {{qty:olive-oil}} oil for {{time:4}} on each side. Blanch {{qty:asparagus}} asparagus in salted water for {{time:4}}.",
+        "de": "Brate {{qty:salmon-fillet}} Lachs in {{qty:olive-oil}} Öl {{time:4}} pro Seite. Blanchiere {{qty:asparagus}} Spargel {{time:4}} in Salzwasser.",
+        "es": "Fríe {{qty:salmon-fillet}} de salmón en {{qty:olive-oil}} de aceite {{time:4}} por cada lado. Escalda {{qty:asparagus}} de espárragos en agua con sal {{time:4}}.",
+        "fr": "Faites cuire {{qty:salmon-fillet}} de saumon dans {{qty:olive-oil}} d’huile {{time:4}} de chaque côté. Blanchissez {{qty:asparagus}} d’asperges dans l’eau salée {{time:4}}."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter with chopped {{qty:dill}} dill and the juice of {{qty:lemon}} lemon and pour over the salmon and asparagus.",
+        "de": "Schmilz {{qty:butter}} Butter mit gehacktem {{qty:dill}} Dill und dem Saft von {{qty:lemon}} Zitrone und gieße sie über Lachs und Spargel.",
+        "es": "Funde {{qty:butter}} de mantequilla con {{qty:dill}} de eneldo picado y el zumo de {{qty:lemon}} limón y viértela sobre el salmón y los espárragos.",
+        "fr": "Faites fondre {{qty:butter}} de beurre avec {{qty:dill}} d’aneth ciselé et le jus de {{qty:lemon}} citron, et nappez-en le saumon et les asperges."
+      }
+    }
+  ],
+  "version": 1
+}

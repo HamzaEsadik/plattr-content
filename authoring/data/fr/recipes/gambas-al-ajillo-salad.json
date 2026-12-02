@@ -1,0 +1,94 @@
+{
+  "id": "gambas-al-ajillo-salad",
+  "title": {
+    "en": "Garlic prawns with green salad",
+    "de": "Knoblauchgarnelen mit grünem Salat",
+    "es": "Gambas al ajillo con ensalada verde",
+    "fr": "Crevettes à l’ail et salade verte"
+  },
+  "summary": {
+    "en": "The Spanish tapas classic as a quick keto dinner.",
+    "de": "Der spanische Tapas-Klassiker als schnelles Keto-Abendessen.",
+    "es": "El clásico de tapas convertido en cena cetogénica rápida.",
+    "fr": "Le grand classique des tapas en dîner céto express."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "prawns",
+      "qty": 750,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Warm {{qty:garlic}} sliced garlic and {{qty:chili}} chilli in {{qty:olive-oil}} oil for {{time:2}} without browning. Add {{qty:prawns}} thawed prawns and salt and cook for {{time:4}}.",
+        "de": "Erwärme {{qty:garlic}} Knoblauch in Scheiben und {{qty:chili}} Chili {{time:2}} in {{qty:olive-oil}} Öl, ohne dass er braun wird. Gib {{qty:prawns}} aufgetaute Garnelen und Salz dazu und gare sie {{time:4}}.",
+        "es": "Calienta {{qty:garlic}} ajo laminado y {{qty:chili}} guindilla en {{qty:olive-oil}} de aceite {{time:2}} sin que se dore. Añade {{qty:prawns}} de gambas descongeladas y sal y cocina {{time:4}}.",
+        "fr": "Faites chauffer {{qty:garlic}} ail émincé et {{qty:chili}} piment dans {{qty:olive-oil}} d’huile {{time:2}} sans coloration. Ajoutez {{qty:prawns}} de crevettes décongelées et du sel et faites cuire {{time:4}}."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Scatter with {{qty:parsley}} parsley and serve with {{qty:lettuce}} lettuce and {{qty:cucumber}} cucumber dressed with the juice of {{qty:lemon}} lemon.",
+        "de": "Mit {{qty:parsley}} Petersilie bestreuen und mit {{qty:lettuce}} Salat und {{qty:cucumber}} Gurke servieren, angemacht mit dem Saft von {{qty:lemon}} Zitrone.",
+        "es": "Espolvorea {{qty:parsley}} de perejil y sirve con {{qty:lettuce}} lechuga y {{qty:cucumber}} pepino aliñados con el zumo de {{qty:lemon}} limón.",
+        "fr": "Parsemez de {{qty:parsley}} de persil et servez avec {{qty:lettuce}} laitue et {{qty:cucumber}} concombre arrosés du jus de {{qty:lemon}} citron."
+      }
+    }
+  ],
+  "version": 1
+}

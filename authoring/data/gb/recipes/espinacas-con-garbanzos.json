@@ -1,0 +1,97 @@
+{
+  "id": "espinacas-con-garbanzos",
+  "title": {
+    "en": "Spinach with chickpeas, Seville style",
+    "de": "Spinat mit Kichererbsen nach Sevilla-Art",
+    "es": "Espinacas con garbanzos",
+    "fr": "Épinards aux pois chiches à la sévillane"
+  },
+  "summary": {
+    "en": "A classic Andalusian tapa made into a vegan dinner, with cumin and smoked paprika.",
+    "de": "Ein andalusischer Tapas-Klassiker als veganes Abendessen, mit Kreuzkümmel und Paprika.",
+    "es": "La tapa andaluza de siempre convertida en cena vegana, con comino y pimentón.",
+    "fr": "Une tapa andalouse classique devenue dîner végan, au cumin et au paprika."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable"
+  ],
+  "ingredients": [
+    {
+      "id": "chickpeas",
+      "qty": 480,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-spinach",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:wholegrain-bread}} slices of bread and {{qty:garlic}} garlic in half of {{qty:olive-oil}} oil until golden, then blend or mash with {{qty:cumin}} cumin, {{qty:paprika}} paprika, {{qty:vinegar}} vinegar and a little water.",
+        "de": "Brate {{qty:wholegrain-bread}} Scheiben Brot und {{qty:garlic}} Knoblauch in der Hälfte von {{qty:olive-oil}} Öl goldbraun und püriere oder zerstoße sie mit {{qty:cumin}} Kreuzkümmel, {{qty:paprika}} Paprikapulver, {{qty:vinegar}} Essig und etwas Wasser.",
+        "es": "Fríe {{qty:wholegrain-bread}} rebanadas de pan y {{qty:garlic}} ajo en la mitad de {{qty:olive-oil}} de aceite hasta dorar y machácalos con {{qty:cumin}} de comino, {{qty:paprika}} de pimentón, {{qty:vinegar}} de vinagre y un poco de agua.",
+        "fr": "Faites dorer {{qty:wholegrain-bread}} tranches de pain et {{qty:garlic}} ail dans la moitié de {{qty:olive-oil}} d’huile, puis mixez ou écrasez avec {{qty:cumin}} de cumin, {{qty:paprika}} de paprika, {{qty:vinegar}} de vinaigre et un peu d’eau."
+      }
+    },
+    {
+      "text": {
+        "en": "Heat {{qty:frozen-spinach}} spinach in the rest of the oil for {{time:6}}, add {{qty:chickpeas}} chickpeas, the bread paste and salt, and simmer for {{time:8}}.",
+        "de": "Erhitze {{qty:frozen-spinach}} Spinat im restlichen Öl {{time:6}}, gib {{qty:chickpeas}} Kichererbsen, die Brotpaste und Salz dazu und lass alles {{time:8}} köcheln.",
+        "es": "Calienta {{qty:frozen-spinach}} de espinacas en el resto del aceite {{time:6}}, añade {{qty:chickpeas}} de garbanzos, la pasta de pan y sal y cuece {{time:8}}.",
+        "fr": "Faites chauffer {{qty:frozen-spinach}} d’épinards dans le reste d’huile {{time:6}}, ajoutez {{qty:chickpeas}} de pois chiches, la pâte de pain et du sel, puis laissez mijoter {{time:8}}."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

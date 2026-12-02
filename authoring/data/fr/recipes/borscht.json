@@ -1,0 +1,117 @@
+{
+  "id": "borscht",
+  "title": {
+    "en": "Beetroot borscht",
+    "de": "Rote-Bete-Borschtsch",
+    "es": "Borsch de remolacha",
+    "fr": "Bortsch à la betterave"
+  },
+  "summary": {
+    "en": "The Eastern European beetroot soup with cabbage and potatoes, vegan.",
+    "de": "Die osteuropäische Rote-Bete-Suppe mit Kohl und Kartoffeln, vegan.",
+    "es": "La sopa de remolacha de Europa del Este con col y patata, vegana.",
+    "fr": "La soupe de betterave d’Europe de l’Est, au chou et aux pommes de terre, végane."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "eastern-european",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beetroot",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion and {{qty:carrots}} grated carrot in {{qty:vegetable-oil}} oil, then stir in {{qty:tomato-paste}} tomato purée.",
+        "de": "Dünste {{qty:onion}} Zwiebel und {{qty:carrots}} geriebene Karotte in {{qty:vegetable-oil}} Öl an und rühre {{qty:tomato-paste}} Tomatenmark ein.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:carrots}} zanahoria rallada en {{qty:vegetable-oil}} de aceite y añade {{qty:tomato-paste}} de concentrado de tomate.",
+        "fr": "Faites fondre {{qty:onion}} oignon et {{qty:carrots}} carotte râpée dans {{qty:vegetable-oil}} d’huile, puis ajoutez {{qty:tomato-paste}} de concentré de tomates."
+      }
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} diced potatoes, {{qty:white-cabbage}} shredded cabbage, 1.2 l water and {{qty:stock-cubes}} stock cubes and simmer for {{time:15}}.",
+        "de": "Gib {{qty:potatoes}} gewürfelte Kartoffeln, {{qty:white-cabbage}} Weißkohl in Streifen, 1,2 l Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:15}} köcheln.",
+        "es": "Añade {{qty:potatoes}} de patatas en dados, {{qty:white-cabbage}} de repollo en tiras, 1,2 l de agua y {{qty:stock-cubes}} pastillas de caldo y cuece {{time:15}}.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre en dés, {{qty:white-cabbage}} de chou émincé, 1,2 l d’eau et {{qty:stock-cubes}} cubes de bouillon, puis laissez mijoter {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Grate in {{qty:beetroot}} beetroot, add {{qty:vinegar}} vinegar and salt and simmer for {{time:10}}. Serve with {{qty:dill}} dill.",
+        "de": "Reibe {{qty:beetroot}} Rote Bete hinein, gib {{qty:vinegar}} Essig und Salz dazu und lass alles {{time:10}} köcheln. Mit {{qty:dill}} Dill servieren.",
+        "es": "Ralla {{qty:beetroot}} de remolacha, añade {{qty:vinegar}} de vinagre y sal y cuece {{time:10}}. Sirve con {{qty:dill}} de eneldo.",
+        "fr": "Râpez {{qty:beetroot}} de betterave dans la soupe, ajoutez {{qty:vinegar}} de vinaigre et du sel, puis laissez mijoter {{time:10}}. Servez avec {{qty:dill}} d’aneth."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

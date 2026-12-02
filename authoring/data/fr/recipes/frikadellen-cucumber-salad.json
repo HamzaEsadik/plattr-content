@@ -1,0 +1,109 @@
+{
+  "id": "frikadellen-cucumber-salad",
+  "title": {
+    "en": "German meatballs with cucumber salad",
+    "de": "Frikadellen mit Gurkensalat",
+    "es": "Albóndigas alemanas con ensalada de pepino",
+    "fr": "Boulettes allemandes et salade de concombre"
+  },
+  "summary": {
+    "en": "Pan-fried Frikadellen without breadcrumbs, low-carb and gluten-free.",
+    "de": "Frikadellen aus der Pfanne ohne Semmelbrösel, Low Carb und glutenfrei.",
+    "es": "Albóndigas a la sartén sin pan rallado, bajas en carbohidratos y sin gluten.",
+    "fr": "Des boulettes poêlées sans chapelure, pauvres en glucides et sans gluten."
+  },
+  "slots": [
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "mixed-mince",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parmesan",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:mixed-mince}} mince, {{qty:onion}} finely chopped onion, {{qty:eggs}} egg, {{qty:mustard}} mustard, {{qty:parmesan}} parmesan and salt. Shape 8 flat patties.",
+        "de": "Vermische {{qty:mixed-mince}} Hackfleisch, {{qty:onion}} fein gehackte Zwiebel, {{qty:eggs}} Ei, {{qty:mustard}} Senf, {{qty:parmesan}} Parmesan und Salz. Forme 8 flache Frikadellen.",
+        "es": "Mezcla {{qty:mixed-mince}} de carne picada, {{qty:onion}} cebolla muy picada, {{qty:eggs}} huevo, {{qty:mustard}} de mostaza, {{qty:parmesan}} de parmesano y sal. Forma 8 albóndigas planas.",
+        "fr": "Mélangez {{qty:mixed-mince}} de viande hachée, {{qty:onion}} oignon finement haché, {{qty:eggs}} œuf, {{qty:mustard}} de moutarde, {{qty:parmesan}} de parmesan et du sel. Formez 8 boulettes plates."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry in {{qty:vegetable-oil}} oil for {{time:5}} on each side.",
+        "de": "Brate sie in {{qty:vegetable-oil}} Öl {{time:5}} pro Seite.",
+        "es": "Fríelas en {{qty:vegetable-oil}} de aceite {{time:5}} por cada lado.",
+        "fr": "Faites-les cuire dans {{qty:vegetable-oil}} d’huile {{time:5}} de chaque côté."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Slice {{qty:cucumber}} cucumber thinly and mix with {{qty:natural-yogurt}} yoghurt, chopped {{qty:dill}} dill and salt.",
+        "de": "Hobel {{qty:cucumber}} Gurke in dünne Scheiben und mische sie mit {{qty:natural-yogurt}} Joghurt, gehacktem {{qty:dill}} Dill und Salz.",
+        "es": "Corta {{qty:cucumber}} pepino en rodajas finas y mézclalo con {{qty:natural-yogurt}} de yogur, {{qty:dill}} de eneldo picado y sal.",
+        "fr": "Émincez finement {{qty:cucumber}} concombre et mélangez avec {{qty:natural-yogurt}} de yaourt, {{qty:dill}} d’aneth ciselé et du sel."
+      }
+    }
+  ],
+  "version": 1
+}

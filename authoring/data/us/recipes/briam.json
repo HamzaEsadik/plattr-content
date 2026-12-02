@@ -1,0 +1,96 @@
+{
+  "id": "briam",
+  "title": {
+    "en": "Briam: Greek roasted vegetables",
+    "de": "Briam: griechisches Ofengemüse",
+    "es": "Briam: verduras griegas al horno",
+    "fr": "Briam : légumes grecs rôtis"
+  },
+  "summary": {
+    "en": "Potatoes, courgettes and tomatoes roasted with olive oil and oregano.",
+    "de": "Kartoffeln, Zucchini und Tomaten mit Olivenöl und Oregano im Ofen gegart.",
+    "es": "Patatas, calabacines y tomates asados con aceite de oliva y orégano.",
+    "fr": "Pommes de terre, courgettes et tomates rôties à l’huile d’olive et à l’origan."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "greek",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:potatoes}} potatoes, {{qty:courgette}} courgettes, {{qty:red-onion}} onions, {{qty:red-pepper}} pepper and {{qty:tomatoes}} tomatoes. Toss with {{qty:garlic}} garlic, {{qty:dried-herbs}} herbs, {{qty:olive-oil}} oil and salt.",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln, {{qty:courgette}} Zucchini, {{qty:red-onion}} Zwiebeln, {{qty:red-pepper}} Paprika und {{qty:tomatoes}} Tomaten in Scheiben. Mische alles mit {{qty:garlic}} Knoblauch, {{qty:dried-herbs}} Kräutern, {{qty:olive-oil}} Öl und Salz.",
+        "es": "Corta en rodajas {{qty:potatoes}} de patatas, {{qty:courgette}} calabacines, {{qty:red-onion}} cebollas, {{qty:red-pepper}} pimiento y {{qty:tomatoes}} tomates. Mézclalos con {{qty:garlic}} ajo, {{qty:dried-herbs}} de hierbas, {{qty:olive-oil}} de aceite y sal.",
+        "fr": "Coupez en rondelles {{qty:potatoes}} de pommes de terre, {{qty:courgette}} courgettes, {{qty:red-onion}} oignons, {{qty:red-pepper}} poivron et {{qty:tomatoes}} tomates. Mélangez avec {{qty:garlic}} ail, {{qty:dried-herbs}} d’herbes, {{qty:olive-oil}} d’huile et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Spread in a dish with 100 ml water, cover and bake at {{temp:200}} for {{time:30}}, then uncover and bake for {{time:20}} until golden.",
+        "de": "Verteile alles mit 100 ml Wasser in einer Form, decke sie ab und backe alles bei {{temp:200}} {{time:30}}, dann ohne Deckel {{time:20}} goldbraun.",
+        "es": "Extiende en una fuente con 100 ml de agua, tapa y hornea a {{temp:200}} durante {{time:30}}; destapa y hornea {{time:20}} más hasta dorar.",
+        "fr": "Étalez dans un plat avec 100 ml d’eau, couvrez et enfournez à {{temp:200}} pendant {{time:30}}, puis découvrez et poursuivez {{time:20}} jusqu’à ce que ce soit doré."
+      },
+      "timerMin": 30,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

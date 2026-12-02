@@ -1,0 +1,113 @@
+{
+  "id": "chicken-souvlaki-tzatziki",
+  "title": {
+    "en": "Chicken souvlaki with tzatziki and Greek salad",
+    "de": "Hähnchen-Souvlaki mit Tsatsiki und Bauernsalat",
+    "es": "Souvlaki de pollo con tzatziki y ensalada griega",
+    "fr": "Souvlaki de poulet, tzatziki et salade grecque"
+  },
+  "summary": {
+    "en": "Lemon-oregano chicken without the pita: keto and gluten-free.",
+    "de": "Zitronen-Oregano-Hähnchen ohne Pita: ketogeeignet und glutenfrei.",
+    "es": "Pollo con limón y orégano sin pan de pita: cetogénico y sin gluten.",
+    "fr": "Poulet citron-origan sans pita : céto et sans gluten."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "greek",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "greek-yogurt",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "feta",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:chicken-breast}} chicken into cubes and marinate with the juice of {{qty:lemon}} lemon, {{qty:dried-herbs}} herbs, half of {{qty:olive-oil}} oil and salt for {{time:20}}.",
+        "de": "Schneide {{qty:chicken-breast}} Hähnchen in Würfel und mariniere es {{time:20}} mit dem Saft von {{qty:lemon}} Zitrone, {{qty:dried-herbs}} Kräutern, der Hälfte von {{qty:olive-oil}} Öl und Salz.",
+        "es": "Corta {{qty:chicken-breast}} de pollo en dados y marínalo {{time:20}} con el zumo de {{qty:lemon}} limón, {{qty:dried-herbs}} de hierbas, la mitad de {{qty:olive-oil}} de aceite y sal.",
+        "fr": "Coupez {{qty:chicken-breast}} de poulet en cubes et faites-le mariner {{time:20}} avec le jus de {{qty:lemon}} citron, {{qty:dried-herbs}} d’herbes, la moitié de {{qty:olive-oil}} d’huile et du sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Grate half of {{qty:cucumber}} cucumber, squeeze it and mix with {{qty:greek-yogurt}} yoghurt and {{qty:garlic}} garlic. Chop the rest with {{qty:tomatoes}} tomatoes and {{qty:red-onion}} onion, top with {{qty:feta}} feta and the rest of the oil.",
+        "de": "Reibe die Hälfte von {{qty:cucumber}} Gurke, drücke sie aus und mische sie mit {{qty:greek-yogurt}} Joghurt und {{qty:garlic}} Knoblauch. Schneide den Rest mit {{qty:tomatoes}} Tomaten und {{qty:red-onion}} Zwiebel und gib {{qty:feta}} Feta und das restliche Öl darüber.",
+        "es": "Ralla la mitad de {{qty:cucumber}} pepino, escúrrelo y mézclalo con {{qty:greek-yogurt}} de yogur y {{qty:garlic}} ajo. Corta el resto con {{qty:tomatoes}} tomates y {{qty:red-onion}} cebolla y cubre con {{qty:feta}} de feta y el resto del aceite.",
+        "fr": "Râpez la moitié de {{qty:cucumber}} concombre, pressez-la et mélangez avec {{qty:greek-yogurt}} de yaourt et {{qty:garlic}} ail. Coupez le reste avec {{qty:tomatoes}} tomates et {{qty:red-onion}} oignon et ajoutez {{qty:feta}} de feta et le reste d’huile."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry the chicken in a hot pan for {{time:8}}, turning, and serve with the tzatziki and salad.",
+        "de": "Brate das Hähnchen in einer heißen Pfanne {{time:8}} rundherum und serviere es mit Tsatsiki und Salat.",
+        "es": "Saltea el pollo en una sartén caliente {{time:8}}, dándole la vuelta, y sírvelo con el tzatziki y la ensalada.",
+        "fr": "Faites sauter le poulet dans une poêle chaude {{time:8}} en le retournant et servez avec le tzatziki et la salade."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

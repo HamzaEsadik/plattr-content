@@ -1,0 +1,105 @@
+{
+  "id": "lentil-soup-spanish",
+  "title": {
+    "en": "Spanish lentil stew",
+    "de": "Spanischer Linseneintopf",
+    "es": "Lentejas estofadas",
+    "fr": "Lentilles à l’espagnole"
+  },
+  "summary": {
+    "en": "Green lentils with peppers, potatoes and smoked paprika, vegan.",
+    "de": "Grüne Linsen mit Paprika, Kartoffeln und Paprikapulver, vegan.",
+    "es": "Lentejas pardinas con pimiento, patata y pimentón, veganas.",
+    "fr": "Des lentilles vertes aux poivrons, pommes de terre et paprika, véganes."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "green-lentils",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:garlic}} garlic, {{qty:red-pepper}} pepper and {{qty:carrots}} carrots in {{qty:olive-oil}} oil for {{time:8}}. Stir in {{qty:paprika}} paprika and {{qty:tomato-passata}} passata.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch, {{qty:red-pepper}} Paprika und {{qty:carrots}} Karotten in {{qty:olive-oil}} Öl {{time:8}} an. Rühre {{qty:paprika}} Paprikapulver und {{qty:tomato-passata}} passierte Tomaten ein.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:garlic}} ajo, {{qty:red-pepper}} pimiento y {{qty:carrots}} zanahorias en {{qty:olive-oil}} de aceite {{time:8}}. Añade {{qty:paprika}} de pimentón y {{qty:tomato-passata}} de tomate.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:garlic}} ail, {{qty:red-pepper}} poivron et {{qty:carrots}} carottes dans {{qty:olive-oil}} d’huile {{time:8}}. Ajoutez {{qty:paprika}} de paprika et {{qty:tomato-passata}} de coulis."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:green-lentils}} lentils, {{qty:potatoes}} diced potatoes and 1.2 l water and simmer for {{time:30}}, until the lentils are soft. Salt.",
+        "de": "Gib {{qty:green-lentils}} Linsen, {{qty:potatoes}} gewürfelte Kartoffeln und 1,2 l Wasser dazu und lass alles {{time:30}} köcheln, bis die Linsen weich sind. Salzen.",
+        "es": "Añade {{qty:green-lentils}} de lentejas, {{qty:potatoes}} de patatas en dados y 1,2 l de agua y cuece {{time:30}}, hasta que las lentejas estén tiernas. Sala.",
+        "fr": "Ajoutez {{qty:green-lentils}} de lentilles, {{qty:potatoes}} de pommes de terre en dés et 1,2 l d’eau et laissez mijoter {{time:30}}, jusqu’à ce que les lentilles soient tendres. Salez."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

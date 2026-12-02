@@ -1,0 +1,84 @@
+{
+  "id": "crustless-quiche-lorraine",
+  "title": {
+    "en": "Crustless quiche Lorraine",
+    "de": "Quiche Lorraine ohne Boden",
+    "es": "Quiche Lorraine sin masa",
+    "fr": "Quiche lorraine sans pâte"
+  },
+  "summary": {
+    "en": "Bacon, eggs, cream and cheese baked without pastry: keto and gluten-free.",
+    "de": "Speck, Eier, Sahne und Käse ohne Teig gebacken: ketogeeignet und glutenfrei.",
+    "es": "Bacon, huevo, nata y queso horneados sin masa: cetogénica y sin gluten.",
+    "fr": "Lardons, œufs, crème et fromage cuits sans pâte : céto et sans gluten."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} bacon with {{qty:leek}} sliced leek for {{time:6}} and spread in a greased dish.",
+        "de": "Brate {{qty:bacon}} Speck mit {{qty:leek}} Lauch in Ringen {{time:6}} und verteile alles in einer gefetteten Form.",
+        "es": "Fríe {{qty:bacon}} de bacon con {{qty:leek}} puerro en rodajas {{time:6}} y repártelo en una fuente engrasada.",
+        "fr": "Faites revenir {{qty:bacon}} de lardons avec {{qty:leek}} poireau émincé {{time:6}} et répartissez dans un plat graissé."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with {{qty:cream}} cream, {{qty:grated-cheese}} cheese and pepper, pour over and bake at {{temp:180}} for {{time:30}}.",
+        "de": "Verquirle {{qty:eggs}} Eier mit {{qty:cream}} Sahne, {{qty:grated-cheese}} Käse und Pfeffer, gieße alles darüber und backe es bei {{temp:180}} {{time:30}}.",
+        "es": "Bate {{qty:eggs}} huevos con {{qty:cream}} de nata, {{qty:grated-cheese}} de queso y pimienta, vierte por encima y hornea a {{temp:180}} durante {{time:30}}.",
+        "fr": "Battez {{qty:eggs}} œufs avec {{qty:cream}} de crème, {{qty:grated-cheese}} de fromage et du poivre, versez dessus et enfournez à {{temp:180}} pendant {{time:30}}."
+      },
+      "timerMin": 30,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

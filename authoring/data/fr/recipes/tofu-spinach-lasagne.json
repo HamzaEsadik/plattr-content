@@ -1,0 +1,118 @@
+{
+  "id": "tofu-spinach-lasagne",
+  "title": {
+    "en": "Vegan spinach lasagne",
+    "de": "Vegane Spinatlasagne",
+    "es": "Lasaña vegana de espinacas",
+    "fr": "Lasagnes véganes aux épinards"
+  },
+  "summary": {
+    "en": "Tofu, spinach and tomato in layers: vegan and high in protein.",
+    "de": "Tofu, Spinat und Tomate in Schichten: vegan und eiweißreich.",
+    "es": "Tofu, espinacas y tomate en capas: vegana y rica en proteína.",
+    "fr": "Tofu, épinards et tomate en couches : véganes et riches en protéines."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 75,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "lasagne-sheets",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "tofu",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-spinach",
+      "qty": 450,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "soy-drink",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion and {{qty:garlic}} garlic in {{qty:olive-oil}} oil, add {{qty:tomato-passata}} passata, {{qty:dried-herbs}} herbs and salt and simmer for {{time:10}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl an, gib {{qty:tomato-passata}} passierte Tomaten, {{qty:dried-herbs}} Kräuter und Salz dazu und lass alles {{time:10}} köcheln.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite, añade {{qty:tomato-passata}} de tomate, {{qty:dried-herbs}} de hierbas y sal y cuece {{time:10}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile, ajoutez {{qty:tomato-passata}} de coulis, {{qty:dried-herbs}} d’herbes et du sel et laissez mijoter {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Blend {{qty:tofu}} tofu with {{qty:soy-drink}} soya drink, the juice of {{qty:lemon}} lemon and salt, then mix in {{qty:frozen-spinach}} thawed, squeezed spinach.",
+        "de": "Püriere {{qty:tofu}} Tofu mit {{qty:soy-drink}} Sojadrink, dem Saft von {{qty:lemon}} Zitrone und Salz und mische {{qty:frozen-spinach}} aufgetauten, ausgedrückten Spinat unter.",
+        "es": "Tritura {{qty:tofu}} de tofu con {{qty:soy-drink}} de bebida de soja, el zumo de {{qty:lemon}} limón y sal, y añade {{qty:frozen-spinach}} de espinacas descongeladas y escurridas.",
+        "fr": "Mixez {{qty:tofu}} de tofu avec {{qty:soy-drink}} de boisson au soja, le jus de {{qty:lemon}} citron et du sel, puis ajoutez {{qty:frozen-spinach}} d’épinards décongelés et essorés."
+      }
+    },
+    {
+      "text": {
+        "en": "Layer sauce, {{qty:lasagne-sheets}} lasagne sheets and the spinach mixture, finishing with sauce. Bake at {{temp:180}} for {{time:40}}.",
+        "de": "Schichte Soße, {{qty:lasagne-sheets}} Lasagneplatten und die Spinatmasse in eine Form, zuletzt Soße. Backe alles bei {{temp:180}} {{time:40}}.",
+        "es": "Alterna capas de salsa, {{qty:lasagne-sheets}} de placas y la mezcla de espinacas, terminando con salsa. Hornea a {{temp:180}} durante {{time:40}}.",
+        "fr": "Alternez sauce, {{qty:lasagne-sheets}} de feuilles de lasagne et mélange aux épinards, en finissant par la sauce. Enfournez à {{temp:180}} pendant {{time:40}}."
+      },
+      "timerMin": 40,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,78 @@
+{
+  "id": "tortilla-espanola",
+  "title": {
+    "en": "Spanish potato omelette",
+    "de": "Spanische Tortilla",
+    "es": "Tortilla de patatas",
+    "fr": "Tortilla espagnole"
+  },
+  "summary": {
+    "en": "Potatoes and onion slowly cooked in olive oil, set with eggs.",
+    "de": "Kartoffeln und Zwiebeln langsam in Olivenöl gegart und mit Eiern gestockt.",
+    "es": "Patata y cebolla pochadas en aceite de oliva y cuajadas con huevo.",
+    "fr": "Pommes de terre et oignon fondus à l’huile d’olive, liés aux œufs."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 6,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:potatoes}} thinly sliced potatoes and {{qty:onion}} onion gently in {{qty:olive-oil}} oil, covered, for {{time:20}}, without browning.",
+        "de": "Gare {{qty:potatoes}} dünn geschnittene Kartoffeln und {{qty:onion}} Zwiebel zugedeckt in {{qty:olive-oil}} Öl {{time:20}} sanft, ohne dass sie braun werden.",
+        "es": "Pocha {{qty:potatoes}} de patatas en láminas finas y {{qty:onion}} cebolla en {{qty:olive-oil}} de aceite, tapado, {{time:20}}, sin que se doren.",
+        "fr": "Faites cuire doucement {{qty:potatoes}} de pommes de terre en fines tranches et {{qty:onion}} oignon dans {{qty:olive-oil}} d’huile, à couvert, {{time:20}}, sans coloration."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:eggs}} beaten eggs and salt, return to the pan and cook on low heat for {{time:6}}. Turn it over with a plate and cook for {{time:3}}.",
+        "de": "Mische alles mit {{qty:eggs}} verquirlten Eiern und Salz, gib es zurück in die Pfanne und gare es bei niedriger Hitze {{time:6}}. Mithilfe eines Tellers wenden und {{time:3}} weitergaren.",
+        "es": "Mezcla con {{qty:eggs}} huevos batidos y sal, devuelve a la sartén y cuaja a fuego bajo {{time:6}}. Dale la vuelta con un plato y cocina {{time:3}}.",
+        "fr": "Mélangez avec {{qty:eggs}} œufs battus et du sel, remettez dans la poêle et faites cuire à feu doux {{time:6}}. Retournez à l’aide d’une assiette et poursuivez {{time:3}}."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

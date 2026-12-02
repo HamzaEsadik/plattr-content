@@ -1,0 +1,105 @@
+{
+  "id": "kartoffelpuffer-apfelmus",
+  "title": {
+    "en": "Potato pancakes with apple sauce",
+    "de": "Kartoffelpuffer mit Apfelmus",
+    "es": "Tortitas de patata con compota de manzana",
+    "fr": "Galettes de pommes de terre et compote de pommes"
+  },
+  "summary": {
+    "en": "Crispy German potato pancakes with quick homemade apple sauce.",
+    "de": "Knusprige Kartoffelpuffer mit schnellem selbst gemachtem Apfelmus.",
+    "es": "Tortitas de patata crujientes a la alemana con compota casera rápida.",
+    "fr": "Des galettes de pommes de terre croustillantes et une compote maison express."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 6,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:apples}} chopped apples with {{qty:sugar}} sugar, {{qty:cinnamon}} cinnamon and 4 tbsp water for {{time:10}}, then mash.",
+        "de": "Koche {{qty:apples}} klein geschnittene Äpfel mit {{qty:sugar}} Zucker, {{qty:cinnamon}} Zimt und 4 EL Wasser {{time:10}} und zerdrücke sie.",
+        "es": "Cuece {{qty:apples}} manzanas troceadas con {{qty:sugar}} de azúcar, {{qty:cinnamon}} de canela y 4 cucharadas de agua {{time:10}} y aplástalas.",
+        "fr": "Faites cuire {{qty:apples}} pommes en morceaux avec {{qty:sugar}} de sucre, {{qty:cinnamon}} de cannelle et 4 c. à s. d’eau {{time:10}}, puis écrasez."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Grate {{qty:potatoes}} potatoes and {{qty:onion}} onion, squeeze out the liquid and mix with {{qty:eggs}} eggs, {{qty:flour}} flour and salt.",
+        "de": "Reibe {{qty:potatoes}} Kartoffeln und {{qty:onion}} Zwiebel, drücke die Flüssigkeit aus und mische alles mit {{qty:eggs}} Eiern, {{qty:flour}} Mehl und Salz.",
+        "es": "Ralla {{qty:potatoes}} de patatas y {{qty:onion}} cebolla, escurre bien el líquido y mezcla con {{qty:eggs}} huevos, {{qty:flour}} de harina y sal.",
+        "fr": "Râpez {{qty:potatoes}} de pommes de terre et {{qty:onion}} oignon, pressez pour retirer le liquide et mélangez avec {{qty:eggs}} œufs, {{qty:flour}} de farine et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry flat pancakes in {{qty:vegetable-oil}} oil for {{time:4}} on each side until crisp. Serve with the apple sauce.",
+        "de": "Brate flache Puffer in {{qty:vegetable-oil}} Öl {{time:4}} pro Seite knusprig. Mit dem Apfelmus servieren.",
+        "es": "Fríe tortitas planas en {{qty:vegetable-oil}} de aceite {{time:4}} por cada lado hasta que estén crujientes. Sirve con la compota.",
+        "fr": "Faites frire des galettes plates dans {{qty:vegetable-oil}} d’huile {{time:4}} de chaque côté. Servez avec la compote."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

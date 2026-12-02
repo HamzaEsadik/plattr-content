@@ -1,0 +1,111 @@
+{
+  "id": "stuffed-aubergines-lentils",
+  "title": {
+    "en": "Aubergines stuffed with lentils and tomato",
+    "de": "Mit Linsen und Tomate gefüllte Auberginen",
+    "es": "Berenjenas rellenas de lentejas y tomate",
+    "fr": "Aubergines farcies aux lentilles et à la tomate"
+  },
+  "summary": {
+    "en": "A vegan, gluten-free take on Greek stuffed aubergines.",
+    "de": "Eine vegane, glutenfreie Version griechischer gefüllter Auberginen.",
+    "es": "Una versión vegana y sin gluten de las berenjenas rellenas griegas.",
+    "fr": "Une version végane et sans gluten des aubergines farcies grecques."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 55,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "greek",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-lentils",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:green-lentils}} lentils for {{time:20}} and drain. Halve {{qty:aubergine}} aubergines, score the flesh, brush with half of {{qty:olive-oil}} oil and bake cut side up at {{temp:200}} for {{time:20}}.",
+        "de": "Gare {{qty:green-lentils}} Linsen {{time:20}} und gieße sie ab. Halbiere {{qty:aubergine}} Auberginen, ritze das Fruchtfleisch ein, bestreiche sie mit der Hälfte von {{qty:olive-oil}} Öl und backe sie mit der Schnittfläche nach oben bei {{temp:200}} {{time:20}}.",
+        "es": "Cuece {{qty:green-lentils}} de lentejas {{time:20}} y escúrrelas. Parte {{qty:aubergine}} berenjenas, haz cortes en la pulpa, píntalas con la mitad de {{qty:olive-oil}} de aceite y hornéalas boca arriba a {{temp:200}} durante {{time:20}}.",
+        "fr": "Faites cuire {{qty:green-lentils}} de lentilles {{time:20}} et égouttez. Coupez {{qty:aubergine}} aubergines en deux, quadrillez la chair, badigeonnez de la moitié de {{qty:olive-oil}} d’huile et enfournez côté coupé vers le haut à {{temp:200}} pendant {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion and {{qty:garlic}} garlic in the rest of the oil, add {{qty:tomato-passata}} passata, {{qty:cinnamon}} cinnamon, {{qty:dried-herbs}} herbs, salt and the lentils and simmer for {{time:5}}.",
+        "de": "Brate {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch im restlichen Öl an, gib {{qty:tomato-passata}} passierte Tomaten, {{qty:cinnamon}} Zimt, {{qty:dried-herbs}} Kräuter, Salz und die Linsen dazu und lass alles {{time:5}} köcheln.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:garlic}} ajo en el resto del aceite, añade {{qty:tomato-passata}} de tomate, {{qty:cinnamon}} de canela, {{qty:dried-herbs}} de hierbas, sal y las lentejas y cuece {{time:5}}.",
+        "fr": "Faites revenir {{qty:onion}} oignon et {{qty:garlic}} ail dans le reste d’huile, ajoutez {{qty:tomato-passata}} de coulis, {{qty:cinnamon}} de cannelle, {{qty:dried-herbs}} d’herbes, du sel et les lentilles et laissez mijoter {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Press the aubergine flesh down, fill with the lentils and bake for {{time:10}}. Scatter with {{qty:parsley}} parsley.",
+        "de": "Drücke das Auberginenfleisch etwas ein, fülle die Linsen darauf und backe alles {{time:10}}. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Aplasta un poco la pulpa, rellena con las lentejas y hornea {{time:10}}. Espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Écrasez un peu la chair, garnissez de lentilles et enfournez {{time:10}}. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 10,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

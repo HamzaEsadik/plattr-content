@@ -1,0 +1,107 @@
+{
+  "id": "gigantes-plaki",
+  "title": {
+    "en": "Greek baked beans (gigantes plaki)",
+    "de": "Griechische Ofenbohnen (Gigantes)",
+    "es": "Alubias griegas al horno (gigantes)",
+    "fr": "Haricots à la grecque au four (gigantes)"
+  },
+  "summary": {
+    "en": "White beans baked in a herby tomato sauce, vegan and gluten-free.",
+    "de": "Weiße Bohnen in würziger Tomatensoße gebacken, vegan und glutenfrei.",
+    "es": "Alubias blancas horneadas en salsa de tomate con hierbas, veganas y sin gluten.",
+    "fr": "Des haricots blancs cuits au four dans une sauce tomate aux herbes, véganes et sans gluten."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 50,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "greek",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "white-beans",
+      "qty": 750,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "dill",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:carrots}} grated carrot and {{qty:garlic}} garlic in {{qty:olive-oil}} oil for {{time:6}}. Add {{qty:tomato-passata}} passata, {{qty:dried-herbs}} herbs and salt.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:carrots}} geriebene Karotte und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl {{time:6}} an. Gib {{qty:tomato-passata}} passierte Tomaten, {{qty:dried-herbs}} Kräuter und Salz dazu.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:carrots}} zanahoria rallada y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite {{time:6}}. Añade {{qty:tomato-passata}} de tomate, {{qty:dried-herbs}} de hierbas y sal.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:carrots}} carotte râpée et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile {{time:6}}. Ajoutez {{qty:tomato-passata}} de coulis, {{qty:dried-herbs}} d’herbes et du sel."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:white-beans}} beans, {{qty:dill}} dill and {{qty:parsley}} parsley, pour into a dish and bake at {{temp:190}} for {{time:35}}.",
+        "de": "Mische alles mit {{qty:white-beans}} Bohnen, {{qty:dill}} Dill und {{qty:parsley}} Petersilie, gib es in eine Form und backe es bei {{temp:190}} {{time:35}}.",
+        "es": "Mezcla con {{qty:white-beans}} de alubias, {{qty:dill}} de eneldo y {{qty:parsley}} de perejil, pasa a una fuente y hornea a {{temp:190}} durante {{time:35}}.",
+        "fr": "Mélangez avec {{qty:white-beans}} de haricots, {{qty:dill}} d’aneth et {{qty:parsley}} de persil, versez dans un plat et enfournez à {{temp:190}} pendant {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

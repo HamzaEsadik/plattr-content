@@ -1,0 +1,120 @@
+{
+  "id": "minestrone",
+  "title": {
+    "en": "Minestrone with beans",
+    "de": "Minestrone mit Bohnen",
+    "es": "Minestrone con alubias",
+    "fr": "Minestrone aux haricots"
+  },
+  "summary": {
+    "en": "A thick Italian vegetable soup with white beans and pasta.",
+    "de": "Eine sämige italienische Gemüsesuppe mit weißen Bohnen und Nudeln.",
+    "es": "Una sopa italiana espesa de verduras con alubias y pasta.",
+    "fr": "Une soupe italienne épaisse de légumes, haricots blancs et pâtes."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "courgette",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "white-beans",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "penne",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parmesan",
+      "qty": 30,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:carrots}} carrots and {{qty:celery}} celery, all diced, in {{qty:olive-oil}} oil for {{time:8}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:carrots}} Karotten und {{qty:celery}} Sellerie, alles gewürfelt, in {{qty:olive-oil}} Öl {{time:8}} an.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:carrots}} zanahorias y {{qty:celery}} de apio, todo en dados, en {{qty:olive-oil}} de aceite {{time:8}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:carrots}} carottes et {{qty:celery}} de céleri, coupés en dés, dans {{qty:olive-oil}} d’huile {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:courgette}} courgette, {{qty:white-cabbage}} shredded cabbage, {{qty:chopped-tomatoes}} tomatoes, 1.2 l water and {{qty:stock-cubes}} stock cubes. Simmer for {{time:20}}.",
+        "de": "Gib {{qty:courgette}} Zucchini, {{qty:white-cabbage}} Weißkohl in Streifen, {{qty:chopped-tomatoes}} Tomaten, 1,2 l Wasser und {{qty:stock-cubes}} Brühwürfel dazu. {{time:20}} köcheln lassen.",
+        "es": "Añade {{qty:courgette}} calabacín, {{qty:white-cabbage}} de repollo en tiras, {{qty:chopped-tomatoes}} de tomate, 1,2 l de agua y {{qty:stock-cubes}} pastillas de caldo. Cuece {{time:20}}.",
+        "fr": "Ajoutez {{qty:courgette}} courgette, {{qty:white-cabbage}} de chou émincé, {{qty:chopped-tomatoes}} de tomates, 1,2 l d’eau et {{qty:stock-cubes}} cubes de bouillon. Laissez mijoter {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Add {{qty:penne}} pasta and {{qty:white-beans}} beans and cook for {{time:10}}. Serve with {{qty:parmesan}} parmesan.",
+        "de": "Gib {{qty:penne}} Nudeln und {{qty:white-beans}} Bohnen dazu und gare alles {{time:10}}. Mit {{qty:parmesan}} Parmesan servieren.",
+        "es": "Añade {{qty:penne}} de pasta y {{qty:white-beans}} de alubias y cuece {{time:10}}. Sirve con {{qty:parmesan}} de parmesano.",
+        "fr": "Ajoutez {{qty:penne}} de pâtes et {{qty:white-beans}} de haricots et faites cuire {{time:10}}. Servez avec {{qty:parmesan}} de parmesan."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

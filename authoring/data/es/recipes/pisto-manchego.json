@@ -1,0 +1,95 @@
+{
+  "id": "pisto-manchego",
+  "title": {
+    "en": "Pisto with fried eggs",
+    "de": "Pisto mit Spiegelei",
+    "es": "Pisto manchego con huevo",
+    "fr": "Pisto aux œufs"
+  },
+  "summary": {
+    "en": "Spain’s answer to ratatouille, topped with fried eggs.",
+    "de": "Spaniens Antwort auf Ratatouille, mit Spiegeleiern.",
+    "es": "El pisto de toda la vida con huevo frito.",
+    "fr": "La ratatouille espagnole, servie avec des œufs au plat."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion, {{qty:garlic}} garlic and {{qty:red-pepper}} diced peppers in {{qty:olive-oil}} oil for {{time:8}}. Add {{qty:courgette}} diced courgettes and cook for {{time:6}}.",
+        "de": "Brate {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch und {{qty:red-pepper}} gewürfelte Paprika in {{qty:olive-oil}} Öl {{time:8}}. Gib {{qty:courgette}} gewürfelte Zucchini dazu und brate alles {{time:6}}.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:garlic}} ajo y {{qty:red-pepper}} pimientos en dados en {{qty:olive-oil}} de aceite {{time:8}}. Añade {{qty:courgette}} calabacines en dados y cocina {{time:6}}.",
+        "fr": "Faites revenir {{qty:onion}} oignon, {{qty:garlic}} ail et {{qty:red-pepper}} poivrons en dés dans {{qty:olive-oil}} d’huile {{time:8}}. Ajoutez {{qty:courgette}} courgettes en dés et poursuivez {{time:6}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:tomato-passata}} passata, {{qty:sugar}} sugar and salt and simmer for {{time:15}}. Fry {{qty:eggs}} eggs and serve them on top.",
+        "de": "Gib {{qty:tomato-passata}} passierte Tomaten, {{qty:sugar}} Zucker und Salz dazu und lass alles {{time:15}} köcheln. Brate {{qty:eggs}} Spiegeleier und serviere sie darauf.",
+        "es": "Añade {{qty:tomato-passata}} de tomate, {{qty:sugar}} de azúcar y sal y cuece {{time:15}}. Fríe {{qty:eggs}} huevos y sírvelos encima.",
+        "fr": "Ajoutez {{qty:tomato-passata}} de coulis, {{qty:sugar}} de sucre et du sel et laissez mijoter {{time:15}}. Faites cuire {{qty:eggs}} œufs au plat et servez-les dessus."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

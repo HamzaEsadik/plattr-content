@@ -1,0 +1,89 @@
+{
+  "id": "pasta-alla-norma",
+  "title": {
+    "en": "Pasta alla Norma",
+    "de": "Pasta alla Norma",
+    "es": "Pasta alla Norma",
+    "fr": "Pâtes alla Norma"
+  },
+  "summary": {
+    "en": "Sicily’s aubergine and tomato pasta with grated cheese.",
+    "de": "Siziliens Pasta mit Aubergine, Tomate und geriebenem Käse.",
+    "es": "La pasta siciliana de berenjena y tomate con queso rallado.",
+    "fr": "Les pâtes siciliennes à l’aubergine et à la tomate, au fromage râpé."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "penne",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "aubergine",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "basil",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "parmesan",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:aubergine}} diced aubergines in {{qty:olive-oil}} oil for {{time:10}} until golden. Add {{qty:garlic}} garlic and {{qty:tomato-passata}} passata and simmer for {{time:12}}.",
+        "de": "Brate {{qty:aubergine}} gewürfelte Auberginen in {{qty:olive-oil}} Öl {{time:10}} goldbraun. Gib {{qty:garlic}} Knoblauch und {{qty:tomato-passata}} passierte Tomaten dazu und lass alles {{time:12}} köcheln.",
+        "es": "Fríe {{qty:aubergine}} berenjenas en dados en {{qty:olive-oil}} de aceite {{time:10}} hasta dorar. Añade {{qty:garlic}} ajo y {{qty:tomato-passata}} de tomate y cuece {{time:12}}.",
+        "fr": "Faites dorer {{qty:aubergine}} aubergines en dés dans {{qty:olive-oil}} d’huile {{time:10}}. Ajoutez {{qty:garlic}} ail et {{qty:tomato-passata}} de coulis et laissez mijoter {{time:12}}."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Cook {{qty:penne}} penne for {{time:11}}, toss with the sauce and {{qty:basil}} basil and serve with {{qty:parmesan}} parmesan.",
+        "de": "Koche {{qty:penne}} Penne {{time:11}}, mische sie mit der Soße und {{qty:basil}} Basilikum und serviere sie mit {{qty:parmesan}} Parmesan.",
+        "es": "Cuece {{qty:penne}} de penne {{time:11}}, mézclalos con la salsa y {{qty:basil}} de albahaca y sírvelos con {{qty:parmesan}} de parmesano.",
+        "fr": "Faites cuire {{qty:penne}} de penne {{time:11}}, mélangez avec la sauce et {{qty:basil}} de basilic et servez avec {{qty:parmesan}} de parmesan."
+      },
+      "timerMin": 11
+    }
+  ],
+  "version": 1
+}

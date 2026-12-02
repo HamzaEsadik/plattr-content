@@ -1,0 +1,96 @@
+{
+  "id": "puy-lentil-salad",
+  "title": {
+    "en": "French lentil salad with mustard dressing",
+    "de": "Französischer Linsensalat mit Senfdressing",
+    "es": "Ensalada francesa de lentejas con vinagreta de mostaza",
+    "fr": "Salade de lentilles à la moutarde"
+  },
+  "summary": {
+    "en": "Green lentils, carrots and shallot-style red onion in a sharp vinaigrette.",
+    "de": "Grüne Linsen, Karotten und rote Zwiebel in kräftiger Vinaigrette.",
+    "es": "Lentejas pardinas, zanahoria y cebolla morada con una vinagreta potente.",
+    "fr": "Lentilles vertes, carottes et oignon rouge dans une vinaigrette relevée."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "green-lentils",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:green-lentils}} lentils with {{qty:carrots}} diced carrots and {{qty:dried-herbs}} herbs in plenty of water for {{time:22}}, then drain.",
+        "de": "Gare {{qty:green-lentils}} Linsen mit {{qty:carrots}} gewürfelten Karotten und {{qty:dried-herbs}} Kräutern {{time:22}} in reichlich Wasser und gieße sie ab.",
+        "es": "Cuece {{qty:green-lentils}} de lentejas con {{qty:carrots}} zanahorias en dados y {{qty:dried-herbs}} de hierbas en abundante agua {{time:22}} y escúrrelas.",
+        "fr": "Faites cuire {{qty:green-lentils}} de lentilles avec {{qty:carrots}} carottes en dés et {{qty:dried-herbs}} d’herbes dans beaucoup d’eau {{time:22}}, puis égouttez."
+      },
+      "timerMin": 22
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:mustard}} mustard, {{qty:vinegar}} vinegar, {{qty:olive-oil}} oil and salt and toss with the warm lentils, {{qty:red-onion}} chopped onion and {{qty:parsley}} parsley.",
+        "de": "Verrühre {{qty:mustard}} Senf, {{qty:vinegar}} Essig, {{qty:olive-oil}} Öl und Salz und mische alles mit den warmen Linsen, {{qty:red-onion}} gehackter Zwiebel und {{qty:parsley}} Petersilie.",
+        "es": "Mezcla {{qty:mustard}} de mostaza, {{qty:vinegar}} de vinagre, {{qty:olive-oil}} de aceite y sal y aliña las lentejas aún calientes con {{qty:red-onion}} cebolla picada y {{qty:parsley}} de perejil.",
+        "fr": "Fouettez {{qty:mustard}} de moutarde, {{qty:vinegar}} de vinaigre, {{qty:olive-oil}} d’huile et du sel, puis mélangez aux lentilles tièdes avec {{qty:red-onion}} oignon haché et {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

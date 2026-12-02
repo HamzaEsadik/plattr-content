@@ -1,0 +1,95 @@
+{
+  "id": "chicken-cacciatore",
+  "title": {
+    "en": "Chicken cacciatore",
+    "de": "Hähnchen Cacciatore",
+    "es": "Pollo a la cazadora",
+    "fr": "Poulet chasseur à l’italienne"
+  },
+  "summary": {
+    "en": "Chicken thighs braised with peppers, olives and tomatoes, low-carb.",
+    "de": "Hähnchenschenkel geschmort mit Paprika, Oliven und Tomaten, Low Carb.",
+    "es": "Contramuslos guisados con pimiento, aceitunas y tomate, bajos en carbohidratos.",
+    "fr": "Des hauts de cuisse mijotés aux poivrons, olives et tomates, pauvres en glucides."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "olives",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:chicken-thighs}} chicken in {{qty:olive-oil}} oil for {{time:4}} on each side and set aside.",
+        "de": "Brate {{qty:chicken-thighs}} Hähnchen in {{qty:olive-oil}} Öl {{time:4}} pro Seite an und nimm es heraus.",
+        "es": "Dora {{qty:chicken-thighs}} de pollo en {{qty:olive-oil}} de aceite {{time:4}} por cada lado y resérvalo.",
+        "fr": "Faites dorer {{qty:chicken-thighs}} de poulet dans {{qty:olive-oil}} d’huile {{time:4}} de chaque côté et réservez."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:red-pepper}} peppers, {{qty:mushrooms}} mushrooms and {{qty:garlic}} garlic for {{time:6}}. Add {{qty:chopped-tomatoes}} tomatoes, {{qty:olives}} olives, {{qty:dried-herbs}} herbs, salt and the chicken, cover and simmer for {{time:30}}.",
+        "de": "Brate {{qty:red-pepper}} Paprika, {{qty:mushrooms}} Pilze und {{qty:garlic}} Knoblauch {{time:6}}. Gib {{qty:chopped-tomatoes}} Tomaten, {{qty:olives}} Oliven, {{qty:dried-herbs}} Kräuter, Salz und das Hähnchen dazu und schmore alles zugedeckt {{time:30}}.",
+        "es": "Sofríe {{qty:red-pepper}} pimientos, {{qty:mushrooms}} de champiñones y {{qty:garlic}} ajo {{time:6}}. Añade {{qty:chopped-tomatoes}} de tomate, {{qty:olives}} de aceitunas, {{qty:dried-herbs}} de hierbas, sal y el pollo, tapa y cuece {{time:30}}.",
+        "fr": "Faites revenir {{qty:red-pepper}} poivrons, {{qty:mushrooms}} de champignons et {{qty:garlic}} ail {{time:6}}. Ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:olives}} d’olives, {{qty:dried-herbs}} d’herbes, du sel et le poulet, couvrez et laissez mijoter {{time:30}}."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

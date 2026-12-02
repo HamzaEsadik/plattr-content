@@ -1,0 +1,113 @@
+{
+  "id": "caponata",
+  "title": {
+    "en": "Sicilian caponata with polenta",
+    "de": "Sizilianische Caponata mit Polenta",
+    "es": "Caponata siciliana con polenta",
+    "fr": "Caponata sicilienne et polenta"
+  },
+  "summary": {
+    "en": "Sweet and sour aubergine stew, served on soft polenta.",
+    "de": "Süßsaures Auberginen-Ragout auf cremiger Polenta.",
+    "es": "Guiso agridulce de berenjena servido sobre polenta cremosa.",
+    "fr": "Une compotée d’aubergines aigre-douce servie sur une polenta crémeuse."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "olives",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "polenta",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:aubergine}} diced aubergines in {{qty:olive-oil}} oil for {{time:8}}. Add {{qty:onion}} onion and {{qty:celery}} celery and cook for {{time:5}}.",
+        "de": "Brate {{qty:aubergine}} gewürfelte Auberginen in {{qty:olive-oil}} Öl {{time:8}}. Gib {{qty:onion}} Zwiebel und {{qty:celery}} Sellerie dazu und brate alles {{time:5}}.",
+        "es": "Fríe {{qty:aubergine}} berenjenas en dados en {{qty:olive-oil}} de aceite {{time:8}}. Añade {{qty:onion}} cebolla y {{qty:celery}} de apio y cocina {{time:5}}.",
+        "fr": "Faites revenir {{qty:aubergine}} aubergines en dés dans {{qty:olive-oil}} d’huile {{time:8}}. Ajoutez {{qty:onion}} oignon et {{qty:celery}} de céleri et poursuivez {{time:5}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:chopped-tomatoes}} tomatoes, {{qty:olives}} olives, {{qty:vinegar}} vinegar, {{qty:sugar}} sugar and salt and simmer for {{time:15}}.",
+        "de": "Gib {{qty:chopped-tomatoes}} Tomaten, {{qty:olives}} Oliven, {{qty:vinegar}} Essig, {{qty:sugar}} Zucker und Salz dazu und lass alles {{time:15}} köcheln.",
+        "es": "Añade {{qty:chopped-tomatoes}} de tomate, {{qty:olives}} de aceitunas, {{qty:vinegar}} de vinagre, {{qty:sugar}} de azúcar y sal y cuece {{time:15}}.",
+        "fr": "Ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:olives}} d’olives, {{qty:vinegar}} de vinaigre, {{qty:sugar}} de sucre et du sel, puis laissez mijoter {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:polenta}} polenta into 800 ml boiling salted water and cook for {{time:5}}. Serve the caponata on top.",
+        "de": "Rühre {{qty:polenta}} Polenta in 800 ml kochendes Salzwasser und gare sie {{time:5}}. Die Caponata darauf servieren.",
+        "es": "Añade {{qty:polenta}} de polenta a 800 ml de agua hirviendo con sal y cuece {{time:5}}. Sirve la caponata encima.",
+        "fr": "Versez {{qty:polenta}} de polenta dans 800 ml d’eau bouillante salée en fouettant et faites cuire {{time:5}}. Servez la caponata dessus."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,94 @@
+{
+  "id": "cod-provencal",
+  "title": {
+    "en": "Fish Provençal",
+    "de": "Fisch nach provenzalischer Art",
+    "es": "Pescado a la provenzal",
+    "fr": "Poisson à la provençale"
+  },
+  "summary": {
+    "en": "White fish baked on tomatoes, olives and herbs, keto and dairy-free.",
+    "de": "Weißer Fisch auf Tomaten, Oliven und Kräutern gebacken, ketogeeignet und laktosefrei.",
+    "es": "Pescado blanco al horno sobre tomate, aceitunas y hierbas, cetogénico y sin lactosa.",
+    "fr": "Un poisson blanc rôti sur tomates, olives et herbes, céto et sans lactose."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "frozen-pollock",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "olives",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "green-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:cherry-tomatoes}} halved tomatoes, {{qty:olives}} olives, {{qty:garlic}} garlic and {{qty:dried-herbs}} herbs with {{qty:olive-oil}} oil and salt in a dish. Lay {{qty:frozen-pollock}} thawed fish on top with lemon slices from {{qty:lemon}} lemon.",
+        "de": "Mische {{qty:cherry-tomatoes}} halbierte Tomaten, {{qty:olives}} Oliven, {{qty:garlic}} Knoblauch und {{qty:dried-herbs}} Kräuter mit {{qty:olive-oil}} Öl und Salz in einer Form. Lege {{qty:frozen-pollock}} aufgetauten Fisch mit Scheiben von {{qty:lemon}} Zitrone darauf.",
+        "es": "Mezcla {{qty:cherry-tomatoes}} de tomates partidos, {{qty:olives}} de aceitunas, {{qty:garlic}} ajo y {{qty:dried-herbs}} de hierbas con {{qty:olive-oil}} de aceite y sal en una fuente. Coloca encima {{qty:frozen-pollock}} de pescado descongelado con rodajas de {{qty:lemon}} limón.",
+        "fr": "Mélangez {{qty:cherry-tomatoes}} de tomates coupées, {{qty:olives}} d’olives, {{qty:garlic}} ail et {{qty:dried-herbs}} d’herbes avec {{qty:olive-oil}} d’huile et du sel dans un plat. Déposez {{qty:frozen-pollock}} de poisson décongelé avec des rondelles de {{qty:lemon}} citron."
+      }
+    },
+    {
+      "text": {
+        "en": "Bake at {{temp:200}} for {{time:18}}. Meanwhile boil {{qty:green-beans}} green beans for {{time:7}}.",
+        "de": "Backe alles bei {{temp:200}} {{time:18}}. Gare währenddessen {{qty:green-beans}} grüne Bohnen {{time:7}}.",
+        "es": "Hornea a {{temp:200}} durante {{time:18}}. Mientras, hierve {{qty:green-beans}} de judías verdes {{time:7}}.",
+        "fr": "Enfournez à {{temp:200}} pendant {{time:18}}. Pendant ce temps, faites cuire {{qty:green-beans}} de haricots verts {{time:7}}."
+      },
+      "timerMin": 18,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,100 @@
+{
+  "id": "french-onion-soup",
+  "title": {
+    "en": "French onion soup",
+    "de": "Französische Zwiebelsuppe",
+    "es": "Sopa de cebolla francesa",
+    "fr": "Soupe à l’oignon gratinée"
+  },
+  "summary": {
+    "en": "Slowly caramelised onions in broth, under cheesy toast.",
+    "de": "Langsam karamellisierte Zwiebeln in Brühe unter überbackenem Käsebrot.",
+    "es": "Cebolla caramelizada despacio en caldo, bajo pan con queso gratinado.",
+    "fr": "Des oignons caramélisés lentement dans un bouillon, sous des croûtons gratinés."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop",
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "onion",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:onion}} thinly sliced onions in {{qty:butter}} butter over low heat for {{time:35}}, stirring now and then, until deep golden.",
+        "de": "Gare {{qty:onion}} dünn geschnittene Zwiebeln in {{qty:butter}} Butter bei niedriger Hitze {{time:35}} und rühre ab und zu um, bis sie tief goldbraun sind.",
+        "es": "Cocina {{qty:onion}} cebollas en juliana fina en {{qty:butter}} de mantequilla a fuego bajo {{time:35}}, removiendo de vez en cuando, hasta que estén bien doradas.",
+        "fr": "Faites cuire {{qty:onion}} oignons émincés finement dans {{qty:butter}} de beurre à feu doux {{time:35}}, en remuant de temps en temps, jusqu’à ce qu’ils soient bien dorés."
+      },
+      "timerMin": 35
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:flour}} flour, add 1.2 l water, {{qty:stock-cubes}} stock cubes and {{qty:dried-herbs}} herbs and simmer for {{time:15}}. Season with pepper.",
+        "de": "Rühre {{qty:flour}} Mehl ein, gib 1,2 l Wasser, {{qty:stock-cubes}} Brühwürfel und {{qty:dried-herbs}} Kräuter dazu und lass alles {{time:15}} köcheln. Mit Pfeffer abschmecken.",
+        "es": "Añade {{qty:flour}} de harina, 1,2 l de agua, {{qty:stock-cubes}} pastillas de caldo y {{qty:dried-herbs}} de hierbas y cuece {{time:15}}. Sazona con pimienta.",
+        "fr": "Incorporez {{qty:flour}} de farine, ajoutez 1,2 l d’eau, {{qty:stock-cubes}} cubes de bouillon et {{qty:dried-herbs}} d’herbes et laissez mijoter {{time:15}}. Poivrez."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Ladle into ovenproof bowls, top with {{qty:wholegrain-bread}} slices of toasted bread and {{qty:grated-cheese}} cheese and grill at {{temp:220}} for {{time:5}}.",
+        "de": "Fülle die Suppe in ofenfeste Schalen, lege {{qty:wholegrain-bread}} Scheiben geröstetes Brot und {{qty:grated-cheese}} Käse darauf und überbacke alles bei {{temp:220}} {{time:5}}.",
+        "es": "Sirve en cuencos aptos para horno, cubre con {{qty:wholegrain-bread}} rebanadas de pan tostado y {{qty:grated-cheese}} de queso y gratina a {{temp:220}} durante {{time:5}}.",
+        "fr": "Versez dans des bols allant au four, couvrez de {{qty:wholegrain-bread}} tranches de pain grillé et de {{qty:grated-cheese}} de fromage, puis gratinez à {{temp:220}} pendant {{time:5}}."
+      },
+      "timerMin": 5,
+      "tempC": 220
+    }
+  ],
+  "version": 1
+}

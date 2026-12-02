@@ -1,0 +1,85 @@
+{
+  "id": "gazpacho",
+  "title": {
+    "en": "Gazpacho",
+    "de": "Gazpacho",
+    "es": "Gazpacho",
+    "fr": "Gaspacho"
+  },
+  "summary": {
+    "en": "The chilled Andalusian tomato soup, made in the blender.",
+    "de": "Die kalte andalusische Tomatensuppe aus dem Mixer.",
+    "es": "La sopa fría andaluza de tomate, hecha en batidora.",
+    "fr": "La soupe froide andalouse à la tomate, préparée au mixeur."
+  },
+  "slots": [
+    "lunch",
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 135,
+  "equipment": [
+    "blender"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tomatoes",
+      "qty": 10,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Blend {{qty:tomatoes}} tomatoes, {{qty:cucumber}} cucumber, {{qty:red-pepper}} pepper and {{qty:garlic}} garlic until smooth. Blend in {{qty:vinegar}} vinegar, {{qty:olive-oil}} oil and salt.",
+        "de": "Püriere {{qty:tomatoes}} Tomaten, {{qty:cucumber}} Gurke, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch fein. Mixe {{qty:vinegar}} Essig, {{qty:olive-oil}} Öl und Salz unter.",
+        "es": "Tritura {{qty:tomatoes}} tomates, {{qty:cucumber}} pepino, {{qty:red-pepper}} pimiento y {{qty:garlic}} ajo hasta que quede fino. Añade {{qty:vinegar}} de vinagre, {{qty:olive-oil}} de aceite y sal y vuelve a triturar.",
+        "fr": "Mixez {{qty:tomatoes}} tomates, {{qty:cucumber}} concombre, {{qty:red-pepper}} poivron et {{qty:garlic}} ail jusqu’à obtenir une soupe lisse. Ajoutez {{qty:vinegar}} de vinaigre, {{qty:olive-oil}} d’huile et du sel et mixez à nouveau."
+      }
+    },
+    {
+      "text": {
+        "en": "Chill for at least {{time:120}} and serve very cold.",
+        "de": "Mindestens {{time:120}} kalt stellen und sehr kalt servieren.",
+        "es": "Refrigera al menos {{time:120}} y sirve bien frío.",
+        "fr": "Réfrigérez au moins {{time:120}} et servez bien frais."
+      },
+      "timerMin": 120
+    }
+  ],
+  "version": 1
+}

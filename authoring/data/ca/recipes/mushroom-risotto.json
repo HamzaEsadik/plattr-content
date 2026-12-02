@@ -1,0 +1,102 @@
+{
+  "id": "mushroom-risotto",
+  "title": {
+    "en": "Mushroom risotto",
+    "de": "Pilzrisotto",
+    "es": "Risotto de champiñones",
+    "fr": "Risotto aux champignons"
+  },
+  "summary": {
+    "en": "Creamy rice with browned mushrooms and parmesan, gluten-free.",
+    "de": "Cremiger Reis mit gebratenen Pilzen und Parmesan, glutenfrei.",
+    "es": "Arroz cremoso con champiñones dorados y parmesano, sin gluten.",
+    "fr": "Un riz crémeux aux champignons dorés et au parmesan, sans gluten."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "rice",
+      "qty": 320,
+      "unit": "g"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "parmesan",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:mushrooms}} sliced mushrooms in {{qty:olive-oil}} oil for {{time:6}} and set aside. Dissolve {{qty:stock-cubes}} stock cubes in 1.2 l hot water.",
+        "de": "Brate {{qty:mushrooms}} Pilze in Scheiben in {{qty:olive-oil}} Öl {{time:6}} an und nimm sie heraus. Löse {{qty:stock-cubes}} Brühwürfel in 1,2 l heißem Wasser auf.",
+        "es": "Dora {{qty:mushrooms}} de champiñones laminados en {{qty:olive-oil}} de aceite {{time:6}} y resérvalos. Disuelve {{qty:stock-cubes}} pastillas de caldo en 1,2 l de agua caliente.",
+        "fr": "Faites dorer {{qty:mushrooms}} de champignons émincés dans {{qty:olive-oil}} d’huile {{time:6}} et réservez. Délayez {{qty:stock-cubes}} cubes de bouillon dans 1,2 l d’eau chaude."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion and {{qty:garlic}} garlic in half of {{qty:butter}} butter, add {{qty:rice}} rice and add the stock a ladle at a time, stirring, for {{time:20}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in der Hälfte von {{qty:butter}} Butter an, gib {{qty:rice}} Reis dazu und gieße unter Rühren {{time:20}} lang nach und nach die Brühe an.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:garlic}} ajo en la mitad de {{qty:butter}} de mantequilla, añade {{qty:rice}} de arroz y ve agregando el caldo cazo a cazo, removiendo, durante {{time:20}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon et {{qty:garlic}} ail dans la moitié de {{qty:butter}} de beurre, ajoutez {{qty:rice}} de riz et versez le bouillon louche par louche en remuant pendant {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Stir in the mushrooms, the rest of the butter and {{qty:parmesan}} parmesan. Finish with {{qty:parsley}} parsley.",
+        "de": "Rühre die Pilze, die restliche Butter und {{qty:parmesan}} Parmesan unter. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Incorpora los champiñones, el resto de la mantequilla y {{qty:parmesan}} de parmesano. Termina con {{qty:parsley}} de perejil.",
+        "fr": "Incorporez les champignons, le reste du beurre et {{qty:parmesan}} de parmesan. Parsemez de {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

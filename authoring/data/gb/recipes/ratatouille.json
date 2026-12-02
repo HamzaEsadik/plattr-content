@@ -1,0 +1,113 @@
+{
+  "id": "ratatouille",
+  "title": {
+    "en": "Ratatouille",
+    "de": "Ratatouille",
+    "es": "Ratatouille",
+    "fr": "Ratatouille"
+  },
+  "summary": {
+    "en": "Provençal vegetables slowly stewed in olive oil and tomato.",
+    "de": "Provenzalisches Gemüse, langsam in Olivenöl und Tomate geschmort.",
+    "es": "Verduras provenzales guisadas despacio en aceite de oliva y tomate.",
+    "fr": "Les légumes de Provence mijotés doucement à l’huile d’olive et à la tomate."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "basil",
+      "qty": 0.5,
+      "unit": "pcs",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:aubergine}} aubergine, {{qty:courgette}} courgettes and {{qty:red-pepper}} peppers into 2 cm pieces.",
+        "de": "Schneide {{qty:aubergine}} Aubergine, {{qty:courgette}} Zucchini und {{qty:red-pepper}} Paprika in 2 cm große Stücke.",
+        "es": "Corta {{qty:aubergine}} berenjena, {{qty:courgette}} calabacines y {{qty:red-pepper}} pimientos en trozos de 2 cm.",
+        "fr": "Coupez {{qty:aubergine}} aubergine, {{qty:courgette}} courgettes et {{qty:red-pepper}} poivrons en morceaux de 2 cm."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry the aubergine in half of {{qty:olive-oil}} oil for {{time:6}}. Add {{qty:onion}} onion, {{qty:garlic}} garlic, the courgettes and peppers with the rest of the oil and cook for {{time:8}}.",
+        "de": "Brate die Aubergine in der Hälfte von {{qty:olive-oil}} Öl {{time:6}}. Gib {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch, Zucchini und Paprika mit dem restlichen Öl dazu und brate alles {{time:8}}.",
+        "es": "Fríe la berenjena en la mitad de {{qty:olive-oil}} de aceite {{time:6}}. Añade {{qty:onion}} cebolla, {{qty:garlic}} ajo, el calabacín y el pimiento con el resto del aceite y cocina {{time:8}}.",
+        "fr": "Faites revenir l’aubergine dans la moitié de {{qty:olive-oil}} d’huile {{time:6}}. Ajoutez {{qty:onion}} oignon, {{qty:garlic}} ail, les courgettes et les poivrons avec le reste de l’huile et faites cuire {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:chopped-tomatoes}} tomatoes, {{qty:dried-herbs}} herbs and salt, cover and simmer gently for {{time:30}}. Finish with {{qty:basil}} basil.",
+        "de": "Rühre {{qty:chopped-tomatoes}} Tomaten, {{qty:dried-herbs}} Kräuter und Salz ein und lass alles zugedeckt {{time:30}} sanft schmoren. Mit {{qty:basil}} Basilikum bestreuen.",
+        "es": "Añade {{qty:chopped-tomatoes}} de tomate, {{qty:dried-herbs}} de hierbas y sal, tapa y cuece a fuego suave {{time:30}}. Termina con {{qty:basil}} de albahaca.",
+        "fr": "Ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:dried-herbs}} d’herbes et du sel, couvrez et laissez mijoter doucement {{time:30}}. Parsemez de {{qty:basil}} de basilic."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

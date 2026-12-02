@@ -1,0 +1,104 @@
+{
+  "id": "polish-cabbage-mushroom-stew",
+  "title": {
+    "en": "Polish cabbage and mushroom stew",
+    "de": "Polnischer Kohl-Pilz-Eintopf",
+    "es": "Guiso polaco de col y champiñones",
+    "fr": "Ragoût polonais de chou et champignons"
+  },
+  "summary": {
+    "en": "A vegan, gluten-free version of bigos with sauerkraut and mushrooms.",
+    "de": "Eine vegane, glutenfreie Bigos-Variante mit Sauerkraut und Pilzen.",
+    "es": "Una versión vegana y sin gluten del bigos, con chucrut y champiñones.",
+    "fr": "Une version végane et sans gluten du bigos, à la choucroute et aux champignons."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "polish",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "sauerkraut",
+      "qty": 520,
+      "unit": "g"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onions, {{qty:carrots}} grated carrot and {{qty:mushrooms}} sliced mushrooms in {{qty:vegetable-oil}} oil for {{time:10}}.",
+        "de": "Brate {{qty:onion}} Zwiebeln, {{qty:carrots}} geriebene Karotte und {{qty:mushrooms}} Pilze in Scheiben in {{qty:vegetable-oil}} Öl {{time:10}}.",
+        "es": "Sofríe {{qty:onion}} cebollas, {{qty:carrots}} zanahoria rallada y {{qty:mushrooms}} de champiñones laminados en {{qty:vegetable-oil}} de aceite {{time:10}}.",
+        "fr": "Faites revenir {{qty:onion}} oignons, {{qty:carrots}} carotte râpée et {{qty:mushrooms}} de champignons émincés dans {{qty:vegetable-oil}} d’huile {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:white-cabbage}} shredded cabbage, {{qty:sauerkraut}} sauerkraut, {{qty:tomato-paste}} tomato purée, {{qty:paprika}} paprika and 300 ml water. Cover and simmer for {{time:30}}. Serve with {{qty:potatoes}} boiled potatoes.",
+        "de": "Gib {{qty:white-cabbage}} Weißkohl in Streifen, {{qty:sauerkraut}} Sauerkraut, {{qty:tomato-paste}} Tomatenmark, {{qty:paprika}} Paprikapulver und 300 ml Wasser dazu. Zugedeckt {{time:30}} schmoren. Mit {{qty:potatoes}} Salzkartoffeln servieren.",
+        "es": "Añade {{qty:white-cabbage}} de repollo en tiras, {{qty:sauerkraut}} de chucrut, {{qty:tomato-paste}} de concentrado, {{qty:paprika}} de pimentón y 300 ml de agua. Tapa y cuece {{time:30}}. Sirve con {{qty:potatoes}} de patatas cocidas.",
+        "fr": "Ajoutez {{qty:white-cabbage}} de chou émincé, {{qty:sauerkraut}} de choucroute, {{qty:tomato-paste}} de concentré, {{qty:paprika}} de paprika et 300 ml d’eau. Couvrez et laissez mijoter {{time:30}}. Servez avec {{qty:potatoes}} de pommes de terre vapeur."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

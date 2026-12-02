@@ -1,0 +1,94 @@
+{
+  "id": "tofu-ratatouille-bake",
+  "title": {
+    "en": "Ratatouille traybake with smoked tofu",
+    "de": "Ofen-Ratatouille mit Räuchertofu",
+    "es": "Ratatouille al horno con tofu ahumado",
+    "fr": "Ratatouille au four et tofu fumé"
+  },
+  "summary": {
+    "en": "Vegan, gluten-free and high in protein.",
+    "de": "Vegan, glutenfrei und eiweißreich.",
+    "es": "Vegana, sin gluten y rica en proteína.",
+    "fr": "Végane, sans gluten et riche en protéines."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "smoked-tofu",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "aubergine",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:courgette}} courgettes, {{qty:aubergine}} aubergine, {{qty:red-pepper}} peppers, {{qty:red-onion}} onion and {{qty:smoked-tofu}} smoked tofu into cubes. Toss with {{qty:olive-oil}} oil, {{qty:dried-herbs}} herbs and salt.",
+        "de": "Schneide {{qty:courgette}} Zucchini, {{qty:aubergine}} Aubergine, {{qty:red-pepper}} Paprika, {{qty:red-onion}} Zwiebel und {{qty:smoked-tofu}} Räuchertofu in Würfel. Mische alles mit {{qty:olive-oil}} Öl, {{qty:dried-herbs}} Kräutern und Salz.",
+        "es": "Corta en dados {{qty:courgette}} calabacines, {{qty:aubergine}} berenjena, {{qty:red-pepper}} pimientos, {{qty:red-onion}} cebolla y {{qty:smoked-tofu}} de tofu ahumado. Mézclalos con {{qty:olive-oil}} de aceite, {{qty:dried-herbs}} de hierbas y sal.",
+        "fr": "Coupez en dés {{qty:courgette}} courgettes, {{qty:aubergine}} aubergine, {{qty:red-pepper}} poivrons, {{qty:red-onion}} oignon et {{qty:smoked-tofu}} de tofu fumé. Mélangez avec {{qty:olive-oil}} d’huile, {{qty:dried-herbs}} d’herbes et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Roast at {{temp:200}} for {{time:20}}, add {{qty:cherry-tomatoes}} tomatoes and roast for {{time:10}}.",
+        "de": "Röste alles bei {{temp:200}} {{time:20}}, gib {{qty:cherry-tomatoes}} Tomaten dazu und röste {{time:10}} weiter.",
+        "es": "Asa a {{temp:200}} durante {{time:20}}, añade {{qty:cherry-tomatoes}} de tomates y asa {{time:10}} más.",
+        "fr": "Rôtissez à {{temp:200}} pendant {{time:20}}, ajoutez {{qty:cherry-tomatoes}} de tomates et poursuivez {{time:10}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

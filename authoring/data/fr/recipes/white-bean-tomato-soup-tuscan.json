@@ -1,0 +1,106 @@
+{
+  "id": "white-bean-tomato-soup-tuscan",
+  "title": {
+    "en": "Tuscan white bean soup",
+    "de": "Toskanische Bohnensuppe",
+    "es": "Sopa toscana de alubias",
+    "fr": "Soupe toscane aux haricots blancs"
+  },
+  "summary": {
+    "en": "Creamy, vegan and gluten-free, with kale and rosemary-style herbs.",
+    "de": "Cremig, vegan und glutenfrei, mit Grünkohl und Kräutern.",
+    "es": "Cremosa, vegana y sin gluten, con col rizada y hierbas.",
+    "fr": "Crémeuse, végane et sans gluten, au chou kale et aux herbes."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "white-beans",
+      "qty": 750,
+      "unit": "g"
+    },
+    {
+      "id": "kale",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:carrots}} carrot, {{qty:celery}} celery and {{qty:garlic}} garlic in {{qty:olive-oil}} oil for {{time:8}}. Add {{qty:chopped-tomatoes}} tomatoes, {{qty:white-beans}} beans, {{qty:dried-herbs}} herbs, 1 l water and {{qty:stock-cubes}} stock cubes and simmer for {{time:15}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:carrots}} Karotte, {{qty:celery}} Sellerie und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl {{time:8}} an. Gib {{qty:chopped-tomatoes}} Tomaten, {{qty:white-beans}} Bohnen, {{qty:dried-herbs}} Kräuter, 1 l Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:15}} köcheln.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:carrots}} zanahoria, {{qty:celery}} de apio y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite {{time:8}}. Añade {{qty:chopped-tomatoes}} de tomate, {{qty:white-beans}} de alubias, {{qty:dried-herbs}} de hierbas, 1 l de agua y {{qty:stock-cubes}} pastillas de caldo y cuece {{time:15}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:carrots}} carotte, {{qty:celery}} de céleri et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile {{time:8}}. Ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:white-beans}} de haricots, {{qty:dried-herbs}} d’herbes, 1 l d’eau et {{qty:stock-cubes}} cubes de bouillon et laissez mijoter {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Blend half of the soup, return it and stir in {{qty:kale}} chopped kale. Cook for {{time:5}}.",
+        "de": "Püriere die Hälfte der Suppe, gib sie zurück und rühre {{qty:kale}} gehackten Grünkohl ein. {{time:5}} garen.",
+        "es": "Tritura la mitad de la sopa, devuélvela a la olla y añade {{qty:kale}} de col rizada picada. Cuece {{time:5}}.",
+        "fr": "Mixez la moitié de la soupe, remettez-la et ajoutez {{qty:kale}} de chou kale émincé. Faites cuire {{time:5}}."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}
