@@ -1,6 +1,6 @@
 key,value
 country,US
-enabled,FALSE
+enabled,TRUE
 currency,USD
 languages,en|de|es|fr
 adultMealCost,4.50

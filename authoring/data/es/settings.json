@@ -1,6 +1,6 @@
 {
   "country": "ES",
-  "enabled": false,
+  "enabled": true,
   "currency": "EUR",
   "languages": [
     "en",

@@ -1,6 +1,6 @@
 key,value
 country,GB
-enabled,FALSE
+enabled,TRUE
 currency,GBP
 languages,en|de|es|fr
 adultMealCost,3.00

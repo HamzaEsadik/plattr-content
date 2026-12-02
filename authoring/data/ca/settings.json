@@ -1,6 +1,6 @@
 {
   "country": "CA",
-  "enabled": false,
+  "enabled": true,
   "currency": "CAD",
   "languages": [
     "en",

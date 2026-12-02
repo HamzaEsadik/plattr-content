@@ -39,10 +39,12 @@ http://localhost:4321. It runs on this Mac only and needs the app repository nex
 - **Stores:** the order users see when they pick their stores (↑ ↓), each store's price level
   compared with the base store (level 1.00), and when its real prices were checked.
 
-**Countries:** Germany is live. Spain, France, the UK, the US and Canada start as copies of the
-German recipes and ingredients, with their own eight largest supermarket chains and prices converted
-roughly into the local currency. They are switched off (Stores tab → Available in the app) until
-their stores, prices and recipes are ready; the app neither downloads nor offers them while off.
+**Countries:** all six are switched on: Germany, Spain, France, the UK, the US and Canada. Spain,
+France, the UK, the US and Canada started as copies of the German recipes and ingredients, with
+their own eight largest supermarket chains and prices converted roughly into the local currency, so
+their prices are rough estimates until real ones are entered. A country can be switched off again
+under Stores → Available in the app. A new country also has to ship inside the app: the app
+repository's `content:snapshot` takes every country listed in `--countries`.
 
 **Countries are separate.** Pick the country at the top right. Each country has its own stores,
 ingredients, prices, offers and recipes, and a phone only loads its own country. To add a country,

@@ -1,6 +1,6 @@
 {
   "country": "GB",
-  "enabled": false,
+  "enabled": true,
   "currency": "GBP",
   "languages": [
     "en",

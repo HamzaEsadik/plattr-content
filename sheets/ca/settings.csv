@@ -1,6 +1,6 @@
 key,value
 country,CA
-enabled,FALSE
+enabled,TRUE
 currency,CAD
 languages,en|de|es|fr
 adultMealCost,5.00
