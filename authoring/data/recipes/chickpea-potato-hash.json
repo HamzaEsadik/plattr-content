@@ -1,0 +1,90 @@
+{
+  "id": "chickpea-potato-hash",
+  "title": {
+    "en": "Spiced chickpea and potato hash",
+    "de": "Würzige Kichererbsen-Kartoffel-Pfanne",
+    "es": "Salteado especiado de garbanzos y patata",
+    "fr": "Poêlée épicée de pois chiches et pommes de terre"
+  },
+  "summary": {
+    "en": "Vegan and gluten-free, with cumin, spinach and lemon.",
+    "de": "Vegan und glutenfrei, mit Kreuzkümmel, Spinat und Zitrone.",
+    "es": "Vegano y sin gluten, con comino, espinacas y limón.",
+    "fr": "Végan et sans gluten, au cumin, épinards et citron."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "middle-eastern",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 240,
+      "unit": "g"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Dice {{qty:potatoes}} potatoes and fry in {{qty:vegetable-oil}} oil with {{qty:onion}} onion for {{time:12}}.",
+        "de": "Würfle {{qty:potatoes}} Kartoffeln und brate sie mit {{qty:onion}} Zwiebel in {{qty:vegetable-oil}} Öl {{time:12}}.",
+        "es": "Corta {{qty:potatoes}} de patatas en dados y fríelas con {{qty:onion}} cebolla en {{qty:vegetable-oil}} de aceite durante {{time:12}}.",
+        "fr": "Coupez {{qty:potatoes}} de pommes de terre en dés et faites-les dorer avec {{qty:onion}} oignon dans {{qty:vegetable-oil}} d’huile pendant {{time:12}}."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Add {{qty:chickpeas}} chickpeas, {{qty:cumin}} cumin and salt and fry for {{time:3}}. Stir in {{qty:baby-spinach}} spinach and the juice of {{qty:lemon}} lemon.",
+        "de": "Gib {{qty:chickpeas}} Kichererbsen, {{qty:cumin}} Kreuzkümmel und Salz dazu und brate alles {{time:3}}. Rühre {{qty:baby-spinach}} Spinat und den Saft von {{qty:lemon}} Zitrone unter.",
+        "es": "Añade {{qty:chickpeas}} de garbanzos, {{qty:cumin}} de comino y sal y fríe {{time:3}}. Incorpora {{qty:baby-spinach}} de espinacas y el zumo de {{qty:lemon}} limón.",
+        "fr": "Ajoutez {{qty:chickpeas}} de pois chiches, {{qty:cumin}} de cumin et du sel, puis faites revenir {{time:3}}. Incorporez {{qty:baby-spinach}} d’épinards et le jus de {{qty:lemon}} citron."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

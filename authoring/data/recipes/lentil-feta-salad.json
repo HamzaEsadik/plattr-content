@@ -1,0 +1,90 @@
+{
+  "id": "lentil-feta-salad",
+  "title": {
+    "en": "Warm lentil salad with feta",
+    "de": "Warmer Linsensalat mit Feta",
+    "es": "Ensalada templada de lentejas con feta",
+    "fr": "Salade tiède de lentilles à la feta"
+  },
+  "summary": {
+    "en": "Vegetarian and gluten-free, with peppers and herbs.",
+    "de": "Vegetarisch und glutenfrei, mit Paprika und Kräutern.",
+    "es": "Vegetariana y sin gluten, con pimiento y hierbas.",
+    "fr": "Végétarienne et sans gluten, avec poivron et herbes."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "red-lentils",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "feta",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:red-lentils}} lentils in water for {{time:8}} until just tender, then drain.",
+        "de": "Gare {{qty:red-lentils}} Linsen {{time:8}} in Wasser, bis sie gerade weich sind, und gieße sie ab.",
+        "es": "Cuece {{qty:red-lentils}} de lentejas en agua {{time:8}} hasta que estén tiernas y escúrrelas.",
+        "fr": "Faites cuire {{qty:red-lentils}} de lentilles dans l’eau {{time:8}} jusqu’à ce qu’elles soient juste tendres, puis égouttez."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:red-pepper}} diced pepper, {{qty:spring-onions}} spring onions, {{qty:parsley}} parsley, {{qty:olive-oil}} oil, {{qty:vinegar}} vinegar and salt. Crumble over {{qty:feta}} feta.",
+        "de": "Mische sie mit {{qty:red-pepper}} gewürfelter Paprika, {{qty:spring-onions}} Frühlingszwiebeln, {{qty:parsley}} Petersilie, {{qty:olive-oil}} Öl, {{qty:vinegar}} Essig und Salz. Bröckle {{qty:feta}} Feta darüber.",
+        "es": "Mézclalas con {{qty:red-pepper}} pimiento en dados, {{qty:spring-onions}} de cebolleta, {{qty:parsley}} de perejil, {{qty:olive-oil}} de aceite, {{qty:vinegar}} de vinagre y sal. Desmenuza {{qty:feta}} de feta por encima.",
+        "fr": "Mélangez avec {{qty:red-pepper}} poivron en dés, {{qty:spring-onions}} d’oignons nouveaux, {{qty:parsley}} de persil, {{qty:olive-oil}} d’huile, {{qty:vinegar}} de vinaigre et du sel. Émiettez {{qty:feta}} de feta dessus."
+      }
+    }
+  ],
+  "version": 1
+}

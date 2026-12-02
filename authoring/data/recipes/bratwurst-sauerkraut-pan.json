@@ -1,0 +1,79 @@
+{
+  "id": "bratwurst-sauerkraut-pan",
+  "title": {
+    "en": "Bratwurst and sauerkraut pan",
+    "de": "Bratwurst-Sauerkraut-Pfanne",
+    "es": "Sartén de bratwurst y chucrut",
+    "fr": "Poêlée de bratwurst et choucroute"
+  },
+  "summary": {
+    "en": "A low-carb German classic with apple and onion.",
+    "de": "Ein deutscher Klassiker, Low Carb, mit Apfel und Zwiebel.",
+    "es": "Un clásico alemán bajo en carbohidratos, con manzana y cebolla.",
+    "fr": "Un classique allemand pauvre en glucides, avec pomme et oignon."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "bratwurst",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "sauerkraut",
+      "qty": 1040,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:bratwurst}} bratwurst and fry in {{qty:vegetable-oil}} oil for {{time:6}}.",
+        "de": "Schneide {{qty:bratwurst}} Bratwurst in Scheiben und brate sie in {{qty:vegetable-oil}} Öl {{time:6}}.",
+        "es": "Corta {{qty:bratwurst}} de salchichas en rodajas y fríelas en {{qty:vegetable-oil}} de aceite {{time:6}}.",
+        "fr": "Coupez {{qty:bratwurst}} de saucisses en rondelles et faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Add {{qty:onion}} onion and {{qty:apples}} grated apple, then {{qty:sauerkraut}} sauerkraut. Cook for {{time:12}}. Serve with {{qty:mustard}} mustard.",
+        "de": "Gib {{qty:onion}} Zwiebel und {{qty:apples}} geriebenen Apfel dazu, dann {{qty:sauerkraut}} Sauerkraut. {{time:12}} garen. Mit {{qty:mustard}} Senf servieren.",
+        "es": "Añade {{qty:onion}} cebolla y {{qty:apples}} manzana rallada y después {{qty:sauerkraut}} de chucrut. Cocina {{time:12}}. Sirve con {{qty:mustard}} de mostaza.",
+        "fr": "Ajoutez {{qty:onion}} oignon et {{qty:apples}} pomme râpée, puis {{qty:sauerkraut}} de choucroute. Faites cuire {{time:12}}. Servez avec {{qty:mustard}} de moutarde."
+      },
+      "timerMin": 12
+    }
+  ],
+  "version": 1
+}

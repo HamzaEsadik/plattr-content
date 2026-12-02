@@ -1,0 +1,71 @@
+{
+  "id": "date-oat-energy-balls",
+  "title": {
+    "en": "Date and cocoa energy balls",
+    "de": "Dattel-Kakao-Energiekugeln",
+    "es": "Bolitas energéticas de dátiles y cacao",
+    "fr": "Boules d’énergie dattes-cacao"
+  },
+  "summary": {
+    "en": "Vegan, no baking, keep for a week in the fridge.",
+    "de": "Vegan, ohne Backen, eine Woche im Kühlschrank haltbar.",
+    "es": "Veganas, sin horno; se conservan una semana en la nevera.",
+    "fr": "Véganes, sans cuisson, se gardent une semaine au frais."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "blender"
+  ],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly",
+    "batchable"
+  ],
+  "ingredients": [
+    {
+      "id": "dates",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "oats",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "peanut-butter",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "cocoa-powder",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Blend {{qty:dates}} dates, {{qty:oats}} oats, {{qty:peanut-butter}} peanut butter and {{qty:cocoa-powder}} cocoa into a sticky dough.",
+        "de": "Püriere {{qty:dates}} Datteln, {{qty:oats}} Haferflocken, {{qty:peanut-butter}} Erdnussbutter und {{qty:cocoa-powder}} Kakao zu einem klebrigen Teig.",
+        "es": "Tritura {{qty:dates}} de dátiles, {{qty:oats}} de avena, {{qty:peanut-butter}} de crema de cacahuete y {{qty:cocoa-powder}} de cacao hasta obtener una masa pegajosa.",
+        "fr": "Mixez {{qty:dates}} de dattes, {{qty:oats}} d’avoine, {{qty:peanut-butter}} de beurre de cacahuète et {{qty:cocoa-powder}} de cacao en une pâte collante."
+      }
+    },
+    {
+      "text": {
+        "en": "Roll into 18 balls and chill for {{time:30}}.",
+        "de": "Forme 18 Kugeln und stelle sie {{time:30}} kalt.",
+        "es": "Forma 18 bolitas y refrigéralas {{time:30}}.",
+        "fr": "Formez 18 boules et réfrigérez {{time:30}}."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

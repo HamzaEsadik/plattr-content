@@ -1,0 +1,114 @@
+{
+  "id": "white-bean-kale-stew",
+  "title": {
+    "en": "White bean and kale stew",
+    "de": "Eintopf mit weißen Bohnen und Grünkohl",
+    "es": "Guiso de alubias blancas y col rizada",
+    "fr": "Ragoût de haricots blancs et chou kale"
+  },
+  "summary": {
+    "en": "A vegan, gluten-free stew with tomatoes and herbs.",
+    "de": "Ein veganer, glutenfreier Eintopf mit Tomaten und Kräutern.",
+    "es": "Un guiso vegano y sin gluten con tomate y hierbas.",
+    "fr": "Un ragoût végan et sans gluten aux tomates et herbes."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "white-beans",
+      "qty": 750,
+      "unit": "g"
+    },
+    {
+      "id": "kale",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:carrots}} diced carrots and {{qty:garlic}} garlic in {{qty:olive-oil}} oil for {{time:6}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:carrots}} gewürfelte Karotten und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl {{time:6}} an.",
+        "es": "Sofríe {{qty:onion}} cebolla, {{qty:carrots}} zanahorias en dados y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite {{time:6}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:carrots}} carottes en dés et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Add {{qty:white-beans}} beans, {{qty:chopped-tomatoes}} tomatoes, 500 ml water, {{qty:stock-cubes}} stock cube and {{qty:dried-herbs}} herbs. Simmer for {{time:15}}.",
+        "de": "Gib {{qty:white-beans}} Bohnen, {{qty:chopped-tomatoes}} Tomaten, 500 ml Wasser, {{qty:stock-cubes}} Brühwürfel und {{qty:dried-herbs}} Kräuter dazu. {{time:15}} köcheln lassen.",
+        "es": "Añade {{qty:white-beans}} de alubias, {{qty:chopped-tomatoes}} de tomate, 500 ml de agua, {{qty:stock-cubes}} pastilla de caldo y {{qty:dried-herbs}} de hierbas. Cuece {{time:15}}.",
+        "fr": "Ajoutez {{qty:white-beans}} de haricots, {{qty:chopped-tomatoes}} de tomates, 500 ml d’eau, {{qty:stock-cubes}} cube de bouillon et {{qty:dried-herbs}} d’herbes. Laissez mijoter {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:kale}} chopped kale and cook for {{time:5}}. Season with salt.",
+        "de": "Rühre {{qty:kale}} gehackten Grünkohl ein und gare ihn {{time:5}}. Mit Salz abschmecken.",
+        "es": "Incorpora {{qty:kale}} de col rizada picada y cocina {{time:5}}. Sazona con sal.",
+        "fr": "Incorporez {{qty:kale}} de chou kale émincé et faites cuire {{time:5}}. Salez."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

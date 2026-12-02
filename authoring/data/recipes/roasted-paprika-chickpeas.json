@@ -1,0 +1,71 @@
+{
+  "id": "roasted-paprika-chickpeas",
+  "title": {
+    "en": "Crispy paprika chickpeas",
+    "de": "Knusprige Paprika-Kichererbsen",
+    "es": "Garbanzos crujientes al pimentón",
+    "fr": "Pois chiches croustillants au paprika"
+  },
+  "summary": {
+    "en": "A vegan, gluten-free crunchy snack.",
+    "de": "Ein veganer, glutenfreier Knabbersnack.",
+    "es": "Un snack crujiente, vegano y sin gluten.",
+    "fr": "Un en-cas croquant, végan et sans gluten."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 5,
+  "totalMin": 30,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [
+    "batchable"
+  ],
+  "ingredients": [
+    {
+      "id": "chickpeas",
+      "qty": 480,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Pat {{qty:chickpeas}} chickpeas dry and toss with {{qty:olive-oil}} oil, {{qty:paprika}} paprika and salt.",
+        "de": "Tupfe {{qty:chickpeas}} Kichererbsen trocken und mische sie mit {{qty:olive-oil}} Öl, {{qty:paprika}} Paprikapulver und Salz.",
+        "es": "Seca {{qty:chickpeas}} de garbanzos y mézclalos con {{qty:olive-oil}} de aceite, {{qty:paprika}} de pimentón y sal.",
+        "fr": "Séchez {{qty:chickpeas}} de pois chiches et mélangez-les avec {{qty:olive-oil}} d’huile, {{qty:paprika}} de paprika et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Roast at {{temp:200}} for {{time:25}}, shaking halfway.",
+        "de": "Röste sie bei {{temp:200}} {{time:25}} und schüttle sie nach der Hälfte der Zeit.",
+        "es": "Ásalos a {{temp:200}} durante {{time:25}}, removiendo a mitad.",
+        "fr": "Rôtissez à {{temp:200}} pendant {{time:25}} en remuant à mi-cuisson."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

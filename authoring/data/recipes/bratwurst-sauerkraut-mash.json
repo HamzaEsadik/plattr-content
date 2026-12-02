@@ -1,0 +1,100 @@
+{
+  "id": "bratwurst-sauerkraut-mash",
+  "title": {
+    "en": "Bratwurst with sauerkraut and mash",
+    "de": "Bratwurst mit Sauerkraut und Kartoffelpüree",
+    "es": "Bratwurst con chucrut y puré",
+    "fr": "Bratwurst, choucroute et purée"
+  },
+  "summary": {
+    "en": "Hearty and quick: sausages, warm sauerkraut and creamy mash.",
+    "de": "Deftig und schnell: Würstchen, warmes Sauerkraut und cremiges Püree.",
+    "es": "Contundente y rápido: salchichas, chucrut caliente y puré cremoso.",
+    "fr": "Copieux et rapide : saucisses, choucroute chaude et purée crémeuse."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "bratwurst",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "sauerkraut",
+      "qty": 520,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} peeled potatoes for {{time:20}}, then mash with {{qty:milk}} warm milk, {{qty:butter}} butter and salt.",
+        "de": "Koche {{qty:potatoes}} geschälte Kartoffeln {{time:20}} und stampfe sie mit {{qty:milk}} warmer Milch, {{qty:butter}} Butter und Salz.",
+        "es": "Cuece {{qty:potatoes}} de patatas peladas {{time:20}} y hazlas puré con {{qty:milk}} de leche caliente, {{qty:butter}} de mantequilla y sal.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre épluchées {{time:20}}, puis écrasez-les avec {{qty:milk}} de lait chaud, {{qty:butter}} de beurre et du sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, add {{qty:sauerkraut}} sauerkraut and heat for {{time:10}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel an, gib {{qty:sauerkraut}} Sauerkraut dazu und erhitze es {{time:10}}.",
+        "es": "Sofríe {{qty:onion}} cebolla, añade {{qty:sauerkraut}} de chucrut y calienta {{time:10}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon, ajoutez {{qty:sauerkraut}} de choucroute et réchauffez {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:bratwurst}} bratwurst in {{qty:vegetable-oil}} oil for {{time:10}}, turning.",
+        "de": "Brate {{qty:bratwurst}} Bratwurst in {{qty:vegetable-oil}} Öl {{time:10}} rundherum.",
+        "es": "Fríe {{qty:bratwurst}} de salchichas en {{qty:vegetable-oil}} de aceite {{time:10}}, dándoles la vuelta.",
+        "fr": "Faites dorer {{qty:bratwurst}} de saucisses dans {{qty:vegetable-oil}} d’huile {{time:10}} en les retournant."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

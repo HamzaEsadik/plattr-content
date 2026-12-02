@@ -1,0 +1,85 @@
+{
+  "id": "overnight-oats-apple-cinnamon",
+  "title": {
+    "en": "Apple cinnamon overnight oats",
+    "de": "Apfel-Zimt-Overnight-Oats",
+    "es": "Avena nocturna de manzana y canela",
+    "fr": "Overnight oats pomme-cannelle"
+  },
+  "summary": {
+    "en": "Soak tonight, eat tomorrow: oats, milk, apple and cinnamon.",
+    "de": "Heute einweichen, morgen essen: Haferflocken, Milch, Apfel und Zimt.",
+    "es": "Déjala en remojo esta noche y cómela mañana: avena, leche, manzana y canela.",
+    "fr": "À préparer le soir, à déguster le matin : avoine, lait, pomme et cannelle."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 485,
+  "equipment": [],
+  "cuisine": "international",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "oats",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:oats}} oats with {{qty:milk}} milk, {{qty:natural-yogurt}} yoghurt and {{qty:cinnamon}} cinnamon in two jars.",
+        "de": "Mische {{qty:oats}} Haferflocken mit {{qty:milk}} Milch, {{qty:natural-yogurt}} Joghurt und {{qty:cinnamon}} Zimt in zwei Gläsern.",
+        "es": "Mezcla {{qty:oats}} de avena con {{qty:milk}} de leche, {{qty:natural-yogurt}} de yogur y {{qty:cinnamon}} de canela en dos tarros.",
+        "fr": "Mélangez {{qty:oats}} d’avoine avec {{qty:milk}} de lait, {{qty:natural-yogurt}} de yaourt et {{qty:cinnamon}} de cannelle dans deux bocaux."
+      }
+    },
+    {
+      "text": {
+        "en": "Cover and leave in the fridge overnight, at least {{time:480}}.",
+        "de": "Abdecken und über Nacht in den Kühlschrank stellen, mindestens {{time:480}}.",
+        "es": "Tapa y deja en la nevera toda la noche, al menos {{time:480}}.",
+        "fr": "Couvrez et laissez au réfrigérateur toute la nuit, au moins {{time:480}}."
+      }
+    },
+    {
+      "text": {
+        "en": "In the morning grate {{qty:apples}} apple over the top and drizzle with {{qty:honey}} honey.",
+        "de": "Reibe morgens {{qty:apples}} Apfel darüber und beträufle alles mit {{qty:honey}} Honig.",
+        "es": "Por la mañana ralla {{qty:apples}} manzana por encima y añade {{qty:honey}} de miel.",
+        "fr": "Le matin, râpez {{qty:apples}} pomme par-dessus et arrosez de {{qty:honey}} de miel."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,107 @@
+{
+  "id": "tuna-tomato-pasta",
+  "title": {
+    "en": "Tuna and tomato pasta",
+    "de": "Thunfisch-Tomaten-Pasta",
+    "es": "Pasta con atún y tomate",
+    "fr": "Pâtes au thon et à la tomate"
+  },
+  "summary": {
+    "en": "A store-cupboard dinner from tins and pasta.",
+    "de": "Ein Vorratsabendessen aus Dosen und Nudeln.",
+    "es": "Una cena de despensa con latas y pasta.",
+    "fr": "Un dîner de placard avec conserves et pâtes."
+  },
+  "slots": [
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "penne",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "tuna",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "olives",
+      "qty": 60,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:penne}} penne for {{time:11}}.",
+        "de": "Koche {{qty:penne}} Penne {{time:11}}.",
+        "es": "Cuece {{qty:penne}} de penne {{time:11}}.",
+        "fr": "Faites cuire {{qty:penne}} de penne {{time:11}}."
+      },
+      "timerMin": 11
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion and {{qty:garlic}} garlic in {{qty:olive-oil}} oil, add {{qty:chopped-tomatoes}} tomatoes and {{qty:dried-herbs}} herbs and simmer for {{time:10}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Öl an, gib {{qty:chopped-tomatoes}} Tomaten und {{qty:dried-herbs}} Kräuter dazu und lass alles {{time:10}} köcheln.",
+        "es": "Sofríe {{qty:onion}} cebolla y {{qty:garlic}} ajo en {{qty:olive-oil}} de aceite, añade {{qty:chopped-tomatoes}} de tomate y {{qty:dried-herbs}} de hierbas y cuece {{time:10}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon et {{qty:garlic}} ail dans {{qty:olive-oil}} d’huile, ajoutez {{qty:chopped-tomatoes}} de tomates et {{qty:dried-herbs}} d’herbes et laissez mijoter {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:tuna}} tuna and {{qty:olives}} olives, then the pasta.",
+        "de": "Rühre {{qty:tuna}} Thunfisch und {{qty:olives}} Oliven ein, dann die Nudeln.",
+        "es": "Incorpora {{qty:tuna}} de atún y {{qty:olives}} de aceitunas y luego la pasta.",
+        "fr": "Incorporez {{qty:tuna}} de thon et {{qty:olives}} d’olives, puis les pâtes."
+      }
+    }
+  ],
+  "version": 1
+}

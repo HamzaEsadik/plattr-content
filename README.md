@@ -12,7 +12,7 @@ and correct the pack prices in `authoring/ingredients.mjs`.
 
 | Path                      | Content                                                                         |
 | ------------------------- | ------------------------------------------------------------------------------- |
-| `authoring/`              | The source: ingredients, store price levels and recipes in four languages.      |
+| `authoring/data/`         | The source: ingredients, stores and one JSON file per recipe, in four languages. |
 | `sheets/<country>/*.csv`  | Generated from `authoring/`, one CSV per spreadsheet tab. What the tools check. |
 | `public/manifest.json`    | Generated. Every country's files with their SHA-256 and `contentVersion`.       |
 | `public/<country>/*.json` | Generated. `stores`, `ingredients`, `products`, `recipes`, `deals-YYYY-WW`.     |
@@ -22,25 +22,35 @@ Only `public/` is published. Never edit `sheets/` or `public/` by hand: `sheets/
 from `authoring/`, and the app rejects any file in `public/` whose hash does not match the
 manifest.
 
-## Editing recipes
+## Editing recipes and prices
 
-- `authoring/ingredients.mjs`: one line per ingredient with its names (English, German, Spanish,
-  French), nutrition per 100 g, allergens and the estimated pack price.
-- `authoring/recipes/*.mjs`: one object per recipe with title, summary and steps in the four
-  languages. Quantities in step text are written `{{qty:<ingredient id>}}`, times `{{time:<min>}}`
-  and oven temperatures `{{temp:<°C>}}`, the same in every language.
-- Nutrition per serving is computed from the ingredients. The `highProtein`, `lowCalorie` and
-  `quick` tags are set from it; diets (vegan, gluten-free, keto…) are worked out by the app.
-- Photos: put the photo in `public/photos/<recipe id>.jpg` and add
-  `photo: { url: 'https://hamzaesadik.github.io/plattr-content/photos/<recipe id>.jpg', credit: '…' }`
-  to the recipe, then raise its `version`. Recipes without a photo show the drawn placeholder.
+Double-click **Plattr Editor.command** (or run `npm run editor`) and the editor opens at
+http://localhost:4321. It runs on this Mac only and needs the app repository next to this one
+(`../plattr`), or its path in `PLATTR_APP`. Stop it with Ctrl+C in the Terminal window.
+
+- **Recipes:** add, edit, duplicate or delete. Titles, summaries and steps in English, German,
+  Spanish and French. Click a step, then an ingredient chip to insert its amount. Nutrition, labels,
+  diets, allergens and the cost per serving update as you type.
+- **Ingredients & prices:** change a pack price in the table and press Enter, or open an
+  ingredient for its names, nutrition per 100 g and allergens.
+- **Stores & deals:** each store's price level compared with Lidl, the week of the deals and the
+  products that can be on offer.
+- **Check & publish:** Check runs every content rule; Publish checks again, builds `public/`,
+  commits and pushes. Users get the changes on their next app start.
+
+Everything is saved in `authoring/data/` (one JSON file per recipe). Nutrition per serving is
+computed from the ingredients, and the `highProtein`, `lowCalorie` and `quick` labels follow
+from it.
+
+Photos: put the photo in `public/photos/<recipe id>.jpg`, then enter
+`https://hamzaesadik.github.io/plattr-content/photos/<recipe id>.jpg` as the recipe's photo URL.
 
 ## Updating content
 
 From a checkout of the app repository next to this one:
 
 ```sh
-node authoring/build.mjs --deals-week 2026-12-14                   # in this repository
+npm run sheets                                                      # in this repository
 npm run content:validate -- --dataset ../plattr-content/sheets      # in the app repository
 npm run content:coverage -- --dataset ../plattr-content/sheets
 npm run content:build -- --dataset ../plattr-content/sheets --out ../plattr-content/public
@@ -55,8 +65,7 @@ npm run content:site -- --out ../plattr-content/public
 Commit `authoring/`, `sheets/` and `public/` together and push to `main`. The `publish` workflow
 checks every hash again and deploys `public/` to Pages.
 
-**Weekly deals:** run `node authoring/build.mjs --deals-week <next Monday>`, rebuild and push
-before Monday. Deals run Monday to Saturday; an expired week just shows no deals in the app.
+**Weekly deals:** set next week's Monday under Stores & deals and publish before Monday. Deals run Monday to Saturday; an expired week just shows no deals in the app.
 
 ## Repository settings
 

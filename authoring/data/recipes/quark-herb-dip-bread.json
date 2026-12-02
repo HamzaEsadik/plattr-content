@@ -1,0 +1,81 @@
+{
+  "id": "quark-herb-dip-bread",
+  "title": {
+    "en": "Herb quark on wholegrain bread",
+    "de": "Kräuterquark auf Vollkornbrot",
+    "es": "Quark de hierbas sobre pan integral",
+    "fr": "Fromage blanc aux herbes sur pain complet"
+  },
+  "summary": {
+    "en": "Creamy herb quark with radishes on hearty bread.",
+    "de": "Cremiger Kräuterquark mit Radieschen auf kräftigem Brot.",
+    "es": "Quark cremoso de hierbas con rábanos sobre pan de verdad.",
+    "fr": "Fromage blanc aux herbes et radis sur un bon pain."
+  },
+  "slots": [
+    "breakfast",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 8,
+  "totalMin": 8,
+  "equipment": [],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "quark",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "radishes",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Chop {{qty:chives}} chives, {{qty:parsley}} parsley and {{qty:garlic}} garlic and stir into {{qty:quark}} quark with salt.",
+        "de": "Hacke {{qty:chives}} Schnittlauch, {{qty:parsley}} Petersilie und {{qty:garlic}} Knoblauch und rühre alles mit Salz unter {{qty:quark}} Quark.",
+        "es": "Pica {{qty:chives}} de cebollino, {{qty:parsley}} de perejil y {{qty:garlic}} ajo y mézclalos con {{qty:quark}} de quark y sal.",
+        "fr": "Hachez {{qty:chives}} de ciboulette, {{qty:parsley}} de persil et {{qty:garlic}} ail, puis mélangez avec {{qty:quark}} de fromage blanc et du sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Spread on {{qty:wholegrain-bread}} slices of bread and top with {{qty:radishes}} sliced radishes.",
+        "de": "Streiche ihn auf {{qty:wholegrain-bread}} Scheiben Brot und belege sie mit {{qty:radishes}} Radieschenscheiben.",
+        "es": "Úntalo sobre {{qty:wholegrain-bread}} rebanadas de pan y cubre con {{qty:radishes}} rábanos en rodajas.",
+        "fr": "Tartinez sur {{qty:wholegrain-bread}} tranches de pain et garnissez de {{qty:radishes}} radis en rondelles."
+      }
+    }
+  ],
+  "version": 1
+}

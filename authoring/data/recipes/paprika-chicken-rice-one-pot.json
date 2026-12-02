@@ -1,0 +1,98 @@
+{
+  "id": "paprika-chicken-rice-one-pot",
+  "title": {
+    "en": "One-pot paprika chicken and rice",
+    "de": "Paprika-Hähnchen mit Reis aus einem Topf",
+    "es": "Pollo al pimentón con arroz en una olla",
+    "fr": "Poulet au paprika et riz en une casserole"
+  },
+  "summary": {
+    "en": "Chicken thighs, peppers and rice cooked together in one pot.",
+    "de": "Hähnchenschenkel, Paprika und Reis zusammen in einem Topf gegart.",
+    "es": "Contramuslos de pollo, pimiento y arroz cocinados juntos en una olla.",
+    "fr": "Hauts de cuisse, poivrons et riz cuits ensemble dans une seule casserole."
+  },
+  "slots": [
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "hungarian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:chicken-thighs}} chicken in pieces in {{qty:vegetable-oil}} oil for {{time:6}}. Add {{qty:onion}} onion, {{qty:red-pepper}} peppers and {{qty:paprika}} paprika.",
+        "de": "Brate {{qty:chicken-thighs}} Hähnchen in Stücken in {{qty:vegetable-oil}} Öl {{time:6}} an. Gib {{qty:onion}} Zwiebel, {{qty:red-pepper}} Paprika und {{qty:paprika}} Paprikapulver dazu.",
+        "es": "Dora {{qty:chicken-thighs}} de pollo en trozos en {{qty:vegetable-oil}} de aceite {{time:6}}. Añade {{qty:onion}} cebolla, {{qty:red-pepper}} pimientos y {{qty:paprika}} de pimentón.",
+        "fr": "Faites dorer {{qty:chicken-thighs}} de poulet en morceaux dans {{qty:vegetable-oil}} d’huile {{time:6}}. Ajoutez {{qty:onion}} oignon, {{qty:red-pepper}} poivrons et {{qty:paprika}} de paprika."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:rice}} rice, {{qty:chopped-tomatoes}} tomatoes, 500 ml water and {{qty:stock-cubes}} stock cube. Cover and simmer for {{time:20}}.",
+        "de": "Rühre {{qty:rice}} Reis, {{qty:chopped-tomatoes}} Tomaten, 500 ml Wasser und {{qty:stock-cubes}} Brühwürfel ein. Zugedeckt {{time:20}} köcheln lassen.",
+        "es": "Añade {{qty:rice}} de arroz, {{qty:chopped-tomatoes}} de tomate, 500 ml de agua y {{qty:stock-cubes}} pastilla de caldo. Tapa y cuece {{time:20}}.",
+        "fr": "Ajoutez {{qty:rice}} de riz, {{qty:chopped-tomatoes}} de tomates, 500 ml d’eau et {{qty:stock-cubes}} cube de bouillon. Couvrez et laissez mijoter {{time:20}}."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

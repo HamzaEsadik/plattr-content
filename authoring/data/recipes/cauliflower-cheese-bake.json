@@ -1,0 +1,88 @@
+{
+  "id": "cauliflower-cheese-bake",
+  "title": {
+    "en": "Cauliflower cheese with eggs",
+    "de": "Blumenkohl-Käse-Auflauf mit Ei",
+    "es": "Coliflor gratinada con huevo",
+    "fr": "Gratin de chou-fleur aux œufs"
+  },
+  "summary": {
+    "en": "Vegetarian, low-carb comfort food.",
+    "de": "Vegetarisches Low-Carb-Essen zum Wohlfühlen.",
+    "es": "Comida reconfortante, vegetariana y baja en carbohidratos.",
+    "fr": "Un plat réconfortant, végétarien et pauvre en glucides."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "cauliflower",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:cauliflower}} cauliflower florets for {{time:6}} and drain. Boil {{qty:eggs}} eggs for {{time:9}}, peel and halve.",
+        "de": "Gare {{qty:cauliflower}} Blumenkohlröschen {{time:6}} und gieße sie ab. Koche {{qty:eggs}} Eier {{time:9}}, schäle und halbiere sie.",
+        "es": "Hierve {{qty:cauliflower}} coliflor en ramitos {{time:6}} y escúrrela. Cuece {{qty:eggs}} huevos {{time:9}}, pélalos y pártelos.",
+        "fr": "Faites bouillir {{qty:cauliflower}} chou-fleur en fleurettes {{time:6}} et égouttez. Faites cuire {{qty:eggs}} œufs {{time:9}}, écalez-les et coupez-les en deux."
+      },
+      "timerMin": 9
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:cream}} cream with {{qty:mustard}} mustard, salt, pepper and two thirds of {{qty:grated-cheese}} cheese. Pour over the cauliflower and eggs in a dish, top with the rest and bake at {{temp:200}} for {{time:20}}.",
+        "de": "Verrühre {{qty:cream}} Sahne mit {{qty:mustard}} Senf, Salz, Pfeffer und zwei Dritteln von {{qty:grated-cheese}} Käse. Gieße alles über Blumenkohl und Eier in einer Form, bestreue es mit dem Rest und backe es bei {{temp:200}} {{time:20}}.",
+        "es": "Mezcla {{qty:cream}} de nata con {{qty:mustard}} de mostaza, sal, pimienta y dos tercios de {{qty:grated-cheese}} de queso. Viértelo sobre la coliflor y los huevos en una fuente, cubre con el resto y hornea a {{temp:200}} durante {{time:20}}.",
+        "fr": "Mélangez {{qty:cream}} de crème avec {{qty:mustard}} de moutarde, sel, poivre et les deux tiers de {{qty:grated-cheese}} de fromage. Versez sur le chou-fleur et les œufs dans un plat, parsemez du reste et enfournez à {{temp:200}} pendant {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

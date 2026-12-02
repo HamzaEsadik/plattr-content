@@ -1,0 +1,94 @@
+{
+  "id": "turkey-hummus-wrap",
+  "title": {
+    "en": "Turkey and hummus wrap",
+    "de": "Puten-Hummus-Wrap",
+    "es": "Wrap de pavo y hummus",
+    "fr": "Wrap dinde-houmous"
+  },
+  "summary": {
+    "en": "Lean turkey, hummus and crunchy vegetables.",
+    "de": "Mageres Putenfleisch, Hummus und knackiges Gemüse.",
+    "es": "Pavo magro, hummus y verduras crujientes.",
+    "fr": "Dinde maigre, houmous et légumes croquants."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "middle-eastern",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "turkey-steaks",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "wraps",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "hummus",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:turkey-steaks}} turkey with {{qty:paprika}} paprika and salt and fry in {{qty:vegetable-oil}} oil for {{time:4}} on each side. Slice.",
+        "de": "Würze {{qty:turkey-steaks}} Pute mit {{qty:paprika}} Paprikapulver und Salz und brate sie in {{qty:vegetable-oil}} Öl {{time:4}} pro Seite. In Streifen schneiden.",
+        "es": "Sazona {{qty:turkey-steaks}} de pavo con {{qty:paprika}} de pimentón y sal y fríelo en {{qty:vegetable-oil}} de aceite {{time:4}} por cada lado. Córtalo en tiras.",
+        "fr": "Assaisonnez {{qty:turkey-steaks}} de dinde avec {{qty:paprika}} de paprika et du sel, et faites cuire dans {{qty:vegetable-oil}} d’huile {{time:4}} de chaque côté. Tranchez."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Spread {{qty:hummus}} hummus on {{qty:wraps}} wraps, add {{qty:baby-spinach}} spinach, {{qty:carrots}} grated carrot, {{qty:cucumber}} cucumber and the turkey. Roll up.",
+        "de": "Bestreiche {{qty:wraps}} Wraps mit {{qty:hummus}} Hummus, belege sie mit {{qty:baby-spinach}} Spinat, {{qty:carrots}} geriebener Karotte, {{qty:cucumber}} Gurke und der Pute. Aufrollen.",
+        "es": "Unta {{qty:hummus}} de hummus en {{qty:wraps}} wraps, añade {{qty:baby-spinach}} de espinacas, {{qty:carrots}} zanahoria rallada, {{qty:cucumber}} pepino y el pavo. Enrolla.",
+        "fr": "Tartinez {{qty:hummus}} de houmous sur {{qty:wraps}} wraps, ajoutez {{qty:baby-spinach}} d’épinards, {{qty:carrots}} carotte râpée, {{qty:cucumber}} concombre et la dinde. Roulez."
+      }
+    }
+  ],
+  "version": 1
+}

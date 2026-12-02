@@ -1,0 +1,70 @@
+{
+  "id": "protein-skyr-overnight-oats",
+  "title": {
+    "en": "Protein overnight oats with skyr",
+    "de": "Protein-Overnight-Oats mit Skyr",
+    "es": "Avena nocturna proteica con skyr",
+    "fr": "Overnight oats protéinés au skyr"
+  },
+  "summary": {
+    "en": "Oats soaked in skyr and milk, topped with banana.",
+    "de": "Haferflocken in Skyr und Milch eingeweicht, mit Banane.",
+    "es": "Avena en remojo con skyr y leche, con plátano.",
+    "fr": "Avoine trempée dans le skyr et le lait, avec de la banane."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 485,
+  "equipment": [],
+  "cuisine": "nordic",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "oats",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "skyr",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "bananas",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chia-seeds",
+      "qty": 15,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:oats}} oats, {{qty:skyr}} skyr, {{qty:milk}} milk and {{qty:chia-seeds}} chia seeds in two jars.",
+        "de": "Mische {{qty:oats}} Haferflocken, {{qty:skyr}} Skyr, {{qty:milk}} Milch und {{qty:chia-seeds}} Chiasamen in zwei Gläsern.",
+        "es": "Mezcla {{qty:oats}} de avena, {{qty:skyr}} de skyr, {{qty:milk}} de leche y {{qty:chia-seeds}} de chía en dos tarros.",
+        "fr": "Mélangez {{qty:oats}} d’avoine, {{qty:skyr}} de skyr, {{qty:milk}} de lait et {{qty:chia-seeds}} de chia dans deux bocaux."
+      }
+    },
+    {
+      "text": {
+        "en": "Chill overnight, at least {{time:480}}. Top with {{qty:bananas}} sliced banana.",
+        "de": "Über Nacht kalt stellen, mindestens {{time:480}}. Mit {{qty:bananas}} Banane in Scheiben belegen.",
+        "es": "Refrigera toda la noche, al menos {{time:480}}. Cubre con {{qty:bananas}} plátano en rodajas.",
+        "fr": "Réfrigérez toute la nuit, au moins {{time:480}}. Garnissez de {{qty:bananas}} banane en rondelles."
+      }
+    }
+  ],
+  "version": 1
+}

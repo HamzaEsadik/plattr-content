@@ -1,0 +1,89 @@
+{
+  "id": "chickpea-tofu-salad-box",
+  "title": {
+    "en": "Chickpea and smoked tofu salad",
+    "de": "Kichererbsen-Räuchertofu-Salat",
+    "es": "Ensalada de garbanzos y tofu ahumado",
+    "fr": "Salade de pois chiches et tofu fumé"
+  },
+  "summary": {
+    "en": "A vegan, gluten-free lunch box with 30 g of protein.",
+    "de": "Eine vegane, glutenfreie Lunchbox mit 30 g Eiweiß.",
+    "es": "Un táper vegano y sin gluten con 30 g de proteína.",
+    "fr": "Une lunchbox végane et sans gluten avec 30 g de protéines."
+  },
+  "slots": [
+    "lunchbox",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "mediterranean",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "smoked-tofu",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 240,
+      "unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:smoked-tofu}} diced smoked tofu in {{qty:olive-oil}} oil for {{time:5}}.",
+        "de": "Brate {{qty:smoked-tofu}} gewürfelten Räuchertofu in {{qty:olive-oil}} Öl {{time:5}}.",
+        "es": "Fríe {{qty:smoked-tofu}} de tofu ahumado en dados en {{qty:olive-oil}} de aceite {{time:5}}.",
+        "fr": "Faites dorer {{qty:smoked-tofu}} de tofu fumé en dés dans {{qty:olive-oil}} d’huile {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:chickpeas}} chickpeas, {{qty:cucumber}} cucumber, {{qty:red-pepper}} pepper, {{qty:parsley}} parsley, the juice of {{qty:lemon}} lemon and salt.",
+        "de": "Mische ihn mit {{qty:chickpeas}} Kichererbsen, {{qty:cucumber}} Gurke, {{qty:red-pepper}} Paprika, {{qty:parsley}} Petersilie, dem Saft von {{qty:lemon}} Zitrone und Salz.",
+        "es": "Mézclalo con {{qty:chickpeas}} de garbanzos, {{qty:cucumber}} pepino, {{qty:red-pepper}} pimiento, {{qty:parsley}} de perejil, el zumo de {{qty:lemon}} limón y sal.",
+        "fr": "Mélangez avec {{qty:chickpeas}} de pois chiches, {{qty:cucumber}} concombre, {{qty:red-pepper}} poivron, {{qty:parsley}} de persil, le jus de {{qty:lemon}} citron et du sel."
+      }
+    }
+  ],
+  "version": 1
+}

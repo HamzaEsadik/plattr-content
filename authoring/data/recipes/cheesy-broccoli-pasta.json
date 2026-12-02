@@ -1,0 +1,90 @@
+{
+  "id": "cheesy-broccoli-pasta",
+  "title": {
+    "en": "Cheesy broccoli pasta",
+    "de": "Käse-Brokkoli-Pasta",
+    "es": "Pasta con brócoli y queso",
+    "fr": "Pâtes au brocoli et au fromage"
+  },
+  "summary": {
+    "en": "A vegetarian family favourite ready in twenty minutes.",
+    "de": "Ein vegetarischer Familienliebling in zwanzig Minuten.",
+    "es": "Un favorito familiar vegetariano listo en veinte minutos.",
+    "fr": "Un favori végétarien de la famille, prêt en vingt minutes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "penne",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "broccoli",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "cream-cheese",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:penne}} penne for {{time:11}}, adding {{qty:broccoli}} broccoli florets for the last {{time:4}}. Drain.",
+        "de": "Koche {{qty:penne}} Penne {{time:11}} und gib {{qty:broccoli}} Brokkoliröschen für die letzten {{time:4}} dazu. Abgießen.",
+        "es": "Cuece {{qty:penne}} de penne {{time:11}} y añade {{qty:broccoli}} de brócoli en ramitos los últimos {{time:4}}. Escurre.",
+        "fr": "Faites cuire {{qty:penne}} de penne {{time:11}} en ajoutant {{qty:broccoli}} de brocoli en fleurettes pendant les {{time:4}} dernières. Égouttez."
+      },
+      "timerMin": 11
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:cream-cheese}} cream cheese with {{qty:milk}} milk, {{qty:garlic}} garlic and {{qty:grated-cheese}} cheese. Season and toss with the pasta.",
+        "de": "Schmilz {{qty:cream-cheese}} Frischkäse mit {{qty:milk}} Milch, {{qty:garlic}} Knoblauch und {{qty:grated-cheese}} Käse. Würze die Soße und mische sie mit den Nudeln.",
+        "es": "Funde {{qty:cream-cheese}} de queso crema con {{qty:milk}} de leche, {{qty:garlic}} ajo y {{qty:grated-cheese}} de queso. Salpimienta y mezcla con la pasta.",
+        "fr": "Faites fondre {{qty:cream-cheese}} de fromage frais avec {{qty:milk}} de lait, {{qty:garlic}} ail et {{qty:grated-cheese}} de fromage. Assaisonnez et mélangez avec les pâtes."
+      }
+    }
+  ],
+  "version": 1
+}

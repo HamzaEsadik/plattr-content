@@ -1,0 +1,94 @@
+{
+  "id": "peanut-tofu-noodles",
+  "title": {
+    "en": "Peanut tofu noodles",
+    "de": "Erdnuss-Tofu-Nudeln",
+    "es": "Fideos con tofu y salsa de cacahuete",
+    "fr": "Nouilles au tofu et sauce cacahuète"
+  },
+  "summary": {
+    "en": "Vegan, high in protein, with crunchy vegetables.",
+    "de": "Vegan, eiweißreich, mit knackigem Gemüse.",
+    "es": "Vegano, rico en proteína y con verduras crujientes.",
+    "fr": "Végan, riche en protéines, avec des légumes croquants."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "asian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tofu",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "rice-noodles",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "peanut-butter",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:rice-noodles}} noodles for {{time:5}} and drain. Fry {{qty:tofu}} diced tofu in {{qty:vegetable-oil}} oil for {{time:8}}.",
+        "de": "Weiche {{qty:rice-noodles}} Reisnudeln {{time:5}} ein und gieße sie ab. Brate {{qty:tofu}} gewürfelten Tofu in {{qty:vegetable-oil}} Öl {{time:8}}.",
+        "es": "Remoja {{qty:rice-noodles}} de fideos {{time:5}} y escúrrelos. Fríe {{qty:tofu}} de tofu en dados en {{qty:vegetable-oil}} de aceite {{time:8}}.",
+        "fr": "Faites tremper {{qty:rice-noodles}} de nouilles {{time:5}} et égouttez. Faites dorer {{qty:tofu}} de tofu en dés dans {{qty:vegetable-oil}} d’huile {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:peanut-butter}} peanut butter, {{qty:soy-sauce}} soy sauce, the juice of {{qty:lime}} lime and 100 ml hot water. Toss with the noodles, tofu, {{qty:red-pepper}} pepper, {{qty:carrots}} carrots and {{qty:spring-onions}} spring onions.",
+        "de": "Verrühre {{qty:peanut-butter}} Erdnussbutter, {{qty:soy-sauce}} Sojasauce, den Saft von {{qty:lime}} Limette und 100 ml heißes Wasser. Mische alles mit Nudeln, Tofu, {{qty:red-pepper}} Paprika, {{qty:carrots}} Karotten und {{qty:spring-onions}} Frühlingszwiebeln.",
+        "es": "Mezcla {{qty:peanut-butter}} de crema de cacahuete, {{qty:soy-sauce}} de salsa de soja, el zumo de {{qty:lime}} lima y 100 ml de agua caliente. Mézclalo con los fideos, el tofu, {{qty:red-pepper}} pimiento, {{qty:carrots}} zanahorias y {{qty:spring-onions}} de cebolleta.",
+        "fr": "Fouettez {{qty:peanut-butter}} de beurre de cacahuète, {{qty:soy-sauce}} de sauce soja, le jus de {{qty:lime}} citron vert et 100 ml d’eau chaude. Mélangez avec les nouilles, le tofu, {{qty:red-pepper}} poivron, {{qty:carrots}} carottes et {{qty:spring-onions}} d’oignons nouveaux."
+      }
+    }
+  ],
+  "version": 1
+}

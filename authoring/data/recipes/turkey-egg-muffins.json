@@ -1,0 +1,100 @@
+{
+  "id": "turkey-egg-muffins",
+  "title": {
+    "en": "Egg muffins with turkey and peppers",
+    "de": "Eiermuffins mit Pute und Paprika",
+    "es": "Muffins de huevo con pavo y pimiento",
+    "fr": "Muffins aux œufs, dinde et poivron"
+  },
+  "summary": {
+    "en": "Bake twelve on Sunday, grab two each morning.",
+    "de": "Am Sonntag zwölf Stück backen, jeden Morgen zwei mitnehmen.",
+    "es": "Hornea doce el domingo y coge dos cada mañana.",
+    "fr": "Cuisez-en douze le dimanche, prenez-en deux chaque matin."
+  },
+  "slots": [
+    "breakfast",
+    "lunchbox",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 30,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "batchable",
+    "freezable",
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "turkey-mince",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "grated-cheese",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:turkey-mince}} turkey mince in {{qty:vegetable-oil}} oil for {{time:5}}, then add {{qty:red-pepper}} diced pepper.",
+        "de": "Brate {{qty:turkey-mince}} Putenhack in {{qty:vegetable-oil}} Öl {{time:5}} an und gib {{qty:red-pepper}} gewürfelte Paprika dazu.",
+        "es": "Dora {{qty:turkey-mince}} de carne de pavo en {{qty:vegetable-oil}} de aceite durante {{time:5}} y añade {{qty:red-pepper}} pimiento en dados.",
+        "fr": "Faites dorer {{qty:turkey-mince}} de haché de dinde dans {{qty:vegetable-oil}} d’huile pendant {{time:5}}, puis ajoutez {{qty:red-pepper}} poivron en dés."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with salt, {{qty:grated-cheese}} cheese and {{qty:spring-onions}} sliced spring onions.",
+        "de": "Verquirle {{qty:eggs}} Eier mit Salz, {{qty:grated-cheese}} Käse und {{qty:spring-onions}} Frühlingszwiebeln in Ringen.",
+        "es": "Bate {{qty:eggs}} huevos con sal, {{qty:grated-cheese}} de queso y {{qty:spring-onions}} de cebolleta picada.",
+        "fr": "Battez {{qty:eggs}} œufs avec du sel, {{qty:grated-cheese}} de fromage et {{qty:spring-onions}} d’oignons nouveaux émincés."
+      }
+    },
+    {
+      "text": {
+        "en": "Divide everything among 12 greased muffin cups and bake at {{temp:180}} for {{time:20}}.",
+        "de": "Verteile alles auf 12 gefettete Muffinmulden und backe es bei {{temp:180}} {{time:20}}.",
+        "es": "Reparte todo en 12 moldes de muffin engrasados y hornea a {{temp:180}} durante {{time:20}}.",
+        "fr": "Répartissez dans 12 moules à muffins graissés et enfournez à {{temp:180}} pendant {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

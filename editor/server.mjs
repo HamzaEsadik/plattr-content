@@ -1,0 +1,230 @@
+// Local content editor: node editor/server.mjs, then open http://localhost:4321
+// Listens on this Mac only. Reads and writes authoring/data; Check and Publish call the app repository.
+
+import { spawnSync } from 'node:child_process';
+import { existsSync, readFileSync } from 'node:fs';
+import { createServer } from 'node:http';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import { buildSheets } from '../authoring/build.mjs';
+import { ingredientProblems, isId, recipeProblems } from '../authoring/lib.mjs';
+import {
+  deleteRecipe,
+  loadData,
+  recipeExists,
+  saveIngredients,
+  saveRecipe,
+  saveStores,
+} from '../authoring/store.mjs';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const contentRoot = path.resolve(here, '..');
+const appRoot = path.resolve(process.env.PLATTR_APP ?? path.join(contentRoot, '..', 'plattr'));
+const PORT = Number(process.env.PORT ?? 4321);
+
+const STATIC = {
+  '/': ['index.html', 'text/html; charset=utf-8'],
+  '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
+  '/style.css': ['style.css', 'text/css; charset=utf-8'],
+  '/lib.mjs': ['../authoring/lib.mjs', 'text/javascript; charset=utf-8'],
+};
+
+function run(command, args, cwd) {
+  const result = spawnSync(command, args, { cwd, encoding: 'utf8', env: process.env });
+  return {
+    ok: result.status === 0,
+    text: `$ ${[command, ...args].join(' ')}\n${result.stdout ?? ''}${result.stderr ?? ''}${result.error ? String(result.error) : ''}`,
+  };
+}
+
+function usage(data) {
+  const recipesByIngredient = {};
+  for (const recipe of data.recipes) {
+    for (const item of recipe.ingredients) {
+      (recipesByIngredient[item.id] ??= []).push(recipe.id);
+    }
+  }
+  return recipesByIngredient;
+}
+
+function sameContent(a, b) {
+  const { version: _a, ...restA } = a;
+  const { version: _b, ...restB } = b;
+  return JSON.stringify(restA) === JSON.stringify(restB);
+}
+
+function check() {
+  const sheets = path.join(contentRoot, 'sheets');
+  const steps = [];
+  try {
+    steps.push({ ok: true, text: `Sheets written: ${buildSheets()}` });
+  } catch (error) {
+    return { ok: false, text: `Could not write the sheets: ${error.message}` };
+  }
+  if (!existsSync(path.join(appRoot, 'package.json'))) {
+    return { ok: false, text: `The app repository was not found at ${appRoot}. Start the editor with PLATTR_APP=<path>.` };
+  }
+  steps.push(run('npm', ['run', '-s', 'content:validate', '--', '--dataset', sheets], appRoot));
+  if (steps.at(-1).ok) steps.push(run('npm', ['run', '-s', 'content:coverage', '--', '--dataset', sheets], appRoot));
+  return { ok: steps.every((step) => step.ok), text: steps.map((step) => step.text).join('\n') };
+}
+
+function operatorReady() {
+  const file = path.join(appRoot, 'content-tools', 'site', 'operator.json');
+  return existsSync(file) && JSON.parse(readFileSync(file, 'utf8')).standIn !== true;
+}
+
+function publish(message) {
+  const checked = check();
+  if (!checked.ok) return { ok: false, text: `Fix the problems below first.\n\n${checked.text}` };
+  if (!operatorReady()) {
+    return {
+      ok: false,
+      text: `${checked.text}\n\nNot published: the postal address in content-tools/site/operator.json is still a stand-in, so the privacy policy and terms are not ready to go online.`,
+    };
+  }
+  const sheets = path.join(contentRoot, 'sheets');
+  const pub = path.join(contentRoot, 'public');
+  const steps = [checked];
+  for (const [command, args, cwd] of [
+    ['npm', ['run', '-s', 'content:build', '--', '--dataset', sheets, '--out', pub], appRoot],
+    ['npm', ['run', '-s', 'content:site', '--', '--out', pub], appRoot],
+    ['git', ['add', 'authoring', 'sheets', 'public'], contentRoot],
+  ]) {
+    const result = run(command, args, cwd);
+    steps.push(result);
+    if (!result.ok) return { ok: false, text: steps.map((step) => step.text).join('\n') };
+  }
+  const staged = run('git', ['diff', '--cached', '--quiet'], contentRoot);
+  if (staged.ok) {
+    steps.push({ ok: true, text: 'Nothing changed since the last publish.' });
+    return { ok: true, text: steps.map((step) => step.text).join('\n') };
+  }
+  for (const [command, args] of [
+    ['git', ['commit', '-m', message?.trim() || `content: update ${new Date().toISOString().slice(0, 10)}`]],
+    ['git', ['push']],
+  ]) {
+    const result = run(command, args, contentRoot);
+    steps.push(result);
+    if (!result.ok) return { ok: false, text: steps.map((step) => step.text).join('\n') };
+  }
+  steps.push({ ok: true, text: 'Published. GitHub deploys it in about a minute; the app picks it up on its next content check.' });
+  return { ok: true, text: steps.map((step) => step.text).join('\n') };
+}
+
+function status() {
+  const result = run('git', ['status', '--porcelain', 'authoring', 'sheets', 'public'], contentRoot);
+  const changed = result.text.split('\n').slice(1).filter((line) => line.trim() !== '').length;
+  return { changedFiles: changed, operatorReady: operatorReady(), appRoot };
+}
+
+async function body(request) {
+  const chunks = [];
+  for await (const chunk of request) chunks.push(chunk);
+  const text = Buffer.concat(chunks).toString('utf8');
+  return text === '' ? {} : JSON.parse(text);
+}
+
+function send(response, status, value) {
+  response.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' });
+  response.end(JSON.stringify(value));
+}
+
+async function api(request, response, parts) {
+  const [resource, id] = parts;
+  const data = loadData();
+
+  if (request.method === 'GET' && resource === 'data') {
+    return send(response, 200, { ...data, usage: usage(data), status: status() });
+  }
+
+  if (resource === 'recipes' && isId(id)) {
+    if (request.method === 'PUT') {
+      const { recipe, previousId } = await body(request);
+      const byId = new Map(data.ingredients.map((item) => [item.id, item]));
+      const problems = recipeProblems(recipe, byId);
+      if (recipe.id !== previousId && recipeExists(recipe.id)) problems.push(`A recipe with the id "${recipe.id}" already exists.`);
+      if (problems.length > 0) return send(response, 422, { problems });
+      const previous = data.recipes.find((item) => item.id === (previousId ?? recipe.id));
+      const saved = { ...recipe, version: previous === undefined ? 1 : sameContent(previous, recipe) ? previous.version : (previous.version ?? 1) + 1 };
+      saveRecipe(saved, previousId);
+      return send(response, 200, { recipe: saved });
+    }
+    if (request.method === 'DELETE') {
+      deleteRecipe(id);
+      return send(response, 200, {});
+    }
+  }
+
+  if (resource === 'ingredients' && isId(id)) {
+    const used = usage(data)[id] ?? [];
+    if (request.method === 'PUT') {
+      const { ingredient, previousId } = await body(request);
+      const problems = ingredientProblems(ingredient);
+      const renamed = previousId !== undefined && previousId !== ingredient.id;
+      if ((previousId === undefined || renamed) && data.ingredients.some((item) => item.id === ingredient.id)) {
+        problems.push(`An ingredient with the id "${ingredient.id}" already exists.`);
+      }
+      if (renamed && (usage(data)[previousId] ?? []).length > 0) problems.push('The id of an ingredient that recipes use cannot change.');
+      if (problems.length > 0) return send(response, 422, { problems });
+      const rest = data.ingredients.filter((item) => item.id !== (previousId ?? ingredient.id));
+      saveIngredients([...rest, ingredient]);
+      return send(response, 200, { ingredient });
+    }
+    if (request.method === 'DELETE') {
+      if (used.length > 0) return send(response, 422, { problems: [`Used by ${used.length} recipes: ${used.join(', ')}`] });
+      if (data.ingredients.find((item) => item.id === id)?.pantryChipRank || data.ingredients.find((item) => item.id === id)?.oftenDislikedRank) {
+        return send(response, 422, { problems: ['This ingredient is one of the onboarding chips and cannot be deleted.'] });
+      }
+      saveIngredients(data.ingredients.filter((item) => item.id !== id));
+      saveStores({ ...data.stores, dealCandidates: data.stores.dealCandidates.filter((item) => item !== id) });
+      return send(response, 200, {});
+    }
+  }
+
+  if (resource === 'stores' && request.method === 'PUT') {
+    const stores = await body(request);
+    const problems = [];
+    const monday = new Date(`${stores.dealsWeek}T00:00:00Z`);
+    if (Number.isNaN(monday.getTime()) || monday.getUTCDay() !== 1) problems.push('The deals week must start on a Monday.');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(stores.pricesUpdatedAt ?? '')) problems.push('The price date must look like 2026-12-01.');
+    for (const store of stores.stores) {
+      if (!(store.factor > 0.5 && store.factor < 2)) problems.push(`${store.name}: the price level must be between 0.5 and 2.`);
+    }
+    if (problems.length > 0) return send(response, 422, { problems });
+    saveStores(stores);
+    return send(response, 200, { stores });
+  }
+
+  if (request.method === 'POST' && resource === 'check') return send(response, 200, check());
+  if (request.method === 'POST' && resource === 'publish') {
+    const { message } = await body(request);
+    return send(response, 200, publish(message));
+  }
+
+  return send(response, 404, { problems: ['Not found'] });
+}
+
+const server = createServer(async (request, response) => {
+  try {
+    const url = new URL(request.url ?? '/', `http://localhost:${PORT}`);
+    if (url.pathname.startsWith('/api/')) {
+      return await api(request, response, url.pathname.slice(5).split('/').map(decodeURIComponent));
+    }
+    const entry = STATIC[url.pathname];
+    if (entry === undefined || request.method !== 'GET') {
+      response.writeHead(404);
+      return response.end('Not found');
+    }
+    response.writeHead(200, { 'content-type': entry[1], 'cache-control': 'no-store' });
+    response.end(readFileSync(path.join(here, entry[0])));
+  } catch (error) {
+    send(response, 500, { problems: [error.message] });
+  }
+});
+
+server.listen(PORT, '127.0.0.1', () => {
+  console.log(`Plattr content editor: http://localhost:${PORT}`);
+  console.log(`App repository: ${appRoot}`);
+});

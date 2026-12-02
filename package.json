@@ -1,0 +1,9 @@
+{
+  "name": "plattr-content",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "editor": "node editor/server.mjs",
+    "sheets": "node authoring/build.mjs"
+  }
+}

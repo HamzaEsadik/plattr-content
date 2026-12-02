@@ -1,0 +1,100 @@
+{
+  "id": "greek-chicken-salad",
+  "title": {
+    "en": "Greek salad with grilled chicken",
+    "de": "Griechischer Salat mit Hähnchen",
+    "es": "Ensalada griega con pollo",
+    "fr": "Salade grecque au poulet grillé"
+  },
+  "summary": {
+    "en": "Tomatoes, cucumber, feta, olives and lemony chicken.",
+    "de": "Tomaten, Gurke, Feta, Oliven und Zitronenhähnchen.",
+    "es": "Tomate, pepino, feta, aceitunas y pollo al limón.",
+    "fr": "Tomates, concombre, feta, olives et poulet citronné."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox",
+    "dinner"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "greek",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "feta",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "olives",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-breast}} chicken with {{qty:dried-herbs}} herbs and salt and fry in half of {{qty:olive-oil}} oil for {{time:6}} on each side. Slice.",
+        "de": "Würze {{qty:chicken-breast}} Hähnchen mit {{qty:dried-herbs}} Kräutern und Salz und brate es in der Hälfte von {{qty:olive-oil}} Öl {{time:6}} pro Seite. In Scheiben schneiden.",
+        "es": "Sazona {{qty:chicken-breast}} de pollo con {{qty:dried-herbs}} de hierbas y sal y fríelo en la mitad de {{qty:olive-oil}} de aceite {{time:6}} por cada lado. Córtalo.",
+        "fr": "Assaisonnez {{qty:chicken-breast}} de poulet avec {{qty:dried-herbs}} d’herbes et du sel, puis faites-le cuire dans la moitié de {{qty:olive-oil}} d’huile {{time:6}} de chaque côté. Tranchez."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Chop {{qty:tomatoes}} tomatoes, {{qty:cucumber}} cucumber and {{qty:red-onion}} onion. Add {{qty:olives}} olives, {{qty:feta}} feta, the rest of the oil and the juice of {{qty:lemon}} lemon. Top with the chicken.",
+        "de": "Schneide {{qty:tomatoes}} Tomaten, {{qty:cucumber}} Gurke und {{qty:red-onion}} Zwiebel. Gib {{qty:olives}} Oliven, {{qty:feta}} Feta, das restliche Öl und den Saft von {{qty:lemon}} Zitrone dazu. Das Hähnchen darauflegen.",
+        "es": "Corta {{qty:tomatoes}} tomates, {{qty:cucumber}} pepino y {{qty:red-onion}} cebolla. Añade {{qty:olives}} de aceitunas, {{qty:feta}} de feta, el resto del aceite y el zumo de {{qty:lemon}} limón. Pon el pollo encima.",
+        "fr": "Coupez {{qty:tomatoes}} tomates, {{qty:cucumber}} concombre et {{qty:red-onion}} oignon. Ajoutez {{qty:olives}} d’olives, {{qty:feta}} de feta, le reste d’huile et le jus de {{qty:lemon}} citron. Disposez le poulet dessus."
+      }
+    }
+  ],
+  "version": 1
+}

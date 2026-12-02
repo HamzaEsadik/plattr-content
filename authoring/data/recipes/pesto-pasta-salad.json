@@ -1,0 +1,77 @@
+{
+  "id": "pesto-pasta-salad",
+  "title": {
+    "en": "Pesto pasta salad with mozzarella",
+    "de": "Pesto-Nudelsalat mit Mozzarella",
+    "es": "Ensalada de pasta al pesto con mozzarella",
+    "fr": "Salade de pâtes au pesto et mozzarella"
+  },
+  "summary": {
+    "en": "A cold pasta salad that travels well.",
+    "de": "Ein kalter Nudelsalat, der gut transportiert werden kann.",
+    "es": "Una ensalada de pasta fría ideal para llevar.",
+    "fr": "Une salade de pâtes froide qui voyage bien."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "italian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "penne",
+      "qty": 160,
+      "unit": "g"
+    },
+    {
+      "id": "pesto",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "mozzarella",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "cherry-tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "rocket",
+      "qty": 30,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:penne}} penne for {{time:11}}, rinse under cold water and drain.",
+        "de": "Koche {{qty:penne}} Penne {{time:11}}, spüle sie kalt ab und lass sie abtropfen.",
+        "es": "Cuece {{qty:penne}} de penne {{time:11}}, enjuágalos con agua fría y escúrrelos.",
+        "fr": "Faites cuire {{qty:penne}} de penne {{time:11}}, rincez à l’eau froide et égouttez."
+      },
+      "timerMin": 11
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:pesto}} pesto, {{qty:mozzarella}} diced mozzarella, {{qty:cherry-tomatoes}} halved tomatoes and {{qty:rocket}} rocket.",
+        "de": "Mische sie mit {{qty:pesto}} Pesto, {{qty:mozzarella}} gewürfeltem Mozzarella, {{qty:cherry-tomatoes}} halbierten Tomaten und {{qty:rocket}} Rucola.",
+        "es": "Mézclalos con {{qty:pesto}} de pesto, {{qty:mozzarella}} de mozzarella en dados, {{qty:cherry-tomatoes}} de tomates partidos y {{qty:rocket}} de rúcula.",
+        "fr": "Mélangez avec {{qty:pesto}} de pesto, {{qty:mozzarella}} de mozzarella en dés, {{qty:cherry-tomatoes}} de tomates coupées et {{qty:rocket}} de roquette."
+      }
+    }
+  ],
+  "version": 1
+}

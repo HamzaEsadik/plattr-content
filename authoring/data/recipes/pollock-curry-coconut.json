@@ -1,0 +1,103 @@
+{
+  "id": "pollock-curry-coconut",
+  "title": {
+    "en": "Coconut fish curry",
+    "de": "Fisch-Kokos-Curry",
+    "es": "Curry de pescado con coco",
+    "fr": "Curry de poisson au coco"
+  },
+  "summary": {
+    "en": "Pollock in a mild coconut sauce, gluten- and dairy-free.",
+    "de": "Seelachs in milder Kokossoße, gluten- und laktosefrei.",
+    "es": "Abadejo en salsa suave de coco, sin gluten ni lactosa.",
+    "fr": "Lieu dans une sauce coco douce, sans gluten ni lactose."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "thai",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "frozen-pollock",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice. Fry {{qty:garlic}} garlic, {{qty:ginger}} ginger and {{qty:curry-powder}} curry powder in {{qty:vegetable-oil}} oil for {{time:2}}.",
+        "de": "Koche {{qty:rice}} Reis. Brate {{qty:garlic}} Knoblauch, {{qty:ginger}} Ingwer und {{qty:curry-powder}} Currypulver in {{qty:vegetable-oil}} Öl {{time:2}}.",
+        "es": "Cuece {{qty:rice}} de arroz. Sofríe {{qty:garlic}} ajo, {{qty:ginger}} de jengibre y {{qty:curry-powder}} de curry en {{qty:vegetable-oil}} de aceite {{time:2}}.",
+        "fr": "Faites cuire {{qty:rice}} de riz. Faites revenir {{qty:garlic}} ail, {{qty:ginger}} de gingembre et {{qty:curry-powder}} de curry dans {{qty:vegetable-oil}} d’huile {{time:2}}."
+      }
+    },
+    {
+      "text": {
+        "en": "Add {{qty:coconut-milk}} coconut milk and {{qty:red-pepper}} pepper and simmer for {{time:5}}. Add {{qty:frozen-pollock}} thawed fish in chunks and {{qty:frozen-peas}} peas and simmer for {{time:7}}. Finish with {{qty:lime}} lime and salt.",
+        "de": "Gib {{qty:coconut-milk}} Kokosmilch und {{qty:red-pepper}} Paprika dazu und lass alles {{time:5}} köcheln. Gib {{qty:frozen-pollock}} aufgetauten Fisch in Stücken und {{qty:frozen-peas}} Erbsen dazu und gare alles {{time:7}}. Mit {{qty:lime}} Limette und Salz abschmecken.",
+        "es": "Añade {{qty:coconut-milk}} de leche de coco y {{qty:red-pepper}} pimiento y cuece {{time:5}}. Agrega {{qty:frozen-pollock}} de pescado descongelado en trozos y {{qty:frozen-peas}} de guisantes y cuece {{time:7}}. Termina con {{qty:lime}} lima y sal.",
+        "fr": "Ajoutez {{qty:coconut-milk}} de lait de coco et {{qty:red-pepper}} poivron et laissez mijoter {{time:5}}. Ajoutez {{qty:frozen-pollock}} de poisson décongelé en morceaux et {{qty:frozen-peas}} de petits pois et laissez mijoter {{time:7}}. Terminez avec {{qty:lime}} citron vert et du sel."
+      },
+      "timerMin": 7
+    }
+  ],
+  "version": 1
+}
