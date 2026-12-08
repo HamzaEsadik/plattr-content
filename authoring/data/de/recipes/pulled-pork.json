@@ -1,0 +1,123 @@
+{
+  "id": "pulled-pork",
+  "title": {
+    "en": "Pulled pork sandwiches",
+    "de": "Pulled-Pork-Sandwiches",
+    "es": "Bocadillos de cerdo desmechado (pulled pork)",
+    "fr": "Sandwichs au porc effiloché (pulled pork)"
+  },
+  "summary": {
+    "en": "Pork shoulder slow-roasted with a spice rub until it falls apart, tossed in barbecue sauce.",
+    "de": "Schweineschulter mit Gewürzmischung langsam gegart, bis sie zerfällt, mit Barbecuesoße.",
+    "es": "Paleta de cerdo asada lentamente con especias hasta deshacerse, mezclada con salsa barbacoa.",
+    "fr": "Épaule de porc rôtie lentement aux épices jusqu’à s’effilocher, nappée de sauce barbecue."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 8,
+  "activeMin": 25,
+  "totalMin": 330,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "pork-shoulder",
+      "qty": 1800,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bbq-sauce",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "burger-buns",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 80,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:brown-sugar}} brown sugar, {{qty:smoked-paprika}} smoked paprika, {{qty:salt}} salt, {{qty:black-pepper}} pepper, {{qty:cumin}} cumin and {{qty:garlic}} crushed garlic and rub all over {{qty:pork-shoulder}} pork shoulder.",
+        "de": "Vermische {{qty:brown-sugar}} braunen Zucker, {{qty:smoked-paprika}} Räucherpaprika, {{qty:salt}} Salz, {{qty:black-pepper}} Pfeffer, {{qty:cumin}} Kreuzkümmel und {{qty:garlic}} zerdrückten Knoblauch und reibe damit {{qty:pork-shoulder}} Schweineschulter rundherum ein.",
+        "es": "Mezcla {{qty:brown-sugar}} de azúcar moreno, {{qty:smoked-paprika}} de pimentón ahumado, {{qty:salt}} de sal, {{qty:black-pepper}} de pimienta, {{qty:cumin}} de comino y {{qty:garlic}} ajos machacados y frota con ello {{qty:pork-shoulder}} de paleta de cerdo.",
+        "fr": "Mélangez {{qty:brown-sugar}} de cassonade, {{qty:smoked-paprika}} de paprika fumé, {{qty:salt}} de sel, {{qty:black-pepper}} de poivre, {{qty:cumin}} de cumin et {{qty:garlic}} gousses d’ail écrasées et frottez-en {{qty:pork-shoulder}} d’épaule de porc."
+      }
+    },
+    {
+      "text": {
+        "en": "Put in a covered roasting dish with 200 ml water and {{qty:vinegar}} vinegar and roast at {{temp:150}} for {{time:300}} until it pulls apart easily.",
+        "de": "Lege das Fleisch mit 200 ml Wasser und {{qty:vinegar}} Essig in einen geschlossenen Bräter und gare es bei {{temp:150}} {{time:300}}, bis es sich leicht zerzupfen lässt.",
+        "es": "Colócala en una fuente tapada con 200 ml de agua y {{qty:vinegar}} de vinagre y asa a {{temp:150}} {{time:300}} hasta que se deshaga fácilmente.",
+        "fr": "Placez-la dans un plat couvert avec 200 ml d’eau et {{qty:vinegar}} de vinaigre et rôtissez à {{temp:150}} {{time:300}} jusqu’à ce qu’elle s’effiloche facilement."
+      },
+      "timerMin": 300,
+      "tempC": 150
+    },
+    {
+      "text": {
+        "en": "Shred the meat with two forks and toss with {{qty:bbq-sauce}} barbecue sauce and some of the juices. Mix {{qty:white-cabbage}} shredded cabbage with {{qty:mayonnaise}} mayonnaise and serve both in {{qty:burger-buns}} toasted buns.",
+        "de": "Zerzupfe das Fleisch mit zwei Gabeln und mische es mit {{qty:bbq-sauce}} Barbecuesoße und etwas Bratensaft. Mische {{qty:white-cabbage}} fein geschnittenen Kohl mit {{qty:mayonnaise}} Mayonnaise und serviere beides in {{qty:burger-buns}} gerösteten Brötchen.",
+        "es": "Desmenuza la carne con dos tenedores y mézclala con {{qty:bbq-sauce}} de salsa barbacoa y parte del jugo. Mezcla {{qty:white-cabbage}} de col en tiras finas con {{qty:mayonnaise}} de mayonesa y sirve todo en {{qty:burger-buns}} panecillos tostados.",
+        "fr": "Effilochez la viande avec deux fourchettes et mélangez avec {{qty:bbq-sauce}} de sauce barbecue et un peu de jus. Mélangez {{qty:white-cabbage}} de chou émincé avec {{qty:mayonnaise}} de mayonnaise et servez le tout dans {{qty:burger-buns}} pains grillés."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,89 @@
+{
+  "id": "eggs-florentine",
+  "title": {
+    "en": "Eggs Florentine",
+    "de": "Eggs Florentine (pochierte Eier mit Spinat und Hollandaise)",
+    "es": "Huevos Florentine",
+    "fr": "Œufs florentine"
+  },
+  "summary": {
+    "en": "Café brunch classic: poached eggs on buttered spinach and toasted muffins with hollandaise.",
+    "de": "Café-Brunch-Klassiker: pochierte Eier auf Butterspinat und Muffins mit Hollandaise.",
+    "es": "Clásico del brunch: huevos escalfados sobre espinacas y muffins tostados con salsa holandesa.",
+    "fr": "Classique du brunch: œufs pochés sur épinards au beurre et muffins grillés, sauce hollandaise."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 110,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 7,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "english-muffins",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Make a hollandaise: melt 100 g of the {{qty:butter}} butter, whisk 3 yolks (from the {{qty:eggs}} eggs) with 1 tbsp water and the juice of {{qty:lemon}} lemon over simmering water until thick, then whisk in the butter slowly and season with {{qty:salt}} salt. Wilt {{qty:baby-spinach}} spinach in the rest of the butter with {{qty:nutmeg}} nutmeg for {{time:2}}.",
+        "de": "Bereite eine Hollandaise: Schmelze 100 g von {{qty:butter}} Butter, schlage 3 Eigelbe (von {{qty:eggs}} Eiern) mit 1 EL Wasser und dem Saft von {{qty:lemon}} Zitrone über einem Wasserbad dick auf, rühre die Butter langsam ein und würze mit {{qty:salt}} Salz. Lass {{qty:baby-spinach}} Spinat in der restlichen Butter mit {{qty:nutmeg}} Muskat {{time:2}} zusammenfallen.",
+        "es": "Prepara la holandesa: derrite 100 g de {{qty:butter}} de mantequilla, bate 3 yemas (de los {{qty:eggs}} huevos) con 1 cucharada de agua y el zumo de {{qty:lemon}} limón al baño maría hasta que espesen, incorpora la mantequilla poco a poco y sala con {{qty:salt}} de sal. Saltea {{qty:baby-spinach}} de espinacas en el resto de la mantequilla con {{qty:nutmeg}} de nuez moscada {{time:2}}.",
+        "fr": "Préparez la hollandaise: faites fondre 100 g de {{qty:butter}} de beurre, fouettez 3 jaunes (parmi les {{qty:eggs}} œufs) avec 1 c. à soupe d’eau et le jus de {{qty:lemon}} citron au bain-marie jusqu’à épaississement, incorporez le beurre peu à peu et salez avec {{qty:salt}} de sel. Faites tomber {{qty:baby-spinach}} d’épinards dans le reste du beurre avec {{qty:nutmeg}} de muscade {{time:2}}."
+      },
+      "timerMin": 2
+    },
+    {
+      "text": {
+        "en": "Poach 4 of the eggs in simmering water with {{qty:vinegar}} vinegar for {{time:3}}. Toast {{qty:english-muffins}} halved muffins, top with spinach and an egg and spoon over the hollandaise.",
+        "de": "Pochiere 4 der Eier {{time:3}} in siedendem Wasser mit {{qty:vinegar}} Essig. Toaste {{qty:english-muffins}} halbierte Muffins, belege sie mit Spinat und je einem Ei und gib die Hollandaise darüber.",
+        "es": "Escalfa 4 de los huevos en agua hirviendo suave con {{qty:vinegar}} de vinagre {{time:3}}. Tuesta {{qty:english-muffins}} muffins partidos, coloca encima las espinacas y un huevo y napa con la holandesa.",
+        "fr": "Pochez 4 des œufs dans l’eau frémissante avec {{qty:vinegar}} de vinaigre {{time:3}}. Grillez {{qty:english-muffins}} muffins coupés en deux, garnissez d’épinards et d’un œuf et nappez de hollandaise."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

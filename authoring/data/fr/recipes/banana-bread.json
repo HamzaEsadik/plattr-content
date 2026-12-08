@@ -1,0 +1,105 @@
+{
+  "id": "banana-bread",
+  "title": {
+    "en": "Banana bread",
+    "de": "Bananenbrot",
+    "es": "Pan de plátano (banana bread)",
+    "fr": "Banana bread (cake à la banane)"
+  },
+  "summary": {
+    "en": "Moist loaf cake made with very ripe bananas – the classic way to use them up.",
+    "de": "Saftiger Kastenkuchen aus sehr reifen Bananen – der Klassiker zur Resteverwertung.",
+    "es": "Bizcocho jugoso con plátanos muy maduros, la forma clásica de aprovecharlos.",
+    "fr": "Cake moelleux aux bananes bien mûres, la façon classique de les utiliser."
+  },
+  "slots": [
+    "snack",
+    "breakfast",
+    "lunchbox"
+  ],
+  "servings": 10,
+  "activeMin": 15,
+  "totalMin": 75,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "bananas",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 220,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "walnuts",
+      "qty": 60,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mash {{qty:bananas}} very ripe bananas and mix with {{qty:butter}} melted butter, {{qty:brown-sugar}} brown sugar, {{qty:eggs}} eggs and {{qty:vanilla-extract}} vanilla.",
+        "de": "Zerdrücke {{qty:bananas}} sehr reife Bananen und vermische sie mit {{qty:butter}} geschmolzener Butter, {{qty:brown-sugar}} braunem Zucker, {{qty:eggs}} Eiern und {{qty:vanilla-extract}} Vanille.",
+        "es": "Aplasta {{qty:bananas}} plátanos muy maduros y mézclalos con {{qty:butter}} de mantequilla derretida, {{qty:brown-sugar}} de azúcar moreno, {{qty:eggs}} huevos y {{qty:vanilla-extract}} de vainilla.",
+        "fr": "Écrasez {{qty:bananas}} bananes bien mûres et mélangez-les avec {{qty:butter}} de beurre fondu, {{qty:brown-sugar}} de cassonade, {{qty:eggs}} œufs et {{qty:vanilla-extract}} de vanille."
+      }
+    },
+    {
+      "text": {
+        "en": "Fold in {{qty:flour}} flour, {{qty:baking-powder}} baking powder, {{qty:cinnamon}} cinnamon, {{qty:salt}} salt and {{qty:walnuts}} chopped walnuts if you like. Bake in a lined loaf tin at {{temp:175}} for {{time:55}} until a skewer comes out clean.",
+        "de": "Hebe {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, {{qty:cinnamon}} Zimt, {{qty:salt}} Salz und nach Belieben {{qty:walnuts}} gehackte Walnüsse unter. In einer ausgelegten Kastenform bei {{temp:175}} {{time:55}} backen, bis ein Holzstäbchen sauber herauskommt.",
+        "es": "Incorpora {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, {{qty:cinnamon}} de canela, {{qty:salt}} de sal y, si quieres, {{qty:walnuts}} de nueces picadas. Hornea en un molde rectangular forrado a {{temp:175}} {{time:55}} hasta que un palillo salga limpio.",
+        "fr": "Incorporez {{qty:flour}} de farine, {{qty:baking-powder}} de levure, {{qty:cinnamon}} de cannelle, {{qty:salt}} de sel et, si vous le souhaitez, {{qty:walnuts}} de noix hachées. Enfournez dans un moule à cake chemisé à {{temp:175}} {{time:55}} jusqu’à ce qu’une pique ressorte sèche."
+      },
+      "timerMin": 55,
+      "tempC": 175
+    }
+  ],
+  "version": 1
+}

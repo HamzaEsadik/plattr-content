@@ -1,0 +1,89 @@
+{
+  "id": "kippers-poached-eggs",
+  "title": {
+    "en": "Kippers with poached eggs and tomatoes",
+    "de": "Bücklinge mit pochierten Eiern und Tomaten",
+    "es": "Arenque ahumado con huevos escalfados y tomate",
+    "fr": "Kippers, œufs pochés et tomates"
+  },
+  "summary": {
+    "en": "A traditional British breakfast of grilled smoked herring with poached eggs and toast.",
+    "de": "Traditionelles britisches Frühstück: gegrillter Räucherhering mit pochierten Eiern und Toast.",
+    "es": "Desayuno británico tradicional de arenque ahumado a la plancha con huevos escalfados y tostadas.",
+    "fr": "Petit-déjeuner britannique traditionnel: hareng fumé grillé, œufs pochés et toasts."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "kippers",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Grill or pan-fry {{qty:kippers}} kipper fillets with {{qty:tomatoes}} halved tomatoes brushed with {{qty:vegetable-oil}} oil for {{time:5}}.",
+        "de": "Grille oder brate {{qty:kippers}} Bücklingsfilets mit {{qty:tomatoes}} halbierten, mit {{qty:vegetable-oil}} Öl bestrichenen Tomaten {{time:5}}.",
+        "es": "Asa a la plancha {{qty:kippers}} de filetes de arenque ahumado con {{qty:tomatoes}} tomates partidos untados con {{qty:vegetable-oil}} de aceite {{time:5}}.",
+        "fr": "Faites griller {{qty:kippers}} de filets de hareng fumé avec {{qty:tomatoes}} tomates coupées en deux badigeonnées de {{qty:vegetable-oil}} d’huile {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Poach {{qty:eggs}} eggs in simmering water with {{qty:vinegar}} vinegar for {{time:3}}. Serve the kippers with the eggs, tomatoes, {{qty:wholegrain-bread}} toast and a squeeze of {{qty:lemon}} lemon, seasoned with {{qty:black-pepper}} pepper.",
+        "de": "Pochiere {{qty:eggs}} Eier in siedendem Wasser mit {{qty:vinegar}} Essig {{time:3}}. Serviere die Bücklinge mit Eiern, Tomaten, {{qty:wholegrain-bread}} Toast und einem Spritzer {{qty:lemon}} Zitrone, mit {{qty:black-pepper}} Pfeffer gewürzt.",
+        "es": "Escalfa {{qty:eggs}} huevos en agua hirviendo suave con {{qty:vinegar}} de vinagre {{time:3}}. Sirve el arenque con los huevos, los tomates, {{qty:wholegrain-bread}} tostadas y unas gotas de {{qty:lemon}} limón, con {{qty:black-pepper}} de pimienta.",
+        "fr": "Pochez {{qty:eggs}} œufs dans l’eau frémissante avec {{qty:vinegar}} de vinaigre {{time:3}}. Servez les kippers avec les œufs, les tomates, {{qty:wholegrain-bread}} toasts et un filet de {{qty:lemon}} citron, poivrés avec {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

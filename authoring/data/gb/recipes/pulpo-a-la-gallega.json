@@ -1,0 +1,79 @@
+{
+  "id": "pulpo-a-la-gallega",
+  "title": {
+    "en": "Galician octopus with paprika",
+    "de": "Pulpo a la gallega (Oktopus mit Paprika)",
+    "es": "Pulpo a la gallega",
+    "fr": "Poulpe à la galicienne"
+  },
+  "summary": {
+    "en": "Tender octopus slices on potatoes with olive oil, sea salt and smoked paprika.",
+    "de": "Zarte Oktopusscheiben auf Kartoffeln mit Olivenöl, Meersalz und Paprika.",
+    "es": "Pulpo tierno sobre cachelos con aceite de oliva, sal gorda y pimentón.",
+    "fr": "Tranches de poulpe tendre sur pommes de terre, huile d’olive, gros sel et paprika."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cooked-octopus",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes in their skins with {{qty:bay-leaves}} bay leaf for {{time:20}}. Warm {{qty:cooked-octopus}} octopus in the same water for the last 3 minutes.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln mit Schale und {{qty:bay-leaves}} Lorbeerblatt {{time:20}}. Erwärme {{qty:cooked-octopus}} Oktopus in den letzten 3 Minuten im selben Wasser.",
+        "es": "Cuece {{qty:potatoes}} de patatas con piel y {{qty:bay-leaves}} hoja de laurel {{time:20}}. Calienta {{qty:cooked-octopus}} de pulpo en la misma agua los últimos 3 minutos.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en robe des champs avec {{qty:bay-leaves}} feuille de laurier {{time:20}}. Réchauffez {{qty:cooked-octopus}} de poulpe dans la même eau pendant les 3 dernières minutes."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Peel and slice the potatoes onto a wooden board or plate, top with the octopus cut into rounds with scissors, drizzle with {{qty:olive-oil}} olive oil and sprinkle with {{qty:salt}} coarse salt and {{qty:smoked-paprika}} paprika.",
+        "de": "Pelle die Kartoffeln, schneide sie in Scheiben auf ein Holzbrett oder einen Teller, lege den mit der Schere in Scheiben geschnittenen Oktopus darauf, beträufle alles mit {{qty:olive-oil}} Olivenöl und bestreue es mit {{qty:salt}} grobem Salz und {{qty:smoked-paprika}} Paprikapulver.",
+        "es": "Pela las patatas y córtalas en rodajas sobre una tabla de madera, coloca encima el pulpo cortado en rodajas con tijera, riega con {{qty:olive-oil}} de aceite de oliva y espolvorea {{qty:salt}} de sal gorda y {{qty:smoked-paprika}} de pimentón.",
+        "fr": "Épluchez et tranchez les pommes de terre sur une planche, disposez dessus le poulpe coupé aux ciseaux en rondelles, arrosez d’{{qty:olive-oil}} d’huile d’olive et parsemez de {{qty:salt}} de gros sel et de {{qty:smoked-paprika}} de paprika."
+      }
+    }
+  ],
+  "version": 1
+}

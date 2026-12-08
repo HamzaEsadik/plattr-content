@@ -1,0 +1,99 @@
+{
+  "id": "shrimp-scampi",
+  "title": {
+    "en": "Shrimp scampi with linguine",
+    "de": "Shrimp Scampi mit Linguine",
+    "es": "Gambas scampi con linguine",
+    "fr": "Crevettes scampi et linguine"
+  },
+  "summary": {
+    "en": "Prawns in garlic, butter, white wine and lemon, tossed with pasta – ready in 20 minutes.",
+    "de": "Garnelen in Knoblauch, Butter, Weißwein und Zitrone mit Pasta – in 20 Minuten fertig.",
+    "es": "Gambas con ajo, mantequilla, vino blanco y limón mezcladas con pasta, listas en 20 minutos.",
+    "fr": "Crevettes à l’ail, beurre, vin blanc et citron, mêlées aux pâtes, prêtes en 20 minutes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "spaghetti",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "prawns",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "white-wine",
+      "qty": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:spaghetti}} linguine or spaghetti. Meanwhile heat {{qty:olive-oil}} olive oil and half of the {{qty:butter}} butter, add {{qty:garlic}} sliced garlic and {{qty:chili-flakes}} chilli and cook 1 minute. Add {{qty:prawns}} prawns seasoned with {{qty:salt}} salt and cook for {{time:3}}.",
+        "de": "Koche {{qty:spaghetti}} Linguine oder Spaghetti. Erhitze währenddessen {{qty:olive-oil}} Olivenöl und die Hälfte von {{qty:butter}} Butter, gib {{qty:garlic}} Knoblauch in Scheiben und {{qty:chili-flakes}} Chili dazu und brate alles 1 Minute. Gib {{qty:prawns}} mit {{qty:salt}} Salz gewürzte Garnelen dazu und brate sie {{time:3}}.",
+        "es": "Cuece {{qty:spaghetti}} de linguine o espaguetis. Mientras, calienta {{qty:olive-oil}} de aceite de oliva y la mitad de {{qty:butter}} de mantequilla, añade {{qty:garlic}} ajos laminados y {{qty:chili-flakes}} de guindilla y cocina 1 minuto. Agrega {{qty:prawns}} de gambas sazonadas con {{qty:salt}} de sal y cocina {{time:3}}.",
+        "fr": "Faites cuire {{qty:spaghetti}} de linguine ou spaghettis. Pendant ce temps, chauffez {{qty:olive-oil}} d’huile d’olive et la moitié de {{qty:butter}} de beurre, ajoutez {{qty:garlic}} gousses d’ail émincées et {{qty:chili-flakes}} de piment et cuisez 1 minute. Ajoutez {{qty:prawns}} de crevettes salées avec {{qty:salt}} de sel et cuisez {{time:3}}."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:white-wine}} white wine and the juice of {{qty:lemon}} lemon, simmer for {{time:2}}, then stir in the remaining butter. Toss with the drained pasta and {{qty:parsley}} parsley.",
+        "de": "Gieße {{qty:white-wine}} Weißwein und den Saft von {{qty:lemon}} Zitrone an, lass alles {{time:2}} köcheln und rühre die restliche Butter ein. Mit den abgetropften Nudeln und {{qty:parsley}} Petersilie mischen.",
+        "es": "Vierte {{qty:white-wine}} de vino blanco y el zumo de {{qty:lemon}} limón, cuece {{time:2}} e incorpora el resto de la mantequilla. Mezcla con la pasta escurrida y {{qty:parsley}} de perejil.",
+        "fr": "Versez {{qty:white-wine}} de vin blanc et le jus de {{qty:lemon}} citron, laissez réduire {{time:2}} puis incorporez le reste du beurre. Mélangez avec les pâtes égouttées et {{qty:parsley}} de persil."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

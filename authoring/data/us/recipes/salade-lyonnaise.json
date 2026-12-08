@@ -1,0 +1,103 @@
+{
+  "id": "salade-lyonnaise",
+  "title": {
+    "en": "Salade lyonnaise",
+    "de": "Salade lyonnaise (Frisée mit Speck und pochiertem Ei)",
+    "es": "Ensalada lionesa",
+    "fr": "Salade lyonnaise"
+  },
+  "summary": {
+    "en": "Bitter frisée with warm bacon, croutons, mustard vinaigrette and a poached egg.",
+    "de": "Frisée-Salat mit warmem Speck, Croûtons, Senfvinaigrette und pochiertem Ei.",
+    "es": "Escarola con beicon caliente, picatostes, vinagreta de mostaza y huevo escalfado.",
+    "fr": "Frisée aux lardons chauds, croûtons, vinaigrette moutardée et œuf poché."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "sandwich-bread",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cube {{qty:sandwich-bread}} slices of bread and fry in 1 tbsp of the {{qty:olive-oil}} olive oil until crisp. Fry {{qty:bacon}} lardons for {{time:6}}.",
+        "de": "Schneide {{qty:sandwich-bread}} Scheiben Brot in Würfel und röste sie in 1 EL von {{qty:olive-oil}} Olivenöl knusprig. Brate {{qty:bacon}} Speckwürfel {{time:6}} an.",
+        "es": "Corta {{qty:sandwich-bread}} rebanadas de pan en dados y tuéstalos en 1 cucharada de {{qty:olive-oil}} de aceite de oliva. Fríe {{qty:bacon}} de beicon en tiras {{time:6}}.",
+        "fr": "Coupez {{qty:sandwich-bread}} tranches de pain en dés et faites-les dorer dans 1 c. à soupe de {{qty:olive-oil}} d’huile d’olive. Faites rissoler {{qty:bacon}} de lardons {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Poach {{qty:eggs}} eggs in simmering water with a splash of the {{qty:vinegar}} vinegar for {{time:3}}.",
+        "de": "Pochiere {{qty:eggs}} Eier {{time:3}} in siedendem Wasser mit einem Schuss von {{qty:vinegar}} Essig.",
+        "es": "Escalfa {{qty:eggs}} huevos en agua hirviendo suave con un chorrito de {{qty:vinegar}} de vinagre {{time:3}}.",
+        "fr": "Pochez {{qty:eggs}} œufs {{time:3}} dans de l’eau frémissante avec un trait de {{qty:vinegar}} de vinaigre."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Whisk the rest of the vinegar with {{qty:mustard}} mustard, the remaining oil, {{qty:salt}} salt and {{qty:black-pepper}} pepper. Toss with {{qty:lettuce}} frisée, the warm bacon and croutons, and top each plate with a poached egg.",
+        "de": "Verrühre den restlichen Essig mit {{qty:mustard}} Senf, dem restlichen Öl, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer. Mische alles mit {{qty:lettuce}} Frisée, dem warmen Speck und den Croûtons und setze auf jeden Teller ein pochiertes Ei.",
+        "es": "Bate el resto del vinagre con {{qty:mustard}} de mostaza, el resto del aceite, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Mezcla con {{qty:lettuce}} escarola, el beicon caliente y los picatostes, y corona cada plato con un huevo escalfado.",
+        "fr": "Fouettez le reste du vinaigre avec {{qty:mustard}} de moutarde, le reste de l’huile, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Mélangez avec {{qty:lettuce}} frisée, les lardons chauds et les croûtons et posez un œuf poché sur chaque assiette."
+      }
+    }
+  ],
+  "version": 1
+}

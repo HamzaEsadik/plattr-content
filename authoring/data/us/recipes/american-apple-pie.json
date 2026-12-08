@@ -1,0 +1,102 @@
+{
+  "id": "american-apple-pie",
+  "title": {
+    "en": "American apple pie",
+    "de": "Amerikanischer Apple Pie",
+    "es": "Tarta de manzana americana (apple pie)",
+    "fr": "Apple pie américaine"
+  },
+  "summary": {
+    "en": "Double-crust pie filled with cinnamon-spiced apples.",
+    "de": "Gedeckter Kuchen mit Zimtäpfeln.",
+    "es": "Tarta cubierta rellena de manzanas con canela.",
+    "fr": "Tourte couverte garnie de pommes à la cannelle."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 40,
+  "totalMin": 120,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "shortcrust-pastry",
+      "qty": 460,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 7,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Line a 23 cm pie dish with half of the {{qty:shortcrust-pastry}} pastry. Peel, core and slice {{qty:apples}} apples and toss with the juice of {{qty:lemon}} lemon, {{qty:sugar}} sugar (keeping 1 tbsp), {{qty:brown-sugar}} brown sugar, {{qty:cinnamon}} cinnamon, {{qty:nutmeg}} nutmeg and {{qty:cornflour}} cornflour.",
+        "de": "Lege eine Pieform (23 cm) mit der Hälfte von {{qty:shortcrust-pastry}} Mürbeteig aus. Schäle, entkerne und schneide {{qty:apples}} Äpfel und mische sie mit dem Saft von {{qty:lemon}} Zitrone, {{qty:sugar}} Zucker (1 EL zurückbehalten), {{qty:brown-sugar}} braunem Zucker, {{qty:cinnamon}} Zimt, {{qty:nutmeg}} Muskat und {{qty:cornflour}} Stärke.",
+        "es": "Forra un molde de 23 cm con la mitad de {{qty:shortcrust-pastry}} de masa quebrada. Pela, descorazona y lamina {{qty:apples}} manzanas y mézclalas con el zumo de {{qty:lemon}} limón, {{qty:sugar}} de azúcar (reservando 1 cucharada), {{qty:brown-sugar}} de azúcar moreno, {{qty:cinnamon}} de canela, {{qty:nutmeg}} de nuez moscada y {{qty:cornflour}} de maicena.",
+        "fr": "Foncez un moule de 23 cm avec la moitié de {{qty:shortcrust-pastry}} de pâte brisée. Épluchez, évidez et émincez {{qty:apples}} pommes et mélangez-les avec le jus de {{qty:lemon}} citron, {{qty:sugar}} de sucre (en gardant 1 c. à soupe), {{qty:brown-sugar}} de cassonade, {{qty:cinnamon}} de cannelle, {{qty:nutmeg}} de muscade et {{qty:cornflour}} de fécule."
+      }
+    },
+    {
+      "text": {
+        "en": "Pile in the apples, dot with {{qty:butter}} butter and cover with the rest of the pastry. Seal, cut steam vents, brush with {{qty:eggs}} beaten egg and sprinkle with the reserved sugar. Bake at {{temp:200}} for 20 minutes, then at 180 °C for {{time:40}}. Cool for at least 1 hour before slicing.",
+        "de": "Fülle die Äpfel ein, verteile {{qty:butter}} Butterflöckchen darauf und decke alles mit dem restlichen Teig ab. Ränder andrücken, Dampflöcher einschneiden, mit {{qty:eggs}} verquirltem Ei bestreichen und mit dem restlichen Zucker bestreuen. 20 Minuten bei {{temp:200}}, dann {{time:40}} bei 180 °C backen. Vor dem Anschneiden mindestens 1 Stunde abkühlen lassen.",
+        "es": "Rellena con las manzanas, reparte {{qty:butter}} de mantequilla en trocitos y cubre con el resto de la masa. Sella, haz cortes para el vapor, pinta con {{qty:eggs}} huevo batido y espolvorea el azúcar reservado. Hornea a {{temp:200}} 20 minutos y luego a 180 °C {{time:40}}. Deja enfriar al menos 1 hora antes de cortar.",
+        "fr": "Garnissez des pommes, parsemez de {{qty:butter}} de beurre et couvrez du reste de pâte. Soudez, faites des cheminées, dorez avec {{qty:eggs}} œuf battu et saupoudrez du sucre réservé. Enfournez à {{temp:200}} 20 minutes puis à 180 °C {{time:40}}. Laissez refroidir au moins 1 heure avant de couper."
+      },
+      "timerMin": 40,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

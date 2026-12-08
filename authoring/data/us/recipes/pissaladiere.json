@@ -1,0 +1,102 @@
+{
+  "id": "pissaladiere",
+  "title": {
+    "en": "Pissaladière (onion and anchovy tart)",
+    "de": "Pissaladière (Zwiebel-Sardellen-Tarte)",
+    "es": "Pissaladière (coca de cebolla y anchoas)",
+    "fr": "Pissaladière"
+  },
+  "summary": {
+    "en": "Niçoise flatbread topped with slow-cooked onions, anchovies and black olives.",
+    "de": "Fladen aus Nizza mit geschmorten Zwiebeln, Sardellen und schwarzen Oliven.",
+    "es": "Coca de Niza con cebolla confitada, anchoas y aceitunas negras.",
+    "fr": "Pâte niçoise garnie d’oignons confits, d’anchois et d’olives noires."
+  },
+  "slots": [
+    "lunch",
+    "dinner",
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 100,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "dried-yeast",
+      "qty": 7,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "anchovies",
+      "qty": 12,
+      "unit": "pcs"
+    },
+    {
+      "id": "olives",
+      "qty": 60,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Knead {{qty:flour}} flour, {{qty:dried-yeast}} yeast, 2 tbsp of the {{qty:olive-oil}} olive oil, half of the {{qty:salt}} salt and 180 ml warm water into a dough and let rise for {{time:60}}.",
+        "de": "Verknete {{qty:flour}} Mehl, {{qty:dried-yeast}} Hefe, 2 EL von {{qty:olive-oil}} Olivenöl, die Hälfte von {{qty:salt}} Salz und 180 ml warmes Wasser zu einem Teig und lass ihn {{time:60}} gehen.",
+        "es": "Amasa {{qty:flour}} de harina, {{qty:dried-yeast}} de levadura, 2 cucharadas de {{qty:olive-oil}} de aceite de oliva, la mitad de {{qty:salt}} de sal y 180 ml de agua tibia y deja subir {{time:60}}.",
+        "fr": "Pétrissez {{qty:flour}} de farine, {{qty:dried-yeast}} de levure, 2 c. à soupe de {{qty:olive-oil}} d’huile d’olive, la moitié de {{qty:salt}} de sel et 180 ml d’eau tiède et laissez lever {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Meanwhile cook {{qty:onion}} thinly sliced onions with the rest of the oil and salt and {{qty:dried-herbs}} thyme over low heat for {{time:40}} until soft and golden.",
+        "de": "Gare währenddessen {{qty:onion}} Zwiebeln in dünnen Streifen mit dem restlichen Öl, dem restlichen Salz und {{qty:dried-herbs}} Thymian bei kleiner Hitze {{time:40}}, bis sie weich und goldgelb sind.",
+        "es": "Mientras, confita {{qty:onion}} de cebolla en juliana fina con el resto del aceite y la sal y {{qty:dried-herbs}} de tomillo a fuego bajo {{time:40}} hasta que esté tierna y dorada.",
+        "fr": "Pendant ce temps, faites confire {{qty:onion}} d’oignons émincés avec le reste de l’huile et du sel et {{qty:dried-herbs}} de thym à feu doux {{time:40}}."
+      },
+      "timerMin": 40
+    },
+    {
+      "text": {
+        "en": "Roll the dough onto a baking tray, spread with the onions, arrange {{qty:anchovies}} anchovies in a lattice and dot with {{qty:olives}} olives. Bake at {{temp:220}} for {{time:20}}.",
+        "de": "Rolle den Teig auf einem Blech aus, verteile die Zwiebeln darauf, lege {{qty:anchovies}} Sardellen gitterartig darüber und verteile {{qty:olives}} Oliven. Bei {{temp:220}} {{time:20}} backen.",
+        "es": "Extiende la masa en una bandeja, cúbrela con la cebolla, coloca {{qty:anchovies}} anchoas formando una rejilla y reparte {{qty:olives}} de aceitunas. Hornea a {{temp:220}} {{time:20}}.",
+        "fr": "Étalez la pâte sur une plaque, couvrez d’oignons, disposez {{qty:anchovies}} anchois en croisillons et parsemez de {{qty:olives}} d’olives. Enfournez à {{temp:220}} {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 220
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,99 @@
+{
+  "id": "kaiserschmarrn",
+  "title": {
+    "en": "Kaiserschmarrn",
+    "de": "Kaiserschmarrn",
+    "es": "Kaiserschmarrn (tortita rota con pasas)",
+    "fr": "Kaiserschmarrn (crêpe déchirée aux raisins)"
+  },
+  "summary": {
+    "en": "Fluffy torn pancake with raisins, dusted with sugar and served with apple sauce.",
+    "de": "Lockerer zerrupfter Pfannkuchen mit Rosinen, Puderzucker und Apfelmus.",
+    "es": "Tortita esponjosa desmenuzada con pasas, azúcar y compota de manzana.",
+    "fr": "Crêpe épaisse et moelleuse déchirée aux raisins, sucrée, avec compote de pommes."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "flour",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "raisins",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "apple-sauce",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Separate {{qty:eggs}} eggs. Whisk the yolks with {{qty:milk}} milk, {{qty:flour}} flour and 1 tbsp of the {{qty:sugar}} sugar. Beat the whites with {{qty:salt}} salt until stiff and fold in gently.",
+        "de": "Trenne {{qty:eggs}} Eier. Verrühre die Eigelbe mit {{qty:milk}} Milch, {{qty:flour}} Mehl und 1 EL von {{qty:sugar}} Zucker. Schlage das Eiweiß mit {{qty:salt}} Salz steif und hebe es vorsichtig unter.",
+        "es": "Separa {{qty:eggs}} huevos. Mezcla las yemas con {{qty:milk}} de leche, {{qty:flour}} de harina y 1 cucharada de {{qty:sugar}} de azúcar. Monta las claras con {{qty:salt}} de sal a punto de nieve e incorpóralas con cuidado.",
+        "fr": "Séparez {{qty:eggs}} œufs. Mélangez les jaunes avec {{qty:milk}} de lait, {{qty:flour}} de farine et 1 c. à soupe de {{qty:sugar}} de sucre. Montez les blancs en neige avec {{qty:salt}} de sel et incorporez-les délicatement."
+      }
+    },
+    {
+      "text": {
+        "en": "Melt half of the {{qty:butter}} butter in a large pan, pour in the batter, scatter with {{qty:raisins}} raisins and cook over medium heat for {{time:5}} until the base is golden. Turn in quarters and cook {{time:3}} more.",
+        "de": "Schmelze die Hälfte von {{qty:butter}} Butter in einer großen Pfanne, gieße den Teig hinein, streue {{qty:raisins}} Rosinen darüber und backe ihn bei mittlerer Hitze {{time:5}}, bis die Unterseite goldbraun ist. In Vierteln wenden und weitere {{time:3}} backen.",
+        "es": "Derrite la mitad de {{qty:butter}} de mantequilla en una sartén grande, vierte la masa, esparce {{qty:raisins}} de pasas y cocina a fuego medio {{time:5}} hasta que la base se dore. Dale la vuelta en cuartos y cocina {{time:3}} más.",
+        "fr": "Faites fondre la moitié de {{qty:butter}} de beurre dans une grande poêle, versez la pâte, parsemez de {{qty:raisins}} de raisins secs et cuisez à feu moyen {{time:5}} jusqu’à ce que le dessous soit doré. Retournez en quartiers et cuisez encore {{time:3}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Tear into pieces with two forks, add the remaining butter and sugar and toss until lightly caramelised. Serve with {{qty:apple-sauce}} apple sauce.",
+        "de": "Zerreiße den Teig mit zwei Gabeln in Stücke, gib die restliche Butter und den restlichen Zucker dazu und schwenke alles, bis es leicht karamellisiert. Mit {{qty:apple-sauce}} Apfelmus servieren.",
+        "es": "Desmenuza la tortita con dos tenedores, añade el resto de la mantequilla y del azúcar y saltea hasta que caramelice ligeramente. Sirve con {{qty:apple-sauce}} de compota de manzana.",
+        "fr": "Déchirez la crêpe en morceaux avec deux fourchettes, ajoutez le reste du beurre et du sucre et faites légèrement caraméliser. Servez avec {{qty:apple-sauce}} de compote de pommes."
+      }
+    }
+  ],
+  "version": 1
+}

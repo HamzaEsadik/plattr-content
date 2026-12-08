@@ -1,0 +1,91 @@
+{
+  "id": "clafoutis",
+  "title": {
+    "en": "Cherry clafoutis",
+    "de": "Kirsch-Clafoutis",
+    "es": "Clafoutis de cerezas",
+    "fr": "Clafoutis aux cerises"
+  },
+  "summary": {
+    "en": "Cherries baked in a soft vanilla batter – a Limousin family dessert.",
+    "de": "Kirschen in weichem Vanilleteig gebacken – Familiendessert aus dem Limousin.",
+    "es": "Cerezas horneadas en una masa suave de vainilla, postre familiar del Lemosín.",
+    "fr": "Cerises cuites dans une pâte vanillée moelleuse, dessert familial limousin."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 55,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-cherries",
+      "qty": 450,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 70,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Butter a baking dish with {{qty:butter}} butter and spread {{qty:frozen-cherries}} cherries in it. Whisk {{qty:eggs}} eggs with {{qty:sugar}} sugar, then {{qty:flour}} flour, {{qty:salt}} salt, {{qty:milk}} milk and {{qty:vanilla-extract}} vanilla.",
+        "de": "Fette eine Form mit {{qty:butter}} Butter ein und verteile {{qty:frozen-cherries}} Kirschen darin. Verquirle {{qty:eggs}} Eier mit {{qty:sugar}} Zucker und rühre {{qty:flour}} Mehl, {{qty:salt}} Salz, {{qty:milk}} Milch und {{qty:vanilla-extract}} Vanille unter.",
+        "es": "Unta una fuente con {{qty:butter}} de mantequilla y reparte {{qty:frozen-cherries}} de cerezas. Bate {{qty:eggs}} huevos con {{qty:sugar}} de azúcar y añade {{qty:flour}} de harina, {{qty:salt}} de sal, {{qty:milk}} de leche y {{qty:vanilla-extract}} de vainilla.",
+        "fr": "Beurrez un plat avec {{qty:butter}} de beurre et répartissez {{qty:frozen-cherries}} de cerises. Fouettez {{qty:eggs}} œufs avec {{qty:sugar}} de sucre, puis ajoutez {{qty:flour}} de farine, {{qty:salt}} de sel, {{qty:milk}} de lait et {{qty:vanilla-extract}} de vanille."
+      }
+    },
+    {
+      "text": {
+        "en": "Pour the batter over the cherries and bake at {{temp:180}} for {{time:40}} until puffed and golden. Serve warm or at room temperature.",
+        "de": "Gieße den Teig über die Kirschen und backe alles bei {{temp:180}} {{time:40}}, bis es aufgegangen und goldbraun ist. Warm oder lauwarm servieren.",
+        "es": "Vierte la masa sobre las cerezas y hornea a {{temp:180}} {{time:40}} hasta que suba y se dore. Sirve templado.",
+        "fr": "Versez la pâte sur les cerises et enfournez à {{temp:180}} {{time:40}} jusqu’à ce que le clafoutis soit gonflé et doré. Servez tiède."
+      },
+      "timerMin": 40,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,107 @@
+{
+  "id": "homemade-granola",
+  "title": {
+    "en": "Homemade granola with yoghurt",
+    "de": "Selbst gemachtes Granola mit Joghurt",
+    "es": "Granola casera con yogur",
+    "fr": "Granola maison et yaourt"
+  },
+  "summary": {
+    "en": "Crunchy oven-baked oats with nuts, honey and dried fruit, served over yoghurt and berries.",
+    "de": "Knusprig gebackene Haferflocken mit Nüssen, Honig und Trockenfrüchten, auf Joghurt mit Beeren.",
+    "es": "Avena crujiente al horno con frutos secos, miel y pasas, sobre yogur con frutos rojos.",
+    "fr": "Flocons d’avoine croustillants au four avec noix, miel et fruits secs, sur yaourt et fruits rouges."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 10,
+  "totalMin": 40,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "oats",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "almonds",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "sunflower-seeds",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "honey",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "raisins",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:oats}} oats, {{qty:almonds}} chopped almonds, {{qty:sunflower-seeds}} seeds, {{qty:cinnamon}} cinnamon and {{qty:salt}} salt. Warm {{qty:honey}} honey with {{qty:vegetable-oil}} oil and {{qty:vanilla-extract}} vanilla, pour over and toss well.",
+        "de": "Vermische {{qty:oats}} Haferflocken, {{qty:almonds}} gehackte Mandeln, {{qty:sunflower-seeds}} Kerne, {{qty:cinnamon}} Zimt und {{qty:salt}} Salz. Erwärme {{qty:honey}} Honig mit {{qty:vegetable-oil}} Öl und {{qty:vanilla-extract}} Vanille, gieße alles darüber und mische es gut.",
+        "es": "Mezcla {{qty:oats}} de copos de avena, {{qty:almonds}} de almendras picadas, {{qty:sunflower-seeds}} de pipas, {{qty:cinnamon}} de canela y {{qty:salt}} de sal. Calienta {{qty:honey}} de miel con {{qty:vegetable-oil}} de aceite y {{qty:vanilla-extract}} de vainilla, viértelo por encima y mezcla bien.",
+        "fr": "Mélangez {{qty:oats}} de flocons d’avoine, {{qty:almonds}} d’amandes hachées, {{qty:sunflower-seeds}} de graines, {{qty:cinnamon}} de cannelle et {{qty:salt}} de sel. Chauffez {{qty:honey}} de miel avec {{qty:vegetable-oil}} d’huile et {{qty:vanilla-extract}} de vanille, versez et mélangez bien."
+      }
+    },
+    {
+      "text": {
+        "en": "Spread on a lined tray and bake at {{temp:160}} for {{time:25}}, stirring halfway, until golden. Stir in {{qty:raisins}} raisins and let cool – it crisps up as it cools. Serve with {{qty:natural-yogurt}} yoghurt and {{qty:frozen-berries}} thawed berries.",
+        "de": "Verteile die Mischung auf einem ausgelegten Blech und backe sie bei {{temp:160}} {{time:25}}, nach der Hälfte umrühren, bis sie goldbraun ist. {{qty:raisins}} Rosinen unterrühren und abkühlen lassen – dabei wird das Granola knusprig. Mit {{qty:natural-yogurt}} Joghurt und {{qty:frozen-berries}} aufgetauten Beeren servieren.",
+        "es": "Extiende en una bandeja forrada y hornea a {{temp:160}} {{time:25}}, removiendo a mitad, hasta que se dore. Añade {{qty:raisins}} de pasas y deja enfriar: se vuelve crujiente al enfriarse. Sirve con {{qty:natural-yogurt}} de yogur y {{qty:frozen-berries}} de frutos rojos descongelados.",
+        "fr": "Étalez sur une plaque chemisée et enfournez à {{temp:160}} {{time:25}} en remuant à mi-cuisson. Ajoutez {{qty:raisins}} de raisins secs et laissez refroidir: le granola devient croustillant. Servez avec {{qty:natural-yogurt}} de yaourt et {{qty:frozen-berries}} de fruits rouges décongelés."
+      },
+      "timerMin": 25,
+      "tempC": 160
+    }
+  ],
+  "version": 1
+}

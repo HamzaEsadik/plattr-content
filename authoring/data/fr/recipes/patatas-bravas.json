@@ -1,0 +1,110 @@
+{
+  "id": "patatas-bravas",
+  "title": {
+    "en": "Patatas bravas",
+    "de": "Patatas bravas (Kartoffeln mit scharfer Soße)",
+    "es": "Patatas bravas",
+    "fr": "Patatas bravas"
+  },
+  "summary": {
+    "en": "Crisp fried potatoes with a spicy smoked-paprika tomato sauce and garlic mayonnaise.",
+    "de": "Knusprige Kartoffeln mit scharfer Paprika-Tomaten-Soße und Knoblauchmayonnaise.",
+    "es": "Patatas crujientes con salsa brava de pimentón y alioli.",
+    "fr": "Pommes de terre croustillantes, sauce tomate pimentée au paprika fumé et aïoli."
+  },
+  "slots": [
+    "snack",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:potatoes}} potatoes into chunks, toss with 3 tbsp of the {{qty:olive-oil}} olive oil and {{qty:salt}} salt and roast at {{temp:220}} for {{time:35}} until crisp (or fry in oil).",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln in Stücke, mische sie mit 3 EL von {{qty:olive-oil}} Olivenöl und {{qty:salt}} Salz und backe sie bei {{temp:220}} {{time:35}} knusprig (oder frittiere sie).",
+        "es": "Corta {{qty:potatoes}} de patatas en dados irregulares, mézclalas con 3 cucharadas de {{qty:olive-oil}} de aceite de oliva y {{qty:salt}} de sal y ásalas a {{temp:220}} {{time:35}} hasta que estén crujientes (o fríelas).",
+        "fr": "Coupez {{qty:potatoes}} de pommes de terre en morceaux, mélangez-les avec 3 c. à soupe de {{qty:olive-oil}} d’huile d’olive et {{qty:salt}} de sel et rôtissez-les à {{temp:220}} {{time:35}} jusqu’à ce qu’elles soient croustillantes (ou faites-les frire)."
+      },
+      "timerMin": 35,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "For the brava sauce, heat the rest of the oil, stir in {{qty:flour}} flour, {{qty:smoked-paprika}} paprika and {{qty:chili-flakes}} chilli, then add {{qty:tomato-passata}} passata and 100 ml water and simmer for {{time:8}}. Mix {{qty:mayonnaise}} mayonnaise with {{qty:garlic}} crushed garlic and {{qty:lemon}} lemon juice.",
+        "de": "Für die Brava-Soße erhitzt du das restliche Öl, rührst {{qty:flour}} Mehl, {{qty:smoked-paprika}} Paprikapulver und {{qty:chili-flakes}} Chili ein und gibst {{qty:tomato-passata}} passierte Tomaten und 100 ml Wasser dazu; {{time:8}} köcheln lassen. Verrühre {{qty:mayonnaise}} Mayonnaise mit {{qty:garlic}} zerdrücktem Knoblauch und {{qty:lemon}} Zitronensaft.",
+        "es": "Para la salsa brava, calienta el resto del aceite, añade {{qty:flour}} de harina, {{qty:smoked-paprika}} de pimentón y {{qty:chili-flakes}} de guindilla y luego {{qty:tomato-passata}} de tomate triturado y 100 ml de agua; cuece {{time:8}}. Mezcla {{qty:mayonnaise}} de mayonesa con {{qty:garlic}} ajos machacados y el zumo de {{qty:lemon}} limón.",
+        "fr": "Pour la sauce brava, chauffez le reste de l’huile, ajoutez {{qty:flour}} de farine, {{qty:smoked-paprika}} de paprika et {{qty:chili-flakes}} de piment, puis {{qty:tomato-passata}} de coulis de tomate et 100 ml d’eau; laissez cuire {{time:8}}. Mélangez {{qty:mayonnaise}} de mayonnaise avec {{qty:garlic}} gousses d’ail écrasées et le jus de {{qty:lemon}} citron."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Pile the potatoes on a plate and spoon both sauces over.",
+        "de": "Richte die Kartoffeln an und gib beide Soßen darüber.",
+        "es": "Sirve las patatas y cúbrelas con las dos salsas.",
+        "fr": "Dressez les pommes de terre et nappez-les des deux sauces."
+      }
+    }
+  ],
+  "version": 1
+}

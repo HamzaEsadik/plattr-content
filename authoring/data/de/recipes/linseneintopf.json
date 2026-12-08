@@ -1,0 +1,128 @@
+{
+  "id": "linseneintopf",
+  "title": {
+    "en": "German lentil stew with sausages",
+    "de": "Linseneintopf mit Würstchen",
+    "es": "Potaje alemán de lentejas con salchichas",
+    "fr": "Potée allemande aux lentilles et saucisses"
+  },
+  "summary": {
+    "en": "Hearty lentils with root vegetables, bacon and frankfurters, finished with a dash of vinegar.",
+    "de": "Deftige Linsen mit Wurzelgemüse, Speck und Wiener Würstchen, mit einem Schuss Essig abgeschmeckt.",
+    "es": "Lentejas contundentes con verduras, beicon y salchichas, con un toque de vinagre.",
+    "fr": "Lentilles copieuses aux légumes racines, lard et saucisses, relevées d’un trait de vinaigre."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "celeriac",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-lentils",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "frankfurters",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} diced bacon and {{qty:onion}} chopped onion for {{time:5}}. Add {{qty:carrots}} carrots, {{qty:celeriac}} celeriac and {{qty:leek}} leek, all diced, and cook for 3 more minutes.",
+        "de": "Brate {{qty:bacon}} Speckwürfel und {{qty:onion}} gewürfelte Zwiebel {{time:5}} an. Gib {{qty:carrots}} Möhren, {{qty:celeriac}} Sellerie und {{qty:leek}} Lauch, alles klein geschnitten, dazu und dünste es 3 Minuten mit.",
+        "es": "Sofríe {{qty:bacon}} de beicon en dados y {{qty:onion}} cebolla picada {{time:5}}. Añade {{qty:carrots}} zanahorias, {{qty:celeriac}} de apionabo y {{qty:leek}} puerro, todo troceado, y rehoga 3 minutos más.",
+        "fr": "Faites revenir {{qty:bacon}} de lardons et {{qty:onion}} oignon haché {{time:5}}. Ajoutez {{qty:carrots}} carottes, {{qty:celeriac}} de céleri-rave et {{qty:leek}} poireau, coupés en dés, et cuisez encore 3 minutes."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:green-lentils}} rinsed lentils, {{qty:potatoes}} diced potatoes, {{qty:stock-cubes}} stock cubes, {{qty:bay-leaves}} bay leaf and 1.5 litres water. Simmer for {{time:40}} until the lentils are soft.",
+        "de": "Gib {{qty:green-lentils}} abgespülte Linsen, {{qty:potatoes}} gewürfelte Kartoffeln, {{qty:stock-cubes}} Brühwürfel, {{qty:bay-leaves}} Lorbeerblatt und 1,5 Liter Wasser dazu. Lass alles {{time:40}} köcheln, bis die Linsen weich sind.",
+        "es": "Añade {{qty:green-lentils}} de lentejas lavadas, {{qty:potatoes}} de patatas en dados, {{qty:stock-cubes}} pastillas de caldo, {{qty:bay-leaves}} hoja de laurel y 1,5 litros de agua. Cuece {{time:40}} hasta que las lentejas estén tiernas.",
+        "fr": "Ajoutez {{qty:green-lentils}} de lentilles rincées, {{qty:potatoes}} de pommes de terre en dés, {{qty:stock-cubes}} cubes de bouillon, {{qty:bay-leaves}} feuille de laurier et 1,5 litre d’eau. Laissez mijoter {{time:40}} jusqu’à ce que les lentilles soient tendres."
+      },
+      "timerMin": 40
+    },
+    {
+      "text": {
+        "en": "Slice {{qty:frankfurters}} frankfurters, add them and heat through for {{time:5}}. Season with {{qty:vinegar}} vinegar, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Schneide {{qty:frankfurters}} Würstchen in Scheiben, gib sie dazu und erwärme sie {{time:5}}. Schmecke mit {{qty:vinegar}} Essig, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer ab.",
+        "es": "Corta {{qty:frankfurters}} salchichas en rodajas, añádelas y calienta {{time:5}}. Sazona con {{qty:vinegar}} de vinagre, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Coupez {{qty:frankfurters}} saucisses en rondelles, ajoutez-les et réchauffez {{time:5}}. Assaisonnez avec {{qty:vinegar}} de vinaigre, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

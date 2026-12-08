@@ -1,0 +1,125 @@
+{
+  "id": "gaisburger-marsch",
+  "title": {
+    "en": "Gaisburger Marsch (beef, potato and spaetzle stew)",
+    "de": "Gaisburger Marsch",
+    "es": "Gaisburger Marsch (guiso de ternera, patata y spätzle)",
+    "fr": "Gaisburger Marsch (pot-au-feu souabe aux spätzle)"
+  },
+  "summary": {
+    "en": "Stuttgart’s hearty beef broth with potatoes, spaetzle and golden onions.",
+    "de": "Stuttgarter Eintopf aus Rinderbrühe, Kartoffeln, Spätzle und geschmälzten Zwiebeln.",
+    "es": "Caldo contundente de ternera de Stuttgart con patatas, spätzle y cebolla dorada.",
+    "fr": "Bouillon de bœuf copieux de Stuttgart avec pommes de terre, spätzle et oignons dorés."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 35,
+  "totalMin": 130,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "celeriac",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:beef-roast}} beef with {{qty:carrots}} carrots, {{qty:celeriac}} celeriac, {{qty:leek}} leek, 1 of the {{qty:onion}} onions, {{qty:bay-leaves}} bay leaf and {{qty:stock-cubes}} stock cubes in 2 litres water for {{time:90}}. Lift out the meat and cut into cubes; dice the vegetables.",
+        "de": "Lass {{qty:beef-roast}} Rindfleisch mit {{qty:carrots}} Möhren, {{qty:celeriac}} Sellerie, {{qty:leek}} Lauch, 1 von {{qty:onion}} Zwiebeln, {{qty:bay-leaves}} Lorbeerblatt und {{qty:stock-cubes}} Brühwürfeln in 2 Litern Wasser {{time:90}} köcheln. Nimm das Fleisch heraus und würfle es; schneide das Gemüse klein.",
+        "es": "Cuece {{qty:beef-roast}} de ternera con {{qty:carrots}} zanahorias, {{qty:celeriac}} de apionabo, {{qty:leek}} puerro, 1 de las {{qty:onion}} cebollas, {{qty:bay-leaves}} hoja de laurel y {{qty:stock-cubes}} pastillas de caldo en 2 litros de agua {{time:90}}. Saca la carne y córtala en dados; trocea las verduras.",
+        "fr": "Faites mijoter {{qty:beef-roast}} de bœuf avec {{qty:carrots}} carottes, {{qty:celeriac}} de céleri-rave, {{qty:leek}} poireau, 1 des {{qty:onion}} oignons, {{qty:bay-leaves}} feuille de laurier et {{qty:stock-cubes}} cubes de bouillon dans 2 litres d’eau {{time:90}}. Sortez la viande et coupez-la en dés; coupez les légumes."
+      },
+      "timerMin": 90
+    },
+    {
+      "text": {
+        "en": "Cook {{qty:potatoes}} diced potatoes in the broth for {{time:15}}. Meanwhile beat {{qty:flour}} flour, {{qty:eggs}} eggs, {{qty:salt}} salt and 100 ml water into a dough and scrape spaetzle into boiling salted water; lift out when they float.",
+        "de": "Gare {{qty:potatoes}} gewürfelte Kartoffeln {{time:15}} in der Brühe. Schlage währenddessen {{qty:flour}} Mehl, {{qty:eggs}} Eier, {{qty:salt}} Salz und 100 ml Wasser zu einem Teig und schabe Spätzle in kochendes Salzwasser; herausnehmen, sobald sie oben schwimmen.",
+        "es": "Cuece {{qty:potatoes}} de patatas en dados en el caldo {{time:15}}. Mientras, bate {{qty:flour}} de harina, {{qty:eggs}} huevos, {{qty:salt}} de sal y 100 ml de agua en una masa y haz spätzle en agua hirviendo con sal; sácalos cuando floten.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en dés dans le bouillon {{time:15}}. Pendant ce temps, battez {{qty:flour}} de farine, {{qty:eggs}} œufs, {{qty:salt}} de sel et 100 ml d’eau en une pâte et formez des spätzle dans l’eau bouillante salée; égouttez-les quand ils remontent."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Return meat and vegetables to the broth with the spaetzle. Fry the remaining onions in rings in {{qty:butter}} butter until golden and scatter over each bowl with {{qty:chives}} chives.",
+        "de": "Gib Fleisch, Gemüse und Spätzle in die Brühe. Brate die restlichen Zwiebeln in Ringen in {{qty:butter}} Butter goldbraun und verteile sie mit {{qty:chives}} Schnittlauch auf den Tellern.",
+        "es": "Devuelve la carne, las verduras y los spätzle al caldo. Dora el resto de las cebollas en aros en {{qty:butter}} de mantequilla y repártelas por encima con {{qty:chives}} de cebollino.",
+        "fr": "Remettez la viande, les légumes et les spätzle dans le bouillon. Faites dorer le reste des oignons en rondelles dans {{qty:butter}} de beurre et répartissez-les sur chaque bol avec {{qty:chives}} de ciboulette."
+      }
+    }
+  ],
+  "version": 1
+}

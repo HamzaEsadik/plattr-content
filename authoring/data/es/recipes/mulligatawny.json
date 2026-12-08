@@ -1,0 +1,130 @@
+{
+  "id": "mulligatawny",
+  "title": {
+    "en": "Mulligatawny soup",
+    "de": "Mulligatawny-Suppe",
+    "es": "Sopa mulligatawny",
+    "fr": "Soupe mulligatawny"
+  },
+  "summary": {
+    "en": "Anglo-Indian spiced lentil and vegetable soup with apple and a little rice.",
+    "de": "Anglo-indische würzige Linsen-Gemüse-Suppe mit Apfel und etwas Reis.",
+    "es": "Sopa anglo-india especiada de lentejas y verduras con manzana y un poco de arroz.",
+    "fr": "Soupe anglo-indienne épicée aux lentilles et légumes, pomme et un peu de riz."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 10,
+      "unit": "g"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "red-lentils",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "coconut-milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "rice",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:carrots}} carrots, {{qty:celery}} celery and {{qty:apples}} apple, all diced, in {{qty:butter}} butter for {{time:8}}. Add {{qty:garlic}} garlic, {{qty:ginger}} ginger and {{qty:curry-powder}} curry powder and cook 1 minute.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:carrots}} Möhren, {{qty:celery}} Sellerie und {{qty:apples}} Apfel, alles gewürfelt, in {{qty:butter}} Butter {{time:8}} an. Gib {{qty:garlic}} Knoblauch, {{qty:ginger}} Ingwer und {{qty:curry-powder}} Currypulver dazu und röste es 1 Minute.",
+        "es": "Pocha {{qty:onion}} cebolla, {{qty:carrots}} zanahorias, {{qty:celery}} de apio y {{qty:apples}} manzana en dados en {{qty:butter}} de mantequilla {{time:8}}. Añade {{qty:garlic}} ajos, {{qty:ginger}} de jengibre y {{qty:curry-powder}} de curry y rehoga 1 minuto.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:carrots}} carottes, {{qty:celery}} de céleri et {{qty:apples}} pomme en dés dans {{qty:butter}} de beurre {{time:8}}. Ajoutez {{qty:garlic}} gousses d’ail, {{qty:ginger}} de gingembre et {{qty:curry-powder}} de curry et faites revenir 1 minute."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:red-lentils}} lentils, {{qty:chopped-tomatoes}} tomatoes and 1.2 litres water with {{qty:stock-cubes}} stock cubes and simmer for {{time:25}}. Blend, add {{qty:coconut-milk}} coconut milk and {{qty:rice}} rice and cook for 12 minutes more. Season with {{qty:salt}} salt and {{qty:lemon}} lemon juice.",
+        "de": "Gib {{qty:red-lentils}} Linsen, {{qty:chopped-tomatoes}} Tomaten und 1,2 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln dazu und lass alles {{time:25}} köcheln. Pürieren, {{qty:coconut-milk}} Kokosmilch und {{qty:rice}} Reis dazugeben und weitere 12 Minuten garen. Mit {{qty:salt}} Salz und {{qty:lemon}} Zitronensaft abschmecken.",
+        "es": "Añade {{qty:red-lentils}} de lentejas, {{qty:chopped-tomatoes}} de tomate y 1,2 litros de agua con {{qty:stock-cubes}} pastillas de caldo y cuece {{time:25}}. Tritura, añade {{qty:coconut-milk}} de leche de coco y {{qty:rice}} de arroz y cuece 12 minutos más. Sazona con {{qty:salt}} de sal y el zumo de {{qty:lemon}} limón.",
+        "fr": "Ajoutez {{qty:red-lentils}} de lentilles, {{qty:chopped-tomatoes}} de tomates et 1,2 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et laissez cuire {{time:25}}. Mixez, ajoutez {{qty:coconut-milk}} de lait de coco et {{qty:rice}} de riz et cuisez encore 12 minutes. Assaisonnez avec {{qty:salt}} de sel et le jus de {{qty:lemon}} citron."
+      },
+      "timerMin": 25
+    }
+  ],
+  "version": 1
+}

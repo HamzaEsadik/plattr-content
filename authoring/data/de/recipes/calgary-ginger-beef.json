@@ -1,0 +1,124 @@
+{
+  "id": "calgary-ginger-beef",
+  "title": {
+    "en": "Calgary ginger beef",
+    "de": "Calgary Ginger Beef (knuspriges Ingwer-Rindfleisch)",
+    "es": "Ternera al jengibre de Calgary",
+    "fr": "Bœuf au gingembre de Calgary"
+  },
+  "summary": {
+    "en": "Crispy fried beef strips in a sticky sweet-hot ginger sauce – invented in Calgary in the 1970s.",
+    "de": "Knusprig frittierte Rindfleischstreifen in klebriger süß-scharfer Ingwersoße – in den 1970ern in Calgary erfunden.",
+    "es": "Tiras de ternera crujientes en salsa pegajosa dulce y picante de jengibre, inventada en Calgary en los años 70.",
+    "fr": "Lanières de bœuf croustillantes dans une sauce collante sucrée-piquante au gingembre, née à Calgary dans les années 1970."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "beef-strips",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cornflour",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "ginger",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice. Toss {{qty:beef-strips}} thin beef strips with {{qty:eggs}} beaten egg, {{qty:salt}} salt and 60 g of the {{qty:cornflour}} cornflour. Fry in batches in {{qty:vegetable-oil}} hot oil for {{time:4}} until very crisp; drain.",
+        "de": "Koche {{qty:rice}} Reis. Mische {{qty:beef-strips}} dünne Rindfleischstreifen mit {{qty:eggs}} verquirltem Ei, {{qty:salt}} Salz und 60 g von {{qty:cornflour}} Speisestärke. Portionsweise in {{qty:vegetable-oil}} heißem Öl {{time:4}} sehr knusprig frittieren; abtropfen lassen.",
+        "es": "Cuece {{qty:rice}} de arroz. Mezcla {{qty:beef-strips}} de tiras finas de ternera con {{qty:eggs}} huevo batido, {{qty:salt}} de sal y 60 g de {{qty:cornflour}} de maicena. Fríelas por tandas en {{qty:vegetable-oil}} de aceite caliente {{time:4}} hasta que estén muy crujientes; escúrrelas.",
+        "fr": "Faites cuire {{qty:rice}} de riz. Mélangez {{qty:beef-strips}} de fines lanières de bœuf avec {{qty:eggs}} œuf battu, {{qty:salt}} de sel et 60 g de {{qty:cornflour}} de fécule. Faites frire par fournées dans {{qty:vegetable-oil}} d’huile chaude {{time:4}} jusqu’à ce qu’elles soient très croustillantes; égouttez."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "In a wok with 1 tbsp of the oil stir-fry {{qty:ginger}} ginger and {{qty:garlic}} garlic in matchsticks, {{qty:carrots}} carrot and {{qty:red-pepper}} pepper strips and {{qty:chili-flakes}} chilli for {{time:2}}. Add {{qty:sugar}} sugar, {{qty:vinegar}} vinegar, {{qty:soy-sauce}} soy sauce and 80 ml water, thicken with the rest of the cornflour, toss in the beef and serve at once over rice with {{qty:spring-onions}} spring onions.",
+        "de": "Brate im Wok in 1 EL Öl {{qty:ginger}} Ingwer und {{qty:garlic}} Knoblauch in Stiften, {{qty:carrots}} Möhre und {{qty:red-pepper}} Paprika in Streifen und {{qty:chili-flakes}} Chili {{time:2}} unter Rühren. Gib {{qty:sugar}} Zucker, {{qty:vinegar}} Essig, {{qty:soy-sauce}} Sojasoße und 80 ml Wasser dazu, binde die Soße mit der restlichen Stärke, schwenke das Fleisch darin und serviere es sofort auf Reis mit {{qty:spring-onions}} Frühlingszwiebeln.",
+        "es": "En un wok con 1 cucharada del aceite saltea {{qty:ginger}} de jengibre y {{qty:garlic}} ajos en bastoncitos, {{qty:carrots}} zanahoria y {{qty:red-pepper}} pimiento en tiras y {{qty:chili-flakes}} de guindilla {{time:2}}. Añade {{qty:sugar}} de azúcar, {{qty:vinegar}} de vinagre, {{qty:soy-sauce}} de salsa de soja y 80 ml de agua, espesa con el resto de la maicena, incorpora la carne y sirve enseguida sobre el arroz con {{qty:spring-onions}} cebolletas.",
+        "fr": "Dans un wok avec 1 c. à soupe d’huile, faites sauter {{qty:ginger}} de gingembre et {{qty:garlic}} gousses d’ail en bâtonnets, {{qty:carrots}} carotte et {{qty:red-pepper}} poivron en lanières et {{qty:chili-flakes}} de piment {{time:2}}. Ajoutez {{qty:sugar}} de sucre, {{qty:vinegar}} de vinaigre, {{qty:soy-sauce}} de sauce soja et 80 ml d’eau, liez avec le reste de fécule, enrobez-en le bœuf et servez aussitôt sur le riz avec {{qty:spring-onions}} oignons nouveaux."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,101 @@
+{
+  "id": "coronation-chicken",
+  "title": {
+    "en": "Coronation chicken sandwiches",
+    "de": "Coronation-Chicken-Sandwiches (Curry-Hähnchensalat)",
+    "es": "Sándwiches de pollo coronación (pollo al curry)",
+    "fr": "Sandwichs au poulet «coronation» (poulet au curry)"
+  },
+  "summary": {
+    "en": "Cold chicken in a mild curry mayonnaise with mango chutney and raisins.",
+    "de": "Kaltes Hähnchen in milder Currymayonnaise mit Mango-Chutney und Rosinen.",
+    "es": "Pollo frío en mayonesa suave al curry con chutney de mango y pasas.",
+    "fr": "Poulet froid dans une mayonnaise douce au curry, chutney de mangue et raisins secs."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "mango-chutney",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "raisins",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Poach {{qty:chicken-breast}} chicken in water with {{qty:stock-cubes}} stock cube for {{time:15}}, cool and shred.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchenbrust in Wasser mit {{qty:stock-cubes}} Brühwürfel {{time:15}}, lass sie abkühlen und zupfe sie klein.",
+        "es": "Cuece {{qty:chicken-breast}} de pechuga en agua con {{qty:stock-cubes}} pastilla de caldo {{time:15}}, deja enfriar y desmenuza.",
+        "fr": "Pochez {{qty:chicken-breast}} de blanc de poulet dans de l’eau avec {{qty:stock-cubes}} cube de bouillon {{time:15}}, laissez refroidir et effilochez."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:mayonnaise}} mayonnaise, {{qty:natural-yogurt}} yoghurt, {{qty:curry-powder}} curry powder, {{qty:mango-chutney}} mango chutney, {{qty:raisins}} raisins and {{qty:lemon}} lemon juice. Fold in the chicken and fill {{qty:wholegrain-bread}} bread with it and {{qty:lettuce}} lettuce.",
+        "de": "Verrühre {{qty:mayonnaise}} Mayonnaise, {{qty:natural-yogurt}} Joghurt, {{qty:curry-powder}} Currypulver, {{qty:mango-chutney}} Mango-Chutney, {{qty:raisins}} Rosinen und {{qty:lemon}} Zitronensaft. Hebe das Hähnchen unter und belege damit {{qty:wholegrain-bread}} Scheiben Brot mit {{qty:lettuce}} Salat.",
+        "es": "Mezcla {{qty:mayonnaise}} de mayonesa, {{qty:natural-yogurt}} de yogur, {{qty:curry-powder}} de curry, {{qty:mango-chutney}} de chutney de mango, {{qty:raisins}} de pasas y el zumo de {{qty:lemon}} limón. Incorpora el pollo y rellena {{qty:wholegrain-bread}} rebanadas de pan con {{qty:lettuce}} lechuga.",
+        "fr": "Mélangez {{qty:mayonnaise}} de mayonnaise, {{qty:natural-yogurt}} de yaourt, {{qty:curry-powder}} de curry, {{qty:mango-chutney}} de chutney de mangue, {{qty:raisins}} de raisins secs et le jus de {{qty:lemon}} citron. Incorporez le poulet et garnissez-en {{qty:wholegrain-bread}} tranches de pain avec {{qty:lettuce}} laitue."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,112 @@
+{
+  "id": "croquetas-de-jamon",
+  "title": {
+    "en": "Ham croquettes",
+    "de": "Schinkenkroketten (Croquetas de jamón)",
+    "es": "Croquetas de jamón",
+    "fr": "Croquetas au jambon"
+  },
+  "summary": {
+    "en": "Creamy béchamel croquettes with Serrano ham in a crisp breadcrumb coat.",
+    "de": "Cremige Béchamel-Kroketten mit Serranoschinken in knuspriger Panade.",
+    "es": "Croquetas cremosas de bechamel con jamón serrano y rebozado crujiente.",
+    "fr": "Croquettes crémeuses à la béchamel et au jambon serrano, panure croustillante."
+  },
+  "slots": [
+    "snack",
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 45,
+  "totalMin": 240,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 90,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 750,
+      "unit": "ml"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.1,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 500,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter with {{qty:olive-oil}} olive oil, soften {{qty:onion}} very finely chopped onion and add {{qty:serrano-ham}} finely diced ham. Stir in {{qty:flour}} flour and cook 2 minutes, then add {{qty:milk}} warm milk gradually, stirring for {{time:15}} until a thick dough forms. Season with {{qty:nutmeg}} nutmeg.",
+        "de": "Schmelze {{qty:butter}} Butter mit {{qty:olive-oil}} Olivenöl, dünste {{qty:onion}} sehr fein gehackte Zwiebel an und gib {{qty:serrano-ham}} fein gewürfelten Schinken dazu. Rühre {{qty:flour}} Mehl ein, schwitze es 2 Minuten an und gib nach und nach {{qty:milk}} warme Milch dazu. {{time:15}} rühren, bis eine dicke Masse entsteht. Mit {{qty:nutmeg}} Muskat würzen.",
+        "es": "Derrite {{qty:butter}} de mantequilla con {{qty:olive-oil}} de aceite de oliva, pocha {{qty:onion}} cebolla muy picada y añade {{qty:serrano-ham}} de jamón en daditos. Incorpora {{qty:flour}} de harina, tuéstala 2 minutos y añade poco a poco {{qty:milk}} de leche caliente, removiendo {{time:15}} hasta obtener una masa espesa. Sazona con {{qty:nutmeg}} de nuez moscada.",
+        "fr": "Faites fondre {{qty:butter}} de beurre avec {{qty:olive-oil}} d’huile d’olive, faites suer {{qty:onion}} oignon très finement haché et ajoutez {{qty:serrano-ham}} de jambon en petits dés. Ajoutez {{qty:flour}} de farine, cuisez 2 minutes puis versez peu à peu {{qty:milk}} de lait chaud en remuant {{time:15}} jusqu’à obtenir une pâte épaisse. Relevez de {{qty:nutmeg}} de muscade."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Spread in a dish, cover the surface with film and chill for at least {{time:180}}.",
+        "de": "Streiche die Masse in eine Form, decke sie direkt mit Folie ab und lass sie mindestens {{time:180}} kalt werden.",
+        "es": "Extiende la masa en una fuente, cúbrela a piel con film y enfría al menos {{time:180}}.",
+        "fr": "Étalez la pâte dans un plat, filmez au contact et réfrigérez au moins {{time:180}}."
+      },
+      "timerMin": 180
+    },
+    {
+      "text": {
+        "en": "Shape into about 30 croquettes, dip in {{qty:eggs}} beaten eggs, then in {{qty:breadcrumbs}} breadcrumbs, and fry in batches in {{qty:vegetable-oil}} hot oil for {{time:3}} until golden. Drain on paper.",
+        "de": "Forme etwa 30 Kroketten, wende sie in {{qty:eggs}} verquirlten Eiern und dann in {{qty:breadcrumbs}} Paniermehl und frittiere sie portionsweise in {{qty:vegetable-oil}} heißem Öl {{time:3}} goldbraun. Auf Küchenpapier abtropfen lassen.",
+        "es": "Forma unas 30 croquetas, pásalas por {{qty:eggs}} huevos batidos y por {{qty:breadcrumbs}} de pan rallado y fríelas por tandas en {{qty:vegetable-oil}} de aceite caliente {{time:3}} hasta dorarlas. Escúrrelas sobre papel.",
+        "fr": "Façonnez une trentaine de croquettes, passez-les dans {{qty:eggs}} œufs battus puis dans {{qty:breadcrumbs}} de chapelure et faites-les frire par fournées dans {{qty:vegetable-oil}} d’huile chaude {{time:3}}. Égouttez sur du papier."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,131 @@
+{
+  "id": "shepherds-pie",
+  "title": {
+    "en": "Shepherd’s pie",
+    "de": "Shepherd’s Pie (Lammhack-Kartoffel-Auflauf)",
+    "es": "Pastel del pastor (shepherd’s pie)",
+    "fr": "Shepherd’s pie (hachis d’agneau)"
+  },
+  "summary": {
+    "en": "Lamb mince in rich gravy under a fluffy mashed potato crust.",
+    "de": "Lammhack in kräftiger Soße unter einer Haube aus Kartoffelpüree.",
+    "es": "Carne picada de cordero en salsa bajo una capa de puré de patata.",
+    "fr": "Agneau haché en sauce sous une couche de purée moelleuse."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 80,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable",
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "minced-lamb",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "cheddar",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:minced-lamb}} lamb mince in {{qty:vegetable-oil}} oil for {{time:8}}. Add {{qty:onion}} onion and {{qty:carrots}} carrots, finely diced, and cook 5 minutes. Stir in {{qty:tomato-paste}} tomato purée, {{qty:flour}} flour and {{qty:worcestershire-sauce}} Worcestershire sauce, then 400 ml water with {{qty:stock-cubes}} stock cube and {{qty:dried-herbs}} thyme. Simmer for {{time:25}}; add {{qty:frozen-peas}} peas at the end.",
+        "de": "Brate {{qty:minced-lamb}} Lammhack in {{qty:vegetable-oil}} Öl {{time:8}} krümelig an. Gib {{qty:onion}} Zwiebel und {{qty:carrots}} Möhren fein gewürfelt dazu und brate alles 5 Minuten. Rühre {{qty:tomato-paste}} Tomatenmark, {{qty:flour}} Mehl und {{qty:worcestershire-sauce}} Worcestershiresauce ein und gieße 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:dried-herbs}} Thymian an. {{time:25}} köcheln lassen und am Ende {{qty:frozen-peas}} Erbsen dazugeben.",
+        "es": "Dora {{qty:minced-lamb}} de cordero picado en {{qty:vegetable-oil}} de aceite {{time:8}}. Añade {{qty:onion}} cebolla y {{qty:carrots}} zanahorias en daditos y cocina 5 minutos. Incorpora {{qty:tomato-paste}} de concentrado, {{qty:flour}} de harina y {{qty:worcestershire-sauce}} de salsa Worcestershire y luego 400 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:dried-herbs}} de tomillo. Cuece {{time:25}} y añade {{qty:frozen-peas}} de guisantes al final.",
+        "fr": "Faites dorer {{qty:minced-lamb}} d’agneau haché dans {{qty:vegetable-oil}} d’huile {{time:8}}. Ajoutez {{qty:onion}} oignon et {{qty:carrots}} carottes en petits dés et cuisez 5 minutes. Incorporez {{qty:tomato-paste}} de concentré, {{qty:flour}} de farine et {{qty:worcestershire-sauce}} de sauce Worcestershire, puis 400 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:dried-herbs}} de thym. Laissez mijoter {{time:25}} et ajoutez {{qty:frozen-peas}} de petits pois à la fin."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with {{qty:butter}} butter, {{qty:milk}} milk and {{qty:salt}} salt. Spread the lamb in a dish, top with the mash, fork the surface, sprinkle with {{qty:cheddar}} cheddar and bake at {{temp:200}} for {{time:25}}.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit {{qty:butter}} Butter, {{qty:milk}} Milch und {{qty:salt}} Salz. Verteile das Lamm in einer Form, streiche das Püree darauf, ziehe mit einer Gabel Rillen hinein, bestreue es mit {{qty:cheddar}} Cheddar und backe alles bei {{temp:200}} {{time:25}}.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con {{qty:butter}} de mantequilla, {{qty:milk}} de leche y {{qty:salt}} de sal. Extiende el cordero en una fuente, cúbrelo con el puré, marca la superficie con un tenedor, espolvorea {{qty:cheddar}} de cheddar y hornea a {{temp:200}} {{time:25}}.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec {{qty:butter}} de beurre, {{qty:milk}} de lait et {{qty:salt}} de sel. Étalez l’agneau dans un plat, couvrez de purée, striez à la fourchette, parsemez de {{qty:cheddar}} de cheddar et enfournez à {{temp:200}} {{time:25}}."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

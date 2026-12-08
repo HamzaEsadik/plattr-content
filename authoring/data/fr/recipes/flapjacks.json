@@ -1,0 +1,79 @@
+{
+  "id": "flapjacks",
+  "title": {
+    "en": "Flapjacks",
+    "de": "Flapjacks (britische Haferriegel)",
+    "es": "Flapjacks (barritas de avena británicas)",
+    "fr": "Flapjacks (barres d’avoine britanniques)"
+  },
+  "summary": {
+    "en": "Chewy oat bars made with butter, brown sugar and golden syrup.",
+    "de": "Weiche Haferriegel aus Butter, braunem Zucker und Sirup.",
+    "es": "Barritas blandas de avena con mantequilla, azúcar moreno y sirope.",
+    "fr": "Barres d’avoine moelleuses au beurre, à la cassonade et au golden syrup."
+  },
+  "slots": [
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 12,
+  "activeMin": 10,
+  "totalMin": 40,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 175,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "golden-syrup",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "oats",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter, {{qty:brown-sugar}} sugar and {{qty:golden-syrup}} golden syrup together, then stir in {{qty:oats}} oats and {{qty:salt}} salt.",
+        "de": "Schmelze {{qty:butter}} Butter, {{qty:brown-sugar}} braunen Zucker und {{qty:golden-syrup}} Sirup zusammen und rühre {{qty:oats}} Haferflocken und {{qty:salt}} Salz ein.",
+        "es": "Funde {{qty:butter}} de mantequilla, {{qty:brown-sugar}} de azúcar moreno y {{qty:golden-syrup}} de sirope e incorpora {{qty:oats}} de copos de avena y {{qty:salt}} de sal.",
+        "fr": "Faites fondre ensemble {{qty:butter}} de beurre, {{qty:brown-sugar}} de cassonade et {{qty:golden-syrup}} de golden syrup, puis ajoutez {{qty:oats}} de flocons d’avoine et {{qty:salt}} de sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Press into a lined 20×20 cm tin and bake at {{temp:180}} for {{time:22}} until golden at the edges. Cut into 12 bars while warm and leave to cool in the tin.",
+        "de": "Drücke die Masse in eine ausgelegte Form (20×20 cm) und backe sie bei {{temp:180}} {{time:22}}, bis die Ränder goldbraun sind. Noch warm in 12 Riegel schneiden und in der Form abkühlen lassen.",
+        "es": "Presiona la mezcla en un molde de 20×20 cm forrado y hornea a {{temp:180}} {{time:22}} hasta que los bordes se doren. Corta en 12 barritas en caliente y deja enfriar en el molde.",
+        "fr": "Tassez dans un moule de 20×20 cm chemisé et enfournez à {{temp:180}} {{time:22}} jusqu’à ce que les bords dorent. Coupez en 12 barres encore tièdes et laissez refroidir dans le moule."
+      },
+      "timerMin": 22,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

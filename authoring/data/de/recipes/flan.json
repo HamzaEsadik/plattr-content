@@ -1,0 +1,77 @@
+{
+  "id": "flan",
+  "title": {
+    "en": "Spanish caramel flan",
+    "de": "Spanischer Karamellflan",
+    "es": "Flan de huevo",
+    "fr": "Flan aux œufs caramélisé"
+  },
+  "summary": {
+    "en": "Silky baked egg custard under a layer of dark caramel.",
+    "de": "Seidiger gebackener Eierpudding unter dunklem Karamell.",
+    "es": "Flan de huevo sedoso con caramelo oscuro.",
+    "fr": "Flan aux œufs onctueux sous un caramel ambré."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 240,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "sugar",
+      "qty": 180,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt 100 g of the {{qty:sugar}} sugar with 2 tbsp water to an amber caramel and pour into a flan mould or 6 ramekins.",
+        "de": "Lass 100 g von {{qty:sugar}} Zucker mit 2 EL Wasser zu bernsteinfarbenem Karamell schmelzen und gieße es in eine Flanform oder 6 Förmchen.",
+        "es": "Funde 100 g de {{qty:sugar}} de azúcar con 2 cucharadas de agua hasta obtener un caramelo dorado y viértelo en una flanera o 6 flaneras individuales.",
+        "fr": "Faites fondre 100 g de {{qty:sugar}} de sucre avec 2 c. à soupe d’eau jusqu’au caramel ambré et versez-le dans un moule à flan ou 6 ramequins."
+      }
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with the remaining sugar, {{qty:milk}} milk, {{qty:vanilla-extract}} vanilla and a little grated {{qty:lemon}} lemon zest. Pour over the caramel, set in a water bath and bake at {{temp:160}} for {{time:45}} until just set. Chill for at least {{time:180}} and turn out.",
+        "de": "Verquirle {{qty:eggs}} Eier mit dem restlichen Zucker, {{qty:milk}} Milch, {{qty:vanilla-extract}} Vanille und etwas geriebener {{qty:lemon}} Zitronenschale. Über das Karamell gießen, im Wasserbad bei {{temp:160}} {{time:45}} stocken lassen. Mindestens {{time:180}} kalt stellen und stürzen.",
+        "es": "Bate {{qty:eggs}} huevos con el resto del azúcar, {{qty:milk}} de leche, {{qty:vanilla-extract}} de vainilla y un poco de ralladura de {{qty:lemon}} limón. Vierte sobre el caramelo y hornea al baño maría a {{temp:160}} {{time:45}} hasta que cuaje. Enfría al menos {{time:180}} y desmolda.",
+        "fr": "Fouettez {{qty:eggs}} œufs avec le reste du sucre, {{qty:milk}} de lait, {{qty:vanilla-extract}} de vanille et un peu de zeste de {{qty:lemon}} citron. Versez sur le caramel et faites cuire au bain-marie à {{temp:160}} {{time:45}}. Réfrigérez au moins {{time:180}} et démoulez."
+      },
+      "timerMin": 180,
+      "tempC": 160
+    }
+  ],
+  "version": 1
+}

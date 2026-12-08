@@ -1,0 +1,97 @@
+{
+  "id": "buttermilk-pancakes",
+  "title": {
+    "en": "American buttermilk pancakes",
+    "de": "Amerikanische Buttermilch-Pancakes",
+    "es": "Tortitas americanas de buttermilk",
+    "fr": "Pancakes américains au babeurre"
+  },
+  "summary": {
+    "en": "Thick, fluffy pancakes stacked with butter and maple syrup.",
+    "de": "Dicke, fluffige Pancakes mit Butter und Ahornsirup.",
+    "es": "Tortitas gruesas y esponjosas con mantequilla y sirope de arce.",
+    "fr": "Pancakes épais et moelleux avec beurre et sirop d’érable."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "buttermilk",
+      "qty": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "blueberries",
+      "qty": 150,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:flour}} flour, {{qty:sugar}} sugar, {{qty:baking-powder}} baking powder and {{qty:salt}} salt. In another bowl whisk {{qty:buttermilk}} buttermilk, {{qty:eggs}} eggs and 30 g of the {{qty:butter}} butter, melted. Stir together briefly – a few lumps are fine.",
+        "de": "Verrühre {{qty:flour}} Mehl, {{qty:sugar}} Zucker, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz. Verquirle in einer zweiten Schüssel {{qty:buttermilk}} Buttermilch, {{qty:eggs}} Eier und 30 g von {{qty:butter}} geschmolzener Butter. Beides nur kurz verrühren – kleine Klümpchen sind in Ordnung.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:sugar}} de azúcar, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal. En otro bol bate {{qty:buttermilk}} de buttermilk, {{qty:eggs}} huevos y 30 g de {{qty:butter}} de mantequilla derretida. Mezcla ambos brevemente; algún grumo no importa.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:sugar}} de sucre, {{qty:baking-powder}} de levure et {{qty:salt}} de sel. Dans un autre bol, fouettez {{qty:buttermilk}} de babeurre, {{qty:eggs}} œufs et 30 g de {{qty:butter}} de beurre fondu. Mélangez brièvement; quelques grumeaux ne gênent pas."
+      }
+    },
+    {
+      "text": {
+        "en": "Cook ladlefuls in a lightly buttered pan over medium heat for {{time:2}} until bubbles appear, flip and cook 1 minute more. Add {{qty:blueberries}} blueberries if you like. Serve stacked with the rest of the butter and {{qty:maple-syrup}} maple syrup.",
+        "de": "Backe kellenweise Pancakes in einer leicht gebutterten Pfanne bei mittlerer Hitze {{time:2}}, bis sich Bläschen bilden, wende sie und backe sie 1 weitere Minute. Nach Belieben {{qty:blueberries}} Heidelbeeren dazugeben. Gestapelt mit der restlichen Butter und {{qty:maple-syrup}} Ahornsirup servieren.",
+        "es": "Haz cucharones de masa en una sartén ligeramente engrasada a fuego medio {{time:2}} hasta que salgan burbujas, dales la vuelta y cocina 1 minuto más. Añade {{qty:blueberries}} de arándanos si quieres. Sirve apiladas con el resto de la mantequilla y {{qty:maple-syrup}} de sirope de arce.",
+        "fr": "Faites cuire des louches de pâte dans une poêle légèrement beurrée à feu moyen {{time:2}} jusqu’à ce que des bulles apparaissent, retournez et cuisez 1 minute. Ajoutez {{qty:blueberries}} de myrtilles si vous le souhaitez. Servez en pile avec le reste du beurre et {{qty:maple-syrup}} de sirop d’érable."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,129 @@
+{
+  "id": "steak-and-ale-pie",
+  "title": {
+    "en": "Steak and ale pie",
+    "de": "Steak and Ale Pie (Rindfleischpastete mit Bier)",
+    "es": "Pastel de ternera y cerveza",
+    "fr": "Tourte au bœuf et à la bière"
+  },
+  "summary": {
+    "en": "Beef slowly braised in ale with mushrooms under a puff pastry lid.",
+    "de": "Langsam in Bier geschmortes Rindfleisch mit Pilzen unter einem Blätterteigdeckel.",
+    "es": "Ternera guisada lentamente en cerveza con champiñones bajo una tapa de hojaldre.",
+    "fr": "Bœuf braisé longuement à la bière avec champignons, sous un couvercle de pâte feuilletée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 190,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "ale",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "puff-pastry",
+      "qty": 275,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:beef-roast}} beef cubes in {{qty:flour}} flour and {{qty:salt}} salt and brown in {{qty:vegetable-oil}} oil. Add {{qty:onion}} onions, {{qty:carrots}} carrots and {{qty:mushrooms}} mushrooms, then {{qty:ale}} ale, 200 ml water with {{qty:stock-cubes}} stock cube, {{qty:worcestershire-sauce}} Worcestershire sauce, {{qty:bay-leaves}} bay leaves and {{qty:dried-herbs}} thyme. Cover and simmer for {{time:120}}. Let cool slightly.",
+        "de": "Wende {{qty:beef-roast}} Rindfleischwürfel in {{qty:flour}} Mehl und {{qty:salt}} Salz und brate sie in {{qty:vegetable-oil}} Öl an. Gib {{qty:onion}} Zwiebeln, {{qty:carrots}} Möhren und {{qty:mushrooms}} Pilze dazu, dann {{qty:ale}} Bier, 200 ml Wasser mit {{qty:stock-cubes}} Brühwürfel, {{qty:worcestershire-sauce}} Worcestershiresauce, {{qty:bay-leaves}} Lorbeerblätter und {{qty:dried-herbs}} Thymian. Zugedeckt {{time:120}} schmoren und etwas abkühlen lassen.",
+        "es": "Reboza {{qty:beef-roast}} de ternera en dados con {{qty:flour}} de harina y {{qty:salt}} de sal y dórala en {{qty:vegetable-oil}} de aceite. Añade {{qty:onion}} cebollas, {{qty:carrots}} zanahorias y {{qty:mushrooms}} de champiñones, luego {{qty:ale}} de cerveza, 200 ml de agua con {{qty:stock-cubes}} pastilla de caldo, {{qty:worcestershire-sauce}} de salsa Worcestershire, {{qty:bay-leaves}} hojas de laurel y {{qty:dried-herbs}} de tomillo. Tapa y cuece {{time:120}}. Deja templar.",
+        "fr": "Enrobez {{qty:beef-roast}} de bœuf en cubes de {{qty:flour}} de farine et {{qty:salt}} de sel et faites-les dorer dans {{qty:vegetable-oil}} d’huile. Ajoutez {{qty:onion}} oignons, {{qty:carrots}} carottes et {{qty:mushrooms}} de champignons, puis {{qty:ale}} de bière, 200 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, {{qty:worcestershire-sauce}} de sauce Worcestershire, {{qty:bay-leaves}} feuilles de laurier et {{qty:dried-herbs}} de thym. Couvrez et laissez mijoter {{time:120}}. Laissez tiédir."
+      },
+      "timerMin": 120
+    },
+    {
+      "text": {
+        "en": "Spoon the filling into a pie dish, cover with {{qty:puff-pastry}} pastry, seal the edges, cut a steam hole and brush with {{qty:eggs}} beaten egg. Bake at {{temp:200}} for {{time:30}}. Serve with {{qty:potatoes}} mashed or boiled potatoes.",
+        "de": "Fülle das Ragout in eine Pastetenform, decke es mit {{qty:puff-pastry}} Blätterteig ab, drücke die Ränder fest, schneide ein Dampfloch hinein und bestreiche den Teig mit {{qty:eggs}} verquirltem Ei. Bei {{temp:200}} {{time:30}} backen. Mit {{qty:potatoes}} Kartoffeln oder Püree servieren.",
+        "es": "Pasa el guiso a una fuente para pastel, cúbrelo con {{qty:puff-pastry}} de hojaldre, sella los bordes, haz un orificio y pinta con {{qty:eggs}} huevo batido. Hornea a {{temp:200}} {{time:30}}. Sirve con {{qty:potatoes}} de patatas cocidas o en puré.",
+        "fr": "Versez la garniture dans un plat à tourte, couvrez de {{qty:puff-pastry}} de pâte feuilletée, soudez les bords, faites une cheminée et dorez avec {{qty:eggs}} œuf battu. Enfournez à {{temp:200}} {{time:30}}. Servez avec {{qty:potatoes}} de pommes de terre en purée ou vapeur."
+      },
+      "timerMin": 30,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,102 @@
+{
+  "id": "leberkaese-spiegelei",
+  "title": {
+    "en": "Leberkäse with fried egg and potato salad",
+    "de": "Leberkäse mit Spiegelei und Kartoffelsalat",
+    "es": "Leberkäse con huevo frito y ensalada de patata",
+    "fr": "Leberkäse, œuf au plat et salade de pommes de terre"
+  },
+  "summary": {
+    "en": "Bavarian pan-fried meatloaf slices with a fried egg and quick potato salad.",
+    "de": "Gebratene Leberkäsescheiben mit Spiegelei und schnellem Kartoffelsalat.",
+    "es": "Lonchas de pastel de carne bávaro a la plancha con huevo frito y ensalada de patata.",
+    "fr": "Tranches de pain de viande bavarois poêlées, œuf au plat et salade de pommes de terre."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "leberkaese",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}}, peel and slice. Pour over 150 ml hot water with {{qty:stock-cubes}} stock cube, {{qty:onion}} chopped onion, {{qty:vinegar}} vinegar, 2 tbsp of the {{qty:vegetable-oil}} oil and {{qty:salt}} salt. Mix in {{qty:chives}} chives.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}}, pelle sie und schneide sie in Scheiben. Übergieße sie mit 150 ml heißem Wasser mit {{qty:stock-cubes}} Brühwürfel, {{qty:onion}} gewürfelter Zwiebel, {{qty:vinegar}} Essig, 2 EL von {{qty:vegetable-oil}} Öl und {{qty:salt}} Salz. {{qty:chives}} Schnittlauch untermischen.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}}, pélalas y córtalas en rodajas. Riégalas con 150 ml de agua caliente con {{qty:stock-cubes}} pastilla de caldo, {{qty:onion}} cebolla picada, {{qty:vinegar}} de vinagre, 2 cucharadas de {{qty:vegetable-oil}} de aceite y {{qty:salt}} de sal. Añade {{qty:chives}} de cebollino.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}}, épluchez et tranchez. Arrosez de 150 ml d’eau chaude avec {{qty:stock-cubes}} cube de bouillon, {{qty:onion}} oignon haché, {{qty:vinegar}} de vinaigre, 2 c. à soupe de {{qty:vegetable-oil}} d’huile et {{qty:salt}} de sel. Ajoutez {{qty:chives}} de ciboulette."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Fry 4 thick slices of {{qty:leberkaese}} Leberkäse in the remaining oil for {{time:3}} per side. Fry {{qty:eggs}} eggs alongside and serve on top with {{qty:mustard}} mustard and the potato salad.",
+        "de": "Brate 4 dicke Scheiben {{qty:leberkaese}} Leberkäse im restlichen Öl {{time:3}} pro Seite. Brate {{qty:eggs}} Spiegeleier daneben und serviere sie obenauf mit {{qty:mustard}} Senf und dem Kartoffelsalat.",
+        "es": "Fríe 4 lonchas gruesas de {{qty:leberkaese}} de leberkäse en el resto del aceite {{time:3}} por lado. Fríe {{qty:eggs}} huevos al lado y sírvelos encima con {{qty:mustard}} de mostaza y la ensalada.",
+        "fr": "Poêlez 4 tranches épaisses de {{qty:leberkaese}} de leberkäse dans le reste de l’huile {{time:3}} par face. Faites cuire {{qty:eggs}} œufs au plat à côté et servez-les dessus avec {{qty:mustard}} de moutarde et la salade."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

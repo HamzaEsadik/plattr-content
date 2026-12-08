@@ -1,0 +1,104 @@
+{
+  "id": "bacalao-a-la-vizcaina",
+  "title": {
+    "en": "Salt cod Biscay style",
+    "de": "Bacalao a la vizcaína (Stockfisch in Paprikasoße)",
+    "es": "Bacalao a la vizcaína",
+    "fr": "Morue à la biscayenne"
+  },
+  "summary": {
+    "en": "Basque salt cod in a deep red sauce of sweet peppers and onion.",
+    "de": "Baskischer Stockfisch in tiefroter Soße aus Paprika und Zwiebeln.",
+    "es": "Bacalao vasco en salsa roja de pimientos choriceros y cebolla.",
+    "fr": "Morue basque dans une sauce rouge profonde aux poivrons et oignons."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 1530,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "salt-cod",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bread-rolls",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:salt-cod}} salt cod pieces for 24 hours ({{time:1440}}), changing the water 3–4 times.",
+        "de": "Wässere {{qty:salt-cod}} Stockfischstücke 24 Stunden ({{time:1440}}) und wechsle das Wasser 3–4 Mal.",
+        "es": "Desala {{qty:salt-cod}} de bacalao en tacos 24 horas ({{time:1440}}), cambiando el agua 3 o 4 veces.",
+        "fr": "Dessalez {{qty:salt-cod}} de morue en morceaux 24 heures ({{time:1440}}) en changeant l’eau 3 ou 4 fois."
+      },
+      "timerMin": 1440
+    },
+    {
+      "text": {
+        "en": "Cook {{qty:onion}} sliced onions, {{qty:red-pepper}} peppers and {{qty:garlic}} garlic slowly in 3 tbsp of the {{qty:olive-oil}} olive oil for {{time:30}}. Add {{qty:smoked-paprika}} paprika, {{qty:tomato-paste}} tomato purée, {{qty:bread-rolls}} bread and 300 ml water, simmer 10 minutes and blend smooth.",
+        "de": "Gare {{qty:onion}} Zwiebeln in Streifen, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch langsam in 3 EL von {{qty:olive-oil}} Olivenöl {{time:30}}. Gib {{qty:smoked-paprika}} Paprikapulver, {{qty:tomato-paste}} Tomatenmark, {{qty:bread-rolls}} Brötchen und 300 ml Wasser dazu, lass alles 10 Minuten köcheln und püriere es glatt.",
+        "es": "Pocha lentamente {{qty:onion}} cebollas en juliana, {{qty:red-pepper}} pimientos y {{qty:garlic}} ajos en 3 cucharadas de {{qty:olive-oil}} de aceite de oliva {{time:30}}. Añade {{qty:smoked-paprika}} de pimentón, {{qty:tomato-paste}} de concentrado, {{qty:bread-rolls}} panecillo y 300 ml de agua, cuece 10 minutos y tritura.",
+        "fr": "Faites fondre lentement {{qty:onion}} oignons émincés, {{qty:red-pepper}} poivrons et {{qty:garlic}} gousses d’ail dans 3 c. à soupe de {{qty:olive-oil}} d’huile d’olive {{time:30}}. Ajoutez {{qty:smoked-paprika}} de paprika, {{qty:tomato-paste}} de concentré, {{qty:bread-rolls}} petit pain et 300 ml d’eau, laissez cuire 10 minutes et mixez."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Pat the cod dry and fry skin side up in the rest of the oil for {{time:3}}. Lay it in the sauce and simmer gently for {{time:10}}. Serve with {{qty:potatoes}} boiled potatoes.",
+        "de": "Tupfe den Fisch trocken und brate ihn im restlichen Öl {{time:3}} an. Lege ihn in die Soße und lass ihn sanft {{time:10}} ziehen. Mit {{qty:potatoes}} gekochten Kartoffeln servieren.",
+        "es": "Seca el bacalao y fríelo en el resto del aceite {{time:3}}. Colócalo en la salsa y cuece suavemente {{time:10}}. Sirve con {{qty:potatoes}} de patatas cocidas.",
+        "fr": "Séchez la morue et saisissez-la dans le reste de l’huile {{time:3}}. Posez-la dans la sauce et laissez mijoter doucement {{time:10}}. Servez avec {{qty:potatoes}} de pommes de terre vapeur."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

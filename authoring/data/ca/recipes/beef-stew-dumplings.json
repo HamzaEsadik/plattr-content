@@ -1,0 +1,122 @@
+{
+  "id": "beef-stew-dumplings",
+  "title": {
+    "en": "Beef stew with dumplings",
+    "de": "Rindereintopf mit Klößchen (Beef Stew and Dumplings)",
+    "es": "Guiso de ternera con dumplings",
+    "fr": "Ragoût de bœuf et dumplings"
+  },
+  "summary": {
+    "en": "Slow-cooked beef and root vegetables topped with fluffy herb dumplings.",
+    "de": "Langsam geschmortes Rindfleisch mit Wurzelgemüse und luftigen Kräuterklößchen.",
+    "es": "Ternera y verduras de raíz guisadas lentamente con bolitas de masa esponjosas a las hierbas.",
+    "fr": "Bœuf et légumes racines mijotés longuement, surmontés de dumplings moelleux aux herbes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 180,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "swede",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 75,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:beef-roast}} beef cubes in 2 tbsp of the {{qty:flour}} flour and 1 tsp of the {{qty:salt}} salt and brown in {{qty:vegetable-oil}} oil. Add {{qty:onion}} onions, {{qty:carrots}} carrots and {{qty:swede}} swede in chunks, {{qty:tomato-paste}} tomato purée, {{qty:worcestershire-sauce}} Worcestershire sauce, 1 litre water with {{qty:stock-cubes}} stock cubes, {{qty:bay-leaves}} bay leaves and 1 tsp of the {{qty:dried-herbs}} thyme. Cover and simmer for {{time:120}}.",
+        "de": "Wende {{qty:beef-roast}} Rindfleischwürfel in 2 EL von {{qty:flour}} Mehl und 1 TL von {{qty:salt}} Salz und brate sie in {{qty:vegetable-oil}} Öl an. Gib {{qty:onion}} Zwiebeln, {{qty:carrots}} Möhren und {{qty:swede}} Steckrübe in Stücken, {{qty:tomato-paste}} Tomatenmark, {{qty:worcestershire-sauce}} Worcestershiresauce, 1 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln, {{qty:bay-leaves}} Lorbeerblätter und 1 TL von {{qty:dried-herbs}} Thymian dazu. Zugedeckt {{time:120}} schmoren.",
+        "es": "Reboza {{qty:beef-roast}} de ternera en dados con 2 cucharadas de {{qty:flour}} de harina y 1 cucharadita de {{qty:salt}} de sal y dórala en {{qty:vegetable-oil}} de aceite. Añade {{qty:onion}} cebollas, {{qty:carrots}} zanahorias y {{qty:swede}} de colinabo en trozos, {{qty:tomato-paste}} de concentrado, {{qty:worcestershire-sauce}} de salsa Worcestershire, 1 litro de agua con {{qty:stock-cubes}} pastillas de caldo, {{qty:bay-leaves}} hojas de laurel y 1 cucharadita de {{qty:dried-herbs}} de tomillo. Tapa y cuece {{time:120}}.",
+        "fr": "Enrobez {{qty:beef-roast}} de bœuf en cubes de 2 c. à soupe de {{qty:flour}} de farine et 1 c. à café de {{qty:salt}} de sel et faites dorer dans {{qty:vegetable-oil}} d’huile. Ajoutez {{qty:onion}} oignons, {{qty:carrots}} carottes et {{qty:swede}} de rutabaga en morceaux, {{qty:tomato-paste}} de concentré, {{qty:worcestershire-sauce}} de sauce Worcestershire, 1 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon, {{qty:bay-leaves}} feuilles de laurier et 1 c. à café de {{qty:dried-herbs}} de thym. Couvrez et laissez mijoter {{time:120}}."
+      },
+      "timerMin": 120
+    },
+    {
+      "text": {
+        "en": "For the dumplings rub {{qty:butter}} cold butter into the rest of the flour with {{qty:baking-powder}} baking powder, the remaining salt and herbs, add about 100 ml cold water and shape 12 balls. Sit them on the stew, cover and simmer for {{time:25}} until risen and fluffy.",
+        "de": "Für die Klößchen verreibst du {{qty:butter}} kalte Butter mit dem restlichen Mehl, {{qty:baking-powder}} Backpulver, dem restlichen Salz und den restlichen Kräutern, gibst etwa 100 ml kaltes Wasser dazu und formst 12 Kugeln. Setze sie auf den Eintopf und lass sie zugedeckt {{time:25}} garen, bis sie aufgegangen und luftig sind.",
+        "es": "Para los dumplings, frota {{qty:butter}} de mantequilla fría con el resto de la harina, {{qty:baking-powder}} de levadura química, el resto de la sal y las hierbas, añade unos 100 ml de agua fría y forma 12 bolas. Colócalas sobre el guiso, tapa y cuece {{time:25}} hasta que suban y queden esponjosas.",
+        "fr": "Pour les dumplings, sablez {{qty:butter}} de beurre froid avec le reste de farine, {{qty:baking-powder}} de levure, le reste du sel et des herbes, ajoutez environ 100 ml d’eau froide et formez 12 boules. Posez-les sur le ragoût, couvrez et laissez cuire {{time:25}} jusqu’à ce qu’ils gonflent."
+      },
+      "timerMin": 25
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,118 @@
+{
+  "id": "scholle-finkenwerder",
+  "title": {
+    "en": "Plaice Finkenwerder style",
+    "de": "Scholle Finkenwerder Art",
+    "es": "Platija al estilo de Finkenwerder",
+    "fr": "Plie à la façon de Finkenwerder"
+  },
+  "summary": {
+    "en": "Hamburg fish classic: plaice fried in butter with crispy bacon, served with potato salad.",
+    "de": "Hamburger Fischklassiker: Scholle in Butter gebraten mit knusprigem Speck und Kartoffelsalat.",
+    "es": "Clásico de Hamburgo: platija frita en mantequilla con beicon crujiente y ensalada de patata.",
+    "fr": "Classique hambourgeois: plie poêlée au beurre avec lardons croustillants et salade de pommes de terre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bacon",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "plaice-fillets",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}}, peel and slice. Dress with 150 ml hot water with {{qty:stock-cubes}} stock cube, {{qty:onion}} chopped onion, {{qty:vinegar}} vinegar, 2 tbsp of the {{qty:vegetable-oil}} oil and half of the {{qty:salt}} salt.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}}, pelle sie und schneide sie in Scheiben. Mariniere sie mit 150 ml heißem Wasser mit {{qty:stock-cubes}} Brühwürfel, {{qty:onion}} gewürfelter Zwiebel, {{qty:vinegar}} Essig, 2 EL von {{qty:vegetable-oil}} Öl und der Hälfte von {{qty:salt}} Salz.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}}, pélalas y córtalas en rodajas. Alíñalas con 150 ml de agua caliente con {{qty:stock-cubes}} pastilla de caldo, {{qty:onion}} cebolla picada, {{qty:vinegar}} de vinagre, 2 cucharadas de {{qty:vegetable-oil}} de aceite y la mitad de {{qty:salt}} de sal.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}}, épluchez et tranchez. Assaisonnez avec 150 ml d’eau chaude et {{qty:stock-cubes}} cube de bouillon, {{qty:onion}} oignon haché, {{qty:vinegar}} de vinaigre, 2 c. à soupe de {{qty:vegetable-oil}} d’huile et la moitié de {{qty:salt}} de sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} diced bacon until crisp, about {{time:6}}, and set aside.",
+        "de": "Brate {{qty:bacon}} Speckwürfel in etwa {{time:6}} knusprig und stelle sie beiseite.",
+        "es": "Fríe {{qty:bacon}} de beicon en dados hasta que esté crujiente, unos {{time:6}}, y resérvalo.",
+        "fr": "Faites griller {{qty:bacon}} de lardons environ {{time:6}} et réservez."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Season {{qty:plaice-fillets}} plaice with the remaining salt, dust with {{qty:flour}} flour and fry in {{qty:butter}} butter and the rest of the oil for {{time:3}} per side. Scatter the bacon and {{qty:parsley}} parsley over and serve with {{qty:lemon}} lemon and the potato salad.",
+        "de": "Salze {{qty:plaice-fillets}} Schollenfilets mit dem restlichen Salz, mehliere sie mit {{qty:flour}} Mehl und brate sie in {{qty:butter}} Butter und dem restlichen Öl {{time:3}} pro Seite. Mit Speck und {{qty:parsley}} Petersilie bestreuen und mit {{qty:lemon}} Zitrone und dem Kartoffelsalat servieren.",
+        "es": "Sala {{qty:plaice-fillets}} de platija con el resto de la sal, pásala por {{qty:flour}} de harina y fríela en {{qty:butter}} de mantequilla y el resto del aceite {{time:3}} por lado. Esparce el beicon y {{qty:parsley}} de perejil y sirve con {{qty:lemon}} limón y la ensalada.",
+        "fr": "Salez {{qty:plaice-fillets}} de plie avec le reste du sel, farinez avec {{qty:flour}} de farine et poêlez dans {{qty:butter}} de beurre et le reste de l’huile {{time:3}} par face. Parsemez de lardons et de {{qty:parsley}} de persil et servez avec {{qty:lemon}} citron et la salade."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

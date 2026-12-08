@@ -1,0 +1,108 @@
+{
+  "id": "cod-au-gratin",
+  "title": {
+    "en": "Newfoundland cod au gratin",
+    "de": "Kabeljau-Gratin aus Neufundland",
+    "es": "Bacalao gratinado de Terranova",
+    "fr": "Morue au gratin de Terre-Neuve"
+  },
+  "summary": {
+    "en": "Flaky cod baked in a cheesy cream sauce under buttery crumbs – an Atlantic Canada favourite.",
+    "de": "Zarter Kabeljau in Käse-Rahmsoße unter Butterbröseln – Lieblingsgericht in Atlantik-Kanada.",
+    "es": "Bacalao en salsa cremosa de queso bajo pan rallado con mantequilla, favorito del Canadá atlántico.",
+    "fr": "Morue en sauce crémeuse au fromage sous une chapelure beurrée, favorite du Canada atlantique."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "cod-fillets",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "milk",
+      "qty": 450,
+      "unit": "ml"
+    },
+    {
+      "id": "cheddar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Lay {{qty:cod-fillets}} cod in pieces in a buttered dish. Soften {{qty:onion}} finely chopped onion in 30 g of the {{qty:butter}} butter, stir in {{qty:flour}} flour, whisk in {{qty:milk}} milk and simmer for {{time:5}}. Add 100 g of the {{qty:cheddar}} cheddar, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Lege {{qty:cod-fillets}} Kabeljau in Stücken in eine gebutterte Form. Dünste {{qty:onion}} fein gehackte Zwiebel in 30 g von {{qty:butter}} Butter an, rühre {{qty:flour}} Mehl ein, schlage {{qty:milk}} Milch unter und lass alles {{time:5}} köcheln. Gib 100 g von {{qty:cheddar}} Cheddar, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer dazu.",
+        "es": "Coloca {{qty:cod-fillets}} de bacalao en trozos en una fuente engrasada. Pocha {{qty:onion}} cebolla muy picada en 30 g de {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina, incorpora {{qty:milk}} de leche batiendo y cuece {{time:5}}. Agrega 100 g de {{qty:cheddar}} de cheddar, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Disposez {{qty:cod-fillets}} de cabillaud en morceaux dans un plat beurré. Faites fondre {{qty:onion}} oignon finement haché dans 30 g de {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine, versez {{qty:milk}} de lait en fouettant et laissez cuire {{time:5}}. Ajoutez 100 g de {{qty:cheddar}} de cheddar, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Pour the sauce over the fish, top with {{qty:breadcrumbs}} breadcrumbs mixed with the rest of the butter (melted) and cheese, and bake at {{temp:190}} for {{time:25}}. Serve with {{qty:potatoes}} boiled potatoes and {{qty:frozen-peas}} peas.",
+        "de": "Gieße die Soße über den Fisch, bestreue ihn mit {{qty:breadcrumbs}} Semmelbröseln, gemischt mit der restlichen geschmolzenen Butter und dem restlichen Käse, und backe alles bei {{temp:190}} {{time:25}}. Mit {{qty:potatoes}} Salzkartoffeln und {{qty:frozen-peas}} Erbsen servieren.",
+        "es": "Vierte la salsa sobre el pescado, cubre con {{qty:breadcrumbs}} de pan rallado mezclado con el resto de la mantequilla derretida y del queso y hornea a {{temp:190}} {{time:25}}. Sirve con {{qty:potatoes}} de patatas cocidas y {{qty:frozen-peas}} de guisantes.",
+        "fr": "Nappez le poisson de sauce, parsemez de {{qty:breadcrumbs}} de chapelure mélangée au reste du beurre fondu et du fromage et enfournez à {{temp:190}} {{time:25}}. Servez avec {{qty:potatoes}} de pommes de terre vapeur et {{qty:frozen-peas}} de petits pois."
+      },
+      "timerMin": 25,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

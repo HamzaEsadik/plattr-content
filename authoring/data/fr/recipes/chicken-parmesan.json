@@ -1,0 +1,127 @@
+{
+  "id": "chicken-parmesan",
+  "title": {
+    "en": "Chicken parmesan with spaghetti",
+    "de": "Chicken Parmesan mit Spaghetti",
+    "es": "Pollo a la parmesana con espaguetis",
+    "fr": "Poulet parmesan et spaghettis"
+  },
+  "summary": {
+    "en": "Italian-American breaded chicken baked under tomato sauce and melted mozzarella.",
+    "de": "Italo-amerikanisches paniertes Hähnchen, mit Tomatensoße und Mozzarella überbacken.",
+    "es": "Pollo empanado italoamericano gratinado con salsa de tomate y mozzarella.",
+    "fr": "Poulet pané italo-américain gratiné à la sauce tomate et à la mozzarella."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 50,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "parmesan",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "mozzarella",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "spaghetti",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "basil",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:chicken-breast}} chicken breasts in half horizontally, flatten and season with {{qty:salt}} salt. Coat in {{qty:flour}} flour, {{qty:eggs}} beaten eggs and {{qty:breadcrumbs}} breadcrumbs mixed with half of the {{qty:parmesan}} parmesan, and fry in 4 tbsp of the {{qty:olive-oil}} oil for {{time:3}} per side.",
+        "de": "Halbiere {{qty:chicken-breast}} Hähnchenbrüste waagerecht, klopfe sie flach und salze sie mit {{qty:salt}} Salz. Wende sie in {{qty:flour}} Mehl, {{qty:eggs}} verquirlten Eiern und {{qty:breadcrumbs}} Semmelbröseln, gemischt mit der Hälfte von {{qty:parmesan}} Parmesan, und brate sie in 4 EL von {{qty:olive-oil}} Öl {{time:3}} pro Seite.",
+        "es": "Abre {{qty:chicken-breast}} de pechugas en dos filetes finos, aplánalos y sálalos con {{qty:salt}} de sal. Pásalos por {{qty:flour}} de harina, {{qty:eggs}} huevos batidos y {{qty:breadcrumbs}} de pan rallado mezclado con la mitad de {{qty:parmesan}} de parmesano y fríelos en 4 cucharadas de {{qty:olive-oil}} de aceite {{time:3}} por lado.",
+        "fr": "Coupez {{qty:chicken-breast}} de blancs de poulet en deux dans l’épaisseur, aplatissez et salez avec {{qty:salt}} de sel. Passez-les dans {{qty:flour}} de farine, {{qty:eggs}} œufs battus et {{qty:breadcrumbs}} de chapelure mélangée à la moitié de {{qty:parmesan}} de parmesan et faites-les dorer dans 4 c. à soupe d’{{qty:olive-oil}} d’huile {{time:3}} par face."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:garlic}} garlic in the rest of the oil, add {{qty:tomato-passata}} passata and {{qty:dried-herbs}} oregano and simmer for {{time:10}}. Cook {{qty:spaghetti}} spaghetti.",
+        "de": "Brate {{qty:garlic}} Knoblauch im restlichen Öl an, gib {{qty:tomato-passata}} passierte Tomaten und {{qty:dried-herbs}} Oregano dazu und lass alles {{time:10}} köcheln. Koche {{qty:spaghetti}} Spaghetti.",
+        "es": "Sofríe {{qty:garlic}} ajos en el resto del aceite, añade {{qty:tomato-passata}} de tomate triturado y {{qty:dried-herbs}} de orégano y cuece {{time:10}}. Cuece {{qty:spaghetti}} de espaguetis.",
+        "fr": "Faites revenir {{qty:garlic}} gousses d’ail dans le reste de l’huile, ajoutez {{qty:tomato-passata}} de coulis de tomate et {{qty:dried-herbs}} d’origan et laissez cuire {{time:10}}. Faites cuire {{qty:spaghetti}} de spaghettis."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Lay the chicken in a dish, spoon over some sauce, top with {{qty:mozzarella}} sliced mozzarella and the rest of the parmesan and bake at {{temp:220}} for {{time:12}}. Serve on the spaghetti tossed with the remaining sauce and {{qty:basil}} basil.",
+        "de": "Lege das Hähnchen in eine Form, gib etwas Soße darüber, belege es mit {{qty:mozzarella}} Mozzarellascheiben und dem restlichen Parmesan und backe es bei {{temp:220}} {{time:12}}. Auf den mit der restlichen Soße und {{qty:basil}} Basilikum vermischten Spaghetti servieren.",
+        "es": "Coloca el pollo en una fuente, cúbrelo con algo de salsa, {{qty:mozzarella}} de mozzarella en lonchas y el resto del parmesano y hornea a {{temp:220}} {{time:12}}. Sirve sobre los espaguetis mezclados con el resto de la salsa y {{qty:basil}} de albahaca.",
+        "fr": "Disposez le poulet dans un plat, nappez d’un peu de sauce, couvrez de {{qty:mozzarella}} de mozzarella en tranches et du reste de parmesan et enfournez à {{temp:220}} {{time:12}}. Servez sur les spaghettis mélangés au reste de sauce et à {{qty:basil}} de basilic."
+      },
+      "timerMin": 12,
+      "tempC": 220
+    }
+  ],
+  "version": 1
+}

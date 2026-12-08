@@ -1,0 +1,103 @@
+{
+  "id": "nova-scotia-hodgepodge",
+  "title": {
+    "en": "Nova Scotia hodgepodge",
+    "de": "Hodgepodge (Sommergemüse-Eintopf aus Nova Scotia)",
+    "es": "Hodgepodge (guiso de verduras de verano de Nueva Escocia)",
+    "fr": "Hodgepodge (ragoût de légumes nouveaux de Nouvelle-Écosse)"
+  },
+  "summary": {
+    "en": "Early-summer new potatoes, beans, peas and carrots simmered in butter and cream.",
+    "de": "Frühkartoffeln, Bohnen, Erbsen und Möhren aus dem Frühsommer in Butter und Sahne gegart.",
+    "es": "Patatas nuevas, judías, guisantes y zanahorias de principios de verano cocidos en mantequilla y nata.",
+    "fr": "Pommes de terre nouvelles, haricots, petits pois et carottes de début d’été mijotés au beurre et à la crème."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-beans",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "dill",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 200,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:potatoes}} small new potatoes and {{qty:carrots}} carrots in chunks in salted water for {{time:12}}. Add {{qty:green-beans}} beans and cook 5 minutes, then {{qty:frozen-peas}} peas for 2 more. Drain, keeping a cup of the water.",
+        "de": "Gare {{qty:potatoes}} kleine Frühkartoffeln und {{qty:carrots}} Möhren in Stücken {{time:12}} in Salzwasser. Gib {{qty:green-beans}} Bohnen dazu und gare sie 5 Minuten, dann {{qty:frozen-peas}} Erbsen für 2 weitere. Abgießen und eine Tasse Kochwasser aufheben.",
+        "es": "Cuece {{qty:potatoes}} de patatas nuevas pequeñas y {{qty:carrots}} zanahorias en trozos en agua con sal {{time:12}}. Añade {{qty:green-beans}} de judías y cuece 5 minutos, luego {{qty:frozen-peas}} de guisantes 2 más. Escurre reservando una taza del agua.",
+        "fr": "Faites cuire {{qty:potatoes}} de petites pommes de terre nouvelles et {{qty:carrots}} carottes en morceaux à l’eau salée {{time:12}}. Ajoutez {{qty:green-beans}} de haricots et cuisez 5 minutes, puis {{qty:frozen-peas}} de petits pois 2 minutes. Égouttez en gardant une tasse d’eau."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Return the vegetables to the pot with {{qty:butter}} butter, {{qty:cream}} cream and a splash of the cooking water and simmer for {{time:5}}. Season with {{qty:salt}} salt and {{qty:black-pepper}} pepper, add {{qty:dill}} dill and serve with {{qty:ham}} ham if you like.",
+        "de": "Gib das Gemüse mit {{qty:butter}} Butter, {{qty:cream}} Sahne und einem Schuss Kochwasser zurück in den Topf und lass alles {{time:5}} köcheln. Mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer würzen, {{qty:dill}} Dill dazugeben und nach Belieben mit {{qty:ham}} Schinken servieren.",
+        "es": "Devuelve las verduras a la olla con {{qty:butter}} de mantequilla, {{qty:cream}} de nata y un chorrito del agua y cuece {{time:5}}. Sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta, añade {{qty:dill}} de eneldo y sirve con {{qty:ham}} de jamón si quieres.",
+        "fr": "Remettez les légumes dans la casserole avec {{qty:butter}} de beurre, {{qty:cream}} de crème et un peu d’eau de cuisson et laissez mijoter {{time:5}}. Assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre, ajoutez {{qty:dill}} d’aneth et servez avec {{qty:ham}} de jambon si vous le souhaitez."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

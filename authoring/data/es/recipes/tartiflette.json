@@ -1,0 +1,91 @@
+{
+  "id": "tartiflette",
+  "title": {
+    "en": "Tartiflette",
+    "de": "Tartiflette",
+    "es": "Tartiflette",
+    "fr": "Tartiflette"
+  },
+  "summary": {
+    "en": "Alpine bake of potatoes, bacon, onions and melting Reblochon cheese.",
+    "de": "Alpenländischer Auflauf aus Kartoffeln, Speck, Zwiebeln und geschmolzenem Reblochon.",
+    "es": "Gratinado alpino de patatas, beicon, cebolla y queso reblochon fundido.",
+    "fr": "Gratin savoyard de pommes de terre, lardons, oignons et reblochon fondant."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-wine",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "creme-fraiche",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "reblochon",
+      "qty": 450,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes in their skins for {{time:20}}, peel and slice. Fry {{qty:bacon}} lardons and {{qty:onion}} sliced onions for {{time:8}}, then add {{qty:white-wine}} white wine and let it bubble away.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} mit Schale, pelle sie und schneide sie in Scheiben. Brate {{qty:bacon}} Speckwürfel und {{qty:onion}} Zwiebeln in Streifen {{time:8}} an, gieße {{qty:white-wine}} Weißwein dazu und lass ihn verkochen.",
+        "es": "Cuece {{qty:potatoes}} de patatas con piel {{time:20}}, pélalas y córtalas en rodajas. Sofríe {{qty:bacon}} de beicon y {{qty:onion}} cebollas en juliana {{time:8}}, añade {{qty:white-wine}} de vino blanco y deja que se evapore.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en robe des champs {{time:20}}, épluchez et tranchez. Faites revenir {{qty:bacon}} de lardons et {{qty:onion}} oignons émincés {{time:8}}, ajoutez {{qty:white-wine}} de vin blanc et laissez réduire."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Layer the potatoes with the bacon mixture and {{qty:creme-fraiche}} crème fraîche in a baking dish and season with {{qty:black-pepper}} pepper. Halve {{qty:reblochon}} Reblochon horizontally and lay it rind-up on top. Bake at {{temp:200}} for {{time:25}}. Serve with {{qty:lettuce}} green salad.",
+        "de": "Schichte die Kartoffeln mit der Speckmischung und {{qty:creme-fraiche}} Crème fraîche in eine Auflaufform und würze mit {{qty:black-pepper}} Pfeffer. Halbiere {{qty:reblochon}} Reblochon waagerecht und lege ihn mit der Rinde nach oben darauf. Bei {{temp:200}} {{time:25}} backen. Mit {{qty:lettuce}} grünem Salat servieren.",
+        "es": "Coloca por capas las patatas con la mezcla de beicon y {{qty:creme-fraiche}} de crème fraîche en una fuente y sazona con {{qty:black-pepper}} de pimienta. Corta {{qty:reblochon}} de reblochon por la mitad en horizontal y colócalo con la corteza hacia arriba. Hornea a {{temp:200}} {{time:25}}. Sirve con {{qty:lettuce}} lechuga.",
+        "fr": "Disposez en couches les pommes de terre, les lardons aux oignons et {{qty:creme-fraiche}} de crème fraîche dans un plat et poivrez avec {{qty:black-pepper}} de poivre. Coupez {{qty:reblochon}} de reblochon en deux dans l’épaisseur et posez-le croûte vers le haut. Enfournez à {{temp:200}} {{time:25}}. Servez avec une salade de {{qty:lettuce}} laitue."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,102 @@
+{
+  "id": "migas",
+  "title": {
+    "en": "Migas (fried breadcrumbs with chorizo and peppers)",
+    "de": "Migas (geröstete Brotkrumen mit Chorizo und Paprika)",
+    "es": "Migas extremeñas",
+    "fr": "Migas (miettes de pain frites au chorizo)"
+  },
+  "summary": {
+    "en": "Shepherds’ dish of day-old bread fried with garlic, chorizo, bacon and peppers.",
+    "de": "Hirtengericht aus altbackenem Brot, mit Knoblauch, Chorizo, Speck und Paprika geröstet.",
+    "es": "Plato pastoril de pan duro frito con ajo, chorizo, panceta y pimientos.",
+    "fr": "Plat de bergers: pain rassis frit à l’ail avec chorizo, lard et poivrons."
+  },
+  "slots": [
+    "breakfast",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "baguette",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "bacon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "chorizo",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "grapes",
+      "qty": 200,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:baguette}} day-old bread into small cubes, sprinkle with about 100 ml water and {{qty:salt}} salt, cover with a cloth and leave for {{time:10}}.",
+        "de": "Schneide {{qty:baguette}} altbackenes Brot in kleine Würfel, besprenkle sie mit etwa 100 ml Wasser und {{qty:salt}} Salz, decke sie mit einem Tuch ab und lass sie {{time:10}} ruhen.",
+        "es": "Corta {{qty:baguette}} de pan duro en dados pequeños, humedécelos con unos 100 ml de agua y {{qty:salt}} de sal, tápalos con un paño y deja {{time:10}}.",
+        "fr": "Coupez {{qty:baguette}} de pain rassis en petits dés, humectez-les avec environ 100 ml d’eau et {{qty:salt}} de sel, couvrez d’un torchon et laissez {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:garlic}} whole garlic cloves, {{qty:bacon}} bacon and {{qty:chorizo}} chorizo in {{qty:olive-oil}} olive oil, add {{qty:green-pepper}} pepper strips and cook 5 minutes. Add the bread and {{qty:smoked-paprika}} paprika and fry for {{time:12}}, stirring constantly, until golden and loose. Serve with {{qty:grapes}} grapes or {{qty:eggs}} fried eggs.",
+        "de": "Brate {{qty:garlic}} ganze Knoblauchzehen, {{qty:bacon}} Speck und {{qty:chorizo}} Chorizo in {{qty:olive-oil}} Olivenöl an, gib {{qty:green-pepper}} Paprikastreifen dazu und brate alles 5 Minuten. Füge das Brot und {{qty:smoked-paprika}} Paprikapulver hinzu und röste es unter ständigem Rühren {{time:12}}, bis es goldbraun und locker ist. Mit {{qty:grapes}} Trauben oder {{qty:eggs}} Spiegeleiern servieren.",
+        "es": "Sofríe {{qty:garlic}} dientes de ajo enteros, {{qty:bacon}} de panceta y {{qty:chorizo}} de chorizo en {{qty:olive-oil}} de aceite de oliva, añade {{qty:green-pepper}} pimiento en tiras y cocina 5 minutos. Incorpora el pan y {{qty:smoked-paprika}} de pimentón y fríe {{time:12}} sin dejar de remover hasta que estén doradas y sueltas. Sirve con {{qty:grapes}} de uvas o {{qty:eggs}} huevos fritos.",
+        "fr": "Faites revenir {{qty:garlic}} gousses d’ail entières, {{qty:bacon}} de lard et {{qty:chorizo}} de chorizo dans {{qty:olive-oil}} d’huile d’olive, ajoutez {{qty:green-pepper}} poivron en lanières et cuisez 5 minutes. Ajoutez le pain et {{qty:smoked-paprika}} de paprika et faites frire {{time:12}} en remuant sans cesse jusqu’à ce que les miettes soient dorées. Servez avec {{qty:grapes}} de raisins ou {{qty:eggs}} œufs au plat."
+      },
+      "timerMin": 12
+    }
+  ],
+  "version": 1
+}

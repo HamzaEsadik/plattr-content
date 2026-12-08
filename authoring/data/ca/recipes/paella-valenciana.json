@@ -1,0 +1,114 @@
+{
+  "id": "paella-valenciana",
+  "title": {
+    "en": "Valencian paella",
+    "de": "Paella Valenciana",
+    "es": "Paella valenciana",
+    "fr": "Paella valencienne"
+  },
+  "summary": {
+    "en": "The original paella from Valencia with chicken, green beans, butter beans and saffron.",
+    "de": "Die Original-Paella aus Valencia mit Hähnchen, grünen Bohnen, weißen Bohnen und Safran.",
+    "es": "La paella original de Valencia con pollo, judía verde, garrofón y azafrán.",
+    "fr": "La paella d’origine de Valence: poulet, haricots verts, gros haricots blancs et safran."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "green-beans",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "white-beans",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "saffron",
+      "qty": 0.2,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Heat {{qty:olive-oil}} olive oil in a wide paella pan, season {{qty:chicken-thighs}} chicken pieces with half of the {{qty:salt}} salt and brown for {{time:12}}. Add {{qty:green-beans}} green beans and {{qty:white-beans}} butter beans and fry for 3 minutes.",
+        "de": "Erhitze {{qty:olive-oil}} Olivenöl in einer großen Paellapfanne, würze {{qty:chicken-thighs}} Hähnchenstücke mit der Hälfte von {{qty:salt}} Salz und brate sie {{time:12}} an. Gib {{qty:green-beans}} grüne Bohnen und {{qty:white-beans}} weiße Bohnen dazu und brate sie 3 Minuten mit.",
+        "es": "Calienta {{qty:olive-oil}} de aceite de oliva en una paella, sazona {{qty:chicken-thighs}} de pollo troceado con la mitad de {{qty:salt}} de sal y dóralo {{time:12}}. Añade {{qty:green-beans}} de judía verde y {{qty:white-beans}} de garrofón y sofríe 3 minutos.",
+        "fr": "Chauffez {{qty:olive-oil}} d’huile d’olive dans une grande poêle à paella, salez {{qty:chicken-thighs}} de poulet en morceaux avec la moitié de {{qty:salt}} de sel et faites dorer {{time:12}}. Ajoutez {{qty:green-beans}} de haricots verts et {{qty:white-beans}} de gros haricots blancs et faites revenir 3 minutes."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Add {{qty:tomatoes}} grated tomato and {{qty:smoked-paprika}} paprika and stir for a minute. Pour in 1.2 litres water, add {{qty:saffron}} saffron, {{qty:dried-herbs}} rosemary and the rest of the salt and simmer for {{time:15}}.",
+        "de": "Gib {{qty:tomatoes}} geriebene Tomate und {{qty:smoked-paprika}} Paprikapulver dazu und rühre eine Minute. Gieße 1,2 Liter Wasser an, füge {{qty:saffron}} Safran, {{qty:dried-herbs}} Rosmarin und das restliche Salz hinzu und lass alles {{time:15}} köcheln.",
+        "es": "Añade {{qty:tomatoes}} de tomate rallado y {{qty:smoked-paprika}} de pimentón y remueve un minuto. Vierte 1,2 litros de agua, añade {{qty:saffron}} de azafrán, {{qty:dried-herbs}} de romero y el resto de la sal y cuece {{time:15}}.",
+        "fr": "Ajoutez {{qty:tomatoes}} de tomate râpée et {{qty:smoked-paprika}} de paprika et remuez une minute. Versez 1,2 litre d’eau, ajoutez {{qty:saffron}} de safran, {{qty:dried-herbs}} de romarin et le reste du sel et laissez cuire {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Scatter {{qty:rice}} rice evenly over the pan and do not stir again. Cook on high heat for {{time:8}}, then on low for about 10 minutes until the liquid is absorbed and a light crust forms. Rest for 5 minutes and serve with {{qty:lemon}} lemon wedges.",
+        "de": "Streue {{qty:rice}} Reis gleichmäßig in die Pfanne und rühre danach nicht mehr um. {{time:8}} bei starker Hitze und dann etwa 10 Minuten bei kleiner Hitze garen, bis die Flüssigkeit aufgenommen ist und sich am Boden eine leichte Kruste bildet. 5 Minuten ruhen lassen und mit {{qty:lemon}} Zitronenspalten servieren.",
+        "es": "Reparte {{qty:rice}} de arroz por toda la paella y no vuelvas a remover. Cuece a fuego fuerte {{time:8}} y luego a fuego bajo unos 10 minutos hasta que se absorba el caldo y se forme un ligero socarrat. Deja reposar 5 minutos y sirve con gajos de {{qty:lemon}} limón.",
+        "fr": "Répartissez {{qty:rice}} de riz uniformément et ne remuez plus. Cuisez à feu vif {{time:8}}, puis à feu doux environ 10 minutes jusqu’à absorption et formation d’une légère croûte. Laissez reposer 5 minutes et servez avec des quartiers de {{qty:lemon}} citron."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

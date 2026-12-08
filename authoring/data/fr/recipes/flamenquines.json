@@ -1,0 +1,96 @@
+{
+  "id": "flamenquines",
+  "title": {
+    "en": "Flamenquines (Cordoban ham-stuffed pork rolls)",
+    "de": "Flamenquines (panierte Schweinefleischröllchen mit Schinken)",
+    "es": "Flamenquines cordobeses",
+    "fr": "Flamenquines (roulés de porc au jambon panés)"
+  },
+  "summary": {
+    "en": "Thin pork loin rolled around Serrano ham, breaded and fried until crisp.",
+    "de": "Dünner Schweinelachs mit Serranoschinken gerollt, paniert und knusprig ausgebacken.",
+    "es": "Lomo de cerdo fino enrollado con jamón serrano, empanado y frito.",
+    "fr": "Fines tranches de porc roulées autour de jambon serrano, panées et frites."
+  },
+  "slots": [
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "pork-loin",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Flatten {{qty:pork-loin}} pork steaks thinly between cling film and season lightly with {{qty:salt}} salt. Lay {{qty:serrano-ham}} ham on each and roll up tightly.",
+        "de": "Klopfe {{qty:pork-loin}} Schweinesteaks zwischen Frischhaltefolie dünn und salze sie leicht mit {{qty:salt}} Salz. Belege jedes mit {{qty:serrano-ham}} Schinken und rolle es fest auf.",
+        "es": "Aplana {{qty:pork-loin}} de filetes de lomo entre film hasta dejarlos finos y sálalos ligeramente con {{qty:salt}} de sal. Pon {{qty:serrano-ham}} de jamón sobre cada uno y enróllalos bien.",
+        "fr": "Aplatissez finement {{qty:pork-loin}} de tranches de porc entre deux films et salez légèrement avec {{qty:salt}} de sel. Posez {{qty:serrano-ham}} de jambon sur chacune et roulez serré."
+      }
+    },
+    {
+      "text": {
+        "en": "Coat the rolls in {{qty:flour}} flour, {{qty:eggs}} beaten eggs and {{qty:breadcrumbs}} breadcrumbs and fry in {{qty:vegetable-oil}} hot oil for {{time:6}} until golden. Serve with {{qty:potatoes}} fried potatoes and {{qty:lemon}} lemon.",
+        "de": "Wende die Röllchen in {{qty:flour}} Mehl, {{qty:eggs}} verquirlten Eiern und {{qty:breadcrumbs}} Paniermehl und brate sie in {{qty:vegetable-oil}} heißem Öl {{time:6}} goldbraun. Mit {{qty:potatoes}} Bratkartoffeln und {{qty:lemon}} Zitrone servieren.",
+        "es": "Pasa los rollos por {{qty:flour}} de harina, {{qty:eggs}} huevos batidos y {{qty:breadcrumbs}} de pan rallado y fríelos en {{qty:vegetable-oil}} de aceite caliente {{time:6}} hasta dorarlos. Sirve con {{qty:potatoes}} de patatas fritas y {{qty:lemon}} limón.",
+        "fr": "Passez les roulés dans {{qty:flour}} de farine, {{qty:eggs}} œufs battus et {{qty:breadcrumbs}} de chapelure et faites-les frire dans {{qty:vegetable-oil}} d’huile chaude {{time:6}}. Servez avec {{qty:potatoes}} de pommes de terre sautées et {{qty:lemon}} citron."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

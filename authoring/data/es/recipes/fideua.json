@@ -1,0 +1,117 @@
+{
+  "id": "fideua",
+  "title": {
+    "en": "Fideuà (seafood noodle paella)",
+    "de": "Fideuà (Nudelpaella mit Meeresfrüchten)",
+    "es": "Fideuá",
+    "fr": "Fideuà aux fruits de mer"
+  },
+  "summary": {
+    "en": "Paella’s cousin from Gandia, made with short noodles, prawns and squid; served with aioli.",
+    "de": "Die Paella-Cousine aus Gandia mit kurzen Nudeln, Garnelen und Tintenfisch, dazu Aioli.",
+    "es": "La prima de la paella, de Gandía: fideos con gambas y calamar, servida con alioli.",
+    "fr": "Cousine de la paella, de Gandia: vermicelles, crevettes et encornets, servie avec de l’aïoli."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "prawns",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "squid",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "fideos",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "saffron",
+      "qty": 0.1,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:prawns}} prawns in {{qty:olive-oil}} olive oil for {{time:2}} and set aside. Fry {{qty:squid}} squid rings and 2 of the {{qty:garlic}} garlic cloves for 3 minutes, add {{qty:tomatoes}} grated tomato and {{qty:smoked-paprika}} paprika and cook for 2 more.",
+        "de": "Brate {{qty:prawns}} Garnelen in {{qty:olive-oil}} Olivenöl {{time:2}} an und stelle sie beiseite. Brate {{qty:squid}} Tintenfischringe und 2 von {{qty:garlic}} Knoblauchzehen 3 Minuten, gib {{qty:tomatoes}} geriebene Tomate und {{qty:smoked-paprika}} Paprikapulver dazu und gare alles 2 weitere Minuten.",
+        "es": "Saltea {{qty:prawns}} de gambas en {{qty:olive-oil}} de aceite de oliva {{time:2}} y resérvalas. Sofríe {{qty:squid}} de anillas de calamar y 2 de los {{qty:garlic}} ajos 3 minutos, añade {{qty:tomatoes}} de tomate rallado y {{qty:smoked-paprika}} de pimentón y cocina 2 más.",
+        "fr": "Faites sauter {{qty:prawns}} de crevettes dans {{qty:olive-oil}} d’huile d’olive {{time:2}} et réservez. Faites revenir {{qty:squid}} d’anneaux d’encornet et 2 des {{qty:garlic}} gousses d’ail 3 minutes, ajoutez {{qty:tomatoes}} de tomate râpée et {{qty:smoked-paprika}} de paprika et cuisez 2 minutes de plus."
+      },
+      "timerMin": 2
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:fideos}} noodles to coat them in oil, then add 900 ml boiling water with {{qty:stock-cubes}} fish stock cube, {{qty:saffron}} saffron and {{qty:salt}} salt. Cook without stirring for {{time:10}}, add the prawns on top and cook 3 minutes more until the noodles are dry and curl up.",
+        "de": "Rühre {{qty:fideos}} Nudeln ein, bis sie mit Öl überzogen sind, und gieße 900 ml kochendes Wasser mit {{qty:stock-cubes}} Fischbrühwürfel, {{qty:saffron}} Safran und {{qty:salt}} Salz an. Ohne Rühren {{time:10}} garen, die Garnelen obenauf legen und 3 weitere Minuten garen, bis die Nudeln trocken sind und sich aufstellen.",
+        "es": "Añade {{qty:fideos}} de fideos y remueve para que se impregnen de aceite; vierte 900 ml de agua hirviendo con {{qty:stock-cubes}} pastilla de caldo de pescado, {{qty:saffron}} de azafrán y {{qty:salt}} de sal. Cuece sin remover {{time:10}}, coloca las gambas encima y cocina 3 minutos más hasta que los fideos se sequen y se levanten.",
+        "fr": "Ajoutez {{qty:fideos}} de vermicelles et enrobez-les d’huile, puis versez 900 ml d’eau bouillante avec {{qty:stock-cubes}} cube de fumet de poisson, {{qty:saffron}} de safran et {{qty:salt}} de sel. Cuisez sans remuer {{time:10}}, posez les crevettes dessus et poursuivez 3 minutes jusqu’à ce que les vermicelles soient secs et se redressent."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Stir the remaining garlic, crushed, and a squeeze of {{qty:lemon}} lemon into {{qty:mayonnaise}} mayonnaise for a quick aioli and serve with the fideuà.",
+        "de": "Rühre den restlichen Knoblauch zerdrückt und einen Spritzer {{qty:lemon}} Zitrone in {{qty:mayonnaise}} Mayonnaise für ein schnelles Aioli und serviere es zur Fideuà.",
+        "es": "Mezcla el resto del ajo machacado y unas gotas de {{qty:lemon}} limón con {{qty:mayonnaise}} de mayonesa para un alioli rápido y sírvelo con la fideuá.",
+        "fr": "Mélangez le reste de l’ail écrasé et un filet de {{qty:lemon}} citron à {{qty:mayonnaise}} de mayonnaise pour un aïoli rapide et servez avec la fideuà."
+      }
+    }
+  ],
+  "version": 1
+}

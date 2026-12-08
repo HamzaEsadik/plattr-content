@@ -1,0 +1,87 @@
+{
+  "id": "crepes",
+  "title": {
+    "en": "French crêpes",
+    "de": "Französische Crêpes",
+    "es": "Crepes francesas",
+    "fr": "Crêpes"
+  },
+  "summary": {
+    "en": "Thin sweet crêpes to fill with sugar and lemon, jam or chocolate spread.",
+    "de": "Dünne süße Crêpes mit Zucker und Zitrone, Marmelade oder Schokocreme.",
+    "es": "Crepes finas y dulces para rellenar con azúcar y limón, mermelada o crema de cacao.",
+    "fr": "Crêpes fines à garnir de sucre et citron, de confiture ou de pâte à tartiner."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:flour}} flour, {{qty:eggs}} eggs, 1 tbsp of the {{qty:sugar}} sugar and {{qty:salt}} salt, then gradually add {{qty:milk}} milk until smooth. Stir in 20 g of the {{qty:butter}} butter, melted. Rest for {{time:30}}.",
+        "de": "Verrühre {{qty:flour}} Mehl, {{qty:eggs}} Eier, 1 EL von {{qty:sugar}} Zucker und {{qty:salt}} Salz und gib nach und nach {{qty:milk}} Milch dazu, bis der Teig glatt ist. Rühre 20 g von {{qty:butter}} geschmolzener Butter ein. {{time:30}} ruhen lassen.",
+        "es": "Bate {{qty:flour}} de harina, {{qty:eggs}} huevos, 1 cucharada de {{qty:sugar}} de azúcar y {{qty:salt}} de sal y añade poco a poco {{qty:milk}} de leche hasta obtener una masa lisa. Incorpora 20 g de {{qty:butter}} de mantequilla derretida. Deja reposar {{time:30}}.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:eggs}} œufs, 1 c. à soupe de {{qty:sugar}} de sucre et {{qty:salt}} de sel, puis ajoutez peu à peu {{qty:milk}} de lait jusqu’à obtenir une pâte lisse. Incorporez 20 g de {{qty:butter}} de beurre fondu. Laissez reposer {{time:30}}."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Lightly butter a hot pan, pour in a small ladle of batter and swirl to cover the base. Cook for {{time:1}} per side. Serve sprinkled with the rest of the sugar and a squeeze of {{qty:lemon}} lemon.",
+        "de": "Fette eine heiße Pfanne leicht mit Butter ein, gieße eine kleine Kelle Teig hinein und schwenke sie, bis der Boden bedeckt ist. {{time:1}} pro Seite backen. Mit dem restlichen Zucker und einem Spritzer {{qty:lemon}} Zitrone servieren.",
+        "es": "Unta ligeramente una sartén caliente con mantequilla, vierte un cucharón pequeño de masa y gírala para cubrir el fondo. Cocina {{time:1}} por lado. Sirve con el resto del azúcar y unas gotas de {{qty:lemon}} limón.",
+        "fr": "Beurrez légèrement une poêle chaude, versez une petite louche de pâte et inclinez pour napper le fond. Cuisez {{time:1}} par face. Servez saupoudré du reste de sucre et d’un filet de {{qty:lemon}} citron."
+      },
+      "timerMin": 1
+    }
+  ],
+  "version": 1
+}

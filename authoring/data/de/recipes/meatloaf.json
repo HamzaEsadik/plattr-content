@@ -1,0 +1,133 @@
+{
+  "id": "meatloaf",
+  "title": {
+    "en": "American meatloaf with glaze",
+    "de": "Amerikanischer Hackbraten mit Glasur (Meatloaf)",
+    "es": "Pastel de carne americano glaseado (meatloaf)",
+    "fr": "Pain de viande américain glacé (meatloaf)"
+  },
+  "summary": {
+    "en": "Classic diner meatloaf with a sweet-tangy ketchup glaze and mashed potatoes.",
+    "de": "Klassischer Diner-Hackbraten mit süß-säuerlicher Ketchupglasur und Kartoffelpüree.",
+    "es": "Pastel de carne clásico con glaseado agridulce de kétchup y puré de patata.",
+    "fr": "Pain de viande façon diner, glaçage sucré-acidulé au ketchup et purée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 85,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "mixed-mince",
+      "qty": 900,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ketchup",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "green-beans",
+      "qty": 400,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:mixed-mince}} mince, {{qty:onion}} grated onion, {{qty:eggs}} eggs, {{qty:breadcrumbs}} breadcrumbs soaked in {{qty:milk}} milk, {{qty:worcestershire-sauce}} Worcestershire sauce, 1 tsp of the {{qty:salt}} salt and {{qty:black-pepper}} pepper. Shape into a loaf on a lined tray.",
+        "de": "Vermische {{qty:mixed-mince}} Hackfleisch, {{qty:onion}} geriebene Zwiebel, {{qty:eggs}} Eier, {{qty:breadcrumbs}} in {{qty:milk}} Milch eingeweichte Semmelbrösel, {{qty:worcestershire-sauce}} Worcestershiresauce, 1 TL von {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer. Forme auf einem Blech einen Laib.",
+        "es": "Mezcla {{qty:mixed-mince}} de carne picada, {{qty:onion}} cebolla rallada, {{qty:eggs}} huevos, {{qty:breadcrumbs}} de pan rallado remojado en {{qty:milk}} de leche, {{qty:worcestershire-sauce}} de salsa Worcestershire, 1 cucharadita de {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Forma un pan sobre una bandeja forrada.",
+        "fr": "Mélangez {{qty:mixed-mince}} de viande hachée, {{qty:onion}} oignon râpé, {{qty:eggs}} œufs, {{qty:breadcrumbs}} de chapelure trempée dans {{qty:milk}} de lait, {{qty:worcestershire-sauce}} de sauce Worcestershire, 1 c. à café de {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Formez un pain sur une plaque chemisée."
+      }
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:ketchup}} ketchup, {{qty:brown-sugar}} brown sugar and {{qty:vinegar}} vinegar and spread half over the loaf. Bake at {{temp:180}} for {{time:60}}, adding the rest of the glaze halfway. Rest 10 minutes.",
+        "de": "Verrühre {{qty:ketchup}} Ketchup, {{qty:brown-sugar}} braunen Zucker und {{qty:vinegar}} Essig und bestreiche den Laib mit der Hälfte. Bei {{temp:180}} {{time:60}} backen und nach der Hälfte der Zeit mit dem Rest bestreichen. 10 Minuten ruhen lassen.",
+        "es": "Mezcla {{qty:ketchup}} de kétchup, {{qty:brown-sugar}} de azúcar moreno y {{qty:vinegar}} de vinagre y unta la mitad sobre el pastel. Hornea a {{temp:180}} {{time:60}}, añadiendo el resto del glaseado a mitad de cocción. Deja reposar 10 minutos.",
+        "fr": "Mélangez {{qty:ketchup}} de ketchup, {{qty:brown-sugar}} de cassonade et {{qty:vinegar}} de vinaigre et nappez le pain de la moitié. Enfournez à {{temp:180}} {{time:60}} en ajoutant le reste du glaçage à mi-cuisson. Laissez reposer 10 minutes."
+      },
+      "timerMin": 60,
+      "tempC": 180
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with {{qty:butter}} butter and the remaining salt. Cook {{qty:green-beans}} green beans. Slice the meatloaf and serve.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit {{qty:butter}} Butter und dem restlichen Salz. Gare {{qty:green-beans}} grüne Bohnen. Den Meatloaf aufschneiden und servieren.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con {{qty:butter}} de mantequilla y el resto de la sal. Cuece {{qty:green-beans}} de judías verdes. Corta el pastel y sirve.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec {{qty:butter}} de beurre et le reste du sel. Faites cuire {{qty:green-beans}} de haricots verts. Tranchez le pain de viande et servez."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

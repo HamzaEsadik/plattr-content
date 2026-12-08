@@ -1,0 +1,97 @@
+{
+  "id": "butter-tarts",
+  "title": {
+    "en": "Butter tarts",
+    "de": "Butter Tarts (kanadische Buttertörtchen)",
+    "es": "Butter tarts (tartaletas canadienses de mantequilla)",
+    "fr": "Butter tarts (tartelettes au beurre)"
+  },
+  "summary": {
+    "en": "Canada’s iconic little pastry tarts with a gooey brown sugar, butter and raisin filling.",
+    "de": "Kanadas berühmte kleine Törtchen mit flüssiger Füllung aus braunem Zucker, Butter und Rosinen.",
+    "es": "Las icónicas tartaletas canadienses con relleno meloso de azúcar moreno, mantequilla y pasas.",
+    "fr": "Les célèbres tartelettes canadiennes à la garniture coulante de cassonade, beurre et raisins."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "activeMin": 25,
+  "totalMin": 45,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "shortcrust-pastry",
+      "qty": 460,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "golden-syrup",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.1,
+      "unit": "tsp"
+    },
+    {
+      "id": "raisins",
+      "qty": 60,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut 12 rounds from {{qty:shortcrust-pastry}} pastry and press into a muffin tin. Whisk {{qty:butter}} melted butter, {{qty:brown-sugar}} brown sugar, {{qty:golden-syrup}} syrup, {{qty:eggs}} egg, {{qty:vanilla-extract}} vanilla, {{qty:vinegar}} vinegar and {{qty:salt}} salt.",
+        "de": "Steche aus {{qty:shortcrust-pastry}} Mürbeteig 12 Kreise aus und drücke sie in ein Muffinblech. Verrühre {{qty:butter}} geschmolzene Butter, {{qty:brown-sugar}} braunen Zucker, {{qty:golden-syrup}} Sirup, {{qty:eggs}} Ei, {{qty:vanilla-extract}} Vanille, {{qty:vinegar}} Essig und {{qty:salt}} Salz.",
+        "es": "Corta 12 círculos de {{qty:shortcrust-pastry}} de masa quebrada y colócalos en un molde de magdalenas. Bate {{qty:butter}} de mantequilla derretida, {{qty:brown-sugar}} de azúcar moreno, {{qty:golden-syrup}} de sirope, {{qty:eggs}} huevo, {{qty:vanilla-extract}} de vainilla, {{qty:vinegar}} de vinagre y {{qty:salt}} de sal.",
+        "fr": "Découpez 12 disques dans {{qty:shortcrust-pastry}} de pâte brisée et foncez un moule à muffins. Fouettez {{qty:butter}} de beurre fondu, {{qty:brown-sugar}} de cassonade, {{qty:golden-syrup}} de sirop, {{qty:eggs}} œuf, {{qty:vanilla-extract}} de vanille, {{qty:vinegar}} de vinaigre et {{qty:salt}} de sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Scatter {{qty:raisins}} raisins in the cases, fill two-thirds with the syrup mixture and bake at {{temp:190}} for {{time:15}} until the filling bubbles and the pastry is golden. Cool in the tin.",
+        "de": "Verteile {{qty:raisins}} Rosinen in den Förmchen, fülle sie zu zwei Dritteln mit der Sirupmasse und backe sie bei {{temp:190}} {{time:15}}, bis die Füllung blubbert und der Teig goldbraun ist. Im Blech abkühlen lassen.",
+        "es": "Reparte {{qty:raisins}} de pasas en las tartaletas, rellénalas hasta dos tercios con la mezcla y hornea a {{temp:190}} {{time:15}} hasta que el relleno burbujee y la masa se dore. Deja enfriar en el molde.",
+        "fr": "Répartissez {{qty:raisins}} de raisins secs dans les fonds, remplissez aux deux tiers de garniture et enfournez à {{temp:190}} {{time:15}} jusqu’à ce que la garniture bouillonne. Laissez refroidir dans le moule."
+      },
+      "timerMin": 15,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

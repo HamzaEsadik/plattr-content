@@ -1,0 +1,101 @@
+{
+  "id": "pea-and-mint-soup",
+  "title": {
+    "en": "Pea and mint soup",
+    "de": "Erbsen-Minz-Suppe",
+    "es": "Sopa de guisantes y menta",
+    "fr": "Soupe de petits pois à la menthe"
+  },
+  "summary": {
+    "en": "Bright green, quick soup of peas and fresh mint – ready in 20 minutes.",
+    "de": "Leuchtend grüne, schnelle Suppe aus Erbsen und frischer Minze – in 20 Minuten fertig.",
+    "es": "Sopa rápida y muy verde de guisantes y menta fresca, lista en 20 minutos.",
+    "fr": "Soupe express bien verte aux petits pois et à la menthe fraîche, prête en 20 minutes."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable",
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "mint",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "creme-fraiche",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in {{qty:butter}} butter, add {{qty:potatoes}} diced potato and 900 ml water with {{qty:stock-cubes}} stock cubes and simmer for {{time:10}}.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in {{qty:butter}} Butter an, gib {{qty:potatoes}} gewürfelte Kartoffel und 900 ml Wasser mit {{qty:stock-cubes}} Brühwürfeln dazu und lass alles {{time:10}} köcheln.",
+        "es": "Pocha {{qty:onion}} cebolla picada en {{qty:butter}} de mantequilla, añade {{qty:potatoes}} de patata en dados y 900 ml de agua con {{qty:stock-cubes}} pastillas de caldo y cuece {{time:10}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans {{qty:butter}} de beurre, ajoutez {{qty:potatoes}} de pomme de terre en dés et 900 ml d’eau avec {{qty:stock-cubes}} cubes de bouillon et laissez cuire {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:frozen-peas}} peas and cook for {{time:4}}. Add the leaves of {{qty:mint}} mint and blend until smooth. Season with {{qty:salt}} salt and serve with a swirl of {{qty:creme-fraiche}} crème fraîche and {{qty:wholegrain-bread}} bread.",
+        "de": "Gib {{qty:frozen-peas}} Erbsen dazu und gare sie {{time:4}}. Füge die Blätter von {{qty:mint}} Minze hinzu und püriere alles fein. Mit {{qty:salt}} Salz abschmecken und mit einem Klecks {{qty:creme-fraiche}} Crème fraîche und {{qty:wholegrain-bread}} Brot servieren.",
+        "es": "Añade {{qty:frozen-peas}} de guisantes y cuece {{time:4}}. Agrega las hojas de {{qty:mint}} de menta y tritura hasta que quede fina. Sazona con {{qty:salt}} de sal y sirve con un toque de {{qty:creme-fraiche}} de crème fraîche y {{qty:wholegrain-bread}} rebanadas de pan.",
+        "fr": "Ajoutez {{qty:frozen-peas}} de petits pois et cuisez {{time:4}}. Ajoutez les feuilles de {{qty:mint}} de menthe et mixez finement. Salez avec {{qty:salt}} de sel et servez avec une cuillerée de {{qty:creme-fraiche}} de crème fraîche et {{qty:wholegrain-bread}} tranches de pain."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

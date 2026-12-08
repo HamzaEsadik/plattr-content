@@ -1,0 +1,109 @@
+{
+  "id": "moules-marinieres",
+  "title": {
+    "en": "Moules marinières with fries",
+    "de": "Moules marinières mit Pommes",
+    "es": "Mejillones a la marinera con patatas fritas",
+    "fr": "Moules marinières et frites"
+  },
+  "summary": {
+    "en": "Mussels steamed in white wine with shallots, garlic and parsley.",
+    "de": "In Weißwein gedämpfte Miesmuscheln mit Schalotten, Knoblauch und Petersilie.",
+    "es": "Mejillones al vapor con vino blanco, chalota, ajo y perejil.",
+    "fr": "Moules cuites au vin blanc, échalotes, ail et persil."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "frozen-fries",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "mussels",
+      "qty": 2000,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-wine",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bake {{qty:frozen-fries}} fries at {{temp:220}} for {{time:25}}. Scrub {{qty:mussels}} mussels and pull off the beards; throw away any that stay open when tapped.",
+        "de": "Backe {{qty:frozen-fries}} Pommes bei {{temp:220}} {{time:25}}. Bürste {{qty:mussels}} Muscheln ab und entferne die Bärte; offene Muscheln, die sich beim Klopfen nicht schließen, wegwerfen.",
+        "es": "Hornea {{qty:frozen-fries}} de patatas a {{temp:220}} {{time:25}}. Limpia {{qty:mussels}} de mejillones y quítales las barbas; desecha los que sigan abiertos al golpearlos.",
+        "fr": "Faites cuire {{qty:frozen-fries}} de frites à {{temp:220}} {{time:25}}. Grattez {{qty:mussels}} de moules et ébarbez-les; jetez celles qui restent ouvertes quand on les tapote."
+      },
+      "timerMin": 25,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} finely chopped shallots or onions and {{qty:garlic}} garlic in {{qty:butter}} butter in a large pot. Add {{qty:white-wine}} white wine, {{qty:dried-herbs}} thyme and the mussels, cover and steam over high heat for {{time:6}}, shaking the pot, until they open.",
+        "de": "Dünste {{qty:onion}} fein gehackte Schalotten oder Zwiebeln und {{qty:garlic}} Knoblauch in {{qty:butter}} Butter in einem großen Topf an. Gib {{qty:white-wine}} Weißwein, {{qty:dried-herbs}} Thymian und die Muscheln dazu, decke den Topf zu und gare sie bei starker Hitze {{time:6}}, bis sie sich öffnen; dabei den Topf rütteln.",
+        "es": "Pocha {{qty:onion}} chalotas o cebollas muy picadas y {{qty:garlic}} ajos en {{qty:butter}} de mantequilla en una olla grande. Añade {{qty:white-wine}} de vino blanco, {{qty:dried-herbs}} de tomillo y los mejillones, tapa y cuece a fuego fuerte {{time:6}}, sacudiendo la olla, hasta que se abran.",
+        "fr": "Faites fondre {{qty:onion}} échalotes ou oignons finement hachés et {{qty:garlic}} gousses d’ail dans {{qty:butter}} de beurre dans un grand faitout. Ajoutez {{qty:white-wine}} de vin blanc, {{qty:dried-herbs}} de thym et les moules, couvrez et faites cuire à feu vif {{time:6}} en secouant, jusqu’à ce qu’elles s’ouvrent."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Discard any closed mussels. Stir {{qty:cream}} cream, {{qty:parsley}} chopped parsley and {{qty:black-pepper}} pepper into the juices and serve with the fries.",
+        "de": "Wirf geschlossene Muscheln weg. Rühre {{qty:cream}} Sahne, {{qty:parsley}} gehackte Petersilie und {{qty:black-pepper}} Pfeffer in den Sud und serviere die Muscheln mit den Pommes.",
+        "es": "Desecha los mejillones cerrados. Añade al jugo {{qty:cream}} de nata, {{qty:parsley}} de perejil picado y {{qty:black-pepper}} de pimienta y sirve con las patatas.",
+        "fr": "Jetez les moules restées fermées. Ajoutez au jus {{qty:cream}} de crème, {{qty:parsley}} de persil haché et {{qty:black-pepper}} de poivre et servez avec les frites."
+      }
+    }
+  ],
+  "version": 1
+}

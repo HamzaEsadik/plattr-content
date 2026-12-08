@@ -1,0 +1,98 @@
+{
+  "id": "merluza-en-salsa-verde",
+  "title": {
+    "en": "Hake in green sauce",
+    "de": "Seehecht in grüner Soße",
+    "es": "Merluza en salsa verde",
+    "fr": "Merlu sauce verte"
+  },
+  "summary": {
+    "en": "Basque hake in a garlic, parsley and white wine sauce.",
+    "de": "Baskischer Seehecht in Knoblauch-Petersilien-Weißweinsoße.",
+    "es": "Merluza a la vasca con ajo, perejil y vino blanco.",
+    "fr": "Merlu à la basque, sauce à l’ail, au persil et au vin blanc."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "white-wine",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "hake-fillets",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes. Gently fry {{qty:garlic}} sliced garlic in {{qty:olive-oil}} olive oil without browning. Stir in {{qty:flour}} flour, then {{qty:white-wine}} white wine and 250 ml water with {{qty:stock-cubes}} fish stock cube.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln. Brate {{qty:garlic}} Knoblauch in Scheiben in {{qty:olive-oil}} Olivenöl sanft an, ohne dass er bräunt. Rühre {{qty:flour}} Mehl ein und gieße {{qty:white-wine}} Weißwein und 250 ml Wasser mit {{qty:stock-cubes}} Fischbrühwürfel an.",
+        "es": "Cuece {{qty:potatoes}} de patatas. Dora suavemente {{qty:garlic}} ajos laminados en {{qty:olive-oil}} de aceite de oliva sin que se tuesten. Añade {{qty:flour}} de harina y luego {{qty:white-wine}} de vino blanco y 250 ml de agua con {{qty:stock-cubes}} pastilla de caldo de pescado.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre. Faites suer {{qty:garlic}} gousses d’ail émincées dans {{qty:olive-oil}} d’huile d’olive sans coloration. Ajoutez {{qty:flour}} de farine, puis {{qty:white-wine}} de vin blanc et 250 ml d’eau avec {{qty:stock-cubes}} cube de fumet de poisson."
+      }
+    },
+    {
+      "text": {
+        "en": "Season {{qty:hake-fillets}} hake with {{qty:salt}} salt and lay it in the sauce with {{qty:frozen-peas}} peas. Cook for {{time:8}}, gently shaking the pan so the sauce thickens. Stir in plenty of {{qty:parsley}} chopped parsley and serve with the potatoes.",
+        "de": "Würze {{qty:hake-fillets}} Seehecht mit {{qty:salt}} Salz und lege ihn mit {{qty:frozen-peas}} Erbsen in die Soße. {{time:8}} garen und die Pfanne dabei sanft schwenken, damit die Soße bindet. Reichlich {{qty:parsley}} gehackte Petersilie unterrühren und mit den Kartoffeln servieren.",
+        "es": "Sala {{qty:hake-fillets}} de merluza con {{qty:salt}} de sal y colócala en la salsa con {{qty:frozen-peas}} de guisantes. Cocina {{time:8}} moviendo la cazuela suavemente para que ligue la salsa. Añade abundante {{qty:parsley}} de perejil picado y sirve con las patatas.",
+        "fr": "Salez {{qty:hake-fillets}} de merlu avec {{qty:salt}} de sel et posez-le dans la sauce avec {{qty:frozen-peas}} de petits pois. Faites cuire {{time:8}} en remuant doucement la sauteuse pour lier la sauce. Ajoutez beaucoup de {{qty:parsley}} de persil haché et servez avec les pommes de terre."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

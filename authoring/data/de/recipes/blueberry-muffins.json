@@ -1,0 +1,104 @@
+{
+  "id": "blueberry-muffins",
+  "title": {
+    "en": "Blueberry muffins",
+    "de": "Blaubeer-Muffins",
+    "es": "Magdalenas de arándanos (muffins)",
+    "fr": "Muffins aux myrtilles"
+  },
+  "summary": {
+    "en": "Tender, domed muffins bursting with blueberries and a sugary top.",
+    "de": "Lockere, hohe Muffins voller Heidelbeeren mit Zuckerkruste.",
+    "es": "Muffins tiernos y altos llenos de arándanos con costra de azúcar.",
+    "fr": "Muffins moelleux et bombés, pleins de myrtilles, dessus sucré."
+  },
+  "slots": [
+    "breakfast",
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 12,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 280,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 160,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 180,
+      "unit": "ml"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 90,
+      "unit": "ml"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "blueberries",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, 140 g of the {{qty:sugar}} sugar, {{qty:baking-powder}} baking powder and {{qty:salt}} salt. Whisk {{qty:eggs}} eggs, {{qty:milk}} milk, {{qty:vegetable-oil}} oil, {{qty:vanilla-extract}} vanilla and the zest of {{qty:lemon}} lemon, pour into the dry mix and stir just until combined. Fold in {{qty:blueberries}} blueberries.",
+        "de": "Vermische {{qty:flour}} Mehl, 140 g von {{qty:sugar}} Zucker, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz. Verquirle {{qty:eggs}} Eier, {{qty:milk}} Milch, {{qty:vegetable-oil}} Öl, {{qty:vanilla-extract}} Vanille und die Schale von {{qty:lemon}} Zitrone, gieße alles zu den trockenen Zutaten und rühre nur kurz um. Hebe {{qty:blueberries}} Heidelbeeren unter.",
+        "es": "Mezcla {{qty:flour}} de harina, 140 g de {{qty:sugar}} de azúcar, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal. Bate {{qty:eggs}} huevos, {{qty:milk}} de leche, {{qty:vegetable-oil}} de aceite, {{qty:vanilla-extract}} de vainilla y la ralladura de {{qty:lemon}} limón, viértelo sobre los secos y mezcla lo justo. Incorpora {{qty:blueberries}} de arándanos.",
+        "fr": "Mélangez {{qty:flour}} de farine, 140 g de {{qty:sugar}} de sucre, {{qty:baking-powder}} de levure et {{qty:salt}} de sel. Fouettez {{qty:eggs}} œufs, {{qty:milk}} de lait, {{qty:vegetable-oil}} d’huile, {{qty:vanilla-extract}} de vanille et le zeste de {{qty:lemon}} citron, versez sur les ingrédients secs et mélangez juste assez. Incorporez {{qty:blueberries}} de myrtilles."
+      }
+    },
+    {
+      "text": {
+        "en": "Divide between 12 muffin cases, sprinkle with the remaining sugar and bake at {{temp:200}} for {{time:20}} until risen and golden.",
+        "de": "Verteile den Teig auf 12 Muffinförmchen, bestreue ihn mit dem restlichen Zucker und backe die Muffins bei {{temp:200}} {{time:20}}, bis sie aufgegangen und goldbraun sind.",
+        "es": "Reparte en 12 cápsulas, espolvorea el resto del azúcar y hornea a {{temp:200}} {{time:20}} hasta que suban y se doren.",
+        "fr": "Répartissez dans 12 caissettes, saupoudrez du reste de sucre et enfournez à {{temp:200}} {{time:20}}."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

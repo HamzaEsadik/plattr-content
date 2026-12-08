@@ -1,0 +1,89 @@
+{
+  "id": "reuben-sandwich",
+  "title": {
+    "en": "Reuben sandwich",
+    "de": "Reuben-Sandwich",
+    "es": "Sándwich Reuben",
+    "fr": "Sandwich Reuben"
+  },
+  "summary": {
+    "en": "Grilled rye with corned beef or pastrami, sauerkraut, Swiss cheese and Russian dressing.",
+    "de": "Geröstetes Roggenbrot mit Pastrami, Sauerkraut, Emmentaler und Russian Dressing.",
+    "es": "Pan de centeno a la plancha con pastrami, chucrut, queso suizo y salsa rusa.",
+    "fr": "Pain de seigle grillé, pastrami, choucroute, emmental et sauce russe."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "mayonnaise",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ketchup",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "gherkins",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rye-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "pastrami",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sauerkraut",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "emmental",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:mayonnaise}} mayonnaise, {{qty:ketchup}} ketchup and {{qty:gherkins}} finely chopped gherkin for Russian dressing. Spread on {{qty:rye-bread}} rye bread and layer with {{qty:pastrami}} pastrami, {{qty:sauerkraut}} drained sauerkraut and {{qty:emmental}} cheese.",
+        "de": "Verrühre {{qty:mayonnaise}} Mayonnaise, {{qty:ketchup}} Ketchup und {{qty:gherkins}} fein gehackte Gewürzgurke zu Russian Dressing. Bestreiche {{qty:rye-bread}} Scheiben Roggenbrot damit und belege sie mit {{qty:pastrami}} Pastrami, {{qty:sauerkraut}} abgetropftem Sauerkraut und {{qty:emmental}} Käse.",
+        "es": "Mezcla {{qty:mayonnaise}} de mayonesa, {{qty:ketchup}} de kétchup y {{qty:gherkins}} pepinillo muy picado para la salsa rusa. Unta {{qty:rye-bread}} rebanadas de pan de centeno y monta con {{qty:pastrami}} de pastrami, {{qty:sauerkraut}} de chucrut escurrido y {{qty:emmental}} de queso.",
+        "fr": "Mélangez {{qty:mayonnaise}} de mayonnaise, {{qty:ketchup}} de ketchup et {{qty:gherkins}} cornichon finement haché pour la sauce russe. Tartinez {{qty:rye-bread}} tranches de pain de seigle et garnissez de {{qty:pastrami}} de pastrami, {{qty:sauerkraut}} de choucroute égouttée et {{qty:emmental}} de fromage."
+      }
+    },
+    {
+      "text": {
+        "en": "Butter the outsides with {{qty:butter}} butter and cook in a pan over medium heat for {{time:4}} per side, pressing down, until crisp and the cheese melts.",
+        "de": "Bestreiche die Außenseiten mit {{qty:butter}} Butter und brate die Sandwiches bei mittlerer Hitze {{time:4}} pro Seite unter Andrücken, bis sie knusprig sind und der Käse schmilzt.",
+        "es": "Unta el exterior con {{qty:butter}} de mantequilla y dóralos en una sartén a fuego medio {{time:4}} por lado, presionando, hasta que estén crujientes y el queso se funda.",
+        "fr": "Beurrez l’extérieur avec {{qty:butter}} de beurre et faites dorer à la poêle à feu moyen {{time:4}} par face en pressant, jusqu’à ce que le fromage fonde."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

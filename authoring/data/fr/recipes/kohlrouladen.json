@@ -1,0 +1,138 @@
+{
+  "id": "kohlrouladen",
+  "title": {
+    "en": "Cabbage rolls",
+    "de": "Kohlrouladen",
+    "es": "Rollitos de col rellenos",
+    "fr": "Chou farci en roulades"
+  },
+  "summary": {
+    "en": "Cabbage leaves wrapped around seasoned mince and braised in a creamy sauce.",
+    "de": "Weißkohlblätter mit würzigem Hackfleisch gefüllt und in sahniger Soße geschmort.",
+    "es": "Hojas de col rellenas de carne picada sazonada y guisadas en salsa cremosa.",
+    "fr": "Feuilles de chou roulées autour d’une farce de viande, braisées dans une sauce crémeuse."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 40,
+  "totalMin": 100,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "white-cabbage",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "bread-rolls",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "caraway",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut the core out of {{qty:white-cabbage}} cabbage and blanch the whole head in boiling salted water for {{time:10}}, peeling off 12 large leaves as they soften. Cut out the thick ribs.",
+        "de": "Schneide den Strunk aus {{qty:white-cabbage}} Weißkohl und blanchiere den Kopf {{time:10}} in kochendem Salzwasser; löse dabei 12 große Blätter ab, sobald sie weich sind. Schneide die dicken Rippen flach.",
+        "es": "Quita el troncho a {{qty:white-cabbage}} de col y escáldala entera en agua hirviendo con sal {{time:10}}, separando 12 hojas grandes a medida que se ablanden. Recorta los nervios gruesos.",
+        "fr": "Évidez le trognon de {{qty:white-cabbage}} de chou et blanchissez-le entier à l’eau bouillante salée {{time:10}} en détachant 12 grandes feuilles à mesure qu’elles ramollissent. Amincissez les grosses côtes."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:mixed-mince}} mince with {{qty:bread-rolls}} soaked and squeezed bread roll, 1 chopped onion, {{qty:eggs}} egg, {{qty:salt}} salt, {{qty:black-pepper}} pepper and {{qty:caraway}} caraway. Wrap portions in two overlapping leaves and tie with string.",
+        "de": "Vermenge {{qty:mixed-mince}} Hackfleisch mit {{qty:bread-rolls}} eingeweichtem, ausgedrücktem Brötchen, 1 gewürfelten Zwiebel, {{qty:eggs}} Ei, {{qty:salt}} Salz, {{qty:black-pepper}} Pfeffer und {{qty:caraway}} Kümmel. Wickle Portionen in je zwei Blätter und binde sie mit Küchengarn.",
+        "es": "Mezcla {{qty:mixed-mince}} de carne picada con {{qty:bread-rolls}} panecillo remojado y escurrido, 1 cebolla picada, {{qty:eggs}} huevo, {{qty:salt}} de sal, {{qty:black-pepper}} de pimienta y {{qty:caraway}} de alcaravea. Envuelve porciones en dos hojas superpuestas y átalas con hilo.",
+        "fr": "Mélangez {{qty:mixed-mince}} de viande hachée avec {{qty:bread-rolls}} petit pain trempé et essoré, 1 oignon haché, {{qty:eggs}} œuf, {{qty:salt}} de sel, {{qty:black-pepper}} de poivre et {{qty:caraway}} de carvi. Enveloppez des portions dans deux feuilles et ficelez."
+      }
+    },
+    {
+      "text": {
+        "en": "Brown the rolls with {{qty:bacon}} diced bacon in {{qty:vegetable-oil}} oil for {{time:8}}. Add the remaining {{qty:onion}} onion, {{qty:tomato-paste}} tomato purée, 400 ml water and {{qty:stock-cubes}} stock cube. Cover and braise for {{time:50}}. Boil {{qty:potatoes}} potatoes meanwhile.",
+        "de": "Brate die Rouladen mit {{qty:bacon}} Speckwürfeln in {{qty:vegetable-oil}} Öl {{time:8}} rundherum an. Gib die restliche {{qty:onion}} Zwiebel, {{qty:tomato-paste}} Tomatenmark, 400 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu und schmore alles zugedeckt {{time:50}}. Koche währenddessen {{qty:potatoes}} Kartoffeln.",
+        "es": "Dora los rollitos con {{qty:bacon}} de beicon en dados en {{qty:vegetable-oil}} de aceite {{time:8}}. Añade el resto de la {{qty:onion}} cebolla, {{qty:tomato-paste}} de concentrado, 400 ml de agua y {{qty:stock-cubes}} pastilla de caldo. Tapa y guisa {{time:50}}. Mientras, cuece {{qty:potatoes}} de patatas.",
+        "fr": "Faites dorer les roulades avec {{qty:bacon}} de lardons dans {{qty:vegetable-oil}} d’huile {{time:8}}. Ajoutez le reste de l’{{qty:onion}} oignon, {{qty:tomato-paste}} de concentré, 400 ml d’eau et {{qty:stock-cubes}} cube de bouillon. Couvrez et braisez {{time:50}}. Faites cuire {{qty:potatoes}} de pommes de terre pendant ce temps."
+      },
+      "timerMin": 50
+    },
+    {
+      "text": {
+        "en": "Stir {{qty:cream}} cream into the sauce and serve the cabbage rolls with the potatoes.",
+        "de": "Rühre {{qty:cream}} Sahne in die Soße und serviere die Kohlrouladen mit den Kartoffeln.",
+        "es": "Añade {{qty:cream}} de nata a la salsa y sirve los rollitos con las patatas.",
+        "fr": "Incorporez {{qty:cream}} de crème à la sauce et servez les roulades avec les pommes de terre."
+      }
+    }
+  ],
+  "version": 1
+}

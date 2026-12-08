@@ -1,0 +1,91 @@
+{
+  "id": "grands-peres-erable",
+  "title": {
+    "en": "Grands-pères (dumplings in maple syrup)",
+    "de": "Grands-pères (Klößchen in Ahornsirup)",
+    "es": "Grands-pères (buñuelos en sirope de arce)",
+    "fr": "Grands-pères au sirop d’érable"
+  },
+  "summary": {
+    "en": "Québec dessert of soft dumplings poached in bubbling maple syrup.",
+    "de": "Dessert aus Québec: weiche Klößchen, in sprudelndem Ahornsirup gegart.",
+    "es": "Postre de Quebec de bolitas de masa tiernas cocidas en sirope de arce.",
+    "fr": "Dessert québécois: grands-pères moelleux pochés dans le sirop d’érable bouillonnant."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "maple-syrup",
+      "qty": 375,
+      "unit": "ml"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 180,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:maple-syrup}} maple syrup and 250 ml water to a simmer in a wide pan.",
+        "de": "Bringe {{qty:maple-syrup}} Ahornsirup und 250 ml Wasser in einem breiten Topf zum Sieden.",
+        "es": "Lleva a ebullición suave {{qty:maple-syrup}} de sirope de arce y 250 ml de agua en una cazuela ancha.",
+        "fr": "Portez à frémissement {{qty:maple-syrup}} de sirop d’érable et 250 ml d’eau dans une sauteuse large."
+      }
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:baking-powder}} baking powder, {{qty:sugar}} sugar and {{qty:salt}} salt, rub in {{qty:butter}} butter and stir in {{qty:milk}} milk. Drop 12 spoonfuls into the syrup, cover and simmer for {{time:15}} without lifting the lid. Serve with the syrup and a little {{qty:cream}} cream.",
+        "de": "Vermische {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, {{qty:sugar}} Zucker und {{qty:salt}} Salz, verreibe {{qty:butter}} Butter darin und rühre {{qty:milk}} Milch ein. Setze 12 Löffel Teig in den Sirup und gare sie zugedeckt {{time:15}}, ohne den Deckel zu heben. Mit dem Sirup und etwas {{qty:cream}} Sahne servieren.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, {{qty:sugar}} de azúcar y {{qty:salt}} de sal, frota con {{qty:butter}} de mantequilla e incorpora {{qty:milk}} de leche. Deja caer 12 cucharadas en el sirope, tapa y cuece {{time:15}} sin destapar. Sirve con el sirope y un poco de {{qty:cream}} de nata.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:baking-powder}} de levure, {{qty:sugar}} de sucre et {{qty:salt}} de sel, sablez avec {{qty:butter}} de beurre et ajoutez {{qty:milk}} de lait. Déposez 12 cuillerées dans le sirop, couvrez et cuisez {{time:15}} sans soulever le couvercle. Servez avec le sirop et un peu de {{qty:cream}} de crème."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

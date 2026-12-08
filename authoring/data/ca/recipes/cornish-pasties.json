@@ -1,0 +1,108 @@
+{
+  "id": "cornish-pasties",
+  "title": {
+    "en": "Cornish pasties",
+    "de": "Cornish Pasties (Teigtaschen aus Cornwall)",
+    "es": "Empanadillas de Cornualles (Cornish pasties)",
+    "fr": "Cornish pasties (chaussons de Cornouailles)"
+  },
+  "summary": {
+    "en": "Crimped pastry pockets filled with beef, potato, swede and onion.",
+    "de": "Gefaltete Teigtaschen mit Rindfleisch, Kartoffel, Steckrübe und Zwiebel.",
+    "es": "Empanadas de masa rellenas de ternera, patata, colinabo y cebolla.",
+    "fr": "Chaussons de pâte garnis de bœuf, pomme de terre, rutabaga et oignon."
+  },
+  "slots": [
+    "lunch",
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 40,
+  "totalMin": 100,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 450,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "rump-steak",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "swede",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Rub {{qty:butter}} cold butter into {{qty:flour}} flour with 1 tsp of the {{qty:salt}} salt, add about 150 ml cold water and bring together into a dough. Chill for {{time:30}}.",
+        "de": "Verreibe {{qty:butter}} kalte Butter mit {{qty:flour}} Mehl und 1 TL von {{qty:salt}} Salz, gib etwa 150 ml kaltes Wasser dazu und verknete alles zu einem Teig. {{time:30}} kalt stellen.",
+        "es": "Mezcla {{qty:butter}} de mantequilla fría con {{qty:flour}} de harina y 1 cucharadita de {{qty:salt}} de sal frotando con los dedos, añade unos 150 ml de agua fría y forma una masa. Refrigera {{time:30}}.",
+        "fr": "Sablez {{qty:butter}} de beurre froid avec {{qty:flour}} de farine et 1 c. à café de {{qty:salt}} de sel, ajoutez environ 150 ml d’eau froide et formez une pâte. Réfrigérez {{time:30}}."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Dice {{qty:rump-steak}} beef, {{qty:potatoes}} potatoes and {{qty:swede}} swede small, chop {{qty:onion}} onion and season with the remaining salt and {{qty:black-pepper}} pepper. Roll the pastry into 4 circles, pile the filling on one half, fold over and crimp the edges.",
+        "de": "Schneide {{qty:rump-steak}} Rindfleisch, {{qty:potatoes}} Kartoffeln und {{qty:swede}} Steckrübe in kleine Würfel, hacke {{qty:onion}} Zwiebel und würze alles mit dem restlichen Salz und {{qty:black-pepper}} Pfeffer. Rolle den Teig zu 4 Kreisen aus, verteile die Füllung auf je einer Hälfte, klappe sie zu und drücke die Ränder wellenförmig fest.",
+        "es": "Corta en daditos {{qty:rump-steak}} de ternera, {{qty:potatoes}} de patatas y {{qty:swede}} de colinabo, pica {{qty:onion}} cebolla y sazona con el resto de la sal y {{qty:black-pepper}} de pimienta. Estira la masa en 4 círculos, coloca el relleno en una mitad, dobla y repulga los bordes.",
+        "fr": "Coupez en petits dés {{qty:rump-steak}} de bœuf, {{qty:potatoes}} de pommes de terre et {{qty:swede}} de rutabaga, hachez {{qty:onion}} oignon et assaisonnez avec le reste du sel et {{qty:black-pepper}} de poivre. Étalez la pâte en 4 disques, garnissez une moitié, repliez et pincez les bords."
+      }
+    },
+    {
+      "text": {
+        "en": "Brush with {{qty:eggs}} beaten egg and bake at {{temp:200}} for 15 minutes, then at 170 °C for {{time:35}} more until golden.",
+        "de": "Bestreiche sie mit {{qty:eggs}} verquirltem Ei und backe sie 15 Minuten bei {{temp:200}}, dann bei 170 °C weitere {{time:35}} goldbraun.",
+        "es": "Pinta con {{qty:eggs}} huevo batido y hornea a {{temp:200}} 15 minutos y luego a 170 °C {{time:35}} más hasta que se doren.",
+        "fr": "Dorez avec {{qty:eggs}} œuf battu et enfournez à {{temp:200}} 15 minutes, puis à 170 °C encore {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

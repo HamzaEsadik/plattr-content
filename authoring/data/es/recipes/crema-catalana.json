@@ -1,0 +1,79 @@
+{
+  "id": "crema-catalana",
+  "title": {
+    "en": "Crema catalana",
+    "de": "Crema catalana (katalanische Creme)",
+    "es": "Crema catalana",
+    "fr": "Crème catalane"
+  },
+  "summary": {
+    "en": "Catalan custard scented with lemon and cinnamon under a burnt sugar crust.",
+    "de": "Katalanische Creme mit Zitrone und Zimt unter karamellisierter Zuckerkruste.",
+    "es": "Crema catalana aromatizada con limón y canela y costra de azúcar quemado.",
+    "fr": "Crème parfumée au citron et à la cannelle sous une croûte de sucre brûlé."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 140,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "milk",
+      "qty": 750,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "cornflour",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Heat {{qty:milk}} milk with the peel of {{qty:lemon}} lemon and {{qty:cinnamon}} cinnamon and infuse for {{time:10}}. Whisk the yolks of {{qty:eggs}} eggs with 100 g of the {{qty:sugar}} sugar and {{qty:cornflour}} cornflour, strain in the milk and cook, stirring, until thick – do not boil.",
+        "de": "Erhitze {{qty:milk}} Milch mit der Schale von {{qty:lemon}} Zitrone und {{qty:cinnamon}} Zimt und lass sie {{time:10}} ziehen. Verquirle die Eigelbe von {{qty:eggs}} Eiern mit 100 g von {{qty:sugar}} Zucker und {{qty:cornflour}} Stärke, gieße die Milch durch ein Sieb dazu und rühre alles bei mittlerer Hitze, bis es dick wird – nicht kochen.",
+        "es": "Calienta {{qty:milk}} de leche con la piel de {{qty:lemon}} limón y {{qty:cinnamon}} de canela e infusiona {{time:10}}. Bate las yemas de {{qty:eggs}} huevos con 100 g de {{qty:sugar}} de azúcar y {{qty:cornflour}} de maicena, añade la leche colada y cuece sin dejar de remover hasta que espese, sin hervir.",
+        "fr": "Chauffez {{qty:milk}} de lait avec le zeste de {{qty:lemon}} citron et {{qty:cinnamon}} de cannelle et laissez infuser {{time:10}}. Fouettez les jaunes de {{qty:eggs}} œufs avec 100 g de {{qty:sugar}} de sucre et {{qty:cornflour}} de fécule, versez le lait filtré et faites épaissir en remuant, sans bouillir."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Pour into shallow dishes and chill for at least {{time:120}}. Just before serving sprinkle with the remaining sugar and caramelise with a kitchen torch.",
+        "de": "Fülle die Creme in flache Schälchen und stelle sie mindestens {{time:120}} kalt. Kurz vor dem Servieren mit dem restlichen Zucker bestreuen und mit einem Gasbrenner karamellisieren.",
+        "es": "Reparte en cazuelitas planas y enfría al menos {{time:120}}. Justo antes de servir espolvorea el resto del azúcar y quémalo con un soplete.",
+        "fr": "Versez dans des plats peu profonds et réfrigérez au moins {{time:120}}. Juste avant de servir, saupoudrez du reste de sucre et caramélisez au chalumeau."
+      },
+      "timerMin": 120
+    }
+  ],
+  "version": 1
+}

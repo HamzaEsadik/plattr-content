@@ -1,0 +1,97 @@
+{
+  "id": "bubble-and-squeak",
+  "title": {
+    "en": "Bubble and squeak",
+    "de": "Bubble and Squeak (Kartoffel-Kohl-Bratling)",
+    "es": "Bubble and squeak (tortita de patata y col)",
+    "fr": "Bubble and squeak (galette pommes de terre-chou)"
+  },
+  "summary": {
+    "en": "Leftover mash and greens fried into a crisp cake, served with a fried egg.",
+    "de": "Reste von Püree und Kohl, knusprig gebraten und mit Spiegelei serviert.",
+    "es": "Puré y verduras sobrantes fritos en una tortita crujiente, con huevo frito.",
+    "fr": "Restes de purée et de chou poêlés en galette croustillante, servie avec un œuf au plat."
+  },
+  "slots": [
+    "breakfast",
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "bacon",
+      "qty": 120,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash roughly (or use leftovers). Shred {{qty:white-cabbage}} cabbage (or Brussels sprouts) and cook in {{qty:butter}} butter with {{qty:onion}} sliced onion for {{time:8}}. Mix with the mash, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie grob (oder nimm Reste). Schneide {{qty:white-cabbage}} Kohl (oder Rosenkohl) in Streifen und gare ihn in {{qty:butter}} Butter mit {{qty:onion}} Zwiebel in Streifen {{time:8}}. Mit dem Püree, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer vermengen.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y aplástalas (o usa sobras). Corta {{qty:white-cabbage}} de col (o coles de Bruselas) en tiras y rehógala en {{qty:butter}} de mantequilla con {{qty:onion}} cebolla en juliana {{time:8}}. Mezcla con el puré, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les grossièrement (ou utilisez des restes). Émincez {{qty:white-cabbage}} de chou (ou de choux de Bruxelles) et faites-le revenir dans {{qty:butter}} de beurre avec {{qty:onion}} oignon émincé {{time:8}}. Mélangez avec la purée, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Press into a hot pan with {{qty:vegetable-oil}} oil and fry for {{time:8}} until a crust forms, turning in pieces now and then. Serve with {{qty:eggs}} fried eggs and {{qty:bacon}} bacon if you like.",
+        "de": "Drücke die Masse in eine heiße Pfanne mit {{qty:vegetable-oil}} Öl und brate sie {{time:8}}, bis sich eine Kruste bildet; dabei ab und zu stückweise wenden. Mit {{qty:eggs}} Spiegeleiern und nach Belieben {{qty:bacon}} Bacon servieren.",
+        "es": "Presiona la mezcla en una sartén caliente con {{qty:vegetable-oil}} de aceite y fríela {{time:8}} hasta que se forme costra, dándole la vuelta a trozos de vez en cuando. Sirve con {{qty:eggs}} huevos fritos y {{qty:bacon}} de beicon si quieres.",
+        "fr": "Tassez le mélange dans une poêle chaude avec {{qty:vegetable-oil}} d’huile et faites cuire {{time:8}} jusqu’à formation d’une croûte, en retournant par morceaux. Servez avec {{qty:eggs}} œufs au plat et {{qty:bacon}} de bacon si vous le souhaitez."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

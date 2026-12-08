@@ -1,0 +1,106 @@
+{
+  "id": "cretons",
+  "title": {
+    "en": "Cretons (Québec pork spread) on toast",
+    "de": "Cretons (Schweinefleischaufstrich aus Québec) auf Toast",
+    "es": "Cretons (paté de cerdo de Quebec) con tostadas",
+    "fr": "Cretons sur rôties"
+  },
+  "summary": {
+    "en": "Spiced pork spread with onion, cinnamon and cloves – a traditional Québec breakfast on toast.",
+    "de": "Gewürzter Schweinefleischaufstrich mit Zwiebel, Zimt und Nelken – traditionelles Frühstück aus Québec.",
+    "es": "Paté especiado de cerdo con cebolla, canela y clavo, desayuno tradicional de Quebec sobre tostadas.",
+    "fr": "Tartinade de porc épicée à l’oignon, cannelle et clou, petit-déjeuner traditionnel québécois sur rôties."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 15,
+  "totalMin": 300,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "leftoverDays": 5,
+  "ingredients": [
+    {
+      "id": "mixed-mince",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cloves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Put {{qty:mixed-mince}} pork mince, {{qty:onion}} finely chopped onion, {{qty:garlic}} garlic, {{qty:milk}} milk, {{qty:cinnamon}} cinnamon, {{qty:cloves}} ground cloves, {{qty:salt}} salt and {{qty:black-pepper}} pepper in a pan and simmer gently for {{time:60}}, stirring often, until most of the liquid has gone.",
+        "de": "Gib {{qty:mixed-mince}} Schweinehack, {{qty:onion}} fein gehackte Zwiebel, {{qty:garlic}} Knoblauch, {{qty:milk}} Milch, {{qty:cinnamon}} Zimt, {{qty:cloves}} gemahlene Nelken, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer in einen Topf und lass alles unter häufigem Rühren {{time:60}} sanft köcheln, bis die Flüssigkeit fast verkocht ist.",
+        "es": "Pon en una cazuela {{qty:mixed-mince}} de carne picada de cerdo, {{qty:onion}} cebolla muy picada, {{qty:garlic}} ajo, {{qty:milk}} de leche, {{qty:cinnamon}} de canela, {{qty:cloves}} clavos molidos, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y cuece suavemente {{time:60}}, removiendo a menudo, hasta que casi no quede líquido.",
+        "fr": "Mettez dans une casserole {{qty:mixed-mince}} de porc haché, {{qty:onion}} oignon finement haché, {{qty:garlic}} gousse d’ail, {{qty:milk}} de lait, {{qty:cinnamon}} de cannelle, {{qty:cloves}} clous de girofle moulus, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et laissez mijoter doucement {{time:60}} en remuant souvent, jusqu’à ce que le liquide soit presque évaporé."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:breadcrumbs}} breadcrumbs, pack into a dish and chill for at least {{time:240}}. Spread on {{qty:wholegrain-bread}} toast with {{qty:mustard}} mustard.",
+        "de": "Rühre {{qty:breadcrumbs}} Semmelbrösel ein, fülle die Masse in eine Schale und lass sie mindestens {{time:240}} im Kühlschrank fest werden. Auf {{qty:wholegrain-bread}} Toast mit {{qty:mustard}} Senf streichen.",
+        "es": "Añade {{qty:breadcrumbs}} de pan rallado, pasa a un recipiente y enfría al menos {{time:240}}. Úntalo en {{qty:wholegrain-bread}} tostadas con {{qty:mustard}} de mostaza.",
+        "fr": "Ajoutez {{qty:breadcrumbs}} de chapelure, tassez dans un plat et réfrigérez au moins {{time:240}}. Tartinez sur {{qty:wholegrain-bread}} rôties avec {{qty:mustard}} de moutarde."
+      },
+      "timerMin": 240
+    }
+  ],
+  "version": 1
+}

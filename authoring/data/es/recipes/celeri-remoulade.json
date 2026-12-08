@@ -1,0 +1,92 @@
+{
+  "id": "celeri-remoulade",
+  "title": {
+    "en": "Celeriac rémoulade",
+    "de": "Sellerie-Rémoulade",
+    "es": "Remoulade de apionabo",
+    "fr": "Céleri rémoulade"
+  },
+  "summary": {
+    "en": "Crunchy shredded celeriac in a mustardy mayonnaise – a French bistro starter.",
+    "de": "Knackiger geraspelter Knollensellerie in Senfmayonnaise – Bistro-Vorspeise.",
+    "es": "Apionabo rallado crujiente en mayonesa con mostaza, entrante de bistró.",
+    "fr": "Céleri-rave râpé croquant à la mayonnaise moutardée, entrée de bistrot."
+  },
+  "slots": [
+    "lunch",
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "celeriac",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "ham",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Peel {{qty:celeriac}} celeriac and grate coarsely or cut into fine matchsticks. Toss at once with the juice of {{qty:lemon}} lemon and {{qty:salt}} salt.",
+        "de": "Schäle {{qty:celeriac}} Knollensellerie und raspele ihn grob oder schneide ihn in feine Stifte. Sofort mit dem Saft von {{qty:lemon}} Zitrone und {{qty:salt}} Salz mischen.",
+        "es": "Pela {{qty:celeriac}} de apionabo y rállalo grueso o córtalo en bastoncitos finos. Mézclalo enseguida con el zumo de {{qty:lemon}} limón y {{qty:salt}} de sal.",
+        "fr": "Épluchez {{qty:celeriac}} de céleri-rave et râpez-le grossièrement ou en fine julienne. Mélangez aussitôt avec le jus de {{qty:lemon}} citron et {{qty:salt}} de sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:mayonnaise}} mayonnaise, {{qty:mustard}} mustard and {{qty:black-pepper}} pepper, sprinkle with {{qty:parsley}} parsley and serve with {{qty:ham}} ham and {{qty:wholegrain-bread}} bread.",
+        "de": "Rühre {{qty:mayonnaise}} Mayonnaise, {{qty:mustard}} Senf und {{qty:black-pepper}} Pfeffer unter, bestreue alles mit {{qty:parsley}} Petersilie und serviere es mit {{qty:ham}} Schinken und {{qty:wholegrain-bread}} Scheiben Brot.",
+        "es": "Incorpora {{qty:mayonnaise}} de mayonesa, {{qty:mustard}} de mostaza y {{qty:black-pepper}} de pimienta, espolvorea {{qty:parsley}} de perejil y sirve con {{qty:ham}} de jamón y {{qty:wholegrain-bread}} rebanadas de pan.",
+        "fr": "Incorporez {{qty:mayonnaise}} de mayonnaise, {{qty:mustard}} de moutarde et {{qty:black-pepper}} de poivre, parsemez de {{qty:parsley}} de persil et servez avec {{qty:ham}} de jambon et {{qty:wholegrain-bread}} tranches de pain."
+      }
+    }
+  ],
+  "version": 1
+}

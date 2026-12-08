@@ -1,0 +1,94 @@
+{
+  "id": "sopa-de-ajo",
+  "title": {
+    "en": "Castilian garlic soup",
+    "de": "Kastilische Knoblauchsuppe",
+    "es": "Sopa castellana de ajo",
+    "fr": "Soupe castillane à l’ail"
+  },
+  "summary": {
+    "en": "Warming bread soup with garlic, paprika, ham and a poached egg.",
+    "de": "Wärmende Brotsuppe mit Knoblauch, Paprika, Schinken und pochiertem Ei.",
+    "es": "Sopa de pan reconfortante con ajo, pimentón, jamón y huevo escalfado.",
+    "fr": "Soupe de pain réconfortante à l’ail, au paprika et au jambon, avec un œuf poché."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:garlic}} sliced garlic and {{qty:serrano-ham}} diced ham in {{qty:olive-oil}} olive oil until the garlic is golden. Add {{qty:baguette}} day-old bread in thin slices and toast for 3 minutes. Off the heat stir in {{qty:smoked-paprika}} paprika.",
+        "de": "Brate {{qty:garlic}} Knoblauch in Scheiben und {{qty:serrano-ham}} gewürfelten Schinken in {{qty:olive-oil}} Olivenöl an, bis der Knoblauch goldgelb ist. Gib {{qty:baguette}} altbackenes Brot in dünnen Scheiben dazu und röste es 3 Minuten. Vom Herd nehmen und {{qty:smoked-paprika}} Paprikapulver einrühren.",
+        "es": "Dora {{qty:garlic}} ajos laminados y {{qty:serrano-ham}} de jamón en taquitos en {{qty:olive-oil}} de aceite de oliva. Añade {{qty:baguette}} de pan del día anterior en rebanadas finas y tuéstalo 3 minutos. Fuera del fuego, añade {{qty:smoked-paprika}} de pimentón.",
+        "fr": "Faites dorer {{qty:garlic}} gousses d’ail émincées et {{qty:serrano-ham}} de jambon en dés dans {{qty:olive-oil}} d’huile d’olive. Ajoutez {{qty:baguette}} de pain rassis en fines tranches et faites griller 3 minutes. Hors du feu, ajoutez {{qty:smoked-paprika}} de paprika."
+      }
+    },
+    {
+      "text": {
+        "en": "Pour in 1.2 litres water with {{qty:stock-cubes}} stock cubes and simmer for {{time:10}}. Crack in {{qty:eggs}} eggs and poach for {{time:3}}. Season with {{qty:salt}} salt and sprinkle with {{qty:parsley}} parsley.",
+        "de": "Gieße 1,2 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln an und lass alles {{time:10}} köcheln. Schlage {{qty:eggs}} Eier hinein und lass sie {{time:3}} pochieren. Mit {{qty:salt}} Salz abschmecken und mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Vierte 1,2 litros de agua con {{qty:stock-cubes}} pastillas de caldo y cuece {{time:10}}. Casca {{qty:eggs}} huevos en la sopa y escálfalos {{time:3}}. Sazona con {{qty:salt}} de sal y espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Versez 1,2 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et laissez cuire {{time:10}}. Cassez {{qty:eggs}} œufs dans la soupe et pochez-les {{time:3}}. Salez avec {{qty:salt}} de sel et parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

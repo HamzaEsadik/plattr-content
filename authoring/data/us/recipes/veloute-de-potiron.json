@@ -1,0 +1,105 @@
+{
+  "id": "veloute-de-potiron",
+  "title": {
+    "en": "Pumpkin velouté",
+    "de": "Kürbis-Velouté",
+    "es": "Crema de calabaza",
+    "fr": "Velouté de potiron"
+  },
+  "summary": {
+    "en": "Silky French pumpkin soup with a swirl of crème fraîche.",
+    "de": "Samtige französische Kürbissuppe mit einem Klecks Crème fraîche.",
+    "es": "Crema de calabaza francesa muy suave con un toque de crème fraîche.",
+    "fr": "Velouté de potiron onctueux avec une touche de crème fraîche."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable",
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "pumpkin",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "creme-fraiche",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in {{qty:butter}} butter. Add {{qty:pumpkin}} pumpkin and {{qty:potatoes}} potatoes in chunks, 800 ml water and {{qty:stock-cubes}} stock cubes and simmer for {{time:25}}.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in {{qty:butter}} Butter an. Gib {{qty:pumpkin}} Kürbis und {{qty:potatoes}} Kartoffeln in Stücken, 800 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu und lass alles {{time:25}} köcheln.",
+        "es": "Pocha {{qty:onion}} cebolla picada en {{qty:butter}} de mantequilla. Añade {{qty:pumpkin}} de calabaza y {{qty:potatoes}} de patatas en trozos, 800 ml de agua y {{qty:stock-cubes}} pastillas de caldo y cuece {{time:25}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans {{qty:butter}} de beurre. Ajoutez {{qty:pumpkin}} de potiron et {{qty:potatoes}} de pommes de terre en morceaux, 800 ml d’eau et {{qty:stock-cubes}} cubes de bouillon et laissez cuire {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Blend until very smooth with {{qty:milk}} milk, season with {{qty:nutmeg}} nutmeg and {{qty:salt}} salt and serve with a spoonful of {{qty:creme-fraiche}} crème fraîche and {{qty:wholegrain-bread}} bread.",
+        "de": "Püriere die Suppe mit {{qty:milk}} Milch ganz fein, würze sie mit {{qty:nutmeg}} Muskat und {{qty:salt}} Salz und serviere sie mit einem Löffel {{qty:creme-fraiche}} Crème fraîche und {{qty:wholegrain-bread}} Scheiben Brot.",
+        "es": "Tritura con {{qty:milk}} de leche hasta que quede muy fina, sazona con {{qty:nutmeg}} de nuez moscada y {{qty:salt}} de sal y sirve con una cucharada de {{qty:creme-fraiche}} de crème fraîche y {{qty:wholegrain-bread}} rebanadas de pan.",
+        "fr": "Mixez finement avec {{qty:milk}} de lait, assaisonnez avec {{qty:nutmeg}} de muscade et {{qty:salt}} de sel et servez avec une cuillerée de {{qty:creme-fraiche}} de crème fraîche et {{qty:wholegrain-bread}} tranches de pain."
+      }
+    }
+  ],
+  "version": 1
+}

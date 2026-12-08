@@ -1,0 +1,86 @@
+{
+  "id": "arme-ritter",
+  "title": {
+    "en": "Poor knights (German French toast)",
+    "de": "Arme Ritter",
+    "es": "Caballeros pobres (torrijas alemanas)",
+    "fr": "Pauvres chevaliers (pain perdu allemand)"
+  },
+  "summary": {
+    "en": "Day-old bread soaked in egg and milk, fried in butter and dusted with cinnamon sugar.",
+    "de": "Altbackenes Brot in Eiermilch getaucht, in Butter gebraten und mit Zimtzucker bestreut.",
+    "es": "Pan del día anterior empapado en huevo y leche, frito en mantequilla con azúcar y canela.",
+    "fr": "Pain rassis trempé dans le lait et l’œuf, poêlé au beurre et saupoudré de sucre à la cannelle."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "sugar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sandwich-bread",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "apple-sauce",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with {{qty:milk}} milk and 1 tbsp of the {{qty:sugar}} sugar. Mix the rest of the sugar with {{qty:cinnamon}} cinnamon.",
+        "de": "Verquirle {{qty:eggs}} Eier mit {{qty:milk}} Milch und 1 EL von {{qty:sugar}} Zucker. Mische den restlichen Zucker mit {{qty:cinnamon}} Zimt.",
+        "es": "Bate {{qty:eggs}} huevos con {{qty:milk}} de leche y 1 cucharada de {{qty:sugar}} de azúcar. Mezcla el resto del azúcar con {{qty:cinnamon}} de canela.",
+        "fr": "Battez {{qty:eggs}} œufs avec {{qty:milk}} de lait et 1 c. à soupe de {{qty:sugar}} de sucre. Mélangez le reste du sucre avec {{qty:cinnamon}} de cannelle."
+      }
+    },
+    {
+      "text": {
+        "en": "Soak {{qty:sandwich-bread}} slices of day-old bread briefly in the egg milk and fry in {{qty:butter}} butter for {{time:3}} per side until golden. Sprinkle with cinnamon sugar and serve with {{qty:apple-sauce}} apple sauce.",
+        "de": "Tauche {{qty:sandwich-bread}} Scheiben altbackenes Brot kurz in die Eiermilch und brate sie in {{qty:butter}} Butter {{time:3}} pro Seite goldbraun. Mit Zimtzucker bestreuen und mit {{qty:apple-sauce}} Apfelmus servieren.",
+        "es": "Empapa brevemente {{qty:sandwich-bread}} rebanadas de pan del día anterior en la mezcla y fríelas en {{qty:butter}} de mantequilla {{time:3}} por lado hasta dorarlas. Espolvorea azúcar con canela y sirve con {{qty:apple-sauce}} de compota.",
+        "fr": "Trempez brièvement {{qty:sandwich-bread}} tranches de pain rassis dans le mélange et faites-les dorer dans {{qty:butter}} de beurre {{time:3}} par face. Saupoudrez de sucre à la cannelle et servez avec {{qty:apple-sauce}} de compote."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

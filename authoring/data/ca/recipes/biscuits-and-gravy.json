@@ -1,0 +1,91 @@
+{
+  "id": "biscuits-and-gravy",
+  "title": {
+    "en": "Biscuits and sausage gravy",
+    "de": "Biscuits mit Würstchensoße (Biscuits and Gravy)",
+    "es": "Biscuits con salsa de salchicha",
+    "fr": "Biscuits et sauce à la saucisse"
+  },
+  "summary": {
+    "en": "Southern breakfast of flaky buttermilk biscuits smothered in peppery sausage gravy.",
+    "de": "Südstaaten-Frühstück: blättrige Buttermilch-Biscuits mit pfeffriger Wurstsoße.",
+    "es": "Desayuno sureño de biscuits de buttermilk con salsa de salchicha a la pimienta.",
+    "fr": "Petit-déjeuner du Sud: biscuits feuilletés au babeurre nappés de sauce poivrée à la saucisse."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 40,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 280,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 90,
+      "unit": "g"
+    },
+    {
+      "id": "buttermilk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "pork-sausages",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix 250 g of the {{qty:flour}} flour with {{qty:baking-powder}} baking powder and half of the {{qty:salt}} salt, rub in {{qty:butter}} cold butter and stir in {{qty:buttermilk}} buttermilk. Pat out 2.5 cm thick, cut 8 rounds and bake at {{temp:220}} for {{time:14}}.",
+        "de": "Vermische 250 g von {{qty:flour}} Mehl mit {{qty:baking-powder}} Backpulver und der Hälfte von {{qty:salt}} Salz, verreibe {{qty:butter}} kalte Butter darin und rühre {{qty:buttermilk}} Buttermilch ein. 2,5 cm dick ausdrücken, 8 Kreise ausstechen und bei {{temp:220}} {{time:14}} backen.",
+        "es": "Mezcla 250 g de {{qty:flour}} de harina con {{qty:baking-powder}} de levadura química y la mitad de {{qty:salt}} de sal, frota con {{qty:butter}} de mantequilla fría e incorpora {{qty:buttermilk}} de buttermilk. Extiende a 2,5 cm, corta 8 círculos y hornea a {{temp:220}} {{time:14}}.",
+        "fr": "Mélangez 250 g de {{qty:flour}} de farine avec {{qty:baking-powder}} de levure et la moitié de {{qty:salt}} de sel, sablez avec {{qty:butter}} de beurre froid et ajoutez {{qty:buttermilk}} de babeurre. Abaissez sur 2,5 cm, découpez 8 disques et enfournez à {{temp:220}} {{time:14}}."
+      },
+      "timerMin": 14,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:pork-sausages}} sausage meat, crumbled, for {{time:6}}. Sprinkle in the remaining flour, cook 1 minute, then whisk in {{qty:milk}} milk and simmer for {{time:5}} until thick. Season with the rest of the salt and plenty of {{qty:black-pepper}} pepper. Split the biscuits and spoon the gravy over.",
+        "de": "Brate das Brät aus {{qty:pork-sausages}} Würsten zerbröselt {{time:6}} an. Bestäube es mit dem restlichen Mehl, schwitze es 1 Minute an, schlage {{qty:milk}} Milch unter und lass alles {{time:5}} dick einkochen. Mit dem restlichen Salz und reichlich {{qty:black-pepper}} Pfeffer würzen. Die Biscuits aufschneiden und mit der Soße übergießen.",
+        "es": "Sofríe la carne de {{qty:pork-sausages}} salchichas desmenuzada {{time:6}}. Espolvorea el resto de la harina, cocina 1 minuto, añade {{qty:milk}} de leche batiendo y cuece {{time:5}} hasta que espese. Sazona con el resto de la sal y abundante {{qty:black-pepper}} de pimienta. Abre los biscuits y cúbrelos con la salsa.",
+        "fr": "Faites revenir la chair de {{qty:pork-sausages}} saucisses émiettée {{time:6}}. Saupoudrez du reste de farine, cuisez 1 minute, versez {{qty:milk}} de lait en fouettant et laissez épaissir {{time:5}}. Assaisonnez avec le reste du sel et beaucoup de {{qty:black-pepper}} de poivre. Ouvrez les biscuits et nappez de sauce."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

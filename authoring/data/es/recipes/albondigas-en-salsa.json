@@ -1,0 +1,120 @@
+{
+  "id": "albondigas-en-salsa",
+  "title": {
+    "en": "Spanish meatballs in tomato sauce",
+    "de": "Albóndigas in Tomatensoße",
+    "es": "Albóndigas en salsa",
+    "fr": "Boulettes à l’espagnole, sauce tomate"
+  },
+  "summary": {
+    "en": "Tender pork and beef meatballs simmered in a garlicky tomato and white wine sauce.",
+    "de": "Zarte Hackbällchen aus Schwein und Rind in Knoblauch-Tomaten-Weißwein-Soße.",
+    "es": "Albóndigas tiernas de cerdo y ternera en salsa de tomate con ajo y vino blanco.",
+    "fr": "Boulettes tendres de porc et bœuf mijotées dans une sauce tomate à l’ail et au vin blanc."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 55,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly",
+    "freezable",
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "bread-rolls",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-wine",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:bread-rolls}} bread in {{qty:milk}} milk and mix with {{qty:mixed-mince}} mince, {{qty:eggs}} egg, 1 of the {{qty:garlic}} garlic cloves (minced), {{qty:parsley}} parsley and {{qty:salt}} salt. Roll into 24 balls, dust with {{qty:flour}} flour and brown in {{qty:olive-oil}} olive oil for {{time:8}}.",
+        "de": "Weiche {{qty:bread-rolls}} Brötchen in {{qty:milk}} Milch ein und vermische es mit {{qty:mixed-mince}} Hackfleisch, {{qty:eggs}} Ei, 1 von {{qty:garlic}} Knoblauchzehen (gehackt), {{qty:parsley}} Petersilie und {{qty:salt}} Salz. Forme 24 Bällchen, wende sie in {{qty:flour}} Mehl und brate sie in {{qty:olive-oil}} Olivenöl {{time:8}} an.",
+        "es": "Remoja {{qty:bread-rolls}} panecillo en {{qty:milk}} de leche y mézclalo con {{qty:mixed-mince}} de carne picada, {{qty:eggs}} huevo, 1 de los {{qty:garlic}} ajos picado, {{qty:parsley}} de perejil y {{qty:salt}} de sal. Forma 24 bolas, enharínalas con {{qty:flour}} de harina y dóralas en {{qty:olive-oil}} de aceite de oliva {{time:8}}.",
+        "fr": "Trempez {{qty:bread-rolls}} petit pain dans {{qty:milk}} de lait et mélangez avec {{qty:mixed-mince}} de viande hachée, {{qty:eggs}} œuf, 1 des {{qty:garlic}} gousses d’ail hachée, {{qty:parsley}} de persil et {{qty:salt}} de sel. Formez 24 boulettes, farinez-les avec {{qty:flour}} de farine et dorez-les dans {{qty:olive-oil}} d’huile d’olive {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "In the same pan soften {{qty:onion}} chopped onion and the remaining garlic, add {{qty:white-wine}} white wine and {{qty:tomato-passata}} passata with 150 ml water. Return the meatballs and simmer for {{time:20}}. Serve with {{qty:potatoes}} fried or boiled potatoes.",
+        "de": "Dünste in derselben Pfanne {{qty:onion}} gewürfelte Zwiebel und den restlichen Knoblauch an, gieße {{qty:white-wine}} Weißwein und {{qty:tomato-passata}} passierte Tomaten mit 150 ml Wasser an. Gib die Bällchen zurück und lass sie {{time:20}} köcheln. Mit {{qty:potatoes}} Brat- oder Salzkartoffeln servieren.",
+        "es": "En la misma sartén pocha {{qty:onion}} cebolla picada y el resto del ajo, añade {{qty:white-wine}} de vino blanco y {{qty:tomato-passata}} de tomate triturado con 150 ml de agua. Devuelve las albóndigas y cuece {{time:20}}. Sirve con {{qty:potatoes}} de patatas fritas o cocidas.",
+        "fr": "Dans la même poêle, faites fondre {{qty:onion}} oignon haché et le reste de l’ail, ajoutez {{qty:white-wine}} de vin blanc et {{qty:tomato-passata}} de coulis de tomate avec 150 ml d’eau. Remettez les boulettes et laissez mijoter {{time:20}}. Servez avec {{qty:potatoes}} de pommes de terre sautées ou vapeur."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,127 @@
+{
+  "id": "cocido-madrileno",
+  "title": {
+    "en": "Cocido madrileño (Madrid chickpea stew)",
+    "de": "Cocido madrileño (Madrider Kichererbseneintopf)",
+    "es": "Cocido madrileño",
+    "fr": "Cocido madrilène"
+  },
+  "summary": {
+    "en": "Madrid’s great stew: noodle soup first, then chickpeas, meats, chorizo and vegetables.",
+    "de": "Madrids großer Eintopf: zuerst Nudelsuppe, dann Kichererbsen, Fleisch, Chorizo und Gemüse.",
+    "es": "El gran cocido de Madrid: primero la sopa de fideos y después garbanzos, carnes, chorizo y verduras.",
+    "fr": "Le grand pot-au-feu madrilène: d’abord la soupe aux vermicelles, puis pois chiches, viandes, chorizo et légumes."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 180,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "chicken-legs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "pork-belly",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "chorizo",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "black-pudding",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "fideos",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Put {{qty:beef-roast}} beef, {{qty:chicken-legs}} chicken legs and {{qty:pork-belly}} pork belly in a large pot with 3 litres water and {{qty:salt}} salt. Bring to the boil, skim and simmer for {{time:120}}.",
+        "de": "Gib {{qty:beef-roast}} Rindfleisch, {{qty:chicken-legs}} Hähnchenkeulen und {{qty:pork-belly}} Schweinebauch mit 3 Litern Wasser und {{qty:salt}} Salz in einen großen Topf. Aufkochen, abschäumen und {{time:120}} köcheln lassen.",
+        "es": "Pon {{qty:beef-roast}} de morcillo, {{qty:chicken-legs}} muslos de pollo y {{qty:pork-belly}} de panceta en una olla grande con 3 litros de agua y {{qty:salt}} de sal. Lleva a ebullición, espuma y cuece {{time:120}}.",
+        "fr": "Mettez {{qty:beef-roast}} de bœuf, {{qty:chicken-legs}} cuisses de poulet et {{qty:pork-belly}} de poitrine de porc dans un grand faitout avec 3 litres d’eau et {{qty:salt}} de sel. Portez à ébullition, écumez et laissez frémir {{time:120}}."
+      },
+      "timerMin": 120
+    },
+    {
+      "text": {
+        "en": "Add {{qty:chickpeas}} chickpeas, {{qty:carrots}} carrots, {{qty:potatoes}} potatoes and {{qty:chorizo}} chorizo and cook for {{time:30}}. Separately boil {{qty:white-cabbage}} cabbage with {{qty:black-pudding}} black pudding for {{time:20}}, then fry the cabbage with {{qty:garlic}} garlic in {{qty:olive-oil}} olive oil.",
+        "de": "Gib {{qty:chickpeas}} Kichererbsen, {{qty:carrots}} Möhren, {{qty:potatoes}} Kartoffeln und {{qty:chorizo}} Chorizo dazu und gare alles {{time:30}}. Koche separat {{qty:white-cabbage}} Kohl mit {{qty:black-pudding}} Blutwurst {{time:20}} und brate den Kohl danach mit {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Olivenöl an.",
+        "es": "Añade {{qty:chickpeas}} de garbanzos, {{qty:carrots}} zanahorias, {{qty:potatoes}} de patatas y {{qty:chorizo}} de chorizo y cuece {{time:30}}. Aparte, cuece {{qty:white-cabbage}} de repollo con {{qty:black-pudding}} de morcilla {{time:20}} y rehoga el repollo con {{qty:garlic}} ajos en {{qty:olive-oil}} de aceite de oliva.",
+        "fr": "Ajoutez {{qty:chickpeas}} de pois chiches, {{qty:carrots}} carottes, {{qty:potatoes}} de pommes de terre et {{qty:chorizo}} de chorizo et cuisez {{time:30}}. À part, faites cuire {{qty:white-cabbage}} de chou avec {{qty:black-pudding}} de boudin noir {{time:20}}, puis faites revenir le chou avec {{qty:garlic}} gousses d’ail dans {{qty:olive-oil}} d’huile d’olive."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Strain off 1.2 litres of broth and cook {{qty:fideos}} noodles in it for {{time:5}}; serve this soup first. Then serve the chickpeas, vegetables and sliced meats together.",
+        "de": "Nimm 1,2 Liter Brühe ab und gare darin {{qty:fideos}} Nudeln {{time:5}}; serviere diese Suppe zuerst. Danach Kichererbsen, Gemüse und aufgeschnittenes Fleisch zusammen servieren.",
+        "es": "Separa 1,2 litros de caldo y cuece en él {{qty:fideos}} de fideos {{time:5}}; sirve primero esta sopa. Después sirve juntos los garbanzos, las verduras y las carnes troceadas.",
+        "fr": "Prélevez 1,2 litre de bouillon et faites-y cuire {{qty:fideos}} de vermicelles {{time:5}}; servez cette soupe en premier. Servez ensuite ensemble pois chiches, légumes et viandes tranchées."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

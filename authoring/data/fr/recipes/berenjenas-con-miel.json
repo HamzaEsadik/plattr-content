@@ -1,0 +1,79 @@
+{
+  "id": "berenjenas-con-miel",
+  "title": {
+    "en": "Fried aubergine with honey",
+    "de": "Frittierte Auberginen mit Honig",
+    "es": "Berenjenas fritas con miel de caña",
+    "fr": "Aubergines frites au miel"
+  },
+  "summary": {
+    "en": "Crisp fried aubergine sticks drizzled with honey – a Córdoba and Málaga tapa.",
+    "de": "Knusprig frittierte Auberginenstreifen mit Honig – Tapa aus Córdoba und Málaga.",
+    "es": "Bastones de berenjena fritos y crujientes con miel, tapa de Córdoba y Málaga.",
+    "fr": "Bâtonnets d’aubergine frits et croustillants nappés de miel, tapa de Cordoue et Malaga."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "honey",
+      "qty": 3,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:aubergine}} aubergines into sticks and soak in {{qty:milk}} milk with {{qty:salt}} salt for {{time:30}}.",
+        "de": "Schneide {{qty:aubergine}} Auberginen in Stifte und lege sie {{time:30}} in {{qty:milk}} Milch mit {{qty:salt}} Salz ein.",
+        "es": "Corta {{qty:aubergine}} berenjenas en bastones y ponlas en remojo en {{qty:milk}} de leche con {{qty:salt}} de sal {{time:30}}.",
+        "fr": "Coupez {{qty:aubergine}} aubergines en bâtonnets et faites-les tremper dans {{qty:milk}} de lait avec {{qty:salt}} de sel {{time:30}}."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Drain, toss in {{qty:flour}} flour and fry in batches in {{qty:vegetable-oil}} hot oil for {{time:3}} until golden. Drain on paper and drizzle with {{qty:honey}} honey just before serving.",
+        "de": "Lass sie abtropfen, wende sie in {{qty:flour}} Mehl und frittiere sie portionsweise in {{qty:vegetable-oil}} heißem Öl {{time:3}} goldbraun. Auf Küchenpapier abtropfen lassen und kurz vor dem Servieren mit {{qty:honey}} Honig beträufeln.",
+        "es": "Escúrrelas, enharínalas con {{qty:flour}} de harina y fríelas por tandas en {{qty:vegetable-oil}} de aceite caliente {{time:3}} hasta dorarlas. Escúrrelas sobre papel y riega con {{qty:honey}} de miel justo antes de servir.",
+        "fr": "Égouttez, farinez avec {{qty:flour}} de farine et faites frire par fournées dans {{qty:vegetable-oil}} d’huile chaude {{time:3}}. Égouttez sur du papier et arrosez de {{qty:honey}} de miel juste avant de servir."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

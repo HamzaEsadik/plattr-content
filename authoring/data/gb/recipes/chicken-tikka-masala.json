@@ -1,0 +1,131 @@
+{
+  "id": "chicken-tikka-masala",
+  "title": {
+    "en": "Chicken tikka masala",
+    "de": "Chicken Tikka Masala",
+    "es": "Pollo tikka masala",
+    "fr": "Poulet tikka masala"
+  },
+  "summary": {
+    "en": "Britain’s curry-house favourite: marinated grilled chicken in a creamy spiced tomato sauce.",
+    "de": "Der britische Curryhaus-Liebling: mariniertes gegrilltes Hähnchen in cremiger, würziger Tomatensoße.",
+    "es": "El favorito de los restaurantes indios británicos: pollo marinado en salsa cremosa de tomate especiada.",
+    "fr": "Le préféré des curry-houses britanniques: poulet mariné grillé dans une sauce tomate crémeuse et épicée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 90,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "garam-masala",
+      "qty": 3,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "ginger",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "coriander",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:chicken-breast}} chicken into chunks and mix with {{qty:natural-yogurt}} yoghurt, half of the {{qty:garam-masala}} garam masala, half of the {{qty:paprika}} paprika, half of the {{qty:salt}} salt and half of the {{qty:garlic}} garlic and {{qty:ginger}} ginger, grated. Marinate for {{time:30}}.",
+        "de": "Schneide {{qty:chicken-breast}} Hähnchen in Stücke und mische es mit {{qty:natural-yogurt}} Joghurt, der Hälfte von {{qty:garam-masala}} Garam Masala, der Hälfte von {{qty:paprika}} Paprikapulver, der Hälfte von {{qty:salt}} Salz und der Hälfte von {{qty:garlic}} Knoblauch und {{qty:ginger}} Ingwer, gerieben. {{time:30}} marinieren.",
+        "es": "Corta {{qty:chicken-breast}} de pollo en trozos y mézclalo con {{qty:natural-yogurt}} de yogur, la mitad de {{qty:garam-masala}} de garam masala, la mitad de {{qty:paprika}} de pimentón, la mitad de {{qty:salt}} de sal y la mitad de {{qty:garlic}} ajo y {{qty:ginger}} de jengibre rallados. Marina {{time:30}}.",
+        "fr": "Coupez {{qty:chicken-breast}} de poulet en morceaux et mélangez avec {{qty:natural-yogurt}} de yaourt, la moitié de {{qty:garam-masala}} de garam masala, la moitié de {{qty:paprika}} de paprika, la moitié de {{qty:salt}} de sel et la moitié de l’{{qty:garlic}} ail et du {{qty:ginger}} de gingembre râpés. Marinez {{time:30}}."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Sear the chicken in a very hot pan with 1 tbsp of the {{qty:vegetable-oil}} oil for {{time:6}} until charred; set aside. Cook {{qty:rice}} rice.",
+        "de": "Brate das Hähnchen in einer sehr heißen Pfanne mit 1 EL von {{qty:vegetable-oil}} Öl {{time:6}}, bis es Röstspuren hat; beiseitestellen. Koche {{qty:rice}} Reis.",
+        "es": "Dora el pollo en una sartén muy caliente con 1 cucharada de {{qty:vegetable-oil}} de aceite {{time:6}} hasta que se tueste; resérvalo. Cuece {{qty:rice}} de arroz.",
+        "fr": "Saisissez le poulet dans une poêle très chaude avec 1 c. à soupe de {{qty:vegetable-oil}} d’huile {{time:6}} jusqu’à ce qu’il soit grillé; réservez. Faites cuire {{qty:rice}} de riz."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onions in the rest of the oil for {{time:10}}, add the remaining garlic, ginger, garam masala, paprika and {{qty:cumin}} cumin, then {{qty:chopped-tomatoes}} tomatoes. Simmer for 10 minutes and blend. Add {{qty:cream}} cream, the chicken and the remaining salt and simmer {{time:10}}. Serve with rice and {{qty:coriander}} coriander.",
+        "de": "Dünste {{qty:onion}} gehackte Zwiebeln im restlichen Öl {{time:10}} an, gib den restlichen Knoblauch, Ingwer, Garam Masala, Paprika und {{qty:cumin}} Kreuzkümmel dazu, dann {{qty:chopped-tomatoes}} Tomaten. 10 Minuten köcheln lassen und pürieren. Gib {{qty:cream}} Sahne, das Hähnchen und das restliche Salz dazu und lass alles {{time:10}} köcheln. Mit Reis und {{qty:coriander}} Koriander servieren.",
+        "es": "Pocha {{qty:onion}} cebollas picadas en el resto del aceite {{time:10}}, añade el resto del ajo, el jengibre, el garam masala, el pimentón y {{qty:cumin}} de comino y luego {{qty:chopped-tomatoes}} de tomate. Cuece 10 minutos y tritura. Añade {{qty:cream}} de nata, el pollo y el resto de la sal y cuece {{time:10}}. Sirve con el arroz y {{qty:coriander}} de cilantro.",
+        "fr": "Faites fondre {{qty:onion}} oignons hachés dans le reste de l’huile {{time:10}}, ajoutez le reste de l’ail, du gingembre, du garam masala, du paprika et {{qty:cumin}} de cumin, puis {{qty:chopped-tomatoes}} de tomates. Laissez cuire 10 minutes et mixez. Ajoutez {{qty:cream}} de crème, le poulet et le reste du sel et laissez mijoter {{time:10}}. Servez avec le riz et {{qty:coriander}} de coriandre."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

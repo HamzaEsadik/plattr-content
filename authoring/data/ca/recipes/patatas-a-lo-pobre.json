@@ -1,0 +1,89 @@
+{
+  "id": "patatas-a-lo-pobre",
+  "title": {
+    "en": "Poor man’s potatoes with fried eggs",
+    "de": "Patatas a lo pobre (Armeleutekartoffeln) mit Spiegelei",
+    "es": "Patatas a lo pobre con huevo",
+    "fr": "Pommes de terre du pauvre et œufs au plat"
+  },
+  "summary": {
+    "en": "Andalusian potatoes slowly fried with onion and peppers, topped with fried eggs.",
+    "de": "Andalusische Kartoffeln, langsam mit Zwiebeln und Paprika gebraten, mit Spiegeleiern.",
+    "es": "Patatas andaluzas pochadas con cebolla y pimiento, con huevo frito.",
+    "fr": "Pommes de terre andalouses confites aux oignons et poivrons, avec œufs au plat."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:potatoes}} potatoes thinly and {{qty:onion}} onions and {{qty:green-pepper}} peppers into strips. Cook them gently with {{qty:garlic}} garlic in {{qty:olive-oil}} olive oil for {{time:30}}, turning, until soft and lightly golden.",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln in dünne Scheiben und {{qty:onion}} Zwiebeln und {{qty:green-pepper}} Paprika in Streifen. Gare alles mit {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Olivenöl sanft {{time:30}} unter Wenden, bis es weich und leicht gebräunt ist.",
+        "es": "Corta {{qty:potatoes}} de patatas en rodajas finas y {{qty:onion}} cebollas y {{qty:green-pepper}} pimientos en tiras. Pócha todo con {{qty:garlic}} ajos en {{qty:olive-oil}} de aceite de oliva a fuego suave {{time:30}}, dando vueltas, hasta que esté tierno y algo dorado.",
+        "fr": "Tranchez finement {{qty:potatoes}} de pommes de terre et coupez {{qty:onion}} oignons et {{qty:green-pepper}} poivrons en lanières. Faites-les confire avec {{qty:garlic}} gousses d’ail dans {{qty:olive-oil}} d’huile d’olive à feu doux {{time:30}} en retournant, jusqu’à ce qu’ils soient tendres et légèrement dorés."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Drain off most of the oil, season with {{qty:salt}} salt and a splash of {{qty:vinegar}} vinegar. Fry {{qty:eggs}} eggs in some of the oil and serve on top.",
+        "de": "Gieße den Großteil des Öls ab, würze mit {{qty:salt}} Salz und einem Schuss {{qty:vinegar}} Essig. Brate {{qty:eggs}} Spiegeleier in etwas von dem Öl und lege sie obenauf.",
+        "es": "Escurre casi todo el aceite, sazona con {{qty:salt}} de sal y un chorrito de {{qty:vinegar}} de vinagre. Fríe {{qty:eggs}} huevos en parte del aceite y sírvelos encima.",
+        "fr": "Retirez la plus grande partie de l’huile, salez avec {{qty:salt}} de sel et ajoutez un trait de {{qty:vinegar}} de vinaigre. Faites frire {{qty:eggs}} œufs dans un peu de l’huile et servez-les dessus."
+      }
+    }
+  ],
+  "version": 1
+}

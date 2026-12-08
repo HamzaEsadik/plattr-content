@@ -1,0 +1,117 @@
+{
+  "id": "chicken-and-dumplings",
+  "title": {
+    "en": "Chicken and dumplings",
+    "de": "Chicken and Dumplings (Hühnereintopf mit Klößchen)",
+    "es": "Pollo con dumplings",
+    "fr": "Poulet et dumplings"
+  },
+  "summary": {
+    "en": "Southern comfort stew of chicken and vegetables with soft biscuit dumplings.",
+    "de": "Wohlfühleintopf aus den Südstaaten mit Hähnchen, Gemüse und weichen Klößchen.",
+    "es": "Guiso reconfortante del sur con pollo, verduras y bolitas de masa tiernas.",
+    "fr": "Ragoût réconfortant du Sud au poulet et légumes, avec de tendres dumplings."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 75,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "buttermilk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:carrots}} carrots and {{qty:celery}} celery, diced, in 20 g of the {{qty:butter}} butter. Stir in 2 tbsp of the {{qty:flour}} flour, then 1.5 litres water with {{qty:stock-cubes}} stock cubes, {{qty:chicken-thighs}} chicken, {{qty:dried-herbs}} thyme and {{qty:bay-leaves}} bay leaf. Simmer for {{time:35}}, then shred the chicken in the pot.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:carrots}} Möhren und {{qty:celery}} Sellerie gewürfelt in 20 g von {{qty:butter}} Butter an. Rühre 2 EL von {{qty:flour}} Mehl ein und gib 1,5 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln, {{qty:chicken-thighs}} Hähnchen, {{qty:dried-herbs}} Thymian und {{qty:bay-leaves}} Lorbeerblatt dazu. {{time:35}} köcheln lassen und das Hähnchen im Topf zerzupfen.",
+        "es": "Pocha {{qty:onion}} cebolla, {{qty:carrots}} zanahorias y {{qty:celery}} de apio en dados en 20 g de {{qty:butter}} de mantequilla. Añade 2 cucharadas de {{qty:flour}} de harina y luego 1,5 litros de agua con {{qty:stock-cubes}} pastillas de caldo, {{qty:chicken-thighs}} de pollo, {{qty:dried-herbs}} de tomillo y {{qty:bay-leaves}} hoja de laurel. Cuece {{time:35}} y desmenuza el pollo en la olla.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:carrots}} carottes et {{qty:celery}} de céleri en dés dans 20 g de {{qty:butter}} de beurre. Ajoutez 2 c. à soupe de {{qty:flour}} de farine, puis 1,5 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon, {{qty:chicken-thighs}} de poulet, {{qty:dried-herbs}} de thym et {{qty:bay-leaves}} feuille de laurier. Laissez mijoter {{time:35}} puis effilochez le poulet dans la cocotte."
+      },
+      "timerMin": 35
+    },
+    {
+      "text": {
+        "en": "Mix the rest of the flour with {{qty:baking-powder}} baking powder and {{qty:salt}} salt, rub in the remaining butter and stir in {{qty:buttermilk}} buttermilk. Drop spoonfuls onto the simmering stew, cover and cook for {{time:15}} without lifting the lid. Sprinkle with {{qty:parsley}} parsley.",
+        "de": "Vermische das restliche Mehl mit {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz, verreibe die restliche Butter darin und rühre {{qty:buttermilk}} Buttermilch ein. Setze Löffel davon auf den köchelnden Eintopf und gare sie zugedeckt {{time:15}}, ohne den Deckel zu heben. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Mezcla el resto de la harina con {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal, frota con el resto de la mantequilla e incorpora {{qty:buttermilk}} de buttermilk. Deja caer cucharadas sobre el guiso hirviendo, tapa y cuece {{time:15}} sin destapar. Espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Mélangez le reste de farine avec {{qty:baking-powder}} de levure et {{qty:salt}} de sel, sablez avec le reste du beurre et ajoutez {{qty:buttermilk}} de babeurre. Déposez des cuillerées sur le ragoût frémissant, couvrez et cuisez {{time:15}} sans soulever le couvercle. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

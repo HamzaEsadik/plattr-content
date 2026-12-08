@@ -1,0 +1,131 @@
+{
+  "id": "chicken-sausage-gumbo",
+  "title": {
+    "en": "Chicken and sausage gumbo",
+    "de": "Hähnchen-Wurst-Gumbo",
+    "es": "Gumbo de pollo y salchicha",
+    "fr": "Gumbo au poulet et à la saucisse"
+  },
+  "summary": {
+    "en": "Louisiana stew built on a dark roux with chicken, smoked sausage and the “holy trinity”.",
+    "de": "Eintopf aus Louisiana mit dunkler Mehlschwitze, Hähnchen, Räucherwurst und der „Heiligen Dreifaltigkeit“.",
+    "es": "Guiso de Luisiana con roux oscuro, pollo, salchicha ahumada y la «santísima trinidad».",
+    "fr": "Ragoût de Louisiane sur roux brun, avec poulet, saucisse fumée et la « sainte trinité »."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 35,
+  "totalMin": 110,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "flour",
+      "qty": 70,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cajun-seasoning",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chicken-thighs",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-sausage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "hot-sauce",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:vegetable-oil}} oil and {{qty:flour}} flour over medium-low heat, stirring constantly, for {{time:25}} until the roux is the colour of milk chocolate. Add {{qty:onion}} onion, {{qty:green-pepper}} pepper and {{qty:celery}} celery, diced, and {{qty:garlic}} garlic and cook 5 minutes.",
+        "de": "Erhitze {{qty:vegetable-oil}} Öl und {{qty:flour}} Mehl bei mittlerer bis kleiner Hitze und rühre {{time:25}} ständig, bis die Mehlschwitze die Farbe von Milchschokolade hat. Gib {{qty:onion}} Zwiebel, {{qty:green-pepper}} Paprika und {{qty:celery}} Sellerie gewürfelt sowie {{qty:garlic}} Knoblauch dazu und gare alles 5 Minuten.",
+        "es": "Cocina {{qty:vegetable-oil}} de aceite y {{qty:flour}} de harina a fuego medio-bajo, removiendo sin parar, {{time:25}} hasta que el roux tenga color de chocolate con leche. Añade {{qty:onion}} cebolla, {{qty:green-pepper}} pimiento y {{qty:celery}} de apio en dados y {{qty:garlic}} ajos y cocina 5 minutos.",
+        "fr": "Faites cuire {{qty:vegetable-oil}} d’huile et {{qty:flour}} de farine à feu moyen-doux en remuant sans cesse {{time:25}} jusqu’à obtenir un roux couleur chocolat au lait. Ajoutez {{qty:onion}} oignon, {{qty:green-pepper}} poivron et {{qty:celery}} de céleri en dés et {{qty:garlic}} gousses d’ail et cuisez 5 minutes."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Add {{qty:cajun-seasoning}} Cajun seasoning, {{qty:chicken-thighs}} chicken in pieces, {{qty:smoked-sausage}} sliced sausage, 1.5 litres water with {{qty:stock-cubes}} stock cubes and {{qty:bay-leaves}} bay leaves. Simmer for {{time:60}}. Cook {{qty:rice}} rice.",
+        "de": "Gib {{qty:cajun-seasoning}} Cajun-Gewürz, {{qty:chicken-thighs}} Hähnchen in Stücken, {{qty:smoked-sausage}} Wurst in Scheiben, 1,5 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln und {{qty:bay-leaves}} Lorbeerblätter dazu. {{time:60}} köcheln lassen. Koche {{qty:rice}} Reis.",
+        "es": "Añade {{qty:cajun-seasoning}} de especias cajún, {{qty:chicken-thighs}} de pollo troceado, {{qty:smoked-sausage}} de salchicha en rodajas, 1,5 litros de agua con {{qty:stock-cubes}} pastillas de caldo y {{qty:bay-leaves}} hojas de laurel. Cuece {{time:60}}. Cuece {{qty:rice}} de arroz.",
+        "fr": "Ajoutez {{qty:cajun-seasoning}} d’épices cajun, {{qty:chicken-thighs}} de poulet en morceaux, {{qty:smoked-sausage}} de saucisse en rondelles, 1,5 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et {{qty:bay-leaves}} feuilles de laurier. Laissez mijoter {{time:60}}. Faites cuire {{qty:rice}} de riz."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Season with {{qty:hot-sauce}} hot sauce and serve over rice with {{qty:spring-onions}} sliced spring onions.",
+        "de": "Mit {{qty:hot-sauce}} scharfer Soße abschmecken und über Reis mit {{qty:spring-onions}} Frühlingszwiebeln servieren.",
+        "es": "Sazona con {{qty:hot-sauce}} de salsa picante y sirve sobre el arroz con {{qty:spring-onions}} cebolletas en rodajas.",
+        "fr": "Relevez avec {{qty:hot-sauce}} de sauce piquante et servez sur le riz avec {{qty:spring-onions}} oignons nouveaux émincés."
+      }
+    }
+  ],
+  "version": 1
+}

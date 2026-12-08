@@ -1,0 +1,106 @@
+{
+  "id": "peach-cobbler",
+  "title": {
+    "en": "Peach cobbler",
+    "de": "Pfirsich-Cobbler",
+    "es": "Cobbler de melocotón",
+    "fr": "Cobbler aux pêches"
+  },
+  "summary": {
+    "en": "Southern dessert of juicy spiced peaches under a golden biscuit topping.",
+    "de": "Südstaaten-Dessert aus saftigen, gewürzten Pfirsichen unter goldener Teighaube.",
+    "es": "Postre sureño de melocotones especiados bajo una cobertura dorada de masa.",
+    "fr": "Dessert du Sud: pêches juteuses et épicées sous une pâte dorée."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 55,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "tinned-peaches",
+      "qty": 820,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 180,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 120,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Drain {{qty:tinned-peaches}} peaches (keep 100 ml syrup) and toss in a baking dish with the syrup, {{qty:brown-sugar}} brown sugar, {{qty:cinnamon}} cinnamon, {{qty:cornflour}} cornflour and the juice of {{qty:lemon}} lemon.",
+        "de": "Lass {{qty:tinned-peaches}} Pfirsiche abtropfen (100 ml Saft auffangen) und mische sie in einer Form mit dem Saft, {{qty:brown-sugar}} braunem Zucker, {{qty:cinnamon}} Zimt, {{qty:cornflour}} Stärke und dem Saft von {{qty:lemon}} Zitrone.",
+        "es": "Escurre {{qty:tinned-peaches}} de melocotón (reserva 100 ml de almíbar) y mézclalo en una fuente con el almíbar, {{qty:brown-sugar}} de azúcar moreno, {{qty:cinnamon}} de canela, {{qty:cornflour}} de maicena y el zumo de {{qty:lemon}} limón.",
+        "fr": "Égouttez {{qty:tinned-peaches}} de pêches (gardez 100 ml de sirop) et mélangez-les dans un plat avec le sirop, {{qty:brown-sugar}} de cassonade, {{qty:cinnamon}} de cannelle, {{qty:cornflour}} de fécule et le jus de {{qty:lemon}} citron."
+      }
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:sugar}} sugar, {{qty:baking-powder}} baking powder and {{qty:salt}} salt, rub in {{qty:butter}} cold butter and stir in {{qty:milk}} milk. Drop spoonfuls over the peaches and bake at {{temp:190}} for {{time:35}} until golden and bubbling.",
+        "de": "Vermische {{qty:flour}} Mehl, {{qty:sugar}} Zucker, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz, verreibe {{qty:butter}} kalte Butter darin und rühre {{qty:milk}} Milch ein. Setze Teighäufchen auf die Pfirsiche und backe alles bei {{temp:190}} {{time:35}}, bis es goldbraun ist und blubbert.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:sugar}} de azúcar, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal, frota con {{qty:butter}} de mantequilla fría e incorpora {{qty:milk}} de leche. Reparte cucharadas sobre los melocotones y hornea a {{temp:190}} {{time:35}} hasta que se dore y burbujee.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:sugar}} de sucre, {{qty:baking-powder}} de levure et {{qty:salt}} de sel, sablez avec {{qty:butter}} de beurre froid et ajoutez {{qty:milk}} de lait. Déposez des cuillerées sur les pêches et enfournez à {{temp:190}} {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

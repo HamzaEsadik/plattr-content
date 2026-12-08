@@ -1,0 +1,94 @@
+{
+  "id": "escalivada",
+  "title": {
+    "en": "Escalivada (Catalan roasted vegetables)",
+    "de": "Escalivada (katalanisches Ofengemüse)",
+    "es": "Escalivada",
+    "fr": "Escalivada (légumes grillés catalans)"
+  },
+  "summary": {
+    "en": "Aubergine, peppers and onion roasted whole, peeled into strips and dressed with olive oil.",
+    "de": "Ganz geröstete Aubergine, Paprika und Zwiebel, in Streifen gezupft und mit Olivenöl angemacht.",
+    "es": "Berenjena, pimientos y cebolla asados enteros, pelados en tiras y aliñados con aceite.",
+    "fr": "Aubergine, poivrons et oignon rôtis entiers, effilés en lanières et arrosés d’huile d’olive."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 75,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "anchovies",
+      "qty": 8,
+      "unit": "pcs",
+      "optional": true
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Rub {{qty:aubergine}} aubergines, {{qty:red-pepper}} peppers and {{qty:onion}} onions (whole, unpeeled) with a little of the {{qty:olive-oil}} oil and roast at {{temp:200}} for {{time:50}}, turning once, until soft and charred.",
+        "de": "Reibe {{qty:aubergine}} Auberginen, {{qty:red-pepper}} Paprika und {{qty:onion}} Zwiebeln (ganz, ungeschält) mit etwas {{qty:olive-oil}} Olivenöl ein und röste sie bei {{temp:200}} {{time:50}}, einmal wenden, bis sie weich und angekohlt sind.",
+        "es": "Unta {{qty:aubergine}} berenjenas, {{qty:red-pepper}} pimientos y {{qty:onion}} cebollas enteras sin pelar con un poco de {{qty:olive-oil}} de aceite y ásalas a {{temp:200}} {{time:50}}, girándolas una vez, hasta que estén blandas y tostadas.",
+        "fr": "Frottez {{qty:aubergine}} aubergines, {{qty:red-pepper}} poivrons et {{qty:onion}} oignons entiers non épluchés d’un peu d’{{qty:olive-oil}} d’huile d’olive et rôtissez à {{temp:200}} {{time:50}} en retournant une fois, jusqu’à ce qu’ils soient fondants et noircis."
+      },
+      "timerMin": 50,
+      "tempC": 200
+    },
+    {
+      "text": {
+        "en": "Cover and let steam for 10 minutes, then peel and tear into strips. Dress with the rest of the oil, {{qty:garlic}} crushed garlic and {{qty:salt}} salt. Serve on {{qty:baguette}} toasted bread, with {{qty:anchovies}} anchovies if you like.",
+        "de": "Abdecken und 10 Minuten dämpfen lassen, dann schälen und in Streifen zupfen. Mit dem restlichen Öl, {{qty:garlic}} zerdrücktem Knoblauch und {{qty:salt}} Salz anmachen. Auf {{qty:baguette}} geröstetem Brot servieren, nach Belieben mit {{qty:anchovies}} Sardellen.",
+        "es": "Tapa y deja sudar 10 minutos; pela y corta en tiras. Aliña con el resto del aceite, {{qty:garlic}} ajo machacado y {{qty:salt}} de sal. Sirve sobre {{qty:baguette}} de pan tostado, con {{qty:anchovies}} anchoas si quieres.",
+        "fr": "Couvrez et laissez étuver 10 minutes, puis pelez et effilez en lanières. Assaisonnez avec le reste de l’huile, {{qty:garlic}} gousse d’ail écrasée et {{qty:salt}} de sel. Servez sur {{qty:baguette}} de pain grillé, avec {{qty:anchovies}} anchois si vous le souhaitez."
+      }
+    }
+  ],
+  "version": 1
+}

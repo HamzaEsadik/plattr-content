@@ -1,0 +1,140 @@
+{
+  "id": "blanquette-de-veau",
+  "title": {
+    "en": "Blanquette de veau (veal in white sauce)",
+    "de": "Blanquette de veau (Kalbsragout in heller Soße)",
+    "es": "Blanqueta de ternera",
+    "fr": "Blanquette de veau"
+  },
+  "summary": {
+    "en": "Veal gently poached with vegetables, finished in a creamy lemon sauce with rice.",
+    "de": "Sanft gegartes Kalbfleisch mit Gemüse in cremiger Zitronensoße, dazu Reis.",
+    "es": "Ternera blanca cocida suavemente con verduras, en salsa cremosa al limón, con arroz.",
+    "fr": "Veau poché doucement avec ses légumes, sauce crémeuse citronnée, servi avec du riz."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 120,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "veal-shoulder",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cloves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Put {{qty:veal-shoulder}} veal in cubes in a pot, cover with cold water, bring to the boil and skim. Add {{qty:carrots}} carrots, {{qty:onion}} onion studded with {{qty:cloves}} cloves, {{qty:leek}} leek, {{qty:bay-leaves}} bay leaf, {{qty:dried-herbs}} thyme, {{qty:stock-cubes}} stock cube and {{qty:salt}} salt. Simmer for {{time:90}}.",
+        "de": "Gib {{qty:veal-shoulder}} Kalbfleisch in Würfeln in einen Topf, bedecke es mit kaltem Wasser, bringe es zum Kochen und schöpfe den Schaum ab. Füge {{qty:carrots}} Möhren, {{qty:onion}} mit {{qty:cloves}} Nelken gespickte Zwiebel, {{qty:leek}} Lauch, {{qty:bay-leaves}} Lorbeerblatt, {{qty:dried-herbs}} Thymian, {{qty:stock-cubes}} Brühwürfel und {{qty:salt}} Salz hinzu. {{time:90}} köcheln lassen.",
+        "es": "Pon {{qty:veal-shoulder}} de ternera en dados en una olla, cúbrela con agua fría, lleva a ebullición y espuma. Añade {{qty:carrots}} zanahorias, {{qty:onion}} cebolla con {{qty:cloves}} clavos, {{qty:leek}} puerro, {{qty:bay-leaves}} hoja de laurel, {{qty:dried-herbs}} de tomillo, {{qty:stock-cubes}} pastilla de caldo y {{qty:salt}} de sal. Cuece {{time:90}}.",
+        "fr": "Mettez {{qty:veal-shoulder}} de veau en cubes dans une cocotte, couvrez d’eau froide, portez à ébullition et écumez. Ajoutez {{qty:carrots}} carottes, {{qty:onion}} oignon piqué de {{qty:cloves}} clous de girofle, {{qty:leek}} poireau, {{qty:bay-leaves}} feuille de laurier, {{qty:dried-herbs}} de thym, {{qty:stock-cubes}} cube de bouillon et {{qty:salt}} de sel. Laissez frémir {{time:90}}."
+      },
+      "timerMin": 90
+    },
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice. Lift out the meat and carrots and keep 700 ml of the broth. Simmer {{qty:mushrooms}} mushrooms in a little broth for {{time:5}}. Make a roux with {{qty:butter}} butter and {{qty:flour}} flour, whisk in the broth and simmer for {{time:10}}.",
+        "de": "Koche {{qty:rice}} Reis. Nimm Fleisch und Möhren heraus und behalte 700 ml Brühe. Gare {{qty:mushrooms}} Champignons {{time:5}} in etwas Brühe. Mache aus {{qty:butter}} Butter und {{qty:flour}} Mehl eine Mehlschwitze, gieße die Brühe unter Rühren an und lass sie {{time:10}} köcheln.",
+        "es": "Cuece {{qty:rice}} de arroz. Saca la carne y las zanahorias y reserva 700 ml de caldo. Cuece {{qty:mushrooms}} de champiñones en un poco de caldo {{time:5}}. Haz un roux con {{qty:butter}} de mantequilla y {{qty:flour}} de harina, añade el caldo batiendo y cuece {{time:10}}.",
+        "fr": "Faites cuire {{qty:rice}} de riz. Retirez la viande et les carottes et gardez 700 ml de bouillon. Faites cuire {{qty:mushrooms}} de champignons dans un peu de bouillon {{time:5}}. Faites un roux avec {{qty:butter}} de beurre et {{qty:flour}} de farine, versez le bouillon en fouettant et laissez cuire {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Off the heat whisk in {{qty:cream}} cream mixed with the yolk of {{qty:eggs}} egg and the juice of half the {{qty:lemon}} lemon. Return the veal, carrots and mushrooms, warm through without boiling and serve with the rice.",
+        "de": "Rühre vom Herd genommen {{qty:cream}} Sahne mit dem Eigelb von {{qty:eggs}} Ei und dem Saft einer halben {{qty:lemon}} Zitrone ein. Gib Fleisch, Möhren und Pilze zurück, erwärme alles, ohne es zu kochen, und serviere es mit dem Reis.",
+        "es": "Fuera del fuego incorpora {{qty:cream}} de nata mezclada con la yema de {{qty:eggs}} huevo y el zumo de medio {{qty:lemon}} limón. Devuelve la carne, las zanahorias y los champiñones, calienta sin hervir y sirve con el arroz.",
+        "fr": "Hors du feu, incorporez {{qty:cream}} de crème mélangée au jaune d’{{qty:eggs}} œuf et au jus d’un demi-{{qty:lemon}} citron. Remettez le veau, les carottes et les champignons, réchauffez sans bouillir et servez avec le riz."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,130 @@
+{
+  "id": "chicken-enchiladas",
+  "title": {
+    "en": "Chicken enchiladas",
+    "de": "Hähnchen-Enchiladas",
+    "es": "Enchiladas de pollo",
+    "fr": "Enchiladas au poulet"
+  },
+  "summary": {
+    "en": "Tortillas rolled around shredded chicken and cheese, baked in red enchilada sauce.",
+    "de": "Mit Hähnchen und Käse gefüllte Tortillas, in roter Enchiladasoße überbacken.",
+    "es": "Tortillas rellenas de pollo desmenuzado y queso, gratinadas en salsa roja.",
+    "fr": "Tortillas roulées autour de poulet effiloché et de fromage, gratinées en sauce rouge."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 55,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "wraps",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "cheddar",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "coriander",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Poach {{qty:chicken-breast}} chicken in water for {{time:15}} and shred. For the sauce soften {{qty:onion}} onion and {{qty:garlic}} garlic in {{qty:vegetable-oil}} oil, stir in {{qty:flour}} flour, {{qty:chili-flakes}} chilli, {{qty:cumin}} cumin and {{qty:paprika}} paprika, then add {{qty:tomato-passata}} passata, 200 ml water with {{qty:stock-cubes}} stock cube and {{qty:salt}} salt and simmer for {{time:10}}.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchenbrust {{time:15}} in Wasser und zupfe sie klein. Für die Soße dünstest du {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in {{qty:vegetable-oil}} Öl an, rührst {{qty:flour}} Mehl, {{qty:chili-flakes}} Chili, {{qty:cumin}} Kreuzkümmel und {{qty:paprika}} Paprikapulver ein und gibst {{qty:tomato-passata}} passierte Tomaten, 200 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:salt}} Salz dazu; {{time:10}} köcheln lassen.",
+        "es": "Cuece {{qty:chicken-breast}} de pechuga en agua {{time:15}} y desmenúzala. Para la salsa, pocha {{qty:onion}} cebolla y {{qty:garlic}} ajos en {{qty:vegetable-oil}} de aceite, añade {{qty:flour}} de harina, {{qty:chili-flakes}} de guindilla, {{qty:cumin}} de comino y {{qty:paprika}} de pimentón y luego {{qty:tomato-passata}} de tomate triturado, 200 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:salt}} de sal; cuece {{time:10}}.",
+        "fr": "Pochez {{qty:chicken-breast}} de blanc de poulet dans l’eau {{time:15}} et effilochez-le. Pour la sauce, faites fondre {{qty:onion}} oignon et {{qty:garlic}} gousses d’ail dans {{qty:vegetable-oil}} d’huile, ajoutez {{qty:flour}} de farine, {{qty:chili-flakes}} de piment, {{qty:cumin}} de cumin et {{qty:paprika}} de paprika, puis {{qty:tomato-passata}} de coulis, 200 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:salt}} de sel; laissez cuire {{time:10}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Mix the chicken with a third of the sauce and half of the {{qty:cheddar}} cheese, roll up in {{qty:wraps}} tortillas and lay seam-down in a dish. Pour over the rest of the sauce, top with the remaining cheese and bake at {{temp:200}} for {{time:20}}. Serve with {{qty:sour-cream}} sour cream and {{qty:coriander}} coriander.",
+        "de": "Vermische das Hähnchen mit einem Drittel der Soße und der Hälfte von {{qty:cheddar}} Käse, rolle es in {{qty:wraps}} Tortillas ein und lege sie mit der Naht nach unten in eine Form. Gieße die restliche Soße darüber, bestreue alles mit dem restlichen Käse und backe es bei {{temp:200}} {{time:20}}. Mit {{qty:sour-cream}} Sauerrahm und {{qty:coriander}} Koriander servieren.",
+        "es": "Mezcla el pollo con un tercio de la salsa y la mitad de {{qty:cheddar}} de queso, enróllalo en {{qty:wraps}} tortillas y colócalas con el cierre hacia abajo en una fuente. Cubre con el resto de la salsa y del queso y hornea a {{temp:200}} {{time:20}}. Sirve con {{qty:sour-cream}} de nata agria y {{qty:coriander}} de cilantro.",
+        "fr": "Mélangez le poulet avec un tiers de la sauce et la moitié de {{qty:cheddar}} de fromage, roulez dans {{qty:wraps}} tortillas et disposez-les dans un plat, jointure dessous. Nappez du reste de sauce, parsemez du reste de fromage et enfournez à {{temp:200}} {{time:20}}. Servez avec {{qty:sour-cream}} de crème aigre et {{qty:coriander}} de coriandre."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,97 @@
+{
+  "id": "forelle-muellerin",
+  "title": {
+    "en": "Trout meunière",
+    "de": "Forelle Müllerin Art",
+    "es": "Trucha a la molinera",
+    "fr": "Truite meunière"
+  },
+  "summary": {
+    "en": "Whole trout fried in brown butter with lemon and parsley, with boiled potatoes.",
+    "de": "Ganze Forelle in brauner Butter mit Zitrone und Petersilie, dazu Salzkartoffeln.",
+    "es": "Trucha entera frita en mantequilla tostada con limón y perejil, con patatas cocidas.",
+    "fr": "Truite entière poêlée au beurre noisette, citron et persil, pommes vapeur."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "trout",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} peeled potatoes for {{time:20}}. Rinse and pat dry {{qty:trout}} trout, drizzle inside with lemon juice from half the {{qty:lemon}} lemon and season with {{qty:salt}} salt.",
+        "de": "Koche {{qty:potatoes}} geschälte Kartoffeln {{time:20}}. Wasche {{qty:trout}} Forellen, tupfe sie trocken, beträufle sie innen mit dem Saft einer halben {{qty:lemon}} Zitrone und salze sie mit {{qty:salt}} Salz.",
+        "es": "Cuece {{qty:potatoes}} de patatas peladas {{time:20}}. Lava y seca {{qty:trout}} truchas, rocía el interior con el zumo de medio {{qty:lemon}} limón y sálalas con {{qty:salt}} de sal.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre épluchées {{time:20}}. Rincez et séchez {{qty:trout}} truites, arrosez l’intérieur du jus d’un demi-{{qty:lemon}} citron et salez avec {{qty:salt}} de sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Dust the fish with {{qty:flour}} flour and fry in {{qty:vegetable-oil}} oil and a little of the {{qty:butter}} butter for {{time:6}} per side.",
+        "de": "Wende die Fische in {{qty:flour}} Mehl und brate sie in {{qty:vegetable-oil}} Öl und etwas von {{qty:butter}} Butter {{time:6}} pro Seite.",
+        "es": "Enharina el pescado con {{qty:flour}} de harina y fríelo en {{qty:vegetable-oil}} de aceite y un poco de {{qty:butter}} de mantequilla {{time:6}} por lado.",
+        "fr": "Farinez les poissons avec {{qty:flour}} de farine et faites-les cuire dans {{qty:vegetable-oil}} d’huile et un peu de {{qty:butter}} de beurre {{time:6}} par face."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Lift the trout onto plates. Brown the rest of the butter in the pan, add {{qty:parsley}} chopped parsley and a squeeze of lemon and spoon over the fish. Serve with the potatoes.",
+        "de": "Lege die Forellen auf Teller. Bräune die restliche Butter in der Pfanne, gib {{qty:parsley}} gehackte Petersilie und einen Spritzer Zitrone dazu und gieße sie über den Fisch. Mit den Kartoffeln servieren.",
+        "es": "Pasa las truchas a los platos. Tuesta el resto de la mantequilla en la sartén, añade {{qty:parsley}} de perejil picado y unas gotas de limón y riega el pescado. Sirve con las patatas.",
+        "fr": "Dressez les truites. Faites mousser le reste du beurre jusqu’à noisette, ajoutez {{qty:parsley}} de persil haché et un filet de citron et nappez le poisson. Servez avec les pommes de terre."
+      }
+    }
+  ],
+  "version": 1
+}

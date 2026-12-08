@@ -1,0 +1,69 @@
+{
+  "id": "weisswurst-fruehstueck",
+  "title": {
+    "en": "Bavarian Weisswurst breakfast",
+    "de": "Weißwurstfrühstück",
+    "es": "Desayuno bávaro de Weisswurst",
+    "fr": "Petit-déjeuner bavarois à la Weisswurst"
+  },
+  "summary": {
+    "en": "Gently heated veal sausages with sweet mustard and pretzels.",
+    "de": "Sanft erhitzte Weißwürste mit süßem Senf und Brezeln.",
+    "es": "Salchichas blancas calentadas suavemente con mostaza dulce y pretzels.",
+    "fr": "Saucisses blanches chauffées doucement, moutarde douce et bretzels."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "weisswurst",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "pretzels",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Heat water until just below simmering, turn off the heat and let {{qty:weisswurst}} Weisswurst sausages steep for {{time:10}} – do not boil or they split.",
+        "de": "Erhitze Wasser bis kurz vor dem Sieden, schalte die Hitze ab und lass {{qty:weisswurst}} Weißwürste darin {{time:10}} ziehen – nicht kochen, sonst platzen sie.",
+        "es": "Calienta agua justo antes de que hierva, apaga el fuego y deja {{qty:weisswurst}} salchichas blancas en ella {{time:10}}; si hierve, se abren.",
+        "fr": "Chauffez de l’eau juste avant frémissement, coupez le feu et laissez pocher {{qty:weisswurst}} Weisswurst {{time:10}}, sans bouillir sinon elles éclatent."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Stir {{qty:mustard}} mustard with {{qty:honey}} honey for a sweet Bavarian-style mustard. Serve the sausages in their water with the mustard and {{qty:pretzels}} pretzels; peel the skin off as you eat.",
+        "de": "Verrühre {{qty:mustard}} Senf mit {{qty:honey}} Honig zu süßem Senf. Serviere die Würste im Wasser mit dem Senf und {{qty:pretzels}} Brezeln; die Haut wird beim Essen abgezogen.",
+        "es": "Mezcla {{qty:mustard}} de mostaza con {{qty:honey}} de miel para una mostaza dulce al estilo bávaro. Sirve las salchichas en su agua con la mostaza y {{qty:pretzels}} pretzels; la piel se retira al comer.",
+        "fr": "Mélangez {{qty:mustard}} de moutarde avec {{qty:honey}} de miel pour une moutarde douce à la bavaroise. Servez les saucisses dans leur eau avec la moutarde et {{qty:pretzels}} bretzels; on retire la peau en mangeant."
+      }
+    }
+  ],
+  "version": 1
+}

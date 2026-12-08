@@ -1,0 +1,77 @@
+{
+  "id": "pan-con-tomate",
+  "title": {
+    "en": "Pan con tomate (tomato bread)",
+    "de": "Pan con tomate (Tomatenbrot)",
+    "es": "Pan con tomate (pa amb tomàquet)",
+    "fr": "Pan con tomate (pain à la tomate)"
+  },
+  "summary": {
+    "en": "Toasted bread rubbed with garlic and ripe tomato, drizzled with olive oil – Spain’s favourite breakfast.",
+    "de": "Geröstetes Brot mit Knoblauch und reifer Tomate eingerieben, mit Olivenöl – Spaniens Lieblingsfrühstück.",
+    "es": "Pan tostado frotado con ajo y tomate maduro, con aceite de oliva: el desayuno preferido en España.",
+    "fr": "Pain grillé frotté d’ail et de tomate mûre, arrosé d’huile d’olive: le petit-déjeuner préféré des Espagnols."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 60,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Halve {{qty:baguette}} bread lengthways and toast it. Rub lightly with a cut clove of {{qty:garlic}} garlic.",
+        "de": "Halbiere {{qty:baguette}} Brot längs und röste es. Reibe es leicht mit einer halbierten {{qty:garlic}} Knoblauchzehe ein.",
+        "es": "Abre {{qty:baguette}} de pan a lo largo y tuéstalo. Frótalo ligeramente con un diente de {{qty:garlic}} ajo partido.",
+        "fr": "Coupez {{qty:baguette}} de pain en deux dans la longueur et grillez-le. Frottez-le légèrement d’une gousse d’{{qty:garlic}} ail coupée."
+      }
+    },
+    {
+      "text": {
+        "en": "Grate {{qty:tomatoes}} ripe tomatoes, discarding the skin, and spread the pulp on the toast. Drizzle with {{qty:olive-oil}} olive oil, sprinkle with {{qty:salt}} salt and top with {{qty:serrano-ham}} ham if you like.",
+        "de": "Reibe {{qty:tomatoes}} reife Tomaten, wirf die Haut weg und verteile das Fruchtfleisch auf dem Brot. Mit {{qty:olive-oil}} Olivenöl beträufeln, mit {{qty:salt}} Salz bestreuen und nach Belieben mit {{qty:serrano-ham}} Schinken belegen.",
+        "es": "Ralla {{qty:tomatoes}} tomates maduros, desecha la piel y unta la pulpa sobre el pan. Riega con {{qty:olive-oil}} de aceite de oliva, espolvorea {{qty:salt}} de sal y añade {{qty:serrano-ham}} de jamón si quieres.",
+        "fr": "Râpez {{qty:tomatoes}} tomates mûres en jetant la peau et étalez la pulpe sur le pain. Arrosez d’{{qty:olive-oil}} d’huile d’olive, salez avec {{qty:salt}} de sel et ajoutez {{qty:serrano-ham}} de jambon si vous le souhaitez."
+      }
+    }
+  ],
+  "version": 1
+}

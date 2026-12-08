@@ -1,0 +1,95 @@
+{
+  "id": "fiddlehead-pasta",
+  "title": {
+    "en": "Fiddlehead pasta with lemon and parmesan",
+    "de": "Pasta mit Farnspitzen, Zitrone und Parmesan",
+    "es": "Pasta con brotes de helecho, limón y parmesano",
+    "fr": "Pâtes aux têtes de violon, citron et parmesan"
+  },
+  "summary": {
+    "en": "A New Brunswick spring dish: blanched fiddleheads tossed with pasta, garlic butter and lemon.",
+    "de": "Frühlingsgericht aus New Brunswick: blanchierte Farnspitzen mit Pasta, Knoblauchbutter und Zitrone.",
+    "es": "Plato primaveral de Nuevo Brunswick: brotes de helecho escaldados con pasta, mantequilla de ajo y limón.",
+    "fr": "Plat printanier du Nouveau-Brunswick: têtes de violon blanchies, pâtes, beurre à l’ail et citron."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "fiddleheads",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "penne",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parmesan",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Trim and wash {{qty:fiddleheads}} fiddleheads thoroughly, then boil them for at least {{time:15}} (they must be fully cooked for safety) and drain. Cook {{qty:penne}} pasta.",
+        "de": "Putze und wasche {{qty:fiddleheads}} Farnspitzen gründlich und koche sie mindestens {{time:15}} (sie müssen zur Sicherheit vollständig gegart sein); abgießen. Koche {{qty:penne}} Nudeln.",
+        "es": "Limpia y lava bien {{qty:fiddleheads}} de brotes de helecho y hiérvelos al menos {{time:15}} (por seguridad deben cocerse del todo); escúrrelos. Cuece {{qty:penne}} de pasta.",
+        "fr": "Parez et lavez soigneusement {{qty:fiddleheads}} de têtes de violon, puis faites-les bouillir au moins {{time:15}} (elles doivent être bien cuites par sécurité) et égouttez. Faites cuire {{qty:penne}} de pâtes."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Sauté {{qty:garlic}} sliced garlic in {{qty:butter}} butter and {{qty:olive-oil}} olive oil for 1 minute, add the fiddleheads and toss for {{time:3}}. Add the pasta with a splash of its water, the zest and juice of {{qty:lemon}} lemon, {{qty:parmesan}} parmesan, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Brate {{qty:garlic}} Knoblauch in Scheiben in {{qty:butter}} Butter und {{qty:olive-oil}} Olivenöl 1 Minute an, gib die Farnspitzen dazu und schwenke sie {{time:3}}. Füge die Nudeln mit einem Schuss Kochwasser, Schale und Saft von {{qty:lemon}} Zitrone, {{qty:parmesan}} Parmesan, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer hinzu.",
+        "es": "Saltea {{qty:garlic}} ajos laminados en {{qty:butter}} de mantequilla y {{qty:olive-oil}} de aceite de oliva 1 minuto, añade los brotes y saltea {{time:3}}. Incorpora la pasta con un poco de su agua, la ralladura y el zumo de {{qty:lemon}} limón, {{qty:parmesan}} de parmesano, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites revenir {{qty:garlic}} gousses d’ail émincées dans {{qty:butter}} de beurre et {{qty:olive-oil}} d’huile d’olive 1 minute, ajoutez les têtes de violon et faites sauter {{time:3}}. Ajoutez les pâtes avec un peu d’eau de cuisson, le zeste et le jus de {{qty:lemon}} citron, {{qty:parmesan}} de parmesan, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

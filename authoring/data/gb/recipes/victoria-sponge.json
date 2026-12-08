@@ -1,0 +1,96 @@
+{
+  "id": "victoria-sponge",
+  "title": {
+    "en": "Victoria sponge",
+    "de": "Victoria Sponge (Biskuittorte mit Marmelade)",
+    "es": "Bizcocho Victoria",
+    "fr": "Victoria sponge (génoise à la confiture)"
+  },
+  "summary": {
+    "en": "Two buttery sponges sandwiched with jam and cream – the classic British tea cake.",
+    "de": "Zwei Butterbiskuits mit Marmelade und Sahne gefüllt – der britische Teekuchen-Klassiker.",
+    "es": "Dos bizcochos de mantequilla rellenos de mermelada y nata, el pastel clásico del té británico.",
+    "fr": "Deux génoises au beurre fourrées de confiture et de crème, le gâteau du thé britannique."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 10,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "milk",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "strawberry-jam",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Beat {{qty:butter}} soft butter with {{qty:sugar}} sugar until pale, beat in {{qty:eggs}} eggs and {{qty:vanilla-extract}} vanilla, then fold in {{qty:flour}} flour, {{qty:baking-powder}} baking powder and {{qty:milk}} milk.",
+        "de": "Schlage {{qty:butter}} weiche Butter mit {{qty:sugar}} Zucker hell auf, rühre {{qty:eggs}} Eier und {{qty:vanilla-extract}} Vanille unter und hebe {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und {{qty:milk}} Milch unter.",
+        "es": "Bate {{qty:butter}} de mantequilla blanda con {{qty:sugar}} de azúcar hasta que blanquee, añade {{qty:eggs}} huevos y {{qty:vanilla-extract}} de vainilla e incorpora {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y {{qty:milk}} de leche.",
+        "fr": "Battez {{qty:butter}} de beurre mou avec {{qty:sugar}} de sucre jusqu’à blanchiment, ajoutez {{qty:eggs}} œufs et {{qty:vanilla-extract}} de vanille, puis incorporez {{qty:flour}} de farine, {{qty:baking-powder}} de levure et {{qty:milk}} de lait."
+      }
+    },
+    {
+      "text": {
+        "en": "Divide between two lined 20 cm tins and bake at {{temp:180}} for {{time:22}}. Cool completely, then sandwich with {{qty:strawberry-jam}} jam and {{qty:cream}} whipped cream and dust with a little sugar.",
+        "de": "Verteile den Teig auf zwei ausgelegte Formen (20 cm) und backe ihn bei {{temp:180}} {{time:22}}. Vollständig abkühlen lassen, mit {{qty:strawberry-jam}} Marmelade und {{qty:cream}} geschlagener Sahne zusammensetzen und mit etwas Zucker bestäuben.",
+        "es": "Reparte la masa en dos moldes de 20 cm forrados y hornea a {{temp:180}} {{time:22}}. Deja enfriar del todo, rellena con {{qty:strawberry-jam}} de mermelada y {{qty:cream}} de nata montada y espolvorea un poco de azúcar.",
+        "fr": "Répartissez dans deux moules de 20 cm chemisés et enfournez à {{temp:180}} {{time:22}}. Laissez refroidir complètement, garnissez de {{qty:strawberry-jam}} de confiture et de {{qty:cream}} de crème fouettée et saupoudrez d’un peu de sucre."
+      },
+      "timerMin": 22,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

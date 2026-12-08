@@ -1,0 +1,76 @@
+{
+  "id": "beans-on-toast",
+  "title": {
+    "en": "Beans on toast with cheese",
+    "de": "Bohnen auf Toast mit Käse",
+    "es": "Alubias sobre tostada con queso",
+    "fr": "Haricots sur toast au fromage"
+  },
+  "summary": {
+    "en": "Britain’s favourite quick meal: hot baked beans on buttered toast with grated cheddar.",
+    "de": "Britanniens liebstes Schnellgericht: heiße Baked Beans auf Buttertoast mit Cheddar.",
+    "es": "La comida rápida favorita de los británicos: alubias calientes sobre tostada con mantequilla y cheddar.",
+    "fr": "Le repas express préféré des Britanniques: haricots chauds sur toast beurré avec du cheddar."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 8,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "baked-beans",
+      "qty": 415,
+      "unit": "g"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "cheddar",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Heat {{qty:baked-beans}} beans gently for {{time:4}}. Toast {{qty:wholegrain-bread}} bread and spread with {{qty:butter}} butter.",
+        "de": "Erwärme {{qty:baked-beans}} Bohnen sanft {{time:4}}. Toaste {{qty:wholegrain-bread}} Scheiben Brot und bestreiche sie mit {{qty:butter}} Butter.",
+        "es": "Calienta {{qty:baked-beans}} de alubias a fuego suave {{time:4}}. Tuesta {{qty:wholegrain-bread}} rebanadas de pan y úntalas con {{qty:butter}} de mantequilla.",
+        "fr": "Réchauffez doucement {{qty:baked-beans}} de haricots {{time:4}}. Grillez {{qty:wholegrain-bread}} tranches de pain et beurrez-les avec {{qty:butter}} de beurre."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Pile the beans on the toast, top with {{qty:cheddar}} grated cheddar and a grind of {{qty:black-pepper}} pepper.",
+        "de": "Gib die Bohnen auf den Toast, bestreue sie mit {{qty:cheddar}} geriebenem Cheddar und etwas {{qty:black-pepper}} Pfeffer.",
+        "es": "Coloca las alubias sobre las tostadas, añade {{qty:cheddar}} de cheddar rallado y un poco de {{qty:black-pepper}} de pimienta.",
+        "fr": "Versez les haricots sur les toasts, parsemez de {{qty:cheddar}} de cheddar râpé et poivrez avec {{qty:black-pepper}} de poivre."
+      }
+    }
+  ],
+  "version": 1
+}

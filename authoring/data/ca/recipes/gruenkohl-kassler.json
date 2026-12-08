@@ -1,0 +1,111 @@
+{
+  "id": "gruenkohl-kassler",
+  "title": {
+    "en": "Kale with smoked pork and sausage",
+    "de": "Grünkohl mit Kasseler und Mettwurst",
+    "es": "Col rizada con cerdo ahumado y salchicha",
+    "fr": "Chou kale au porc fumé et saucisse"
+  },
+  "summary": {
+    "en": "North German winter dish of slow-braised kale with smoked meats and potatoes.",
+    "de": "Norddeutsches Wintergericht: lange geschmorter Grünkohl mit Kasseler, Wurst und Kartoffeln.",
+    "es": "Plato invernal del norte de Alemania: col rizada guisada con carnes ahumadas y patatas.",
+    "fr": "Plat d’hiver d’Allemagne du Nord: chou kale braisé avec viandes fumées et pommes de terre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 100,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "kale",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "oats",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "kassler",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-sausage",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Strip {{qty:kale}} kale from the stalks, wash and chop it. Fry {{qty:bacon}} diced bacon and {{qty:onion}} chopped onions in a large pot for {{time:5}}.",
+        "de": "Streife {{qty:kale}} Grünkohl von den Stielen, wasche und hacke ihn. Brate {{qty:bacon}} Speckwürfel und {{qty:onion}} gewürfelte Zwiebeln in einem großen Topf {{time:5}} an.",
+        "es": "Separa {{qty:kale}} de col rizada de los tallos, lávala y pícala. Sofríe {{qty:bacon}} de beicon en dados y {{qty:onion}} cebollas picadas en una olla grande {{time:5}}.",
+        "fr": "Effeuillez {{qty:kale}} de chou kale, lavez-le et hachez-le. Faites revenir {{qty:bacon}} de lardons et {{qty:onion}} oignons hachés dans une grande cocotte {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add the kale, 500 ml water and {{qty:stock-cubes}} stock cube. Lay {{qty:kassler}} smoked pork and {{qty:smoked-sausage}} sausage on top, cover and braise for {{time:75}}. Boil {{qty:potatoes}} potatoes for the last 25 minutes.",
+        "de": "Gib den Grünkohl, 500 ml Wasser und {{qty:stock-cubes}} Brühwürfel dazu. Lege {{qty:kassler}} Kasseler und {{qty:smoked-sausage}} Wurst obenauf und schmore alles zugedeckt {{time:75}}. Koche in den letzten 25 Minuten {{qty:potatoes}} Kartoffeln.",
+        "es": "Añade la col, 500 ml de agua y {{qty:stock-cubes}} pastilla de caldo. Coloca encima {{qty:kassler}} de cerdo ahumado y {{qty:smoked-sausage}} de salchicha, tapa y guisa {{time:75}}. Cuece {{qty:potatoes}} de patatas en los últimos 25 minutos.",
+        "fr": "Ajoutez le chou, 500 ml d’eau et {{qty:stock-cubes}} cube de bouillon. Posez dessus {{qty:kassler}} de porc fumé et {{qty:smoked-sausage}} de saucisse, couvrez et braisez {{time:75}}. Faites cuire {{qty:potatoes}} de pommes de terre pendant les 25 dernières minutes."
+      },
+      "timerMin": 75
+    },
+    {
+      "text": {
+        "en": "Lift out the meat. Stir {{qty:oats}} oats and {{qty:mustard}} mustard into the kale to bind it and season with {{qty:salt}} salt. Serve with the sliced meat and potatoes.",
+        "de": "Nimm das Fleisch heraus. Rühre {{qty:oats}} Haferflocken und {{qty:mustard}} Senf zum Binden in den Kohl und schmecke mit {{qty:salt}} Salz ab. Serviere ihn mit dem aufgeschnittenen Fleisch und den Kartoffeln.",
+        "es": "Saca la carne. Incorpora {{qty:oats}} de copos de avena y {{qty:mustard}} de mostaza a la col para ligarla y sazona con {{qty:salt}} de sal. Sirve con la carne en lonchas y las patatas.",
+        "fr": "Retirez la viande. Incorporez {{qty:oats}} de flocons d’avoine et {{qty:mustard}} de moutarde au chou pour le lier et salez avec {{qty:salt}} de sel. Servez avec la viande tranchée et les pommes de terre."
+      }
+    }
+  ],
+  "version": 1
+}

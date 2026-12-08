@@ -1,0 +1,99 @@
+{
+  "id": "ploughmans-lunch",
+  "title": {
+    "en": "Ploughman’s lunch",
+    "de": "Ploughman’s Lunch (englischer Pub-Teller)",
+    "es": "Ploughman’s lunch (plato del labrador inglés)",
+    "fr": "Ploughman’s lunch (assiette du laboureur)"
+  },
+  "summary": {
+    "en": "Classic pub plate of cheddar, ham, crusty bread, pickle, apple and salad.",
+    "de": "Klassischer Pub-Teller mit Cheddar, Schinken, Brot, Chutney, Apfel und Salat.",
+    "es": "Plato clásico de pub con cheddar, jamón, pan, chutney, manzana y ensalada.",
+    "fr": "Assiette de pub classique: cheddar, jambon, pain, chutney, pomme et salade."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cheddar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "pickle-chutney",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:9}}, cool and halve.",
+        "de": "Koche {{qty:eggs}} Eier {{time:9}}, schrecke sie ab und halbiere sie.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:9}}, enfríalos y pártelos por la mitad.",
+        "fr": "Faites durcir {{qty:eggs}} œufs {{time:9}}, refroidissez et coupez en deux."
+      },
+      "timerMin": 9
+    },
+    {
+      "text": {
+        "en": "Arrange {{qty:cheddar}} cheddar in chunks, {{qty:ham}} ham, {{qty:baguette}} crusty bread with {{qty:butter}} butter, {{qty:pickle-chutney}} pickle, {{qty:apples}} apple slices, {{qty:gherkins}} gherkins, {{qty:lettuce}} lettuce, {{qty:tomatoes}} tomatoes and the eggs on a board.",
+        "de": "Richte {{qty:cheddar}} Cheddar in Stücken, {{qty:ham}} Schinken, {{qty:baguette}} Brot mit {{qty:butter}} Butter, {{qty:pickle-chutney}} Chutney, {{qty:apples}} Apfelspalten, {{qty:gherkins}} Gewürzgurken, {{qty:lettuce}} Salat, {{qty:tomatoes}} Tomaten und die Eier auf einem Brett an.",
+        "es": "Dispón en una tabla {{qty:cheddar}} de cheddar en trozos, {{qty:ham}} de jamón, {{qty:baguette}} de pan con {{qty:butter}} de mantequilla, {{qty:pickle-chutney}} de chutney, {{qty:apples}} manzana en gajos, {{qty:gherkins}} pepinillos, {{qty:lettuce}} lechuga, {{qty:tomatoes}} tomates y los huevos.",
+        "fr": "Disposez sur une planche {{qty:cheddar}} de cheddar en morceaux, {{qty:ham}} de jambon, {{qty:baguette}} de pain avec {{qty:butter}} de beurre, {{qty:pickle-chutney}} de chutney, {{qty:apples}} pomme en quartiers, {{qty:gherkins}} cornichons, {{qty:lettuce}} laitue, {{qty:tomatoes}} tomates et les œufs."
+      }
+    }
+  ],
+  "version": 1
+}

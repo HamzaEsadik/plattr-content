@@ -1,0 +1,104 @@
+{
+  "id": "scotch-broth",
+  "title": {
+    "en": "Scotch broth",
+    "de": "Scotch Broth (schottische Graupensuppe)",
+    "es": "Scotch broth (sopa escocesa de cebada)",
+    "fr": "Scotch broth (soupe écossaise à l’orge)"
+  },
+  "summary": {
+    "en": "Hearty Scottish soup of lamb, pearl barley and root vegetables.",
+    "de": "Kräftige schottische Suppe mit Lamm, Perlgraupen und Wurzelgemüse.",
+    "es": "Sopa escocesa contundente de cordero, cebada perlada y verduras.",
+    "fr": "Soupe écossaise copieuse à l’agneau, à l’orge perlé et aux légumes racines."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 120,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "lamb-shoulder",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "pearl-barley",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "swede",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:lamb-shoulder}} lamb and {{qty:pearl-barley}} rinsed barley in 2.5 litres water with {{qty:stock-cubes}} stock cubes for {{time:60}}, skimming.",
+        "de": "Lass {{qty:lamb-shoulder}} Lammfleisch und {{qty:pearl-barley}} abgespülte Graupen in 2,5 Litern Wasser mit {{qty:stock-cubes}} Brühwürfeln {{time:60}} köcheln und schöpfe den Schaum ab.",
+        "es": "Cuece {{qty:lamb-shoulder}} de cordero y {{qty:pearl-barley}} de cebada lavada en 2,5 litros de agua con {{qty:stock-cubes}} pastillas de caldo {{time:60}}, espumando.",
+        "fr": "Faites mijoter {{qty:lamb-shoulder}} d’agneau et {{qty:pearl-barley}} d’orge rincé dans 2,5 litres d’eau avec {{qty:stock-cubes}} cubes de bouillon {{time:60}} en écumant."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Add {{qty:onion}} onion, {{qty:carrots}} carrots, {{qty:swede}} swede and {{qty:leek}} leek, all diced, and simmer for {{time:30}}. Add {{qty:white-cabbage}} shredded cabbage for the last 10 minutes. Take out the lamb, shred it and return it. Season with {{qty:salt}} salt and serve with {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:onion}} Zwiebel, {{qty:carrots}} Möhren, {{qty:swede}} Steckrübe und {{qty:leek}} Lauch gewürfelt dazu und lass alles {{time:30}} köcheln. Füge {{qty:white-cabbage}} Kohl in Streifen für die letzten 10 Minuten hinzu. Nimm das Lamm heraus, zupfe es klein und gib es zurück. Mit {{qty:salt}} Salz abschmecken und mit {{qty:parsley}} Petersilie servieren.",
+        "es": "Añade {{qty:onion}} cebolla, {{qty:carrots}} zanahorias, {{qty:swede}} de colinabo y {{qty:leek}} puerro en dados y cuece {{time:30}}. Incorpora {{qty:white-cabbage}} de col en tiras los últimos 10 minutos. Saca el cordero, desmenúzalo y devuélvelo. Sazona con {{qty:salt}} de sal y sirve con {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez {{qty:onion}} oignon, {{qty:carrots}} carottes, {{qty:swede}} de rutabaga et {{qty:leek}} poireau en dés et laissez cuire {{time:30}}. Ajoutez {{qty:white-cabbage}} de chou émincé pour les 10 dernières minutes. Sortez l’agneau, effilochez-le et remettez-le. Salez avec {{qty:salt}} de sel et servez avec {{qty:parsley}} de persil."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

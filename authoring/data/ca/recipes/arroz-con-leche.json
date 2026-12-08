@@ -1,0 +1,81 @@
+{
+  "id": "arroz-con-leche",
+  "title": {
+    "en": "Spanish rice pudding",
+    "de": "Spanischer Milchreis (Arroz con leche)",
+    "es": "Arroz con leche asturiano",
+    "fr": "Riz au lait à l’espagnole"
+  },
+  "summary": {
+    "en": "Slow-cooked rice pudding with lemon peel and cinnamon, served chilled.",
+    "de": "Langsam gegarter Milchreis mit Zitronenschale und Zimt, kalt serviert.",
+    "es": "Arroz con leche cocido despacio con piel de limón y canela, servido frío.",
+    "fr": "Riz au lait cuit lentement au zeste de citron et à la cannelle, servi froid."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 10,
+  "totalMin": 120,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "milk",
+      "qty": 1200,
+      "unit": "ml"
+    },
+    {
+      "id": "rice",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:milk}} milk to the boil with a strip of {{qty:lemon}} lemon peel and a cinnamon stick (or half of the {{qty:cinnamon}} ground cinnamon). Add {{qty:rice}} rice and simmer very gently for {{time:50}}, stirring often.",
+        "de": "Bringe {{qty:milk}} Milch mit einem Streifen {{qty:lemon}} Zitronenschale und einer Zimtstange (oder der Hälfte von {{qty:cinnamon}} gemahlenem Zimt) zum Kochen. Gib {{qty:rice}} Reis dazu und lass ihn unter häufigem Rühren sehr sanft {{time:50}} köcheln.",
+        "es": "Lleva a ebullición {{qty:milk}} de leche con una tira de piel de {{qty:lemon}} limón y una rama de canela (o la mitad de {{qty:cinnamon}} de canela molida). Añade {{qty:rice}} de arroz y cuece muy suave {{time:50}}, removiendo a menudo.",
+        "fr": "Portez à ébullition {{qty:milk}} de lait avec un zeste de {{qty:lemon}} citron et un bâton de cannelle (ou la moitié de {{qty:cinnamon}} de cannelle moulue). Ajoutez {{qty:rice}} de riz et laissez cuire très doucement {{time:50}} en remuant souvent."
+      },
+      "timerMin": 50
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:sugar}} sugar and {{qty:butter}} butter and cook 10 more minutes. Pour into bowls, chill for {{time:60}} and dust with the remaining cinnamon.",
+        "de": "Rühre {{qty:sugar}} Zucker und {{qty:butter}} Butter ein und gare alles 10 weitere Minuten. In Schalen füllen, {{time:60}} kalt stellen und mit dem restlichen Zimt bestäuben.",
+        "es": "Añade {{qty:sugar}} de azúcar y {{qty:butter}} de mantequilla y cuece 10 minutos más. Reparte en cuencos, enfría {{time:60}} y espolvorea el resto de la canela.",
+        "fr": "Ajoutez {{qty:sugar}} de sucre et {{qty:butter}} de beurre et cuisez encore 10 minutes. Répartissez dans des bols, réfrigérez {{time:60}} et saupoudrez du reste de cannelle."
+      },
+      "timerMin": 60
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,109 @@
+{
+  "id": "bauernfruehstueck",
+  "title": {
+    "en": "Farmer’s breakfast",
+    "de": "Bauernfrühstück",
+    "es": "Desayuno del granjero alemán",
+    "fr": "Petit-déjeuner du fermier"
+  },
+  "summary": {
+    "en": "Fried potatoes with bacon and onion, bound with eggs – hearty brunch or supper.",
+    "de": "Bratkartoffeln mit Speck und Zwiebeln, mit Eiern gestockt – deftig zum Brunch oder Abendessen.",
+    "es": "Patatas salteadas con beicon y cebolla cuajadas con huevo, para un brunch o una cena contundente.",
+    "fr": "Pommes de terre sautées au lard et oignon, liées aux œufs, pour un brunch ou un souper copieux."
+  },
+  "slots": [
+    "breakfast",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes in their skins for {{time:20}}, let them cool, peel and slice (or use leftover boiled potatoes).",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} mit Schale, lass sie abkühlen, pelle sie und schneide sie in Scheiben (oder nimm Pellkartoffeln vom Vortag).",
+        "es": "Cuece {{qty:potatoes}} de patatas con piel {{time:20}}, déjalas enfriar, pélalas y córtalas en rodajas (o usa patatas cocidas del día anterior).",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en robe des champs {{time:20}}, laissez refroidir, épluchez et tranchez (ou utilisez des restes)."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Fry the potatoes in {{qty:vegetable-oil}} oil for {{time:10}} until golden. Add {{qty:bacon}} diced bacon and {{qty:onion}} chopped onions and fry for {{time:5}} more.",
+        "de": "Brate die Kartoffeln in {{qty:vegetable-oil}} Öl {{time:10}} goldbraun. Gib {{qty:bacon}} Speckwürfel und {{qty:onion}} gewürfelte Zwiebeln dazu und brate alles weitere {{time:5}}.",
+        "es": "Saltea las patatas en {{qty:vegetable-oil}} de aceite {{time:10}} hasta dorarlas. Añade {{qty:bacon}} de beicon en dados y {{qty:onion}} cebollas picadas y fríe {{time:5}} más.",
+        "fr": "Faites sauter les pommes de terre dans {{qty:vegetable-oil}} d’huile {{time:10}} jusqu’à ce qu’elles dorent. Ajoutez {{qty:bacon}} de lardons et {{qty:onion}} oignons hachés et poursuivez {{time:5}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with {{qty:milk}} milk, {{qty:salt}} salt and {{qty:black-pepper}} pepper, pour over and let set on low heat for {{time:5}}. Sprinkle with {{qty:chives}} chives and serve with {{qty:gherkins}} gherkins.",
+        "de": "Verquirle {{qty:eggs}} Eier mit {{qty:milk}} Milch, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer, gieße sie darüber und lass sie bei kleiner Hitze {{time:5}} stocken. Mit {{qty:chives}} Schnittlauch bestreuen und mit {{qty:gherkins}} Gewürzgurken servieren.",
+        "es": "Bate {{qty:eggs}} huevos con {{qty:milk}} de leche, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta, viértelos por encima y deja cuajar a fuego bajo {{time:5}}. Espolvorea {{qty:chives}} de cebollino y sirve con {{qty:gherkins}} pepinillos.",
+        "fr": "Battez {{qty:eggs}} œufs avec {{qty:milk}} de lait, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre, versez sur les pommes de terre et laissez prendre à feu doux {{time:5}}. Parsemez de {{qty:chives}} de ciboulette et servez avec {{qty:gherkins}} cornichons."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

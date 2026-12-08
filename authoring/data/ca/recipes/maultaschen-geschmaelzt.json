@@ -1,0 +1,96 @@
+{
+  "id": "maultaschen-geschmaelzt",
+  "title": {
+    "en": "Maultaschen with buttery onions and egg",
+    "de": "Geschmälzte Maultaschen mit Ei",
+    "es": "Maultaschen salteados con cebolla y huevo",
+    "fr": "Maultaschen poêlés aux oignons et à l’œuf"
+  },
+  "summary": {
+    "en": "Swabian filled pasta pockets fried with onions and egg, served with potato salad or green salad.",
+    "de": "Schwäbische Maultaschen mit Zwiebeln und Ei in der Pfanne, dazu Salat.",
+    "es": "Pasta rellena suaba salteada con cebolla y huevo, servida con ensalada.",
+    "fr": "Raviolis souabes poêlés aux oignons et à l’œuf, servis avec une salade."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "maultaschen",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:maultaschen}} Maultaschen into strips. Fry {{qty:onion}} onions in rings in {{qty:butter}} butter for {{time:5}}, add the Maultaschen and fry for {{time:6}} until golden.",
+        "de": "Schneide {{qty:maultaschen}} Maultaschen in Streifen. Brate {{qty:onion}} Zwiebelringe in {{qty:butter}} Butter {{time:5}} an, gib die Maultaschen dazu und brate sie {{time:6}} goldbraun.",
+        "es": "Corta {{qty:maultaschen}} de maultaschen en tiras. Fríe {{qty:onion}} cebollas en aros en {{qty:butter}} de mantequilla {{time:5}}, añade los maultaschen y dóralos {{time:6}}.",
+        "fr": "Coupez {{qty:maultaschen}} de maultaschen en lanières. Faites revenir {{qty:onion}} oignons en rondelles dans {{qty:butter}} de beurre {{time:5}}, ajoutez les maultaschen et faites-les dorer {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with {{qty:salt}} salt, pour over and stir until just set. Sprinkle with {{qty:chives}} chives. Serve with {{qty:lettuce}} lettuce dressed with {{qty:vinegar}} vinegar and {{qty:vegetable-oil}} oil.",
+        "de": "Verquirle {{qty:eggs}} Eier mit {{qty:salt}} Salz, gieße sie darüber und rühre, bis sie gerade gestockt sind. Mit {{qty:chives}} Schnittlauch bestreuen. Dazu {{qty:lettuce}} Kopfsalat mit {{qty:vinegar}} Essig und {{qty:vegetable-oil}} Öl.",
+        "es": "Bate {{qty:eggs}} huevos con {{qty:salt}} de sal, viértelos por encima y remueve hasta que cuajen. Espolvorea {{qty:chives}} de cebollino. Sirve con {{qty:lettuce}} lechuga aliñada con {{qty:vinegar}} de vinagre y {{qty:vegetable-oil}} de aceite.",
+        "fr": "Battez {{qty:eggs}} œufs avec {{qty:salt}} de sel, versez et remuez jusqu’à ce qu’ils prennent. Parsemez de {{qty:chives}} de ciboulette. Servez avec {{qty:lettuce}} laitue assaisonnée de {{qty:vinegar}} de vinaigre et {{qty:vegetable-oil}} d’huile."
+      }
+    }
+  ],
+  "version": 1
+}

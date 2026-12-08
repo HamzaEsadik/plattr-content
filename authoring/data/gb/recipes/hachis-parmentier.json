@@ -1,0 +1,134 @@
+{
+  "id": "hachis-parmentier",
+  "title": {
+    "en": "Hachis parmentier",
+    "de": "Hachis Parmentier (französischer Hackauflauf)",
+    "es": "Hachis parmentier (pastel de carne y puré)",
+    "fr": "Hachis parmentier"
+  },
+  "summary": {
+    "en": "French mince and mashed potato bake with a golden cheese crust.",
+    "de": "Französischer Auflauf aus Hackfleisch und Kartoffelpüree mit goldener Käsekruste.",
+    "es": "Gratinado francés de carne picada y puré de patata con costra de queso.",
+    "fr": "Gratin de viande hachée et purée, croûte dorée au fromage."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 70,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "minced-beef",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "gruyere",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} peeled potatoes for {{time:20}} and mash with {{qty:butter}} butter, {{qty:milk}} hot milk, {{qty:nutmeg}} nutmeg and half of the {{qty:salt}} salt.",
+        "de": "Koche {{qty:potatoes}} geschälte Kartoffeln {{time:20}} und stampfe sie mit {{qty:butter}} Butter, {{qty:milk}} heißer Milch, {{qty:nutmeg}} Muskat und der Hälfte von {{qty:salt}} Salz zu Püree.",
+        "es": "Cuece {{qty:potatoes}} de patatas peladas {{time:20}} y haz un puré con {{qty:butter}} de mantequilla, {{qty:milk}} de leche caliente, {{qty:nutmeg}} de nuez moscada y la mitad de {{qty:salt}} de sal.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre épluchées {{time:20}} et écrasez-les en purée avec {{qty:butter}} de beurre, {{qty:milk}} de lait chaud, {{qty:nutmeg}} de muscade et la moitié de {{qty:salt}} de sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onions and {{qty:garlic}} garlic in {{qty:vegetable-oil}} oil, add {{qty:minced-beef}} beef mince and brown for {{time:8}}. Stir in {{qty:tomato-paste}} tomato purée, {{qty:dried-herbs}} thyme, {{qty:parsley}} parsley, the rest of the salt and {{qty:black-pepper}} pepper.",
+        "de": "Dünste {{qty:onion}} gehackte Zwiebeln und {{qty:garlic}} Knoblauch in {{qty:vegetable-oil}} Öl an, gib {{qty:minced-beef}} Rinderhack dazu und brate es {{time:8}} krümelig. Rühre {{qty:tomato-paste}} Tomatenmark, {{qty:dried-herbs}} Thymian, {{qty:parsley}} Petersilie, das restliche Salz und {{qty:black-pepper}} Pfeffer ein.",
+        "es": "Pocha {{qty:onion}} cebollas picadas y {{qty:garlic}} ajos en {{qty:vegetable-oil}} de aceite, añade {{qty:minced-beef}} de carne picada de ternera y dórala {{time:8}}. Incorpora {{qty:tomato-paste}} de concentrado, {{qty:dried-herbs}} de tomillo, {{qty:parsley}} de perejil, el resto de la sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites fondre {{qty:onion}} oignons hachés et {{qty:garlic}} gousses d’ail dans {{qty:vegetable-oil}} d’huile, ajoutez {{qty:minced-beef}} de bœuf haché et faites dorer {{time:8}}. Incorporez {{qty:tomato-paste}} de concentré, {{qty:dried-herbs}} de thym, {{qty:parsley}} de persil, le reste du sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Spread the meat in a baking dish, cover with the mash, sprinkle with {{qty:gruyere}} grated Gruyère and bake at {{temp:200}} for {{time:25}} until golden.",
+        "de": "Verteile das Fleisch in einer Auflaufform, bedecke es mit dem Püree, bestreue es mit {{qty:gruyere}} geriebenem Gruyère und backe es bei {{temp:200}} {{time:25}} goldbraun.",
+        "es": "Extiende la carne en una fuente, cúbrela con el puré, espolvorea {{qty:gruyere}} de gruyer rallado y hornea a {{temp:200}} {{time:25}} hasta que se dore.",
+        "fr": "Étalez la viande dans un plat, recouvrez de purée, parsemez de {{qty:gruyere}} de gruyère râpé et enfournez à {{temp:200}} {{time:25}} jusqu’à ce que ce soit doré."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

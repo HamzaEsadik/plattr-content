@@ -1,0 +1,88 @@
+{
+  "id": "eggs-benedict",
+  "title": {
+    "en": "Eggs Benedict",
+    "de": "Eggs Benedict",
+    "es": "Huevos Benedict",
+    "fr": "Œufs Bénédicte"
+  },
+  "summary": {
+    "en": "Toasted English muffins with ham, poached eggs and buttery hollandaise.",
+    "de": "Getoastete English Muffins mit Schinken, pochierten Eiern und Hollandaise.",
+    "es": "Muffins ingleses tostados con jamón, huevos escalfados y salsa holandesa.",
+    "fr": "Muffins anglais grillés, jambon, œufs pochés et sauce hollandaise."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 7,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "english-muffins",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "For the hollandaise melt {{qty:butter}} butter. Whisk 3 egg yolks (from the {{qty:eggs}} eggs) with 1 tbsp water and the juice of {{qty:lemon}} lemon over a pan of simmering water until thick, then whisk in the butter slowly. Season with {{qty:salt}} salt.",
+        "de": "Schmelze für die Hollandaise {{qty:butter}} Butter. Schlage 3 Eigelbe (von {{qty:eggs}} Eiern) mit 1 EL Wasser und dem Saft von {{qty:lemon}} Zitrone über einem Wasserbad dick auf und rühre die Butter langsam ein. Mit {{qty:salt}} Salz würzen.",
+        "es": "Para la holandesa, derrite {{qty:butter}} de mantequilla. Bate 3 yemas (de los {{qty:eggs}} huevos) con 1 cucharada de agua y el zumo de {{qty:lemon}} limón al baño maría hasta que espesen e incorpora la mantequilla poco a poco. Sazona con {{qty:salt}} de sal.",
+        "fr": "Pour la hollandaise, faites fondre {{qty:butter}} de beurre. Fouettez 3 jaunes (parmi les {{qty:eggs}} œufs) avec 1 c. à soupe d’eau et le jus de {{qty:lemon}} citron au bain-marie jusqu’à épaississement, puis incorporez le beurre peu à peu. Salez avec {{qty:salt}} de sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Poach 4 of the eggs in simmering water with {{qty:vinegar}} vinegar for {{time:3}}. Toast {{qty:english-muffins}} halved muffins, top with {{qty:ham}} ham and a poached egg, spoon over the hollandaise and sprinkle with {{qty:chives}} chives.",
+        "de": "Pochiere 4 der Eier in siedendem Wasser mit {{qty:vinegar}} Essig {{time:3}}. Toaste {{qty:english-muffins}} halbierte Muffins, belege sie mit {{qty:ham}} Schinken und je einem pochierten Ei, gib die Hollandaise darüber und bestreue sie mit {{qty:chives}} Schnittlauch.",
+        "es": "Escalfa 4 de los huevos en agua hirviendo suave con {{qty:vinegar}} de vinagre {{time:3}}. Tuesta {{qty:english-muffins}} muffins partidos, pon encima {{qty:ham}} de jamón y un huevo escalfado, napa con la holandesa y espolvorea {{qty:chives}} de cebollino.",
+        "fr": "Pochez 4 des œufs dans l’eau frémissante avec {{qty:vinegar}} de vinaigre {{time:3}}. Grillez {{qty:english-muffins}} muffins coupés en deux, garnissez de {{qty:ham}} de jambon et d’un œuf poché, nappez de hollandaise et parsemez de {{qty:chives}} de ciboulette."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

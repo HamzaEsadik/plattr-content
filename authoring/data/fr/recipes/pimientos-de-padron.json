@@ -1,0 +1,55 @@
+{
+  "id": "pimientos-de-padron",
+  "title": {
+    "en": "Padrón peppers",
+    "de": "Pimientos de Padrón (gebratene Paprikaschoten)",
+    "es": "Pimientos de Padrón",
+    "fr": "Pimientos de Padrón"
+  },
+  "summary": {
+    "en": "Small green peppers blistered in olive oil and sprinkled with sea salt – some are hot!",
+    "de": "Kleine grüne Paprikaschoten in Olivenöl gebraten, mit Meersalz – manche sind scharf!",
+    "es": "Pimientos pequeños fritos en aceite de oliva con sal gorda: unos pican y otros no.",
+    "fr": "Petits piments verts saisis à l’huile d’olive et parsemés de gros sel; certains piquent!"
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "padron-peppers",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Heat {{qty:olive-oil}} olive oil in a large pan until very hot. Fry {{qty:padron-peppers}} peppers for {{time:4}}, tossing, until blistered and soft. Drain and sprinkle with {{qty:salt}} coarse salt.",
+        "de": "Erhitze {{qty:olive-oil}} Olivenöl in einer großen Pfanne sehr heiß. Brate {{qty:padron-peppers}} Paprikaschoten unter Schwenken {{time:4}}, bis sie Blasen werfen und weich sind. Abtropfen lassen und mit {{qty:salt}} grobem Salz bestreuen.",
+        "es": "Calienta mucho {{qty:olive-oil}} de aceite de oliva en una sartén grande. Fríe {{qty:padron-peppers}} de pimientos {{time:4}}, moviéndolos, hasta que se ampollen y ablanden. Escúrrelos y espolvorea {{qty:salt}} de sal gorda.",
+        "fr": "Chauffez fortement {{qty:olive-oil}} d’huile d’olive dans une grande poêle. Faites sauter {{qty:padron-peppers}} de piments {{time:4}} jusqu’à ce qu’ils cloquent et ramollissent. Égouttez et parsemez de {{qty:salt}} de gros sel."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

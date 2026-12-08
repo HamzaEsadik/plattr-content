@@ -1,0 +1,89 @@
+{
+  "id": "tarte-au-sucre",
+  "title": {
+    "en": "Tarte au sucre (Québec sugar pie)",
+    "de": "Tarte au sucre (Zuckertarte aus Québec)",
+    "es": "Tarte au sucre (tarta de azúcar de Quebec)",
+    "fr": "Tarte au sucre"
+  },
+  "summary": {
+    "en": "Rich caramel-like pie of brown sugar and cream from French Canada.",
+    "de": "Reichhaltige karamellartige Tarte aus braunem Zucker und Sahne aus Frankokanada.",
+    "es": "Tarta muy dulce de azúcar moreno y nata, con sabor a caramelo, del Canadá francófono.",
+    "fr": "Tarte fondante façon caramel à la cassonade et à la crème, du Canada français."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 15,
+  "totalMin": 180,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "shortcrust-pastry",
+      "qty": 230,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 220,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cream",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Line a 23 cm tart tin with {{qty:shortcrust-pastry}} pastry. Mix {{qty:brown-sugar}} brown sugar with {{qty:flour}} flour, then whisk in {{qty:cream}} cream, {{qty:eggs}} egg, {{qty:butter}} melted butter, {{qty:vanilla-extract}} vanilla and {{qty:salt}} salt.",
+        "de": "Lege eine Tarteform (23 cm) mit {{qty:shortcrust-pastry}} Mürbeteig aus. Vermische {{qty:brown-sugar}} braunen Zucker mit {{qty:flour}} Mehl und verrühre ihn mit {{qty:cream}} Sahne, {{qty:eggs}} Ei, {{qty:butter}} geschmolzener Butter, {{qty:vanilla-extract}} Vanille und {{qty:salt}} Salz.",
+        "es": "Forra un molde de 23 cm con {{qty:shortcrust-pastry}} de masa quebrada. Mezcla {{qty:brown-sugar}} de azúcar moreno con {{qty:flour}} de harina y bátelo con {{qty:cream}} de nata, {{qty:eggs}} huevo, {{qty:butter}} de mantequilla derretida, {{qty:vanilla-extract}} de vainilla y {{qty:salt}} de sal.",
+        "fr": "Foncez un moule de 23 cm avec {{qty:shortcrust-pastry}} de pâte brisée. Mélangez {{qty:brown-sugar}} de cassonade avec {{qty:flour}} de farine, puis fouettez avec {{qty:cream}} de crème, {{qty:eggs}} œuf, {{qty:butter}} de beurre fondu, {{qty:vanilla-extract}} de vanille et {{qty:salt}} de sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Pour into the case and bake at {{temp:180}} for {{time:35}} until set at the edges but still slightly wobbly in the centre. Cool for at least {{time:120}} before slicing.",
+        "de": "Gieße die Masse in den Boden und backe die Tarte bei {{temp:180}} {{time:35}}, bis sie am Rand fest ist, in der Mitte aber noch leicht wackelt. Vor dem Anschneiden mindestens {{time:120}} abkühlen lassen.",
+        "es": "Vierte en la base y hornea a {{temp:180}} {{time:35}} hasta que cuaje en los bordes pero tiemble un poco en el centro. Deja enfriar al menos {{time:120}} antes de cortar.",
+        "fr": "Versez sur le fond et enfournez à {{temp:180}} {{time:35}} jusqu’à ce que les bords soient pris mais que le centre tremble encore. Laissez refroidir au moins {{time:120}} avant de couper."
+      },
+      "timerMin": 120,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

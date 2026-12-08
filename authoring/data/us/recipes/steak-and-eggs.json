@@ -1,0 +1,85 @@
+{
+  "id": "steak-and-eggs",
+  "title": {
+    "en": "Steak and eggs",
+    "de": "Steak mit Spiegeleiern (Steak and Eggs)",
+    "es": "Filete con huevos (steak and eggs)",
+    "fr": "Steak et œufs au plat"
+  },
+  "summary": {
+    "en": "Hearty American diner breakfast of seared steak with fried eggs and grilled tomatoes.",
+    "de": "Herzhaftes amerikanisches Diner-Frühstück: gebratenes Steak mit Spiegeleiern und gegrillten Tomaten.",
+    "es": "Desayuno contundente de cafetería americana: filete a la plancha con huevos fritos y tomate asado.",
+    "fr": "Petit-déjeuner copieux de diner américain: steak saisi, œufs au plat et tomates grillées."
+  },
+  "slots": [
+    "breakfast",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "rump-steak",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:rump-steak}} steaks with {{qty:salt}} salt and {{qty:black-pepper}} pepper and sear in half of the {{qty:vegetable-oil}} oil in a very hot pan for {{time:3}} per side. Rest on a warm plate. Grill {{qty:tomatoes}} halved tomatoes cut-side down in the pan.",
+        "de": "Würze {{qty:rump-steak}} Steaks mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und brate sie in der Hälfte von {{qty:vegetable-oil}} Öl in einer sehr heißen Pfanne {{time:3}} pro Seite. Auf einem warmen Teller ruhen lassen. Brate {{qty:tomatoes}} halbierte Tomaten mit der Schnittfläche nach unten in der Pfanne.",
+        "es": "Salpimienta {{qty:rump-steak}} de filetes con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y márcalos en la mitad de {{qty:vegetable-oil}} de aceite en una sartén muy caliente {{time:3}} por lado. Déjalos reposar en un plato caliente. Asa {{qty:tomatoes}} tomates partidos por la cara cortada en la sartén.",
+        "fr": "Assaisonnez {{qty:rump-steak}} de steaks avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et saisissez-les dans la moitié de {{qty:vegetable-oil}} d’huile dans une poêle très chaude {{time:3}} par face. Laissez reposer sur une assiette chaude. Faites griller {{qty:tomatoes}} tomates coupées en deux côté coupé dans la poêle."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:eggs}} eggs in the rest of the oil for {{time:3}}. Slice the steak and serve with the eggs and tomatoes, sprinkled with {{qty:parsley}} parsley.",
+        "de": "Brate {{qty:eggs}} Spiegeleier im restlichen Öl {{time:3}}. Schneide das Steak auf und serviere es mit Eiern und Tomaten, mit {{qty:parsley}} Petersilie bestreut.",
+        "es": "Fríe {{qty:eggs}} huevos en el resto del aceite {{time:3}}. Corta el filete y sírvelo con los huevos y los tomates, espolvoreado con {{qty:parsley}} de perejil.",
+        "fr": "Faites cuire {{qty:eggs}} œufs au plat dans le reste de l’huile {{time:3}}. Tranchez le steak et servez avec les œufs et les tomates, parsemé de {{qty:parsley}} de persil."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,82 @@
+{
+  "id": "gammon-egg-chips",
+  "title": {
+    "en": "Gammon, egg and chips",
+    "de": "Schinkensteak mit Spiegelei und Pommes",
+    "es": "Jamón a la plancha con huevo y patatas fritas",
+    "fr": "Jambon grillé, œuf et frites"
+  },
+  "summary": {
+    "en": "Pub favourite: grilled gammon steak with a fried egg, chips and peas.",
+    "de": "Pub-Klassiker: gegrilltes Schinkensteak mit Spiegelei, Pommes und Erbsen.",
+    "es": "Clásico de pub: filete de jamón a la plancha con huevo frito, patatas y guisantes.",
+    "fr": "Classique de pub: tranche de jambon grillée, œuf au plat, frites et petits pois."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "frozen-fries",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "gammon-steaks",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bake {{qty:frozen-fries}} chips at {{temp:220}} for {{time:25}}. Snip the fat on {{qty:gammon-steaks}} gammon steaks and fry or grill for {{time:4}} per side.",
+        "de": "Backe {{qty:frozen-fries}} Pommes bei {{temp:220}} {{time:25}}. Schneide den Fettrand von {{qty:gammon-steaks}} Schinkensteaks ein und brate oder grille sie {{time:4}} pro Seite.",
+        "es": "Hornea {{qty:frozen-fries}} de patatas a {{temp:220}} {{time:25}}. Haz cortes en la grasa de {{qty:gammon-steaks}} de filetes de jamón y fríelos o ásalos {{time:4}} por lado.",
+        "fr": "Faites cuire {{qty:frozen-fries}} de frites à {{temp:220}} {{time:25}}. Entaillez le gras de {{qty:gammon-steaks}} de tranches de jambon et poêlez-les ou grillez-les {{time:4}} par face."
+      },
+      "timerMin": 25,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:eggs}} eggs in {{qty:vegetable-oil}} oil. Cook {{qty:frozen-peas}} peas. Serve the gammon topped with an egg, with the chips, peas and {{qty:mustard}} mustard.",
+        "de": "Brate {{qty:eggs}} Spiegeleier in {{qty:vegetable-oil}} Öl. Gare {{qty:frozen-peas}} Erbsen. Serviere die Schinkensteaks mit je einem Ei, Pommes, Erbsen und {{qty:mustard}} Senf.",
+        "es": "Fríe {{qty:eggs}} huevos en {{qty:vegetable-oil}} de aceite. Cuece {{qty:frozen-peas}} de guisantes. Sirve el jamón con un huevo encima, las patatas, los guisantes y {{qty:mustard}} de mostaza.",
+        "fr": "Faites cuire {{qty:eggs}} œufs au plat dans {{qty:vegetable-oil}} d’huile. Faites cuire {{qty:frozen-peas}} de petits pois. Servez le jambon surmonté d’un œuf, avec frites, petits pois et {{qty:mustard}} de moutarde."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,125 @@
+{
+  "id": "pollo-en-pepitoria",
+  "title": {
+    "en": "Chicken in almond and saffron sauce",
+    "de": "Pollo en pepitoria (Hähnchen in Mandel-Safran-Soße)",
+    "es": "Pollo en pepitoria",
+    "fr": "Poulet en pepitoria (sauce amandes-safran)"
+  },
+  "summary": {
+    "en": "Old Castilian recipe: chicken in a sauce thickened with almonds and egg yolk, scented with saffron.",
+    "de": "Altkastilisches Rezept: Hähnchen in Soße mit Mandeln, Eigelb und Safran.",
+    "es": "Receta castellana antigua: pollo en salsa espesada con almendra y yema y perfumada con azafrán.",
+    "fr": "Recette castillane ancienne: poulet dans une sauce liée aux amandes et au jaune d’œuf, parfumée au safran."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "almonds",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-wine",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "saffron",
+      "qty": 0.1,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-thighs}} chicken with {{qty:salt}} salt, dust with {{qty:flour}} flour and brown in {{qty:olive-oil}} olive oil for {{time:10}}; set aside. Fry {{qty:almonds}} almonds and {{qty:garlic}} garlic until golden and set aside too. Soften {{qty:onion}} chopped onion in the same oil.",
+        "de": "Würze {{qty:chicken-thighs}} Hähnchen mit {{qty:salt}} Salz, bestäube es mit {{qty:flour}} Mehl und brate es in {{qty:olive-oil}} Olivenöl {{time:10}} an; beiseitestellen. Röste {{qty:almonds}} Mandeln und {{qty:garlic}} Knoblauch goldgelb und stelle sie ebenfalls beiseite. Dünste {{qty:onion}} gehackte Zwiebel im selben Öl an.",
+        "es": "Sala {{qty:chicken-thighs}} de pollo con {{qty:salt}} de sal, enharínalo con {{qty:flour}} de harina y dóralo en {{qty:olive-oil}} de aceite de oliva {{time:10}}; resérvalo. Fríe {{qty:almonds}} de almendras y {{qty:garlic}} ajos hasta dorar y resérvalos. Pocha {{qty:onion}} cebolla picada en el mismo aceite.",
+        "fr": "Salez {{qty:chicken-thighs}} de poulet avec {{qty:salt}} de sel, farinez-le avec {{qty:flour}} de farine et dorez-le dans {{qty:olive-oil}} d’huile d’olive {{time:10}}; réservez. Faites dorer {{qty:almonds}} d’amandes et {{qty:garlic}} gousses d’ail et réservez. Faites fondre {{qty:onion}} oignon haché dans la même huile."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Return the chicken, add {{qty:white-wine}} white wine, 400 ml water with {{qty:stock-cubes}} stock cube and {{qty:bay-leaves}} bay leaf and simmer for {{time:30}}. Cook {{qty:rice}} rice. Boil {{qty:eggs}} eggs for 9 minutes.",
+        "de": "Gib das Hähnchen zurück, gieße {{qty:white-wine}} Weißwein und 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an, füge {{qty:bay-leaves}} Lorbeerblatt hinzu und lass alles {{time:30}} köcheln. Koche {{qty:rice}} Reis. Koche {{qty:eggs}} Eier 9 Minuten.",
+        "es": "Devuelve el pollo, añade {{qty:white-wine}} de vino blanco, 400 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:bay-leaves}} hoja de laurel y cuece {{time:30}}. Cuece {{qty:rice}} de arroz. Cuece {{qty:eggs}} huevos 9 minutos.",
+        "fr": "Remettez le poulet, ajoutez {{qty:white-wine}} de vin blanc, 400 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:bay-leaves}} feuille de laurier et laissez mijoter {{time:30}}. Faites cuire {{qty:rice}} de riz. Faites durcir {{qty:eggs}} œufs 9 minutes."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Blend the almonds, garlic, the egg yolks and {{qty:saffron}} saffron with a ladle of the sauce and stir back in. Simmer for {{time:5}} and serve with the rice, scattering the chopped egg whites on top.",
+        "de": "Püriere Mandeln, Knoblauch, die Eigelbe und {{qty:saffron}} Safran mit einer Kelle Soße und rühre die Mischung wieder ein. {{time:5}} köcheln lassen und mit dem Reis servieren; das gehackte Eiweiß darüberstreuen.",
+        "es": "Tritura las almendras, el ajo, las yemas cocidas y {{qty:saffron}} de azafrán con un cazo de salsa y devuélvelo a la cazuela. Cuece {{time:5}} y sirve con el arroz, con las claras picadas por encima.",
+        "fr": "Mixez les amandes, l’ail, les jaunes d’œufs et {{qty:saffron}} de safran avec une louche de sauce et remettez dans la cocotte. Laissez mijoter {{time:5}} et servez avec le riz, parsemé des blancs hachés."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

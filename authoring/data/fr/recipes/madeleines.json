@@ -1,0 +1,89 @@
+{
+  "id": "madeleines",
+  "title": {
+    "en": "Madeleines",
+    "de": "Madeleines",
+    "es": "Magdalenas francesas (madeleines)",
+    "fr": "Madeleines"
+  },
+  "summary": {
+    "en": "Little shell-shaped butter sponges with lemon zest and their famous hump.",
+    "de": "Kleine Butterküchlein in Muschelform mit Zitronenschale und dem typischen Buckel.",
+    "es": "Bizcochitos de mantequilla en forma de concha con ralladura de limón.",
+    "fr": "Petits gâteaux au beurre en forme de coquille, zeste de citron et jolie bosse."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 24,
+  "activeMin": 15,
+  "totalMin": 80,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 130,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter and let cool. Whisk {{qty:eggs}} eggs with {{qty:sugar}} sugar and {{qty:honey}} honey until pale, then fold in the zest of {{qty:lemon}} lemon, {{qty:flour}} flour, {{qty:baking-powder}} baking powder and the butter. Chill the batter for {{time:60}}.",
+        "de": "Schmelze {{qty:butter}} Butter und lass sie abkühlen. Schlage {{qty:eggs}} Eier mit {{qty:sugar}} Zucker und {{qty:honey}} Honig hell auf und hebe die Schale von {{qty:lemon}} Zitrone, {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und die Butter unter. Den Teig {{time:60}} kalt stellen.",
+        "es": "Derrite {{qty:butter}} de mantequilla y deja enfriar. Bate {{qty:eggs}} huevos con {{qty:sugar}} de azúcar y {{qty:honey}} de miel hasta que blanqueen e incorpora la ralladura de {{qty:lemon}} limón, {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y la mantequilla. Enfría la masa {{time:60}}.",
+        "fr": "Faites fondre {{qty:butter}} de beurre et laissez refroidir. Fouettez {{qty:eggs}} œufs avec {{qty:sugar}} de sucre et {{qty:honey}} de miel jusqu’à blanchiment, puis incorporez le zeste de {{qty:lemon}} citron, {{qty:flour}} de farine, {{qty:baking-powder}} de levure chimique et le beurre. Réfrigérez la pâte {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Spoon into buttered madeleine moulds, filling them three-quarters full, and bake at {{temp:210}} for {{time:10}} until the humps rise and the edges are golden.",
+        "de": "Fülle den Teig zu drei Vierteln in gebutterte Madeleine-Formen und backe sie bei {{temp:210}} {{time:10}}, bis sich der Buckel bildet und die Ränder goldbraun sind.",
+        "es": "Rellena moldes de madeleine engrasados hasta tres cuartos y hornea a {{temp:210}} {{time:10}} hasta que suba la joroba y los bordes estén dorados.",
+        "fr": "Remplissez aux trois quarts des moules à madeleines beurrés et enfournez à {{temp:210}} {{time:10}} jusqu’à ce que la bosse se forme et que les bords dorent."
+      },
+      "timerMin": 10,
+      "tempC": 210
+    }
+  ],
+  "version": 1
+}

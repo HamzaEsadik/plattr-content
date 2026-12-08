@@ -1,0 +1,87 @@
+{
+  "id": "torrijas",
+  "title": {
+    "en": "Torrijas (Spanish Easter French toast)",
+    "de": "Torrijas (spanische Ostertorrijas)",
+    "es": "Torrijas",
+    "fr": "Torrijas (pain perdu espagnol)"
+  },
+  "summary": {
+    "en": "Thick bread slices soaked in cinnamon-lemon milk, fried and coated in sugar.",
+    "de": "Dicke Brotscheiben in Zimt-Zitronen-Milch getränkt, ausgebacken und in Zucker gewälzt.",
+    "es": "Rebanadas gruesas de pan empapadas en leche con canela y limón, fritas y rebozadas en azúcar.",
+    "fr": "Épaisses tranches de pain imbibées de lait à la cannelle et au citron, frites et sucrées."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "sugar",
+      "qty": 6,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baguette",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 200,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Heat {{qty:milk}} milk with 3 tbsp of the {{qty:sugar}} sugar, half of the {{qty:cinnamon}} cinnamon and a strip of {{qty:lemon}} lemon peel; let infuse for {{time:15}}. Cut {{qty:baguette}} day-old bread into 3 cm slices.",
+        "de": "Erhitze {{qty:milk}} Milch mit 3 EL von {{qty:sugar}} Zucker, der Hälfte von {{qty:cinnamon}} Zimt und einem Streifen {{qty:lemon}} Zitronenschale und lass sie {{time:15}} ziehen. Schneide {{qty:baguette}} altbackenes Brot in 3 cm dicke Scheiben.",
+        "es": "Calienta {{qty:milk}} de leche con 3 cucharadas de {{qty:sugar}} de azúcar, la mitad de {{qty:cinnamon}} de canela y una tira de piel de {{qty:lemon}} limón y deja infusionar {{time:15}}. Corta {{qty:baguette}} de pan del día anterior en rebanadas de 3 cm.",
+        "fr": "Chauffez {{qty:milk}} de lait avec 3 c. à soupe de {{qty:sugar}} de sucre, la moitié de {{qty:cinnamon}} de cannelle et un zeste de {{qty:lemon}} citron et laissez infuser {{time:15}}. Coupez {{qty:baguette}} de pain rassis en tranches de 3 cm."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Soak the slices in the milk, dip in {{qty:eggs}} beaten eggs and fry in {{qty:olive-oil}} olive oil for {{time:2}} per side. Drain and coat in the remaining sugar mixed with the rest of the cinnamon.",
+        "de": "Tränke die Scheiben in der Milch, ziehe sie durch {{qty:eggs}} verquirlte Eier und brate sie in {{qty:olive-oil}} Olivenöl {{time:2}} pro Seite. Abtropfen lassen und im restlichen Zucker mit dem restlichen Zimt wälzen.",
+        "es": "Empapa las rebanadas en la leche, pásalas por {{qty:eggs}} huevos batidos y fríelas en {{qty:olive-oil}} de aceite de oliva {{time:2}} por lado. Escúrrelas y rebózalas en el resto del azúcar mezclado con la canela restante.",
+        "fr": "Imbibez les tranches de lait, passez-les dans {{qty:eggs}} œufs battus et faites-les frire dans {{qty:olive-oil}} d’huile d’olive {{time:2}} par face. Égouttez et roulez-les dans le reste du sucre mélangé au reste de cannelle."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

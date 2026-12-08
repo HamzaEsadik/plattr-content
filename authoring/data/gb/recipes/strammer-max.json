@@ -1,0 +1,91 @@
+{
+  "id": "strammer-max",
+  "title": {
+    "en": "Strammer Max",
+    "de": "Strammer Max",
+    "es": "Strammer Max (tostada con jamón y huevo)",
+    "fr": "Strammer Max (tartine jambon-œuf)"
+  },
+  "summary": {
+    "en": "Buttered bread topped with ham and a fried egg – a classic German pub snack.",
+    "de": "Butterbrot mit Schinken und Spiegelei – ein Klassiker aus der Gaststätte.",
+    "es": "Pan con mantequilla, jamón y huevo frito, un clásico de las tabernas alemanas.",
+    "fr": "Pain beurré garni de jambon et d’un œuf au plat, un classique des brasseries allemandes."
+  },
+  "slots": [
+    "lunch",
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "gherkins",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Spread {{qty:wholegrain-bread}} slices of bread with half of the {{qty:butter}} butter and top with {{qty:ham}} ham.",
+        "de": "Bestreiche {{qty:wholegrain-bread}} Scheiben Brot mit der Hälfte von {{qty:butter}} Butter und belege sie mit {{qty:ham}} Schinken.",
+        "es": "Unta {{qty:wholegrain-bread}} rebanadas de pan con la mitad de {{qty:butter}} de mantequilla y cúbrelas con {{qty:ham}} de jamón.",
+        "fr": "Beurrez {{qty:wholegrain-bread}} tranches de pain avec la moitié de {{qty:butter}} de beurre et garnissez de {{qty:ham}} de jambon."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:eggs}} eggs sunny side up in the remaining butter for {{time:4}}, season with {{qty:salt}} salt and {{qty:black-pepper}} pepper and slide one onto each bread. Garnish with {{qty:chives}} chives and {{qty:gherkins}} gherkins.",
+        "de": "Brate {{qty:eggs}} Spiegeleier in der restlichen Butter {{time:4}}, würze sie mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und lege je eines auf ein Brot. Mit {{qty:chives}} Schnittlauch und {{qty:gherkins}} Gewürzgurken garnieren.",
+        "es": "Fríe {{qty:eggs}} huevos en el resto de la mantequilla {{time:4}}, sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y coloca uno sobre cada pan. Decora con {{qty:chives}} de cebollino y {{qty:gherkins}} pepinillos.",
+        "fr": "Faites cuire {{qty:eggs}} œufs au plat dans le reste du beurre {{time:4}}, assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et posez-en un sur chaque tartine. Garnissez de {{qty:chives}} de ciboulette et de {{qty:gherkins}} cornichons."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

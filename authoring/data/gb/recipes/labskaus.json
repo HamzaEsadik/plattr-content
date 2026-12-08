@@ -1,0 +1,101 @@
+{
+  "id": "labskaus",
+  "title": {
+    "en": "Labskaus",
+    "de": "Labskaus",
+    "es": "Labskaus (plato marinero de Hamburgo)",
+    "fr": "Labskaus (plat de marins de Hambourg)"
+  },
+  "summary": {
+    "en": "Hamburg sailors’ hash of corned beef, potato and beetroot with a fried egg and herring.",
+    "de": "Hamburger Seemannsgericht aus Corned Beef, Kartoffeln und Roter Bete mit Spiegelei und Hering.",
+    "es": "Picadillo marinero de Hamburgo con corned beef, patata y remolacha, huevo frito y arenque.",
+    "fr": "Hachis de marins hambourgeois au corned-beef, pomme de terre et betterave, avec œuf au plat et hareng."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "corned-beef",
+      "qty": 340,
+      "unit": "g"
+    },
+    {
+      "id": "beetroot",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "pickled-herring",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}}, drain and mash roughly.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}}, gieße sie ab und stampfe sie grob.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}}, escúrrelas y aplástalas un poco.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}}, égouttez et écrasez grossièrement."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onions in half of the {{qty:butter}} butter. Add {{qty:corned-beef}} corned beef, {{qty:beetroot}} chopped cooked beetroot with a little of its juice and the mashed potato and stir until hot and pink. Season with {{qty:black-pepper}} pepper.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebeln in der Hälfte von {{qty:butter}} Butter an. Gib {{qty:corned-beef}} Corned Beef, {{qty:beetroot}} gewürfelte gekochte Rote Bete mit etwas Saft und das Kartoffelpüree dazu und rühre, bis alles heiß und rosa ist. Mit {{qty:black-pepper}} Pfeffer würzen.",
+        "es": "Pocha {{qty:onion}} cebollas picadas en la mitad de {{qty:butter}} de mantequilla. Añade {{qty:corned-beef}} de corned beef, {{qty:beetroot}} de remolacha cocida picada con un poco de su jugo y el puré y remueve hasta que esté caliente y rosado. Sazona con {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites fondre {{qty:onion}} oignons hachés dans la moitié de {{qty:butter}} de beurre. Ajoutez {{qty:corned-beef}} de corned-beef, {{qty:beetroot}} de betterave cuite en dés avec un peu de jus et la purée, et remuez jusqu’à ce que ce soit chaud et rose. Poivrez avec {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:eggs}} eggs in the remaining butter. Serve the labskaus topped with a fried egg, with {{qty:gherkins}} gherkins and {{qty:pickled-herring}} herring fillets on the side.",
+        "de": "Brate {{qty:eggs}} Spiegeleier in der restlichen Butter. Serviere das Labskaus mit je einem Spiegelei, {{qty:gherkins}} Gewürzgurken und {{qty:pickled-herring}} Heringsfilets.",
+        "es": "Fríe {{qty:eggs}} huevos en el resto de la mantequilla. Sirve el labskaus con un huevo frito encima, {{qty:gherkins}} pepinillos y {{qty:pickled-herring}} filetes de arenque al lado.",
+        "fr": "Faites cuire {{qty:eggs}} œufs au plat dans le reste du beurre. Servez le labskaus surmonté d’un œuf, avec {{qty:gherkins}} cornichons et {{qty:pickled-herring}} filets de hareng."
+      }
+    }
+  ],
+  "version": 1
+}

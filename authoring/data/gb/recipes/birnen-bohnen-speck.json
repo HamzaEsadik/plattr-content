@@ -1,0 +1,97 @@
+{
+  "id": "birnen-bohnen-speck",
+  "title": {
+    "en": "Pears, beans and bacon",
+    "de": "Birnen, Bohnen und Speck",
+    "es": "Peras, judías verdes y beicon",
+    "fr": "Poires, haricots et lard"
+  },
+  "summary": {
+    "en": "Hamburg late-summer dish of green beans, pears and bacon with potatoes.",
+    "de": "Hamburger Spätsommergericht mit grünen Bohnen, Birnen, Speck und Kartoffeln.",
+    "es": "Plato de finales de verano de Hamburgo con judías verdes, peras, beicon y patatas.",
+    "fr": "Plat de fin d’été hambourgeois aux haricots verts, poires, lard et pommes de terre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-beans",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "pears",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:bacon}} bacon in one piece in 800 ml water with {{qty:stock-cubes}} stock cube for {{time:20}}. Boil {{qty:potatoes}} potatoes separately.",
+        "de": "Lass {{qty:bacon}} Speck am Stück in 800 ml Wasser mit {{qty:stock-cubes}} Brühwürfel {{time:20}} köcheln. Koche {{qty:potatoes}} Kartoffeln separat.",
+        "es": "Cuece {{qty:bacon}} de beicon en una pieza en 800 ml de agua con {{qty:stock-cubes}} pastilla de caldo {{time:20}}. Cuece aparte {{qty:potatoes}} de patatas.",
+        "fr": "Faites cuire {{qty:bacon}} de lard en un morceau dans 800 ml d’eau avec {{qty:stock-cubes}} cube de bouillon {{time:20}}. Faites cuire {{qty:potatoes}} de pommes de terre à part."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Add {{qty:green-beans}} trimmed beans and {{qty:pears}} whole small pears (or halved large ones) and cook for {{time:15}}. Thicken the broth with {{qty:cornflour}} cornflour mixed with water and season with {{qty:black-pepper}} pepper.",
+        "de": "Gib {{qty:green-beans}} geputzte Bohnen und {{qty:pears}} ganze kleine (oder halbierte große) Birnen dazu und gare alles {{time:15}}. Binde die Brühe mit {{qty:cornflour}} angerührter Stärke und würze mit {{qty:black-pepper}} Pfeffer.",
+        "es": "Añade {{qty:green-beans}} de judías limpias y {{qty:pears}} peras pequeñas enteras (o grandes en mitades) y cuece {{time:15}}. Espesa el caldo con {{qty:cornflour}} de maicena disuelta y sazona con {{qty:black-pepper}} de pimienta.",
+        "fr": "Ajoutez {{qty:green-beans}} de haricots équeutés et {{qty:pears}} petites poires entières (ou grosses coupées en deux) et cuisez {{time:15}}. Liez le bouillon avec {{qty:cornflour}} de fécule délayée et poivrez avec {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Slice the bacon and serve with the beans, pears, potatoes and {{qty:parsley}} parsley.",
+        "de": "Schneide den Speck auf und serviere ihn mit Bohnen, Birnen, Kartoffeln und {{qty:parsley}} Petersilie.",
+        "es": "Corta el beicon en lonchas y sírvelo con las judías, las peras, las patatas y {{qty:parsley}} de perejil.",
+        "fr": "Tranchez le lard et servez avec les haricots, les poires, les pommes de terre et {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

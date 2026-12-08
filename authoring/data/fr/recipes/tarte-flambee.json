@@ -1,0 +1,92 @@
+{
+  "id": "tarte-flambee",
+  "title": {
+    "en": "Tarte flambée (Alsatian flatbread)",
+    "de": "Flammkuchen",
+    "es": "Tarte flambée (coca alsaciana)",
+    "fr": "Tarte flambée"
+  },
+  "summary": {
+    "en": "Paper-thin Alsatian flatbread with crème fraîche, onions and bacon.",
+    "de": "Hauchdünner elsässischer Fladen mit Crème fraîche, Zwiebeln und Speck.",
+    "es": "Masa finísima alsaciana con crème fraîche, cebolla y beicon.",
+    "fr": "Pâte très fine alsacienne à la crème, aux oignons et aux lardons."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "creme-fraiche",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.1,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bacon",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Knead {{qty:flour}} flour, {{qty:olive-oil}} oil, {{qty:salt}} salt and 140 ml water into a smooth dough. Divide in two and roll out as thin as possible onto 2 lined baking trays.",
+        "de": "Verknete {{qty:flour}} Mehl, {{qty:olive-oil}} Öl, {{qty:salt}} Salz und 140 ml Wasser zu einem glatten Teig. Teile ihn in zwei Hälften und rolle ihn möglichst dünn auf 2 mit Backpapier belegten Blechen aus.",
+        "es": "Amasa {{qty:flour}} de harina, {{qty:olive-oil}} de aceite, {{qty:salt}} de sal y 140 ml de agua hasta obtener una masa lisa. Divídela en dos y estírala lo más fina posible sobre 2 bandejas con papel.",
+        "fr": "Pétrissez {{qty:flour}} de farine, {{qty:olive-oil}} d’huile, {{qty:salt}} de sel et 140 ml d’eau en une pâte lisse. Divisez-la en deux et étalez-la le plus finement possible sur 2 plaques recouvertes de papier."
+      }
+    },
+    {
+      "text": {
+        "en": "Spread with {{qty:creme-fraiche}} crème fraîche seasoned with {{qty:nutmeg}} nutmeg and {{qty:black-pepper}} pepper, scatter with {{qty:onion}} onions in very thin rings and {{qty:bacon}} bacon strips. Bake at {{temp:250}} for {{time:10}} until the edges are crisp.",
+        "de": "Bestreiche die Fladen mit {{qty:creme-fraiche}} Crème fraîche, gewürzt mit {{qty:nutmeg}} Muskat und {{qty:black-pepper}} Pfeffer, und belege sie mit {{qty:onion}} Zwiebeln in sehr dünnen Ringen und {{qty:bacon}} Speckstreifen. Bei {{temp:250}} {{time:10}} backen, bis die Ränder knusprig sind.",
+        "es": "Unta con {{qty:creme-fraiche}} de crème fraîche sazonada con {{qty:nutmeg}} de nuez moscada y {{qty:black-pepper}} de pimienta y reparte {{qty:onion}} cebollas en aros muy finos y {{qty:bacon}} de beicon en tiras. Hornea a {{temp:250}} {{time:10}} hasta que los bordes estén crujientes.",
+        "fr": "Tartinez de {{qty:creme-fraiche}} de crème fraîche relevée de {{qty:nutmeg}} de muscade et {{qty:black-pepper}} de poivre, parsemez de {{qty:onion}} oignons en rondelles très fines et de {{qty:bacon}} de lardons. Enfournez à {{temp:250}} {{time:10}} jusqu’à ce que les bords soient croustillants."
+      },
+      "timerMin": 10,
+      "tempC": 250
+    }
+  ],
+  "version": 1
+}

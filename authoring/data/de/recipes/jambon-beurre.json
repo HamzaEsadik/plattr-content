@@ -1,0 +1,68 @@
+{
+  "id": "jambon-beurre",
+  "title": {
+    "en": "Jambon-beurre (ham and butter baguette)",
+    "de": "Jambon-Beurre (Schinken-Butter-Baguette)",
+    "es": "Bocadillo de jamón y mantequilla (jambon-beurre)",
+    "fr": "Jambon-beurre"
+  },
+  "summary": {
+    "en": "France’s best-selling sandwich: baguette, good butter, ham and a few gherkins.",
+    "de": "Frankreichs beliebtestes Sandwich: Baguette, gute Butter, Schinken und ein paar Cornichons.",
+    "es": "El bocadillo más vendido de Francia: baguette, buena mantequilla, jamón y pepinillos.",
+    "fr": "Le sandwich préféré des Français: baguette, bon beurre, jambon et cornichons."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 5,
+  "totalMin": 5,
+  "equipment": [],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "baguette",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:baguette}} baguette in half and slit each piece lengthways. Spread generously with {{qty:butter}} butter.",
+        "de": "Schneide {{qty:baguette}} Baguette in zwei Stücke und schneide sie längs auf. Großzügig mit {{qty:butter}} Butter bestreichen.",
+        "es": "Corta {{qty:baguette}} de baguette en dos trozos y ábrelos a lo largo. Úntalos generosamente con {{qty:butter}} de mantequilla.",
+        "fr": "Coupez {{qty:baguette}} de baguette en deux et fendez chaque morceau dans la longueur. Beurrez généreusement avec {{qty:butter}} de beurre."
+      }
+    },
+    {
+      "text": {
+        "en": "Fill with {{qty:ham}} ham and {{qty:gherkins}} sliced gherkins and close.",
+        "de": "Belege sie mit {{qty:ham}} Schinken und {{qty:gherkins}} Cornichons in Scheiben und klappe sie zu.",
+        "es": "Rellena con {{qty:ham}} de jamón y {{qty:gherkins}} pepinillos en láminas y cierra.",
+        "fr": "Garnissez de {{qty:ham}} de jambon et de {{qty:gherkins}} cornichons émincés et refermez."
+      }
+    }
+  ],
+  "version": 1
+}

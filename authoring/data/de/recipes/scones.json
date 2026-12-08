@@ -1,0 +1,103 @@
+{
+  "id": "scones",
+  "title": {
+    "en": "Scones with jam and cream",
+    "de": "Scones mit Marmelade und Sahne",
+    "es": "Scones con mermelada y nata",
+    "fr": "Scones, confiture et crème"
+  },
+  "summary": {
+    "en": "Light British scones for a cream tea, served with strawberry jam and clotted or whipped cream.",
+    "de": "Lockere britische Scones zum Cream Tea mit Erdbeermarmelade und Sahne.",
+    "es": "Scones británicos esponjosos para el té, con mermelada de fresa y nata.",
+    "fr": "Scones britanniques légers pour le cream tea, avec confiture de fraises et crème."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 8,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 3,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 85,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "milk",
+      "qty": 175,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "strawberry-jam",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Rub {{qty:butter}} cold butter into {{qty:flour}} flour, {{qty:baking-powder}} baking powder and {{qty:salt}} salt, stir in {{qty:sugar}} sugar. Warm {{qty:milk}} milk slightly, add a squeeze of {{qty:lemon}} lemon and mix in quickly to a soft dough.",
+        "de": "Verreibe {{qty:butter}} kalte Butter mit {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz und rühre {{qty:sugar}} Zucker ein. Erwärme {{qty:milk}} Milch leicht, gib einen Spritzer {{qty:lemon}} Zitrone dazu und mische sie schnell zu einem weichen Teig unter.",
+        "es": "Frota {{qty:butter}} de mantequilla fría con {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal y añade {{qty:sugar}} de azúcar. Templa {{qty:milk}} de leche, añade unas gotas de {{qty:lemon}} limón e incorpóralo rápidamente hasta obtener una masa blanda.",
+        "fr": "Sablez {{qty:butter}} de beurre froid avec {{qty:flour}} de farine, {{qty:baking-powder}} de levure et {{qty:salt}} de sel, puis ajoutez {{qty:sugar}} de sucre. Tiédissez {{qty:milk}} de lait, ajoutez un filet de {{qty:lemon}} citron et mélangez rapidement en une pâte souple."
+      }
+    },
+    {
+      "text": {
+        "en": "Pat out 3 cm thick, cut out 8 rounds, brush with {{qty:eggs}} beaten egg and bake at {{temp:220}} for {{time:12}} until risen and golden. Serve warm with {{qty:strawberry-jam}} jam and {{qty:cream}} whipped cream.",
+        "de": "Drücke den Teig 3 cm dick aus, steche 8 Kreise aus, bestreiche sie mit {{qty:eggs}} verquirltem Ei und backe sie bei {{temp:220}} {{time:12}}, bis sie aufgegangen und goldbraun sind. Warm mit {{qty:strawberry-jam}} Marmelade und {{qty:cream}} geschlagener Sahne servieren.",
+        "es": "Extiende la masa a 3 cm de grosor, corta 8 círculos, píntalos con {{qty:eggs}} huevo batido y hornea a {{temp:220}} {{time:12}} hasta que suban y se doren. Sirve templados con {{qty:strawberry-jam}} de mermelada y {{qty:cream}} de nata montada.",
+        "fr": "Abaissez la pâte sur 3 cm, découpez 8 disques, dorez-les avec {{qty:eggs}} œuf battu et enfournez à {{temp:220}} {{time:12}}. Servez tièdes avec {{qty:strawberry-jam}} de confiture et {{qty:cream}} de crème fouettée."
+      },
+      "timerMin": 12,
+      "tempC": 220
+    }
+  ],
+  "version": 1
+}

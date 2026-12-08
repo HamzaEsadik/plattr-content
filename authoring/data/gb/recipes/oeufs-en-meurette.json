@@ -1,0 +1,110 @@
+{
+  "id": "oeufs-en-meurette",
+  "title": {
+    "en": "Oeufs en meurette (eggs in red wine sauce)",
+    "de": "Œufs en meurette (Eier in Rotweinsoße)",
+    "es": "Huevos en salsa de vino tinto (œufs en meurette)",
+    "fr": "Œufs en meurette"
+  },
+  "summary": {
+    "en": "Burgundian poached eggs in a red wine sauce with bacon and mushrooms, on toast.",
+    "de": "Burgundische pochierte Eier in Rotweinsoße mit Speck und Pilzen auf Röstbrot.",
+    "es": "Huevos escalfados de Borgoña en salsa de vino tinto con beicon y champiñones, sobre pan tostado.",
+    "fr": "Œufs pochés bourguignons, sauce au vin rouge, lardons et champignons, sur croûtons."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "red-wine",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} lardons, {{qty:onion}} chopped shallot or onion and {{qty:mushrooms}} mushrooms in half of the {{qty:butter}} butter for {{time:6}}. Sprinkle in {{qty:flour}} flour, add {{qty:red-wine}} red wine, {{qty:stock-cubes}} stock cube and {{qty:dried-herbs}} thyme and simmer for {{time:15}} until reduced by half.",
+        "de": "Brate {{qty:bacon}} Speckwürfel, {{qty:onion}} gehackte Schalotte oder Zwiebel und {{qty:mushrooms}} Champignons in der Hälfte von {{qty:butter}} Butter {{time:6}} an. Bestäube alles mit {{qty:flour}} Mehl, gieße {{qty:red-wine}} Rotwein an, gib {{qty:stock-cubes}} Brühwürfel und {{qty:dried-herbs}} Thymian dazu und lass die Soße {{time:15}} auf die Hälfte einkochen.",
+        "es": "Sofríe {{qty:bacon}} de beicon, {{qty:onion}} chalota o cebolla picada y {{qty:mushrooms}} de champiñones en la mitad de {{qty:butter}} de mantequilla {{time:6}}. Espolvorea {{qty:flour}} de harina, añade {{qty:red-wine}} de vino tinto, {{qty:stock-cubes}} pastilla de caldo y {{qty:dried-herbs}} de tomillo y cuece {{time:15}} hasta reducir a la mitad.",
+        "fr": "Faites revenir {{qty:bacon}} de lardons, {{qty:onion}} échalote ou oignon haché et {{qty:mushrooms}} de champignons dans la moitié de {{qty:butter}} de beurre {{time:6}}. Saupoudrez de {{qty:flour}} de farine, mouillez avec {{qty:red-wine}} de vin rouge, ajoutez {{qty:stock-cubes}} cube de bouillon et {{qty:dried-herbs}} de thym et laissez réduire de moitié {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Toast slices of {{qty:baguette}} baguette and rub with {{qty:garlic}} garlic. Poach {{qty:eggs}} eggs in simmering water for {{time:3}}. Whisk the remaining butter into the sauce, set the eggs on the toasts and spoon the sauce over. Sprinkle with {{qty:parsley}} parsley.",
+        "de": "Röste Scheiben von {{qty:baguette}} Baguette und reibe sie mit {{qty:garlic}} Knoblauch ein. Pochiere {{qty:eggs}} Eier {{time:3}} in siedendem Wasser. Schlage die restliche Butter in die Soße, setze die Eier auf die Brote und gieße die Soße darüber. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Tuesta rebanadas de {{qty:baguette}} de baguette y frótalas con {{qty:garlic}} ajo. Escalfa {{qty:eggs}} huevos en agua hirviendo suave {{time:3}}. Incorpora el resto de la mantequilla a la salsa, coloca los huevos sobre las tostadas y napa con la salsa. Espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Grillez des tranches de {{qty:baguette}} de baguette et frottez-les d’{{qty:garlic}} ail. Pochez {{qty:eggs}} œufs dans l’eau frémissante {{time:3}}. Montez la sauce avec le reste du beurre, posez les œufs sur les croûtons et nappez de sauce. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

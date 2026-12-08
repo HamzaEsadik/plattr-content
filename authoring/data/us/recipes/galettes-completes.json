@@ -1,0 +1,86 @@
+{
+  "id": "galettes-completes",
+  "title": {
+    "en": "Buckwheat galettes with ham, egg and cheese",
+    "de": "Galettes complètes (Buchweizen-Galettes mit Schinken, Ei und Käse)",
+    "es": "Galettes bretonas completas",
+    "fr": "Galettes complètes"
+  },
+  "summary": {
+    "en": "Breton buckwheat pancakes folded around ham, Gruyère and a runny egg.",
+    "de": "Bretonische Buchweizenfladen mit Schinken, Gruyère und Spiegelei.",
+    "es": "Galettes bretonas de trigo sarraceno con jamón, gruyer y huevo.",
+    "fr": "Galettes bretonnes de sarrasin au jambon, gruyère et œuf miroir."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 85,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "buckwheat-flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "gruyere",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:buckwheat-flour}} buckwheat flour, 1 of the {{qty:eggs}} eggs, {{qty:salt}} salt and 550 ml water into a thin batter. Rest for {{time:60}}.",
+        "de": "Verrühre {{qty:buckwheat-flour}} Buchweizenmehl, 1 von {{qty:eggs}} Eiern, {{qty:salt}} Salz und 550 ml Wasser zu einem dünnen Teig. {{time:60}} ruhen lassen.",
+        "es": "Bate {{qty:buckwheat-flour}} de harina de trigo sarraceno, 1 de los {{qty:eggs}} huevos, {{qty:salt}} de sal y 550 ml de agua hasta obtener una masa fluida. Deja reposar {{time:60}}.",
+        "fr": "Mélangez {{qty:buckwheat-flour}} de farine de sarrasin, 1 des {{qty:eggs}} œufs, {{qty:salt}} de sel et 550 ml d’eau en une pâte fluide. Laissez reposer {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Butter a large hot pan with some of the {{qty:butter}} butter, pour in a thin layer of batter and cook for {{time:2}}. Without turning, scatter with {{qty:gruyere}} Gruyère and {{qty:ham}} ham, crack an egg in the middle and cook until the white sets. Fold in the edges to make a square. Serve with {{qty:lettuce}} salad.",
+        "de": "Fette eine große heiße Pfanne mit etwas von {{qty:butter}} Butter ein, gieße eine dünne Schicht Teig hinein und backe sie {{time:2}}. Ohne zu wenden mit {{qty:gruyere}} Gruyère und {{qty:ham}} Schinken belegen, ein Ei in die Mitte schlagen und garen, bis das Eiweiß gestockt ist. Die Ränder zu einem Quadrat einschlagen. Mit {{qty:lettuce}} Salat servieren.",
+        "es": "Unta una sartén grande caliente con parte de {{qty:butter}} de mantequilla, vierte una capa fina de masa y cocina {{time:2}}. Sin darle la vuelta, reparte {{qty:gruyere}} de gruyer y {{qty:ham}} de jamón, casca un huevo en el centro y cocina hasta que cuaje la clara. Dobla los bordes en cuadrado. Sirve con {{qty:lettuce}} lechuga.",
+        "fr": "Beurrez une grande poêle chaude avec un peu de {{qty:butter}} de beurre, versez une fine couche de pâte et cuisez {{time:2}}. Sans retourner, garnissez de {{qty:gruyere}} de gruyère et de {{qty:ham}} de jambon, cassez un œuf au centre et laissez cuire jusqu’à ce que le blanc prenne. Rabattez les bords en carré. Servez avec une salade de {{qty:lettuce}} laitue."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

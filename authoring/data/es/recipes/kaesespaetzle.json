@@ -1,0 +1,100 @@
+{
+  "id": "kaesespaetzle",
+  "title": {
+    "en": "Swabian cheese spaetzle",
+    "de": "Käsespätzle",
+    "es": "Spätzle con queso a la suaba",
+    "fr": "Spätzle au fromage à la souabe"
+  },
+  "summary": {
+    "en": "Homemade egg noodles layered with melted cheese and crispy onions.",
+    "de": "Hausgemachte Spätzle mit geschmolzenem Käse und Röstzwiebeln.",
+    "es": "Pasta de huevo casera con queso fundido y cebolla crujiente.",
+    "fr": "Pâtes aux œufs maison avec fromage fondu et oignons dorés."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 35,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "emmental",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Beat {{qty:flour}} flour, {{qty:eggs}} eggs, {{qty:salt}} salt, {{qty:nutmeg}} nutmeg and about 150 ml water into a thick, bubbly dough. Let it rest for {{time:10}}.",
+        "de": "Schlage {{qty:flour}} Mehl, {{qty:eggs}} Eier, {{qty:salt}} Salz, {{qty:nutmeg}} Muskat und etwa 150 ml Wasser zu einem zähen Teig, bis er Blasen wirft. Lass ihn {{time:10}} ruhen.",
+        "es": "Bate {{qty:flour}} de harina, {{qty:eggs}} huevos, {{qty:salt}} de sal, {{qty:nutmeg}} de nuez moscada y unos 150 ml de agua hasta obtener una masa espesa con burbujas. Déjala reposar {{time:10}}.",
+        "fr": "Battez {{qty:flour}} de farine, {{qty:eggs}} œufs, {{qty:salt}} de sel, {{qty:nutmeg}} de muscade et environ 150 ml d’eau en une pâte épaisse et bullée. Laissez reposer {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Slice {{qty:onion}} onions into rings and fry slowly in {{qty:butter}} butter until golden and crisp, about {{time:15}}.",
+        "de": "Schneide {{qty:onion}} Zwiebeln in Ringe und brate sie in {{qty:butter}} Butter langsam goldbraun und knusprig, etwa {{time:15}}.",
+        "es": "Corta {{qty:onion}} cebollas en aros y fríelas despacio en {{qty:butter}} de mantequilla hasta que estén doradas y crujientes, unos {{time:15}}.",
+        "fr": "Émincez {{qty:onion}} oignons en rondelles et faites-les dorer doucement dans {{qty:butter}} de beurre jusqu’à ce qu’ils soient croustillants, environ {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Press or scrape the dough in batches into boiling salted water. When the spaetzle float, lift them out and layer them in a warm dish with {{qty:emmental}} grated Emmental so the cheese melts. Top with the onions and {{qty:chives}} chopped chives.",
+        "de": "Schabe oder drücke den Teig portionsweise in kochendes Salzwasser. Sobald die Spätzle oben schwimmen, hole sie heraus und schichte sie in einer warmen Schüssel mit {{qty:emmental}} geriebenem Emmentaler, damit der Käse schmilzt. Mit den Zwiebeln und {{qty:chives}} geschnittenem Schnittlauch bestreuen.",
+        "es": "Ralla o presiona la masa por tandas en agua hirviendo con sal. Cuando los spätzle floten, sácalos y colócalos por capas en una fuente caliente con {{qty:emmental}} de emmental rallado para que se funda. Cubre con la cebolla y {{qty:chives}} de cebollino picado.",
+        "fr": "Raclez ou pressez la pâte par portions dans de l’eau bouillante salée. Quand les spätzle remontent, égouttez-les et superposez-les dans un plat chaud avec {{qty:emmental}} d’emmental râpé pour qu’il fonde. Garnissez d’oignons et de {{qty:chives}} de ciboulette ciselée."
+      }
+    }
+  ],
+  "version": 1
+}

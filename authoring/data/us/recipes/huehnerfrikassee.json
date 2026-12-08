@@ -1,0 +1,121 @@
+{
+  "id": "huehnerfrikassee",
+  "title": {
+    "en": "Chicken fricassee",
+    "de": "Hühnerfrikassee",
+    "es": "Fricasé de pollo",
+    "fr": "Fricassée de poulet"
+  },
+  "summary": {
+    "en": "Tender chicken with asparagus, peas and mushrooms in a lemony cream sauce, with rice.",
+    "de": "Zartes Hähnchen mit Spargel, Erbsen und Champignons in zitroniger Rahmsoße, dazu Reis.",
+    "es": "Pollo tierno con espárragos, guisantes y champiñones en salsa cremosa al limón, con arroz.",
+    "fr": "Poulet tendre aux asperges, petits pois et champignons, sauce crémeuse citronnée, avec du riz."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "asparagus",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:chicken-breast}} chicken in 1 litre water with {{qty:stock-cubes}} stock cubes and {{qty:bay-leaves}} bay leaf for {{time:20}}. Lift out, cut into pieces and keep 600 ml of the broth. Cook {{qty:rice}} rice meanwhile.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchenbrust in 1 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln und {{qty:bay-leaves}} Lorbeerblatt {{time:20}}. Nimm sie heraus, zupfe oder schneide sie klein und behalte 600 ml Brühe. Koche währenddessen {{qty:rice}} Reis.",
+        "es": "Cuece {{qty:chicken-breast}} de pechuga en 1 litro de agua con {{qty:stock-cubes}} pastillas de caldo y {{qty:bay-leaves}} hoja de laurel {{time:20}}. Sácala, trocéala y reserva 600 ml de caldo. Mientras, cuece {{qty:rice}} de arroz.",
+        "fr": "Pochez {{qty:chicken-breast}} de blancs de poulet dans 1 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et {{qty:bay-leaves}} feuille de laurier {{time:20}}. Retirez, coupez en morceaux et gardez 600 ml de bouillon. Faites cuire {{qty:rice}} de riz pendant ce temps."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter, stir in {{qty:flour}} flour and gradually whisk in the broth. Add {{qty:mushrooms}} sliced mushrooms, {{qty:asparagus}} asparagus pieces and {{qty:frozen-peas}} peas and simmer for {{time:8}}.",
+        "de": "Schmelze {{qty:butter}} Butter, rühre {{qty:flour}} Mehl ein und gieße nach und nach die Brühe dazu. Gib {{qty:mushrooms}} Champignons in Scheiben, {{qty:asparagus}} Spargelstücke und {{qty:frozen-peas}} Erbsen dazu und lass alles {{time:8}} köcheln.",
+        "es": "Derrite {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina y ve incorporando el caldo batiendo. Agrega {{qty:mushrooms}} de champiñones laminados, {{qty:asparagus}} de espárragos troceados y {{qty:frozen-peas}} de guisantes y cuece {{time:8}}.",
+        "fr": "Faites fondre {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine puis versez peu à peu le bouillon en fouettant. Ajoutez {{qty:mushrooms}} de champignons émincés, {{qty:asparagus}} d’asperges en tronçons et {{qty:frozen-peas}} de petits pois et laissez cuire {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:cream}} cream, the chicken and the juice of half the {{qty:lemon}} lemon. Season with {{qty:salt}} salt and serve with the rice.",
+        "de": "Rühre {{qty:cream}} Sahne, das Hähnchen und den Saft einer halben {{qty:lemon}} Zitrone ein. Mit {{qty:salt}} Salz abschmecken und mit dem Reis servieren.",
+        "es": "Incorpora {{qty:cream}} de nata, el pollo y el zumo de medio {{qty:lemon}} limón. Sazona con {{qty:salt}} de sal y sirve con el arroz.",
+        "fr": "Incorporez {{qty:cream}} de crème, le poulet et le jus d’un demi-{{qty:lemon}} citron. Salez avec {{qty:salt}} de sel et servez avec le riz."
+      }
+    }
+  ],
+  "version": 1
+}

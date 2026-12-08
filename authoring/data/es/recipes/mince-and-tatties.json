@@ -1,0 +1,109 @@
+{
+  "id": "mince-and-tatties",
+  "title": {
+    "en": "Mince and tatties",
+    "de": "Mince and Tatties (schottisches Hackragout mit Kartoffeln)",
+    "es": "Mince and tatties (carne picada con patatas escocesa)",
+    "fr": "Mince and tatties (haché et pommes de terre écossais)"
+  },
+  "summary": {
+    "en": "Scottish savoury beef mince with carrots and onion, served with mashed potatoes.",
+    "de": "Schottisches Rinderhack mit Möhren und Zwiebeln, dazu Kartoffelpüree.",
+    "es": "Carne picada escocesa con zanahoria y cebolla, servida con puré de patatas.",
+    "fr": "Bœuf haché écossais aux carottes et oignons, servi avec une purée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable",
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "minced-beef",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "oats",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:minced-beef}} mince in {{qty:vegetable-oil}} oil, add {{qty:onion}} onion and {{qty:carrots}} carrots, diced, and cook 5 minutes. Add 400 ml water with {{qty:stock-cubes}} stock cube and {{qty:worcestershire-sauce}} Worcestershire sauce and simmer for {{time:25}}; stir in {{qty:oats}} oats to thicken.",
+        "de": "Brate {{qty:minced-beef}} Hackfleisch in {{qty:vegetable-oil}} Öl an, gib {{qty:onion}} Zwiebel und {{qty:carrots}} Möhren gewürfelt dazu und brate alles 5 Minuten. Gieße 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:worcestershire-sauce}} Worcestershiresauce an und lass alles {{time:25}} köcheln; zum Binden {{qty:oats}} Haferflocken einrühren.",
+        "es": "Dora {{qty:minced-beef}} de carne picada en {{qty:vegetable-oil}} de aceite, añade {{qty:onion}} cebolla y {{qty:carrots}} zanahorias en dados y cocina 5 minutos. Agrega 400 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:worcestershire-sauce}} de salsa Worcestershire y cuece {{time:25}}; espesa con {{qty:oats}} de copos de avena.",
+        "fr": "Faites dorer {{qty:minced-beef}} de bœuf haché dans {{qty:vegetable-oil}} d’huile, ajoutez {{qty:onion}} oignon et {{qty:carrots}} carottes en dés et cuisez 5 minutes. Ajoutez 400 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:worcestershire-sauce}} de sauce Worcestershire et laissez mijoter {{time:25}}; liez avec {{qty:oats}} de flocons d’avoine."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with {{qty:butter}} butter, {{qty:milk}} milk and {{qty:salt}} salt. Serve with the mince.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit {{qty:butter}} Butter, {{qty:milk}} Milch und {{qty:salt}} Salz. Zum Hackragout servieren.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con {{qty:butter}} de mantequilla, {{qty:milk}} de leche y {{qty:salt}} de sal. Sirve con la carne.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec {{qty:butter}} de beurre, {{qty:milk}} de lait et {{qty:salt}} de sel. Servez avec le haché."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

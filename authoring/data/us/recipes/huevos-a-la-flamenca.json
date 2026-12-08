@@ -1,0 +1,113 @@
+{
+  "id": "huevos-a-la-flamenca",
+  "title": {
+    "en": "Flamenco eggs",
+    "de": "Huevos a la flamenca (Eier in Tomaten-Gemüse-Soße)",
+    "es": "Huevos a la flamenca",
+    "fr": "Œufs à la flamenca"
+  },
+  "summary": {
+    "en": "Andalusian eggs baked in a tomato and vegetable sofrito with chorizo and ham.",
+    "de": "Andalusische Eier, in Tomaten-Gemüse-Sofrito mit Chorizo und Schinken gebacken.",
+    "es": "Huevos andaluces al horno sobre sofrito de tomate y verduras con chorizo y jamón.",
+    "fr": "Œufs andalous cuits sur un sofrito de tomates et légumes, avec chorizo et jambon."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chorizo",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:garlic}} garlic and {{qty:red-pepper}} pepper, chopped, in {{qty:olive-oil}} olive oil for {{time:8}}. Add {{qty:chorizo}} diced chorizo, {{qty:chopped-tomatoes}} tomatoes, {{qty:frozen-peas}} peas, {{qty:smoked-paprika}} paprika and {{qty:salt}} salt and simmer for {{time:10}}.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch und {{qty:red-pepper}} Paprika gehackt in {{qty:olive-oil}} Olivenöl {{time:8}} an. Gib {{qty:chorizo}} gewürfelte Chorizo, {{qty:chopped-tomatoes}} Tomaten, {{qty:frozen-peas}} Erbsen, {{qty:smoked-paprika}} Paprikapulver und {{qty:salt}} Salz dazu und lass alles {{time:10}} köcheln.",
+        "es": "Pocha {{qty:onion}} cebolla, {{qty:garlic}} ajos y {{qty:red-pepper}} pimiento picados en {{qty:olive-oil}} de aceite de oliva {{time:8}}. Añade {{qty:chorizo}} de chorizo en dados, {{qty:chopped-tomatoes}} de tomate, {{qty:frozen-peas}} de guisantes, {{qty:smoked-paprika}} de pimentón y {{qty:salt}} de sal y cuece {{time:10}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:garlic}} gousses d’ail et {{qty:red-pepper}} poivron hachés dans {{qty:olive-oil}} d’huile d’olive {{time:8}}. Ajoutez {{qty:chorizo}} de chorizo en dés, {{qty:chopped-tomatoes}} de tomates, {{qty:frozen-peas}} de petits pois, {{qty:smoked-paprika}} de paprika et {{qty:salt}} de sel et laissez mijoter {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Divide into 4 small ovenproof dishes, crack 2 of the {{qty:eggs}} eggs into each and add {{qty:serrano-ham}} ham. Bake at {{temp:200}} for {{time:10}} until the whites set. Serve with {{qty:baguette}} bread.",
+        "de": "Verteile alles auf 4 kleine ofenfeste Formen, schlage je 2 von {{qty:eggs}} Eiern hinein und lege {{qty:serrano-ham}} Schinken dazu. Bei {{temp:200}} {{time:10}} backen, bis das Eiweiß gestockt ist. Mit {{qty:baguette}} Brot servieren.",
+        "es": "Reparte en 4 cazuelitas aptas para horno, casca 2 de los {{qty:eggs}} huevos en cada una y añade {{qty:serrano-ham}} de jamón. Hornea a {{temp:200}} {{time:10}} hasta que cuaje la clara. Sirve con {{qty:baguette}} de pan.",
+        "fr": "Répartissez dans 4 petits plats allant au four, cassez 2 des {{qty:eggs}} œufs dans chacun et ajoutez {{qty:serrano-ham}} de jambon. Enfournez à {{temp:200}} {{time:10}} jusqu’à ce que les blancs soient pris. Servez avec {{qty:baguette}} de pain."
+      },
+      "timerMin": 10,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

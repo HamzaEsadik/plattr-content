@@ -1,0 +1,99 @@
+{
+  "id": "lobster-roll",
+  "title": {
+    "en": "Maritime lobster rolls",
+    "de": "Hummerbrötchen nach Art der Maritimes",
+    "es": "Bocadillos de bogavante al estilo marítimo",
+    "fr": "Guédilles au homard des Maritimes"
+  },
+  "summary": {
+    "en": "Chunks of lobster in a light lemony mayonnaise, piled into buttered toasted buns.",
+    "de": "Hummerstücke in leichter Zitronenmayonnaise in gebutterten, gerösteten Brötchen.",
+    "es": "Trozos de bogavante en mayonesa ligera al limón dentro de panecillos tostados con mantequilla.",
+    "fr": "Morceaux de homard dans une mayonnaise légère au citron, dans des pains beurrés et grillés."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "lobster-meat",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "hot-dog-buns",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:lobster-meat}} lobster into chunks and mix gently with {{qty:mayonnaise}} mayonnaise, the juice of {{qty:lemon}} lemon, {{qty:celery}} finely diced celery, {{qty:chives}} chives, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Schneide {{qty:lobster-meat}} Hummerfleisch in Stücke und vermische es vorsichtig mit {{qty:mayonnaise}} Mayonnaise, dem Saft von {{qty:lemon}} Zitrone, {{qty:celery}} fein gewürfeltem Sellerie, {{qty:chives}} Schnittlauch, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer.",
+        "es": "Corta {{qty:lobster-meat}} de bogavante en trozos y mézclalo con cuidado con {{qty:mayonnaise}} de mayonesa, el zumo de {{qty:lemon}} limón, {{qty:celery}} de apio en daditos, {{qty:chives}} de cebollino, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Coupez {{qty:lobster-meat}} de homard en morceaux et mélangez délicatement avec {{qty:mayonnaise}} de mayonnaise, le jus de {{qty:lemon}} citron, {{qty:celery}} de céleri en petits dés, {{qty:chives}} de ciboulette, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Butter the sides of {{qty:hot-dog-buns}} buns with {{qty:butter}} butter and toast in a pan for {{time:2}} per side. Line with {{qty:lettuce}} lettuce and fill with the lobster.",
+        "de": "Bestreiche die Seiten von {{qty:hot-dog-buns}} Brötchen mit {{qty:butter}} Butter und röste sie in der Pfanne {{time:2}} pro Seite. Mit {{qty:lettuce}} Salat auslegen und mit dem Hummer füllen.",
+        "es": "Unta los lados de {{qty:hot-dog-buns}} panecillos con {{qty:butter}} de mantequilla y tuéstalos en la sartén {{time:2}} por lado. Pon {{qty:lettuce}} lechuga y rellena con el bogavante.",
+        "fr": "Beurrez les côtés de {{qty:hot-dog-buns}} pains avec {{qty:butter}} de beurre et faites-les griller à la poêle {{time:2}} par face. Garnissez de {{qty:lettuce}} laitue puis de homard."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

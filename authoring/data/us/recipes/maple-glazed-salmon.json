@@ -1,0 +1,97 @@
+{
+  "id": "maple-glazed-salmon",
+  "title": {
+    "en": "Maple-glazed salmon",
+    "de": "Lachs mit Ahornsirup-Glasur",
+    "es": "Salmón glaseado con sirope de arce",
+    "fr": "Saumon glacé à l’érable"
+  },
+  "summary": {
+    "en": "Canadian salmon baked with a maple, mustard and soy glaze, with rice and green beans.",
+    "de": "Kanadischer Lachs mit Glasur aus Ahornsirup, Senf und Sojasoße, dazu Reis und Bohnen.",
+    "es": "Salmón canadiense al horno con glaseado de arce, mostaza y soja, con arroz y judías.",
+    "fr": "Saumon canadien au four, glaçage érable-moutarde-soja, avec riz et haricots verts."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "maple-syrup",
+      "qty": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "soy-sauce",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salmon-fillet",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "green-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice. Mix {{qty:maple-syrup}} maple syrup, {{qty:soy-sauce}} soy sauce, {{qty:mustard}} Dijon mustard and {{qty:garlic}} grated garlic.",
+        "de": "Koche {{qty:rice}} Reis. Verrühre {{qty:maple-syrup}} Ahornsirup, {{qty:soy-sauce}} Sojasoße, {{qty:mustard}} Dijonsenf und {{qty:garlic}} geriebenen Knoblauch.",
+        "es": "Cuece {{qty:rice}} de arroz. Mezcla {{qty:maple-syrup}} de sirope de arce, {{qty:soy-sauce}} de salsa de soja, {{qty:mustard}} de mostaza de Dijon y {{qty:garlic}} ajo rallado.",
+        "fr": "Faites cuire {{qty:rice}} de riz. Mélangez {{qty:maple-syrup}} de sirop d’érable, {{qty:soy-sauce}} de sauce soja, {{qty:mustard}} de moutarde de Dijon et {{qty:garlic}} gousse d’ail râpée."
+      }
+    },
+    {
+      "text": {
+        "en": "Lay {{qty:salmon-fillet}} salmon fillets in a dish, season with {{qty:salt}} salt and brush with half of the glaze. Bake at {{temp:200}} for {{time:12}}, brushing with the rest halfway. Steam {{qty:green-beans}} green beans and serve with the salmon, rice and {{qty:lemon}} lemon.",
+        "de": "Lege {{qty:salmon-fillet}} Lachsfilets in eine Form, salze sie mit {{qty:salt}} Salz und bestreiche sie mit der Hälfte der Glasur. Bei {{temp:200}} {{time:12}} backen und nach der Hälfte mit dem Rest bestreichen. Dämpfe {{qty:green-beans}} grüne Bohnen und serviere sie mit Lachs, Reis und {{qty:lemon}} Zitrone.",
+        "es": "Coloca {{qty:salmon-fillet}} de salmón en una fuente, sala con {{qty:salt}} de sal y pinta con la mitad del glaseado. Hornea a {{temp:200}} {{time:12}}, pintando con el resto a mitad. Cuece al vapor {{qty:green-beans}} de judías verdes y sirve con el salmón, el arroz y {{qty:lemon}} limón.",
+        "fr": "Disposez {{qty:salmon-fillet}} de saumon dans un plat, salez avec {{qty:salt}} de sel et badigeonnez de la moitié du glaçage. Enfournez à {{temp:200}} {{time:12}} en ajoutant le reste à mi-cuisson. Faites cuire {{qty:green-beans}} de haricots verts à la vapeur et servez avec le saumon, le riz et {{qty:lemon}} citron."
+      },
+      "timerMin": 12,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

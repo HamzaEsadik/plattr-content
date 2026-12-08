@@ -1,0 +1,126 @@
+{
+  "id": "maritime-seafood-chowder",
+  "title": {
+    "en": "Maritime seafood chowder",
+    "de": "Meeresfrüchte-Chowder nach Maritimes-Art",
+    "es": "Chowder de marisco al estilo marítimo",
+    "fr": "Chaudrée de fruits de mer des Maritimes"
+  },
+  "summary": {
+    "en": "Creamy Atlantic Canada chowder of cod, prawns, clams and potatoes.",
+    "de": "Cremige Chowder aus Atlantik-Kanada mit Kabeljau, Garnelen, Venusmuscheln und Kartoffeln.",
+    "es": "Chowder cremoso del Canadá atlántico con bacalao, gambas, almejas y patatas.",
+    "fr": "Chaudrée crémeuse du Canada atlantique au cabillaud, crevettes, palourdes et pommes de terre."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "clams",
+      "qty": 280,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cod-fillets",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "prawns",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "dill",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} bacon in {{qty:butter}} butter, add {{qty:onion}} onion and {{qty:celery}} celery, diced, and cook {{time:5}}. Stir in {{qty:flour}} flour, then the juice from {{qty:clams}} clams, 500 ml water with {{qty:stock-cubes}} fish stock cube, {{qty:potatoes}} diced potatoes and {{qty:dried-herbs}} thyme. Simmer for {{time:15}}.",
+        "de": "Brate {{qty:bacon}} Speck in {{qty:butter}} Butter an, gib {{qty:onion}} Zwiebel und {{qty:celery}} Sellerie gewürfelt dazu und gare alles {{time:5}}. Rühre {{qty:flour}} Mehl ein, gib dann den Saft von {{qty:clams}} Muscheln, 500 ml Wasser mit {{qty:stock-cubes}} Fischbrühwürfel, {{qty:potatoes}} gewürfelte Kartoffeln und {{qty:dried-herbs}} Thymian dazu. {{time:15}} köcheln lassen.",
+        "es": "Sofríe {{qty:bacon}} de beicon en {{qty:butter}} de mantequilla, añade {{qty:onion}} cebolla y {{qty:celery}} de apio en dados y cocina {{time:5}}. Incorpora {{qty:flour}} de harina y luego el jugo de {{qty:clams}} de almejas, 500 ml de agua con {{qty:stock-cubes}} pastilla de caldo de pescado, {{qty:potatoes}} de patatas en dados y {{qty:dried-herbs}} de tomillo. Cuece {{time:15}}.",
+        "fr": "Faites revenir {{qty:bacon}} de lardons dans {{qty:butter}} de beurre, ajoutez {{qty:onion}} oignon et {{qty:celery}} de céleri en dés et cuisez {{time:5}}. Ajoutez {{qty:flour}} de farine, puis le jus de {{qty:clams}} de palourdes, 500 ml d’eau avec {{qty:stock-cubes}} cube de fumet de poisson, {{qty:potatoes}} de pommes de terre en dés et {{qty:dried-herbs}} de thym. Laissez cuire {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Add {{qty:cod-fillets}} cod in chunks, {{qty:prawns}} prawns, the clams, {{qty:milk}} milk and {{qty:cream}} cream and heat gently for {{time:6}} without boiling until the fish flakes. Season with {{qty:salt}} salt and serve with {{qty:dill}} dill.",
+        "de": "Gib {{qty:cod-fillets}} Kabeljau in Stücken, {{qty:prawns}} Garnelen, die Muscheln, {{qty:milk}} Milch und {{qty:cream}} Sahne dazu und erwärme alles sanft {{time:6}}, ohne es zu kochen, bis der Fisch zerfällt. Mit {{qty:salt}} Salz abschmecken und mit {{qty:dill}} Dill servieren.",
+        "es": "Añade {{qty:cod-fillets}} de bacalao en trozos, {{qty:prawns}} de gambas, las almejas, {{qty:milk}} de leche y {{qty:cream}} de nata y calienta suavemente {{time:6}} sin hervir hasta que el pescado se separe en lascas. Sazona con {{qty:salt}} de sal y sirve con {{qty:dill}} de eneldo.",
+        "fr": "Ajoutez {{qty:cod-fillets}} de cabillaud en morceaux, {{qty:prawns}} de crevettes, les palourdes, {{qty:milk}} de lait et {{qty:cream}} de crème et réchauffez doucement {{time:6}} sans bouillir jusqu’à ce que le poisson s’effeuille. Salez avec {{qty:salt}} de sel et servez avec {{qty:dill}} d’aneth."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

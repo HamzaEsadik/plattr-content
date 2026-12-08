@@ -1,0 +1,83 @@
+{
+  "id": "montreal-smoked-meat-sandwich",
+  "title": {
+    "en": "Montreal smoked meat sandwich",
+    "de": "Montreal-Smoked-Meat-Sandwich",
+    "es": "Sándwich de smoked meat de Montreal",
+    "fr": "Sandwich au smoked meat de Montréal"
+  },
+  "summary": {
+    "en": "Piles of warm, peppery smoked brisket on rye with yellow mustard and a pickle.",
+    "de": "Berge von warmer, pfeffriger Räucherbrust auf Roggenbrot mit Senf und Gewürzgurke.",
+    "es": "Montones de pecho ahumado y especiado caliente sobre pan de centeno con mostaza y pepinillo.",
+    "fr": "Pile de poitrine de bœuf fumée et poivrée, tiède, sur pain de seigle, moutarde et cornichon."
+  },
+  "slots": [
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "pastrami",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "rye-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "gherkins",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Steam {{qty:pastrami}} smoked meat (or pastrami) in a covered sieve over simmering water for {{time:8}} until hot and tender.",
+        "de": "Dämpfe {{qty:pastrami}} Smoked Meat (oder Pastrami) in einem abgedeckten Sieb über siedendem Wasser {{time:8}}, bis es heiß und zart ist.",
+        "es": "Calienta al vapor {{qty:pastrami}} de smoked meat (o pastrami) en un colador tapado sobre agua hirviendo {{time:8}} hasta que esté caliente y tierno.",
+        "fr": "Faites chauffer {{qty:pastrami}} de smoked meat (ou de pastrami) à la vapeur dans une passoire couverte au-dessus d’une eau frémissante {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Spread {{qty:rye-bread}} rye bread with {{qty:mustard}} mustard and pile in the hot meat. Serve with {{qty:gherkins}} dill pickles and a quick slaw of {{qty:white-cabbage}} shredded cabbage with {{qty:vinegar}} vinegar and {{qty:sugar}} sugar.",
+        "de": "Bestreiche {{qty:rye-bread}} Scheiben Roggenbrot mit {{qty:mustard}} Senf und häufe das heiße Fleisch darauf. Mit {{qty:gherkins}} Dillgurken und einem schnellen Krautsalat aus {{qty:white-cabbage}} fein geschnittenem Kohl mit {{qty:vinegar}} Essig und {{qty:sugar}} Zucker servieren.",
+        "es": "Unta {{qty:rye-bread}} rebanadas de pan de centeno con {{qty:mustard}} de mostaza y apila la carne caliente. Sirve con {{qty:gherkins}} pepinillos y una ensalada rápida de {{qty:white-cabbage}} de col en tiras con {{qty:vinegar}} de vinagre y {{qty:sugar}} de azúcar.",
+        "fr": "Tartinez {{qty:rye-bread}} tranches de pain de seigle de {{qty:mustard}} de moutarde et empilez la viande chaude. Servez avec {{qty:gherkins}} cornichons à l’aneth et une salade de chou express: {{qty:white-cabbage}} de chou émincé, {{qty:vinegar}} de vinaigre et {{qty:sugar}} de sucre."
+      }
+    }
+  ],
+  "version": 1
+}

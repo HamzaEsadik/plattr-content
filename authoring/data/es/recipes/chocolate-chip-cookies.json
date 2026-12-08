@@ -1,0 +1,97 @@
+{
+  "id": "chocolate-chip-cookies",
+  "title": {
+    "en": "Chocolate chip cookies",
+    "de": "Chocolate Chip Cookies",
+    "es": "Galletas con pepitas de chocolate",
+    "fr": "Cookies aux pépites de chocolat"
+  },
+  "summary": {
+    "en": "Chewy-centred American cookies with crisp edges and melting chocolate.",
+    "de": "Amerikanische Cookies, innen weich, außen knusprig, mit schmelzender Schokolade.",
+    "es": "Galletas americanas tiernas por dentro y crujientes por fuera con chocolate fundente.",
+    "fr": "Cookies américains moelleux au centre, croustillants au bord, au chocolat fondant."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 20,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "dark-chocolate",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Beat {{qty:butter}} soft butter with {{qty:brown-sugar}} brown sugar and {{qty:sugar}} sugar until creamy, then beat in {{qty:eggs}} egg and {{qty:vanilla-extract}} vanilla. Stir in {{qty:flour}} flour, {{qty:baking-powder}} baking powder and {{qty:salt}} salt, then {{qty:dark-chocolate}} chopped chocolate.",
+        "de": "Schlage {{qty:butter}} weiche Butter mit {{qty:brown-sugar}} braunem Zucker und {{qty:sugar}} Zucker cremig, rühre {{qty:eggs}} Ei und {{qty:vanilla-extract}} Vanille ein. Rühre {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz unter, dann {{qty:dark-chocolate}} gehackte Schokolade.",
+        "es": "Bate {{qty:butter}} de mantequilla blanda con {{qty:brown-sugar}} de azúcar moreno y {{qty:sugar}} de azúcar hasta que esté cremosa y añade {{qty:eggs}} huevo y {{qty:vanilla-extract}} de vainilla. Incorpora {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal y luego {{qty:dark-chocolate}} de chocolate picado.",
+        "fr": "Battez {{qty:butter}} de beurre mou avec {{qty:brown-sugar}} de cassonade et {{qty:sugar}} de sucre jusqu’à obtenir une crème, puis ajoutez {{qty:eggs}} œuf et {{qty:vanilla-extract}} de vanille. Incorporez {{qty:flour}} de farine, {{qty:baking-powder}} de levure et {{qty:salt}} de sel, puis {{qty:dark-chocolate}} de chocolat haché."
+      }
+    },
+    {
+      "text": {
+        "en": "Place 20 spoonfuls well apart on lined trays and bake at {{temp:180}} for {{time:11}} until golden at the edges but still soft in the middle. Cool on the tray for 5 minutes.",
+        "de": "Setze 20 Teighäufchen mit Abstand auf ausgelegte Bleche und backe sie bei {{temp:180}} {{time:11}}, bis die Ränder goldbraun, die Mitte aber noch weich ist. 5 Minuten auf dem Blech abkühlen lassen.",
+        "es": "Coloca 20 cucharadas de masa bien separadas en bandejas forradas y hornea a {{temp:180}} {{time:11}} hasta que los bordes se doren pero el centro siga blando. Deja enfriar 5 minutos en la bandeja.",
+        "fr": "Déposez 20 cuillerées de pâte bien espacées sur des plaques chemisées et enfournez à {{temp:180}} {{time:11}} jusqu’à ce que les bords dorent mais que le centre reste tendre. Laissez refroidir 5 minutes sur la plaque."
+      },
+      "timerMin": 11,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

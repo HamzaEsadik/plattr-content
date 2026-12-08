@@ -1,0 +1,125 @@
+{
+  "id": "bangers-and-mash",
+  "title": {
+    "en": "Bangers and mash with onion gravy",
+    "de": "Bangers and Mash (Würstchen mit Püree und Zwiebelsoße)",
+    "es": "Salchichas con puré y salsa de cebolla",
+    "fr": "Saucisses-purée, sauce à l’oignon"
+  },
+  "summary": {
+    "en": "Pork sausages on creamy mash with a rich onion gravy.",
+    "de": "Schweinswürstchen auf cremigem Püree mit kräftiger Zwiebelsoße.",
+    "es": "Salchichas de cerdo sobre puré cremoso con salsa de cebolla.",
+    "fr": "Saucisses de porc sur purée crémeuse avec une sauce à l’oignon."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "pork-sausages",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:pork-sausages}} sausages in {{qty:vegetable-oil}} oil over medium heat for {{time:15}}, turning, until browned and cooked through.",
+        "de": "Brate {{qty:pork-sausages}} Würstchen in {{qty:vegetable-oil}} Öl bei mittlerer Hitze unter Wenden {{time:15}}, bis sie gebräunt und durchgegart sind.",
+        "es": "Fríe {{qty:pork-sausages}} salchichas en {{qty:vegetable-oil}} de aceite a fuego medio {{time:15}}, dándoles la vuelta, hasta que estén doradas y hechas.",
+        "fr": "Faites cuire {{qty:pork-sausages}} saucisses dans {{qty:vegetable-oil}} d’huile à feu moyen {{time:15}} en les retournant."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "For the gravy cook {{qty:onion}} sliced onions in 20 g of the {{qty:butter}} butter with {{qty:sugar}} sugar for {{time:15}} until soft and brown. Stir in {{qty:flour}} flour, add 400 ml water with {{qty:stock-cubes}} stock cube and {{qty:worcestershire-sauce}} Worcestershire sauce and simmer for 5 minutes.",
+        "de": "Gare für die Soße {{qty:onion}} Zwiebeln in Streifen in 20 g von {{qty:butter}} Butter mit {{qty:sugar}} Zucker {{time:15}}, bis sie weich und braun sind. Rühre {{qty:flour}} Mehl ein, gieße 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:worcestershire-sauce}} Worcestershiresauce an und lass alles 5 Minuten köcheln.",
+        "es": "Para la salsa, pocha {{qty:onion}} cebollas en juliana en 20 g de {{qty:butter}} de mantequilla con {{qty:sugar}} de azúcar {{time:15}} hasta que estén blandas y doradas. Añade {{qty:flour}} de harina, 400 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:worcestershire-sauce}} de salsa Worcestershire y cuece 5 minutos.",
+        "fr": "Pour la sauce, faites fondre {{qty:onion}} oignons émincés dans 20 g de {{qty:butter}} de beurre avec {{qty:sugar}} de sucre {{time:15}} jusqu’à ce qu’ils soient bruns. Ajoutez {{qty:flour}} de farine, 400 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:worcestershire-sauce}} de sauce Worcestershire et laissez cuire 5 minutes."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with the rest of the butter, {{qty:milk}} milk, {{qty:mustard}} mustard and {{qty:salt}} salt. Cook {{qty:frozen-peas}} peas. Serve the sausages on the mash with gravy and peas.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit der restlichen Butter, {{qty:milk}} Milch, {{qty:mustard}} Senf und {{qty:salt}} Salz. Gare {{qty:frozen-peas}} Erbsen. Serviere die Würstchen auf dem Püree mit Soße und Erbsen.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con el resto de la mantequilla, {{qty:milk}} de leche, {{qty:mustard}} de mostaza y {{qty:salt}} de sal. Cuece {{qty:frozen-peas}} de guisantes. Sirve las salchichas sobre el puré con la salsa y los guisantes.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec le reste du beurre, {{qty:milk}} de lait, {{qty:mustard}} de moutarde et {{qty:salt}} de sel. Faites cuire {{qty:frozen-peas}} de petits pois. Servez les saucisses sur la purée avec la sauce et les petits pois."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

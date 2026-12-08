@@ -1,0 +1,102 @@
+{
+  "id": "waffles",
+  "title": {
+    "en": "Crispy American waffles",
+    "de": "Knusprige amerikanische Waffeln",
+    "es": "Gofres americanos crujientes",
+    "fr": "Gaufres américaines croustillantes"
+  },
+  "summary": {
+    "en": "Golden waffles crisp outside and fluffy inside, with berries and syrup.",
+    "de": "Goldene Waffeln, außen knusprig und innen fluffig, mit Beeren und Sirup.",
+    "es": "Gofres dorados, crujientes por fuera y tiernos por dentro, con frutos rojos y sirope.",
+    "fr": "Gaufres dorées, croustillantes dehors et moelleuses dedans, avec fruits rouges et sirop."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "strawberries",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 60,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:baking-powder}} baking powder, {{qty:sugar}} sugar and {{qty:salt}} salt. Whisk in {{qty:milk}} milk, the yolks of {{qty:eggs}} eggs, {{qty:butter}} melted butter and {{qty:vanilla-extract}} vanilla. Beat the whites stiff and fold in.",
+        "de": "Vermische {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, {{qty:sugar}} Zucker und {{qty:salt}} Salz. Rühre {{qty:milk}} Milch, die Eigelbe von {{qty:eggs}} Eiern, {{qty:butter}} geschmolzene Butter und {{qty:vanilla-extract}} Vanille ein. Schlage das Eiweiß steif und hebe es unter.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, {{qty:sugar}} de azúcar y {{qty:salt}} de sal. Incorpora {{qty:milk}} de leche, las yemas de {{qty:eggs}} huevos, {{qty:butter}} de mantequilla derretida y {{qty:vanilla-extract}} de vainilla. Monta las claras e incorpóralas con suavidad.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:baking-powder}} de levure, {{qty:sugar}} de sucre et {{qty:salt}} de sel. Ajoutez {{qty:milk}} de lait, les jaunes de {{qty:eggs}} œufs, {{qty:butter}} de beurre fondu et {{qty:vanilla-extract}} de vanille. Montez les blancs en neige et incorporez-les."
+      }
+    },
+    {
+      "text": {
+        "en": "Cook in a hot greased waffle iron for {{time:4}} per waffle until golden and crisp. Serve with {{qty:strawberries}} sliced strawberries and {{qty:maple-syrup}} maple syrup.",
+        "de": "Backe die Waffeln im heißen, gefetteten Waffeleisen je {{time:4}}, bis sie goldbraun und knusprig sind. Mit {{qty:strawberries}} Erdbeeren in Scheiben und {{qty:maple-syrup}} Ahornsirup servieren.",
+        "es": "Cocina en una gofrera caliente y engrasada {{time:4}} por gofre hasta que estén dorados y crujientes. Sirve con {{qty:strawberries}} de fresas laminadas y {{qty:maple-syrup}} de sirope de arce.",
+        "fr": "Faites cuire dans un gaufrier chaud et graissé {{time:4}} par gaufre jusqu’à ce qu’elles soient dorées. Servez avec {{qty:strawberries}} de fraises émincées et {{qty:maple-syrup}} de sirop d’érable."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,111 @@
+{
+  "id": "pork-chops-applesauce",
+  "title": {
+    "en": "Pork chops with applesauce",
+    "de": "Schweinekoteletts mit Apfelmus",
+    "es": "Chuletas de cerdo con compota de manzana",
+    "fr": "Côtes de porc et compote de pommes"
+  },
+  "summary": {
+    "en": "Pan-seared pork chops with homemade cinnamon applesauce and green beans.",
+    "de": "Gebratene Schweinekoteletts mit hausgemachtem Zimt-Apfelmus und grünen Bohnen.",
+    "es": "Chuletas de cerdo a la sartén con compota casera de manzana y canela y judías verdes.",
+    "fr": "Côtes de porc poêlées, compote maison à la cannelle et haricots verts."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "apples",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "pork-chops",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "green-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:apples}} peeled, chopped apples with {{qty:sugar}} sugar, {{qty:cinnamon}} cinnamon, a squeeze of {{qty:lemon}} lemon and 3 tbsp water for {{time:12}}, then mash roughly. Boil {{qty:potatoes}} potatoes and {{qty:green-beans}} green beans.",
+        "de": "Lass {{qty:apples}} geschälte, gewürfelte Äpfel mit {{qty:sugar}} Zucker, {{qty:cinnamon}} Zimt, einem Spritzer {{qty:lemon}} Zitrone und 3 EL Wasser {{time:12}} köcheln und zerdrücke sie grob. Koche {{qty:potatoes}} Kartoffeln und {{qty:green-beans}} grüne Bohnen.",
+        "es": "Cuece {{qty:apples}} manzanas peladas y troceadas con {{qty:sugar}} de azúcar, {{qty:cinnamon}} de canela, unas gotas de {{qty:lemon}} limón y 3 cucharadas de agua {{time:12}} y aplástalas. Cuece {{qty:potatoes}} de patatas y {{qty:green-beans}} de judías verdes.",
+        "fr": "Faites cuire {{qty:apples}} pommes épluchées en morceaux avec {{qty:sugar}} de sucre, {{qty:cinnamon}} de cannelle, un filet de {{qty:lemon}} citron et 3 c. à soupe d’eau {{time:12}}, puis écrasez grossièrement. Faites cuire {{qty:potatoes}} de pommes de terre et {{qty:green-beans}} de haricots verts."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Season {{qty:pork-chops}} pork chops with {{qty:salt}} salt, {{qty:black-pepper}} pepper and {{qty:dried-herbs}} thyme and fry in {{qty:vegetable-oil}} oil for {{time:4}} per side, adding {{qty:butter}} butter at the end to baste. Rest 3 minutes and serve with the applesauce, potatoes and beans.",
+        "de": "Würze {{qty:pork-chops}} Koteletts mit {{qty:salt}} Salz, {{qty:black-pepper}} Pfeffer und {{qty:dried-herbs}} Thymian und brate sie in {{qty:vegetable-oil}} Öl {{time:4}} pro Seite; gib zum Schluss {{qty:butter}} Butter dazu und begieße sie damit. 3 Minuten ruhen lassen und mit Apfelmus, Kartoffeln und Bohnen servieren.",
+        "es": "Sazona {{qty:pork-chops}} chuletas con {{qty:salt}} de sal, {{qty:black-pepper}} de pimienta y {{qty:dried-herbs}} de tomillo y fríelas en {{qty:vegetable-oil}} de aceite {{time:4}} por lado, añadiendo al final {{qty:butter}} de mantequilla para regarlas. Deja reposar 3 minutos y sirve con la compota, las patatas y las judías.",
+        "fr": "Assaisonnez {{qty:pork-chops}} côtes de porc avec {{qty:salt}} de sel, {{qty:black-pepper}} de poivre et {{qty:dried-herbs}} de thym et poêlez-les dans {{qty:vegetable-oil}} d’huile {{time:4}} par face, en arrosant de {{qty:butter}} de beurre à la fin. Laissez reposer 3 minutes et servez avec la compote, les pommes de terre et les haricots."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

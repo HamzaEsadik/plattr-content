@@ -1,0 +1,67 @@
+{
+  "id": "eton-mess",
+  "title": {
+    "en": "Eton mess",
+    "de": "Eton Mess (Erdbeeren mit Baiser und Sahne)",
+    "es": "Eton mess (fresas con merengue y nata)",
+    "fr": "Eton mess (fraises, meringue et crème)"
+  },
+  "summary": {
+    "en": "Strawberries, whipped cream and crushed meringue folded together – a summer classic.",
+    "de": "Erdbeeren, Schlagsahne und zerbröselte Baiser – ein Sommerklassiker.",
+    "es": "Fresas, nata montada y merengue desmenuzado, un clásico del verano.",
+    "fr": "Fraises, crème fouettée et meringue concassée, un classique de l’été."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "strawberries",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cream",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "meringue-nests",
+      "qty": 80,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Hull and quarter {{qty:strawberries}} strawberries, mash a third of them with {{qty:sugar}} sugar.",
+        "de": "Putze {{qty:strawberries}} Erdbeeren, viertle sie und zerdrücke ein Drittel davon mit {{qty:sugar}} Zucker.",
+        "es": "Limpia y cuartea {{qty:strawberries}} de fresas y aplasta un tercio con {{qty:sugar}} de azúcar.",
+        "fr": "Équeutez et coupez en quartiers {{qty:strawberries}} de fraises et écrasez-en un tiers avec {{qty:sugar}} de sucre."
+      }
+    },
+    {
+      "text": {
+        "en": "Whip {{qty:cream}} cream to soft peaks. Fold in the strawberries, the mashed berries and {{qty:meringue-nests}} broken meringue and serve at once.",
+        "de": "Schlage {{qty:cream}} Sahne halbsteif. Hebe die Erdbeeren, das Püree und {{qty:meringue-nests}} zerbröselte Baiser unter und serviere alles sofort.",
+        "es": "Monta {{qty:cream}} de nata. Incorpora las fresas, el puré y {{qty:meringue-nests}} de merengue troceado y sirve enseguida.",
+        "fr": "Fouettez {{qty:cream}} de crème. Incorporez les fraises, la purée et {{qty:meringue-nests}} de meringue concassée et servez aussitôt."
+      }
+    }
+  ],
+  "version": 1
+}

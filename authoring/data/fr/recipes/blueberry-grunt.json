@@ -1,0 +1,102 @@
+{
+  "id": "blueberry-grunt",
+  "title": {
+    "en": "Blueberry grunt",
+    "de": "Blueberry Grunt (Heidelbeeren mit Klößchen)",
+    "es": "Blueberry grunt (arándanos con bolitas de masa)",
+    "fr": "Blueberry grunt (bleuets et grands-pères)"
+  },
+  "summary": {
+    "en": "Nova Scotia dessert of stewed blueberries topped with steamed dumplings.",
+    "de": "Dessert aus Nova Scotia: gedünstete Heidelbeeren mit gedämpften Klößchen.",
+    "es": "Postre de Nueva Escocia: arándanos guisados con bolitas de masa al vapor.",
+    "fr": "Dessert néo-écossais de bleuets compotés surmontés de grands-pères cuits à la vapeur."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "blueberries",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 180,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:blueberries}} blueberries with 80 g of the {{qty:sugar}} sugar, the juice of {{qty:lemon}} lemon, {{qty:cinnamon}} cinnamon and 150 ml water in a wide pan for {{time:5}}.",
+        "de": "Lass {{qty:blueberries}} Heidelbeeren mit 80 g von {{qty:sugar}} Zucker, dem Saft von {{qty:lemon}} Zitrone, {{qty:cinnamon}} Zimt und 150 ml Wasser in einem breiten Topf {{time:5}} köcheln.",
+        "es": "Cuece {{qty:blueberries}} de arándanos con 80 g de {{qty:sugar}} de azúcar, el zumo de {{qty:lemon}} limón, {{qty:cinnamon}} de canela y 150 ml de agua en una cazuela ancha {{time:5}}.",
+        "fr": "Faites mijoter {{qty:blueberries}} de bleuets avec 80 g de {{qty:sugar}} de sucre, le jus de {{qty:lemon}} citron, {{qty:cinnamon}} de cannelle et 150 ml d’eau dans une sauteuse large {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:baking-powder}} baking powder, the remaining sugar and {{qty:salt}} salt, rub in {{qty:butter}} butter and stir in {{qty:milk}} milk. Drop spoonfuls onto the bubbling berries, cover tightly and simmer for {{time:15}}. Serve warm with {{qty:cream}} cream.",
+        "de": "Vermische {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, den restlichen Zucker und {{qty:salt}} Salz, verreibe {{qty:butter}} Butter darin und rühre {{qty:milk}} Milch ein. Setze Löffel davon auf die sprudelnden Beeren, decke den Topf fest zu und lass alles {{time:15}} köcheln. Warm mit {{qty:cream}} Sahne servieren.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, el resto del azúcar y {{qty:salt}} de sal, frota con {{qty:butter}} de mantequilla e incorpora {{qty:milk}} de leche. Deja caer cucharadas sobre los arándanos hirviendo, tapa bien y cuece {{time:15}}. Sirve templado con {{qty:cream}} de nata.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:baking-powder}} de levure, le reste du sucre et {{qty:salt}} de sel, sablez avec {{qty:butter}} de beurre et ajoutez {{qty:milk}} de lait. Déposez des cuillerées sur les bleuets frémissants, couvrez hermétiquement et laissez cuire {{time:15}}. Servez tiède avec {{qty:cream}} de crème."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

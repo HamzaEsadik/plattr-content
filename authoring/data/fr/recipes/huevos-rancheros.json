@@ -1,0 +1,114 @@
+{
+  "id": "huevos-rancheros",
+  "title": {
+    "en": "Huevos rancheros",
+    "de": "Huevos Rancheros",
+    "es": "Huevos rancheros",
+    "fr": "Huevos rancheros"
+  },
+  "summary": {
+    "en": "Tex-Mex breakfast of fried eggs on tortillas with refried beans and spicy tomato salsa.",
+    "de": "Tex-Mex-Frühstück: Spiegeleier auf Tortillas mit Bohnenmus und scharfer Tomatensalsa.",
+    "es": "Desayuno tex-mex de huevos fritos sobre tortillas con frijoles y salsa de tomate picante.",
+    "fr": "Petit-déjeuner tex-mex: œufs au plat sur tortillas, haricots et salsa tomate épicée."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "cumin",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "corn-tortillas",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "feta",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "avocado",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "coriander",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:garlic}} garlic and {{qty:chili}} chilli in 1 tbsp of the {{qty:vegetable-oil}} oil, add {{qty:chopped-tomatoes}} tomatoes, {{qty:cumin}} cumin and {{qty:salt}} salt and simmer for {{time:10}}. Warm and roughly mash {{qty:black-beans}} beans.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch und {{qty:chili}} Chili in 1 EL von {{qty:vegetable-oil}} Öl an, gib {{qty:chopped-tomatoes}} Tomaten, {{qty:cumin}} Kreuzkümmel und {{qty:salt}} Salz dazu und lass alles {{time:10}} köcheln. Erwärme {{qty:black-beans}} Bohnen und zerdrücke sie grob.",
+        "es": "Pocha {{qty:onion}} cebolla, {{qty:garlic}} ajo y {{qty:chili}} guindilla en 1 cucharada de {{qty:vegetable-oil}} de aceite, añade {{qty:chopped-tomatoes}} de tomate, {{qty:cumin}} de comino y {{qty:salt}} de sal y cuece {{time:10}}. Calienta y aplasta {{qty:black-beans}} de frijoles.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:garlic}} gousse d’ail et {{qty:chili}} piment dans 1 c. à soupe de {{qty:vegetable-oil}} d’huile, ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:cumin}} de cumin et {{qty:salt}} de sel et laissez cuire {{time:10}}. Réchauffez et écrasez grossièrement {{qty:black-beans}} de haricots noirs."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:corn-tortillas}} tortillas in a dry pan. Fry {{qty:eggs}} eggs in the rest of the oil. Spread beans on the tortillas, top with an egg and salsa and finish with {{qty:feta}} crumbled cheese, {{qty:avocado}} avocado and {{qty:coriander}} coriander.",
+        "de": "Erwärme {{qty:corn-tortillas}} Tortillas in einer trockenen Pfanne. Brate {{qty:eggs}} Spiegeleier im restlichen Öl. Streiche Bohnen auf die Tortillas, setze je ein Ei und Salsa darauf und bestreue alles mit {{qty:feta}} zerbröseltem Käse, {{qty:avocado}} Avocado und {{qty:coriander}} Koriander.",
+        "es": "Calienta {{qty:corn-tortillas}} tortillas en una sartén sin aceite. Fríe {{qty:eggs}} huevos en el resto del aceite. Unta frijoles sobre las tortillas, coloca un huevo y salsa y termina con {{qty:feta}} de queso desmenuzado, {{qty:avocado}} aguacate y {{qty:coriander}} de cilantro.",
+        "fr": "Réchauffez {{qty:corn-tortillas}} tortillas à sec. Faites cuire {{qty:eggs}} œufs au plat dans le reste de l’huile. Étalez les haricots sur les tortillas, posez un œuf et la salsa et terminez avec {{qty:feta}} de fromage émietté, {{qty:avocado}} avocat et {{qty:coriander}} de coriandre."
+      }
+    }
+  ],
+  "version": 1
+}

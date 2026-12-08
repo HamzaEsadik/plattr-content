@@ -1,0 +1,127 @@
+{
+  "id": "chou-farci",
+  "title": {
+    "en": "Stuffed cabbage, French style",
+    "de": "Chou farci (gefüllter Kohlkopf)",
+    "es": "Col rellena a la francesa",
+    "fr": "Chou farci"
+  },
+  "summary": {
+    "en": "Savoy cabbage leaves layered with seasoned pork and baked in broth.",
+    "de": "Wirsingblätter mit gewürzter Schweinefleischfüllung geschichtet und in Brühe gegart.",
+    "es": "Hojas de col rizada en capas con relleno de cerdo sazonado, cocidas en caldo.",
+    "fr": "Feuilles de chou vert en couches avec une farce de porc, cuites au bouillon."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 40,
+  "totalMin": 130,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "white-cabbage",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bread-rolls",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Separate 12 large leaves from {{qty:white-cabbage}} cabbage (Savoy if you can) and blanch them for {{time:5}}. Chop the heart finely.",
+        "de": "Löse 12 große Blätter von {{qty:white-cabbage}} Kohl (am besten Wirsing) ab und blanchiere sie {{time:5}}. Hacke das Herz fein.",
+        "es": "Separa 12 hojas grandes de {{qty:white-cabbage}} de col (mejor rizada) y escáldalas {{time:5}}. Pica fino el corazón.",
+        "fr": "Détachez 12 grandes feuilles de {{qty:white-cabbage}} de chou (vert frisé si possible) et blanchissez-les {{time:5}}. Hachez finement le cœur."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:mixed-mince}} mince, {{qty:bacon}} chopped bacon, 1 chopped onion, {{qty:garlic}} garlic, {{qty:eggs}} egg, {{qty:bread-rolls}} soaked bread roll, {{qty:parsley}} parsley, {{qty:dried-herbs}} thyme, {{qty:salt}} salt, {{qty:black-pepper}} pepper and the chopped cabbage heart.",
+        "de": "Vermische {{qty:mixed-mince}} Hackfleisch, {{qty:bacon}} gehackten Speck, 1 gewürfelte Zwiebel, {{qty:garlic}} Knoblauch, {{qty:eggs}} Ei, {{qty:bread-rolls}} eingeweichtes Brötchen, {{qty:parsley}} Petersilie, {{qty:dried-herbs}} Thymian, {{qty:salt}} Salz, {{qty:black-pepper}} Pfeffer und das gehackte Kohlherz.",
+        "es": "Mezcla {{qty:mixed-mince}} de carne picada, {{qty:bacon}} de beicon picado, 1 cebolla picada, {{qty:garlic}} ajos, {{qty:eggs}} huevo, {{qty:bread-rolls}} panecillo remojado, {{qty:parsley}} de perejil, {{qty:dried-herbs}} de tomillo, {{qty:salt}} de sal, {{qty:black-pepper}} de pimienta y el corazón de col picado.",
+        "fr": "Mélangez {{qty:mixed-mince}} de chair à saucisse ou viande hachée, {{qty:bacon}} de lard haché, 1 oignon haché, {{qty:garlic}} gousses d’ail, {{qty:eggs}} œuf, {{qty:bread-rolls}} petit pain trempé, {{qty:parsley}} de persil, {{qty:dried-herbs}} de thym, {{qty:salt}} de sel, {{qty:black-pepper}} de poivre et le cœur de chou haché."
+      }
+    },
+    {
+      "text": {
+        "en": "Line a bowl with a cloth and layer the leaves and stuffing, ending with leaves; tie into a ball. Put it in a casserole on the remaining {{qty:onion}} onion and {{qty:carrots}} carrots, add 500 ml water with {{qty:stock-cubes}} stock cube, cover and bake at {{temp:180}} for {{time:90}}. Cut into wedges.",
+        "de": "Lege eine Schüssel mit einem Tuch aus, schichte Blätter und Füllung abwechselnd hinein, ende mit Blättern und binde alles zu einer Kugel. Setze sie in einem Bräter auf die restliche {{qty:onion}} Zwiebel und {{qty:carrots}} Möhren, gieße 500 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an und gare alles zugedeckt bei {{temp:180}} {{time:90}}. In Spalten schneiden.",
+        "es": "Forra un bol con un paño y alterna capas de hojas y relleno, terminando con hojas; átalo en forma de bola. Colócalo en una cazuela sobre el resto de la {{qty:onion}} cebolla y {{qty:carrots}} zanahorias, añade 500 ml de agua con {{qty:stock-cubes}} pastilla de caldo, tapa y hornea a {{temp:180}} {{time:90}}. Córtalo en porciones.",
+        "fr": "Tapissez un saladier d’un torchon, alternez feuilles et farce en terminant par des feuilles et nouez en boule. Posez-la dans une cocotte sur le reste de l’{{qty:onion}} oignon et {{qty:carrots}} carottes, ajoutez 500 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, couvrez et enfournez à {{temp:180}} {{time:90}}. Coupez en parts."
+      },
+      "timerMin": 90,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

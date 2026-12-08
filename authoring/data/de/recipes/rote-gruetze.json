@@ -1,0 +1,81 @@
+{
+  "id": "rote-gruetze",
+  "title": {
+    "en": "Red berry pudding with vanilla sauce",
+    "de": "Rote Grütze mit Vanillesoße",
+    "es": "Rote Grütze: compota de frutos rojos con salsa de vainilla",
+    "fr": "Rote Grütze: fruits rouges et sauce vanille"
+  },
+  "summary": {
+    "en": "North German set berry compote with a homemade vanilla custard sauce.",
+    "de": "Norddeutsche Beerengrütze mit selbst gemachter Vanillesoße.",
+    "es": "Compota espesa de frutos rojos del norte de Alemania con salsa de vainilla casera.",
+    "fr": "Compote épaisse de fruits rouges d’Allemagne du Nord, sauce vanille maison."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 75,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "frozen-berries",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 6,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:frozen-berries}} berries, 200 ml water and 4 tbsp of the {{qty:sugar}} sugar to the boil. Stir in 2 tbsp of the {{qty:cornflour}} cornflour mixed with a little water and simmer for {{time:2}} until thick. Chill for {{time:60}}.",
+        "de": "Bringe {{qty:frozen-berries}} Beeren, 200 ml Wasser und 4 EL von {{qty:sugar}} Zucker zum Kochen. Rühre 2 EL von {{qty:cornflour}} Speisestärke, mit etwas Wasser angerührt, ein und lass alles {{time:2}} andicken. {{time:60}} kalt stellen.",
+        "es": "Lleva a ebullición {{qty:frozen-berries}} de frutos rojos, 200 ml de agua y 4 cucharadas de {{qty:sugar}} de azúcar. Añade 2 cucharadas de {{qty:cornflour}} de maicena disuelta en agua y cuece {{time:2}} hasta que espese. Enfría {{time:60}}.",
+        "fr": "Portez à ébullition {{qty:frozen-berries}} de fruits rouges, 200 ml d’eau et 4 c. à soupe de {{qty:sugar}} de sucre. Ajoutez 2 c. à soupe de {{qty:cornflour}} de fécule délayée et laissez épaissir {{time:2}}. Réfrigérez {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "For the sauce, whisk {{qty:milk}} milk with the yolks of {{qty:eggs}} eggs, the remaining sugar and cornflour and {{qty:vanilla-extract}} vanilla. Heat gently, stirring, for {{time:5}} until it coats a spoon – do not boil. Serve with the berries.",
+        "de": "Für die Soße verquirlst du {{qty:milk}} Milch mit den Eigelben von {{qty:eggs}} Eiern, dem restlichen Zucker, der restlichen Stärke und {{qty:vanilla-extract}} Vanille. Unter Rühren {{time:5}} sanft erhitzen, bis sie einen Löffel überzieht – nicht kochen. Zur Grütze servieren.",
+        "es": "Para la salsa, bate {{qty:milk}} de leche con las yemas de {{qty:eggs}} huevos, el resto del azúcar y de la maicena y {{qty:vanilla-extract}} de vainilla. Calienta suavemente sin dejar de remover {{time:5}} hasta que napa la cuchara, sin que hierva. Sirve con los frutos rojos.",
+        "fr": "Pour la sauce, fouettez {{qty:milk}} de lait avec les jaunes de {{qty:eggs}} œufs, le reste du sucre et de la fécule et {{qty:vanilla-extract}} de vanille. Chauffez doucement en remuant {{time:5}} jusqu’à ce qu’elle nappe la cuillère, sans bouillir. Servez avec les fruits."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

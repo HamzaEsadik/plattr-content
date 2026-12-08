@@ -1,0 +1,108 @@
+{
+  "id": "cheese-quesadillas",
+  "title": {
+    "en": "Chicken and cheese quesadillas",
+    "de": "Quesadillas mit Hähnchen und Käse",
+    "es": "Quesadillas de pollo y queso",
+    "fr": "Quesadillas au poulet et au fromage"
+  },
+  "summary": {
+    "en": "Crisp tortillas filled with melted cheese, chicken, peppers and beans.",
+    "de": "Knusprige Tortillas mit geschmolzenem Käse, Hähnchen, Paprika und Bohnen.",
+    "es": "Tortillas crujientes rellenas de queso fundido, pollo, pimiento y frijoles.",
+    "fr": "Tortillas croustillantes garnies de fromage fondu, poulet, poivron et haricots."
+  },
+  "slots": [
+    "lunch",
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "cumin",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-beans",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "wraps",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "cheddar",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:chicken-breast}} chicken thinly, season with {{qty:cumin}} cumin, {{qty:paprika}} paprika and {{qty:salt}} salt and fry in 1 tbsp of the {{qty:vegetable-oil}} oil with {{qty:red-pepper}} pepper strips for {{time:6}}. Stir in {{qty:black-beans}} drained beans.",
+        "de": "Schneide {{qty:chicken-breast}} Hähnchenbrust in dünne Streifen, würze sie mit {{qty:cumin}} Kreuzkümmel, {{qty:paprika}} Paprikapulver und {{qty:salt}} Salz und brate sie in 1 EL von {{qty:vegetable-oil}} Öl mit {{qty:red-pepper}} Paprikastreifen {{time:6}}. Rühre {{qty:black-beans}} abgetropfte Bohnen ein.",
+        "es": "Corta {{qty:chicken-breast}} de pechuga en tiras finas, sazónala con {{qty:cumin}} de comino, {{qty:paprika}} de pimentón y {{qty:salt}} de sal y saltéala en 1 cucharada de {{qty:vegetable-oil}} de aceite con {{qty:red-pepper}} pimiento en tiras {{time:6}}. Añade {{qty:black-beans}} de frijoles escurridos.",
+        "fr": "Émincez {{qty:chicken-breast}} de blanc de poulet, assaisonnez avec {{qty:cumin}} de cumin, {{qty:paprika}} de paprika et {{qty:salt}} de sel et faites sauter dans 1 c. à soupe de {{qty:vegetable-oil}} d’huile avec {{qty:red-pepper}} poivron en lanières {{time:6}}. Ajoutez {{qty:black-beans}} de haricots égouttés."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Scatter {{qty:cheddar}} grated cheese and the filling over half of {{qty:wraps}} tortillas, top with the rest and fry in the remaining oil for {{time:3}} per side until crisp and melted. Cut into wedges and serve with {{qty:sour-cream}} sour cream and {{qty:tomatoes}} diced tomatoes.",
+        "de": "Verteile {{qty:cheddar}} geriebenen Käse und die Füllung auf der Hälfte von {{qty:wraps}} Tortillas, lege die übrigen darauf und brate sie im restlichen Öl {{time:3}} pro Seite, bis sie knusprig sind und der Käse schmilzt. In Ecken schneiden und mit {{qty:sour-cream}} Sauerrahm und {{qty:tomatoes}} Tomatenwürfeln servieren.",
+        "es": "Reparte {{qty:cheddar}} de queso rallado y el relleno sobre la mitad de {{qty:wraps}} tortillas, cubre con las demás y dóralas en el resto del aceite {{time:3}} por lado hasta que estén crujientes y el queso fundido. Corta en triángulos y sirve con {{qty:sour-cream}} de nata agria y {{qty:tomatoes}} tomates en dados.",
+        "fr": "Répartissez {{qty:cheddar}} de fromage râpé et la garniture sur la moitié de {{qty:wraps}} tortillas, couvrez avec les autres et faites dorer dans le reste de l’huile {{time:3}} par face. Coupez en triangles et servez avec {{qty:sour-cream}} de crème aigre et {{qty:tomatoes}} tomates en dés."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

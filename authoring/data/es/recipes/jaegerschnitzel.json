@@ -1,0 +1,114 @@
+{
+  "id": "jaegerschnitzel",
+  "title": {
+    "en": "Hunter’s schnitzel",
+    "de": "Jägerschnitzel",
+    "es": "Escalope del cazador (Jägerschnitzel)",
+    "fr": "Escalope chasseur à l’allemande"
+  },
+  "summary": {
+    "en": "Pan-fried pork escalopes in a creamy mushroom sauce.",
+    "de": "Gebratene Schweineschnitzel in cremiger Champignonsoße.",
+    "es": "Escalopes de cerdo a la plancha con salsa cremosa de champiñones.",
+    "fr": "Escalopes de porc poêlées, sauce crémeuse aux champignons."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "pork-schnitzel",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice (or spaetzle) according to the packet. Season {{qty:pork-schnitzel}} pork escalopes with {{qty:salt}} salt and {{qty:black-pepper}} pepper, dust with {{qty:flour}} flour and fry in {{qty:vegetable-oil}} oil for {{time:3}} per side. Keep warm.",
+        "de": "Koche {{qty:rice}} Reis (oder Spätzle) nach Packungsangabe. Würze {{qty:pork-schnitzel}} Schnitzel mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer, bestäube sie mit {{qty:flour}} Mehl und brate sie in {{qty:vegetable-oil}} Öl {{time:3}} pro Seite. Warm stellen.",
+        "es": "Cuece {{qty:rice}} de arroz (o spätzle) según el envase. Salpimienta {{qty:pork-schnitzel}} de escalopes con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta, pásalos por {{qty:flour}} de harina y fríelos en {{qty:vegetable-oil}} de aceite {{time:3}} por lado. Resérvalos calientes.",
+        "fr": "Faites cuire {{qty:rice}} de riz (ou des spätzle) selon le paquet. Assaisonnez {{qty:pork-schnitzel}} d’escalopes avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre, farinez-les avec {{qty:flour}} de farine et poêlez-les dans {{qty:vegetable-oil}} d’huile {{time:3}} par face. Gardez au chaud."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "In the same pan fry {{qty:onion}} chopped onion and {{qty:mushrooms}} sliced mushrooms for {{time:6}}. Add 200 ml water with {{qty:stock-cubes}} stock cube and {{qty:cream}} cream and simmer for {{time:5}}.",
+        "de": "Brate in derselben Pfanne {{qty:onion}} gewürfelte Zwiebel und {{qty:mushrooms}} Champignons in Scheiben {{time:6}}. Gib 200 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:cream}} Sahne dazu und lass alles {{time:5}} köcheln.",
+        "es": "En la misma sartén saltea {{qty:onion}} cebolla picada y {{qty:mushrooms}} de champiñones laminados {{time:6}}. Añade 200 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:cream}} de nata y cuece {{time:5}}.",
+        "fr": "Dans la même poêle, faites sauter {{qty:onion}} oignon haché et {{qty:mushrooms}} de champignons émincés {{time:6}}. Ajoutez 200 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:cream}} de crème et laissez réduire {{time:5}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Pour the sauce over the schnitzel, scatter with {{qty:parsley}} parsley and serve with the rice.",
+        "de": "Gieße die Soße über die Schnitzel, bestreue sie mit {{qty:parsley}} Petersilie und serviere sie mit dem Reis.",
+        "es": "Vierte la salsa sobre los escalopes, espolvorea {{qty:parsley}} de perejil y sirve con el arroz.",
+        "fr": "Nappez les escalopes de sauce, parsemez de {{qty:parsley}} de persil et servez avec le riz."
+      }
+    }
+  ],
+  "version": 1
+}

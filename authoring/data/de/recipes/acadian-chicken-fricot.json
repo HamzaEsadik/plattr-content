@@ -1,0 +1,107 @@
+{
+  "id": "acadian-chicken-fricot",
+  "title": {
+    "en": "Acadian chicken fricot",
+    "de": "Akadischer Hühnereintopf (Fricot)",
+    "es": "Fricot acadiano de pollo",
+    "fr": "Fricot au poulet acadien"
+  },
+  "summary": {
+    "en": "Acadian chicken and potato stew with savory, topped with fluffy dumplings.",
+    "de": "Akadischer Eintopf aus Hähnchen und Kartoffeln mit Bohnenkraut und luftigen Klößchen.",
+    "es": "Guiso acadiano de pollo y patata con ajedrea, coronado con bolitas de masa esponjosas.",
+    "fr": "Ragoût acadien de poulet et pommes de terre à la sarriette, garni de grands-pères moelleux."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 80,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chicken-legs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:chicken-legs}} chicken legs in 20 g of the {{qty:butter}} butter with {{qty:onion}} chopped onion. Add 1.8 litres water with {{qty:stock-cubes}} stock cubes and 1 tsp of the {{qty:dried-herbs}} savory and simmer for {{time:35}}. Shred the meat back into the pot.",
+        "de": "Brate {{qty:chicken-legs}} Hähnchenkeulen in 20 g von {{qty:butter}} Butter mit {{qty:onion}} gehackter Zwiebel an. Gieße 1,8 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln an, gib 1 TL von {{qty:dried-herbs}} Bohnenkraut dazu und lass alles {{time:35}} köcheln. Das Fleisch zupfen und zurück in den Topf geben.",
+        "es": "Dora {{qty:chicken-legs}} muslos de pollo en 20 g de {{qty:butter}} de mantequilla con {{qty:onion}} cebolla picada. Añade 1,8 litros de agua con {{qty:stock-cubes}} pastillas de caldo y 1 cucharadita de {{qty:dried-herbs}} de ajedrea y cuece {{time:35}}. Desmenuza la carne y devuélvela a la olla.",
+        "fr": "Faites dorer {{qty:chicken-legs}} cuisses de poulet dans 20 g de {{qty:butter}} de beurre avec {{qty:onion}} oignon haché. Ajoutez 1,8 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et 1 c. à café de {{qty:dried-herbs}} de sarriette et laissez mijoter {{time:35}}. Effilochez la viande et remettez-la dans la cocotte."
+      },
+      "timerMin": 35
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} diced potatoes and {{qty:carrots}} carrots and cook for {{time:15}}. Mix {{qty:flour}} flour, {{qty:baking-powder}} baking powder, half of the {{qty:salt}} salt and the rest of the savory, rub in the remaining butter and stir in {{qty:milk}} milk. Drop spoonfuls onto the stew, cover and cook for {{time:15}}. Season with the remaining salt.",
+        "de": "Gib {{qty:potatoes}} gewürfelte Kartoffeln und {{qty:carrots}} Möhren dazu und gare alles {{time:15}}. Vermische {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, die Hälfte von {{qty:salt}} Salz und das restliche Bohnenkraut, verreibe die restliche Butter darin und rühre {{qty:milk}} Milch ein. Setze Löffel davon auf den Eintopf und gare sie zugedeckt {{time:15}}. Mit dem restlichen Salz abschmecken.",
+        "es": "Añade {{qty:potatoes}} de patatas en dados y {{qty:carrots}} zanahorias y cuece {{time:15}}. Mezcla {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, la mitad de {{qty:salt}} de sal y el resto de la ajedrea, frota con el resto de la mantequilla e incorpora {{qty:milk}} de leche. Deja caer cucharadas sobre el guiso, tapa y cuece {{time:15}}. Rectifica con el resto de la sal.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre en dés et {{qty:carrots}} carottes et cuisez {{time:15}}. Mélangez {{qty:flour}} de farine, {{qty:baking-powder}} de levure, la moitié de {{qty:salt}} de sel et le reste de sarriette, sablez avec le reste du beurre et ajoutez {{qty:milk}} de lait. Déposez des cuillerées sur le ragoût, couvrez et cuisez {{time:15}}. Rectifiez avec le reste du sel."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,80 @@
+{
+  "id": "peameal-bacon-sandwich",
+  "title": {
+    "en": "Peameal bacon sandwich",
+    "de": "Peameal-Bacon-Sandwich (Toronto)",
+    "es": "Bocadillo de peameal bacon de Toronto",
+    "fr": "Sandwich au bacon peameal de Toronto"
+  },
+  "summary": {
+    "en": "Toronto’s market classic: thick slices of cornmeal-crusted back bacon on a soft roll with mustard.",
+    "de": "Torontos Marktklassiker: dicke Scheiben Lachsschinken mit Maismehlkruste im weichen Brötchen mit Senf.",
+    "es": "Clásico del mercado de Toronto: lonchas gruesas de lomo curado rebozado en maíz en un panecillo con mostaza.",
+    "fr": "Classique du marché de Toronto: épaisses tranches de bacon de dos en croûte de maïs dans un pain avec moutarde."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "peameal-bacon",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "polenta",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bread-rolls",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 1,
+      "unit": "tbsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:peameal-bacon}} peameal bacon 1 cm thick, press both sides into {{qty:polenta}} cornmeal if it isn’t coated already and fry in {{qty:vegetable-oil}} oil for {{time:3}} per side until golden.",
+        "de": "Schneide {{qty:peameal-bacon}} Peameal Bacon in 1 cm dicke Scheiben, drücke sie beidseitig in {{qty:polenta}} Maisgrieß, falls sie noch nicht paniert sind, und brate sie in {{qty:vegetable-oil}} Öl {{time:3}} pro Seite goldbraun.",
+        "es": "Corta {{qty:peameal-bacon}} de peameal bacon en lonchas de 1 cm, pásalas por {{qty:polenta}} de harina de maíz si no vienen rebozadas y fríelas en {{qty:vegetable-oil}} de aceite {{time:3}} por lado hasta dorarlas.",
+        "fr": "Tranchez {{qty:peameal-bacon}} de bacon peameal en tranches de 1 cm, passez-les dans {{qty:polenta}} de semoule de maïs si elles ne sont pas déjà enrobées et poêlez-les dans {{qty:vegetable-oil}} d’huile {{time:3}} par face."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Split {{qty:bread-rolls}} soft rolls, spread with {{qty:mustard}} mustard (mixed with {{qty:maple-syrup}} maple syrup if you like) and pile in the hot bacon.",
+        "de": "Schneide {{qty:bread-rolls}} weiche Brötchen auf, bestreiche sie mit {{qty:mustard}} Senf (nach Belieben mit {{qty:maple-syrup}} Ahornsirup gemischt) und belege sie mit dem heißen Bacon.",
+        "es": "Abre {{qty:bread-rolls}} panecillos tiernos, úntalos con {{qty:mustard}} de mostaza (mezclada con {{qty:maple-syrup}} de sirope de arce si quieres) y rellena con el bacon caliente.",
+        "fr": "Ouvrez {{qty:bread-rolls}} pains moelleux, tartinez de {{qty:mustard}} de moutarde (mélangée à {{qty:maple-syrup}} de sirop d’érable si vous le souhaitez) et garnissez de bacon chaud."
+      }
+    }
+  ],
+  "version": 1
+}

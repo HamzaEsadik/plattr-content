@@ -1,0 +1,94 @@
+{
+  "id": "poireaux-vinaigrette",
+  "title": {
+    "en": "Leeks vinaigrette",
+    "de": "Lauch in Vinaigrette",
+    "es": "Puerros a la vinagreta",
+    "fr": "Poireaux vinaigrette"
+  },
+  "summary": {
+    "en": "Tender poached leeks dressed with mustard vinaigrette and chopped egg.",
+    "de": "Zart gegarter Lauch mit Senfvinaigrette und gehacktem Ei.",
+    "es": "Puerros tiernos cocidos con vinagreta de mostaza y huevo picado.",
+    "fr": "Poireaux tendres pochés, vinaigrette moutardée et œuf mimosa."
+  },
+  "slots": [
+    "lunch",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "leek",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Trim {{qty:leek}} slim leeks, wash well and simmer in salted water for {{time:12}} until tender. Drain well. Boil {{qty:eggs}} eggs for {{time:9}}.",
+        "de": "Putze {{qty:leek}} dünne Lauchstangen, wasche sie gründlich und gare sie {{time:12}} in Salzwasser weich. Gut abtropfen lassen. Koche {{qty:eggs}} Eier {{time:9}}.",
+        "es": "Limpia {{qty:leek}} puerros finos, lávalos bien y cuécelos en agua con sal {{time:12}} hasta que estén tiernos. Escúrrelos bien. Cuece {{qty:eggs}} huevos {{time:9}}.",
+        "fr": "Parez {{qty:leek}} poireaux fins, lavez-les bien et faites-les cuire à l’eau salée {{time:12}}. Égouttez-les soigneusement. Faites cuire {{qty:eggs}} œufs {{time:9}}."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:mustard}} mustard, {{qty:vinegar}} vinegar, {{qty:salt}} salt and {{qty:black-pepper}} pepper, then beat in {{qty:olive-oil}} oil. Pour over the warm leeks, scatter with chopped egg and {{qty:parsley}} parsley and serve with {{qty:wholegrain-bread}} bread.",
+        "de": "Verrühre {{qty:mustard}} Senf, {{qty:vinegar}} Essig, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und schlage {{qty:olive-oil}} Öl unter. Gieße die Vinaigrette über den warmen Lauch, bestreue ihn mit gehacktem Ei und {{qty:parsley}} Petersilie und serviere ihn mit {{qty:wholegrain-bread}} Scheiben Brot.",
+        "es": "Bate {{qty:mustard}} de mostaza, {{qty:vinegar}} de vinagre, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y emulsiona con {{qty:olive-oil}} de aceite. Riega los puerros templados, esparce el huevo picado y {{qty:parsley}} de perejil y sirve con {{qty:wholegrain-bread}} rebanadas de pan.",
+        "fr": "Fouettez {{qty:mustard}} de moutarde, {{qty:vinegar}} de vinaigre, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre, puis montez avec {{qty:olive-oil}} d’huile. Nappez les poireaux tièdes, parsemez d’œuf haché et de {{qty:parsley}} de persil et servez avec {{qty:wholegrain-bread}} tranches de pain."
+      }
+    }
+  ],
+  "version": 1
+}

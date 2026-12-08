@@ -1,0 +1,101 @@
+{
+  "id": "cullen-skink",
+  "title": {
+    "en": "Cullen skink (smoked haddock chowder)",
+    "de": "Cullen Skink (Suppe mit geräuchertem Schellfisch)",
+    "es": "Cullen skink (sopa escocesa de eglefino ahumado)",
+    "fr": "Cullen skink (soupe écossaise au haddock)"
+  },
+  "summary": {
+    "en": "Creamy Scottish soup of smoked haddock, potato and onion.",
+    "de": "Cremige schottische Suppe aus geräuchertem Schellfisch, Kartoffeln und Zwiebeln.",
+    "es": "Sopa escocesa cremosa de eglefino ahumado, patata y cebolla.",
+    "fr": "Soupe écossaise crémeuse au haddock fumé, pommes de terre et oignon."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "smoked-haddock",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 600,
+      "unit": "ml"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 25,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Poach {{qty:smoked-haddock}} smoked haddock in {{qty:milk}} milk with {{qty:bay-leaves}} bay leaf for {{time:5}}. Lift out, flake and keep the milk.",
+        "de": "Gare {{qty:smoked-haddock}} geräucherten Schellfisch in {{qty:milk}} Milch mit {{qty:bay-leaves}} Lorbeerblatt {{time:5}}. Herausnehmen, zerpflücken und die Milch aufheben.",
+        "es": "Cuece {{qty:smoked-haddock}} de eglefino ahumado en {{qty:milk}} de leche con {{qty:bay-leaves}} hoja de laurel {{time:5}}. Sácalo, desmígalo y reserva la leche.",
+        "fr": "Pochez {{qty:smoked-haddock}} de haddock dans {{qty:milk}} de lait avec {{qty:bay-leaves}} feuille de laurier {{time:5}}. Retirez, effeuillez et gardez le lait."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in {{qty:butter}} butter, add {{qty:potatoes}} diced potatoes, the milk and 300 ml water and simmer for {{time:15}}. Mash a few potatoes to thicken, add the fish and {{qty:cream}} cream and warm through. Season with {{qty:black-pepper}} pepper, sprinkle with {{qty:chives}} chives and serve with {{qty:wholegrain-bread}} bread.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in {{qty:butter}} Butter an, gib {{qty:potatoes}} gewürfelte Kartoffeln, die Milch und 300 ml Wasser dazu und lass alles {{time:15}} köcheln. Zerdrücke einige Kartoffeln zum Binden, gib Fisch und {{qty:cream}} Sahne dazu und erwärme alles. Mit {{qty:black-pepper}} Pfeffer würzen, mit {{qty:chives}} Schnittlauch bestreuen und mit {{qty:wholegrain-bread}} Brot servieren.",
+        "es": "Pocha {{qty:onion}} cebolla picada en {{qty:butter}} de mantequilla, añade {{qty:potatoes}} de patatas en dados, la leche y 300 ml de agua y cuece {{time:15}}. Aplasta algunas patatas para espesar, añade el pescado y {{qty:cream}} de nata y calienta. Sazona con {{qty:black-pepper}} de pimienta, espolvorea {{qty:chives}} de cebollino y sirve con {{qty:wholegrain-bread}} rebanadas de pan.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans {{qty:butter}} de beurre, ajoutez {{qty:potatoes}} de pommes de terre en dés, le lait et 300 ml d’eau et laissez cuire {{time:15}}. Écrasez quelques pommes de terre pour lier, ajoutez le poisson et {{qty:cream}} de crème et réchauffez. Poivrez avec {{qty:black-pepper}} de poivre, parsemez de {{qty:chives}} de ciboulette et servez avec {{qty:wholegrain-bread}} tranches de pain."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,105 @@
+{
+  "id": "cheeseburgers",
+  "title": {
+    "en": "Classic cheeseburgers",
+    "de": "Klassische Cheeseburger",
+    "es": "Hamburguesas clásicas con queso",
+    "fr": "Cheeseburgers classiques"
+  },
+  "summary": {
+    "en": "Juicy beef patties with melted cheddar, lettuce, tomato, onion and pickles.",
+    "de": "Saftige Rindfleischpatties mit geschmolzenem Cheddar, Salat, Tomate, Zwiebel und Gurke.",
+    "es": "Hamburguesas jugosas de ternera con cheddar fundido, lechuga, tomate, cebolla y pepinillo.",
+    "fr": "Steaks hachés juteux, cheddar fondu, laitue, tomate, oignon et cornichons."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cheddar",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "burger-buns",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "ketchup",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Shape {{qty:minced-beef}} beef mince into 4 patties slightly wider than the buns and season with {{qty:salt}} salt and {{qty:black-pepper}} pepper. Cook in a very hot pan for {{time:3}} per side, topping with {{qty:cheddar}} cheddar slices for the last minute.",
+        "de": "Forme aus {{qty:minced-beef}} Rinderhack 4 Patties, etwas größer als die Brötchen, und würze sie mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer. Brate sie in einer sehr heißen Pfanne {{time:3}} pro Seite und lege in der letzten Minute {{qty:cheddar}} Cheddarscheiben darauf.",
+        "es": "Forma con {{qty:minced-beef}} de carne picada 4 hamburguesas algo más anchas que los panecillos y salpimienta con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Hazlas en una sartén muy caliente {{time:3}} por lado y coloca {{qty:cheddar}} de cheddar en lonchas el último minuto.",
+        "fr": "Formez 4 steaks avec {{qty:minced-beef}} de bœuf haché, un peu plus larges que les pains, et assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Saisissez-les dans une poêle très chaude {{time:3}} par face et posez {{qty:cheddar}} de cheddar en tranches pendant la dernière minute."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Toast {{qty:burger-buns}} buns, spread with {{qty:ketchup}} ketchup and {{qty:mustard}} mustard and build with {{qty:lettuce}} lettuce, {{qty:tomatoes}} tomato, the patties, {{qty:red-onion}} onion rings and {{qty:gherkins}} pickles.",
+        "de": "Röste {{qty:burger-buns}} Brötchen, bestreiche sie mit {{qty:ketchup}} Ketchup und {{qty:mustard}} Senf und belege sie mit {{qty:lettuce}} Salat, {{qty:tomatoes}} Tomaten, den Patties, {{qty:red-onion}} Zwiebelringen und {{qty:gherkins}} Gurken.",
+        "es": "Tuesta {{qty:burger-buns}} panecillos, úntalos con {{qty:ketchup}} de kétchup y {{qty:mustard}} de mostaza y monta con {{qty:lettuce}} lechuga, {{qty:tomatoes}} tomates, la carne, {{qty:red-onion}} cebolla en aros y {{qty:gherkins}} pepinillos.",
+        "fr": "Grillez {{qty:burger-buns}} pains, tartinez-les de {{qty:ketchup}} de ketchup et de {{qty:mustard}} de moutarde et montez avec {{qty:lettuce}} laitue, {{qty:tomatoes}} tomates, les steaks, {{qty:red-onion}} oignon en rondelles et {{qty:gherkins}} cornichons."
+      }
+    }
+  ],
+  "version": 1
+}

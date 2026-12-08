@@ -1,0 +1,111 @@
+{
+  "id": "breakfast-burrito",
+  "title": {
+    "en": "Breakfast burritos",
+    "de": "Frühstücks-Burritos",
+    "es": "Burritos de desayuno",
+    "fr": "Burritos du petit-déjeuner"
+  },
+  "summary": {
+    "en": "Flour tortillas filled with scrambled eggs, chorizo, potatoes, cheese and salsa.",
+    "de": "Weizentortillas mit Rührei, Chorizo, Kartoffeln, Käse und Salsa.",
+    "es": "Tortillas de trigo rellenas de huevo revuelto, chorizo, patatas, queso y salsa.",
+    "fr": "Tortillas de blé garnies d’œufs brouillés, chorizo, pommes de terre, fromage et salsa."
+  },
+  "slots": [
+    "breakfast",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chorizo",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cheddar",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "wraps",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "coriander",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lime",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:potatoes}} small potato cubes in {{qty:vegetable-oil}} oil for {{time:12}} until crisp. Add {{qty:chorizo}} diced chorizo for the last 3 minutes. Pour in {{qty:eggs}} eggs beaten with {{qty:salt}} salt and stir until just set.",
+        "de": "Brate {{qty:potatoes}} kleine Kartoffelwürfel in {{qty:vegetable-oil}} Öl {{time:12}} knusprig. Gib {{qty:chorizo}} gewürfelte Chorizo für die letzten 3 Minuten dazu. Gieße {{qty:eggs}} mit {{qty:salt}} Salz verquirlte Eier darüber und rühre, bis sie gerade gestockt sind.",
+        "es": "Fríe {{qty:potatoes}} de patatas en daditos en {{qty:vegetable-oil}} de aceite {{time:12}} hasta que estén crujientes. Añade {{qty:chorizo}} de chorizo en dados los últimos 3 minutos. Vierte {{qty:eggs}} huevos batidos con {{qty:salt}} de sal y remueve hasta que cuajen.",
+        "fr": "Faites dorer {{qty:potatoes}} de pommes de terre en petits dés dans {{qty:vegetable-oil}} d’huile {{time:12}}. Ajoutez {{qty:chorizo}} de chorizo en dés pour les 3 dernières minutes. Versez {{qty:eggs}} œufs battus avec {{qty:salt}} de sel et remuez jusqu’à ce qu’ils prennent."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "For a quick salsa chop {{qty:tomatoes}} tomatoes, {{qty:red-onion}} onion, {{qty:chili}} chilli and {{qty:coriander}} coriander and add {{qty:lime}} lime juice. Warm {{qty:wraps}} tortillas, fill with the egg mixture, {{qty:cheddar}} cheese and salsa and roll up tightly.",
+        "de": "Hacke für eine schnelle Salsa {{qty:tomatoes}} Tomaten, {{qty:red-onion}} Zwiebel, {{qty:chili}} Chili und {{qty:coriander}} Koriander und gib {{qty:lime}} Limettensaft dazu. Erwärme {{qty:wraps}} Tortillas, fülle sie mit der Eiermischung, {{qty:cheddar}} Käse und Salsa und rolle sie fest auf.",
+        "es": "Para una salsa rápida pica {{qty:tomatoes}} tomates, {{qty:red-onion}} cebolla, {{qty:chili}} guindilla y {{qty:coriander}} de cilantro y añade zumo de {{qty:lime}} lima. Calienta {{qty:wraps}} tortillas, rellénalas con el huevo, {{qty:cheddar}} de queso y la salsa y enróllalas bien.",
+        "fr": "Pour une salsa express, hachez {{qty:tomatoes}} tomates, {{qty:red-onion}} oignon, {{qty:chili}} piment et {{qty:coriander}} de coriandre et ajoutez le jus de {{qty:lime}} citron vert. Réchauffez {{qty:wraps}} tortillas, garnissez d’œufs, de {{qty:cheddar}} de fromage et de salsa et roulez serré."
+      }
+    }
+  ],
+  "version": 1
+}

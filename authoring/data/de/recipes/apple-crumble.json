@@ -1,0 +1,109 @@
+{
+  "id": "apple-crumble",
+  "title": {
+    "en": "Apple crumble with custard",
+    "de": "Apple Crumble mit Vanillesoße",
+    "es": "Crumble de manzana con natillas",
+    "fr": "Crumble aux pommes et crème anglaise"
+  },
+  "summary": {
+    "en": "Soft cinnamon apples under a buttery crumble topping, with warm custard.",
+    "de": "Weiche Zimtäpfel unter Butterstreuseln, dazu warme Vanillesoße.",
+    "es": "Manzanas con canela bajo una costra de crumble de mantequilla, con natillas calientes.",
+    "fr": "Pommes à la cannelle sous un crumble au beurre, avec crème anglaise chaude."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "apples",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 180,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "oats",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Peel, core and slice {{qty:apples}} apples and toss with 40 g of the {{qty:brown-sugar}} brown sugar and {{qty:cinnamon}} cinnamon in a baking dish. Rub {{qty:butter}} cold butter into {{qty:flour}} flour, stir in the rest of the brown sugar and {{qty:oats}} oats, scatter over and bake at {{temp:190}} for {{time:35}}.",
+        "de": "Schäle, entkerne und schneide {{qty:apples}} Äpfel in Scheiben und mische sie in einer Form mit 40 g von {{qty:brown-sugar}} braunem Zucker und {{qty:cinnamon}} Zimt. Verreibe {{qty:butter}} kalte Butter mit {{qty:flour}} Mehl, rühre den restlichen braunen Zucker und {{qty:oats}} Haferflocken ein, streue die Streusel darüber und backe alles bei {{temp:190}} {{time:35}}.",
+        "es": "Pela, descorazona y lamina {{qty:apples}} manzanas y mézclalas en una fuente con 40 g de {{qty:brown-sugar}} de azúcar moreno y {{qty:cinnamon}} de canela. Frota {{qty:butter}} de mantequilla fría con {{qty:flour}} de harina, añade el resto del azúcar moreno y {{qty:oats}} de copos de avena, esparce por encima y hornea a {{temp:190}} {{time:35}}.",
+        "fr": "Épluchez, évidez et émincez {{qty:apples}} pommes et mélangez-les dans un plat avec 40 g de {{qty:brown-sugar}} de cassonade et {{qty:cinnamon}} de cannelle. Sablez {{qty:butter}} de beurre froid avec {{qty:flour}} de farine, ajoutez le reste de cassonade et {{qty:oats}} de flocons d’avoine, répartissez dessus et enfournez à {{temp:190}} {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 190
+    },
+    {
+      "text": {
+        "en": "For the custard whisk {{qty:milk}} milk, the yolks of {{qty:eggs}} eggs, {{qty:sugar}} sugar, {{qty:cornflour}} cornflour and {{qty:vanilla-extract}} vanilla and heat gently, stirring, for {{time:6}} until thickened. Serve with the warm crumble.",
+        "de": "Für die Vanillesoße verquirlst du {{qty:milk}} Milch, die Eigelbe von {{qty:eggs}} Eiern, {{qty:sugar}} Zucker, {{qty:cornflour}} Stärke und {{qty:vanilla-extract}} Vanille und erhitzt alles unter Rühren {{time:6}}, bis es bindet. Zum warmen Crumble servieren.",
+        "es": "Para las natillas, bate {{qty:milk}} de leche, las yemas de {{qty:eggs}} huevos, {{qty:sugar}} de azúcar, {{qty:cornflour}} de maicena y {{qty:vanilla-extract}} de vainilla y calienta suavemente, removiendo, {{time:6}} hasta que espese. Sirve con el crumble caliente.",
+        "fr": "Pour la crème anglaise, fouettez {{qty:milk}} de lait, les jaunes de {{qty:eggs}} œufs, {{qty:sugar}} de sucre, {{qty:cornflour}} de fécule et {{qty:vanilla-extract}} de vanille et chauffez doucement en remuant {{time:6}} jusqu’à épaississement. Servez avec le crumble chaud."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

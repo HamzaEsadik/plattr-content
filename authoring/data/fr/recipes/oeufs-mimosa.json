@@ -1,0 +1,82 @@
+{
+  "id": "oeufs-mimosa",
+  "title": {
+    "en": "Oeufs mimosa (French devilled eggs)",
+    "de": "Œufs mimosa (gefüllte Eier)",
+    "es": "Huevos mimosa (huevos rellenos franceses)",
+    "fr": "Œufs mimosa"
+  },
+  "summary": {
+    "en": "Halved boiled eggs filled with a creamy mustard yolk mixture.",
+    "de": "Halbierte gekochte Eier mit cremiger Senf-Eigelb-Füllung.",
+    "es": "Huevos duros rellenos de yema cremosa con mostaza.",
+    "fr": "Œufs durs garnis d’une farce crémeuse au jaune et à la moutarde."
+  },
+  "slots": [
+    "snack",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:10}}, cool in cold water, peel and halve lengthways.",
+        "de": "Koche {{qty:eggs}} Eier {{time:10}}, schrecke sie in kaltem Wasser ab, pelle und halbiere sie längs.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:10}}, enfríalos en agua fría, pélalos y pártelos a lo largo.",
+        "fr": "Faites cuire {{qty:eggs}} œufs {{time:10}}, refroidissez-les, écalez-les et coupez-les en deux dans la longueur."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Mash the yolks with {{qty:mayonnaise}} mayonnaise, {{qty:mustard}} mustard and {{qty:salt}} salt, pipe or spoon back into the whites and sprinkle with {{qty:chives}} chives and {{qty:paprika}} paprika.",
+        "de": "Zerdrücke die Eigelbe mit {{qty:mayonnaise}} Mayonnaise, {{qty:mustard}} Senf und {{qty:salt}} Salz, fülle die Masse in die Eiweißhälften und bestreue sie mit {{qty:chives}} Schnittlauch und {{qty:paprika}} Paprikapulver.",
+        "es": "Aplasta las yemas con {{qty:mayonnaise}} de mayonesa, {{qty:mustard}} de mostaza y {{qty:salt}} de sal, rellena las claras y espolvorea {{qty:chives}} de cebollino y {{qty:paprika}} de pimentón.",
+        "fr": "Écrasez les jaunes avec {{qty:mayonnaise}} de mayonnaise, {{qty:mustard}} de moutarde et {{qty:salt}} de sel, garnissez-en les blancs et parsemez de {{qty:chives}} de ciboulette et de {{qty:paprika}} de paprika."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,83 @@
+{
+  "id": "boquerones-en-vinagre",
+  "title": {
+    "en": "Boquerones en vinagre (marinated anchovies)",
+    "de": "Boquerones en vinagre (marinierte Sardellen)",
+    "es": "Boquerones en vinagre",
+    "fr": "Boquerones en vinagre (anchois marinés)"
+  },
+  "summary": {
+    "en": "Fresh anchovy fillets cured in vinegar, dressed with garlic, parsley and olive oil.",
+    "de": "Frische Sardellenfilets in Essig mariniert, mit Knoblauch, Petersilie und Olivenöl.",
+    "es": "Filetes de boquerón curados en vinagre, aliñados con ajo, perejil y aceite.",
+    "fr": "Filets d’anchois frais marinés au vinaigre, ail, persil et huile d’olive."
+  },
+  "slots": [
+    "snack",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 3130,
+  "equipment": [],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "fresh-anchovies",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "vinegar",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "baguette",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "For safety against parasites, freeze {{qty:fresh-anchovies}} anchovy fillets for at least 48 hours ({{time:2880}}) and thaw in the fridge.",
+        "de": "Friere {{qty:fresh-anchovies}} Sardellenfilets zur Sicherheit gegen Parasiten mindestens 48 Stunden ({{time:2880}}) ein und taue sie im Kühlschrank auf.",
+        "es": "Por seguridad frente al anisakis, congela {{qty:fresh-anchovies}} de filetes de boquerón al menos 48 horas ({{time:2880}}) y descongélalos en la nevera.",
+        "fr": "Par sécurité contre les parasites, congelez {{qty:fresh-anchovies}} de filets d’anchois au moins 48 heures ({{time:2880}}) et décongelez-les au réfrigérateur."
+      },
+      "timerMin": 2880
+    },
+    {
+      "text": {
+        "en": "Cover the fillets with {{qty:vinegar}} vinegar mixed with 80 ml water and {{qty:salt}} salt and refrigerate for at least {{time:240}} until white. Drain and dress with {{qty:garlic}} chopped garlic, {{qty:parsley}} parsley and {{qty:olive-oil}} olive oil. Serve with {{qty:baguette}} bread.",
+        "de": "Bedecke die Filets mit {{qty:vinegar}} Essig, gemischt mit 80 ml Wasser und {{qty:salt}} Salz, und lass sie im Kühlschrank mindestens {{time:240}} ziehen, bis sie weiß sind. Abgießen und mit {{qty:garlic}} gehacktem Knoblauch, {{qty:parsley}} Petersilie und {{qty:olive-oil}} Olivenöl anmachen. Mit {{qty:baguette}} Brot servieren.",
+        "es": "Cubre los filetes con {{qty:vinegar}} de vinagre mezclado con 80 ml de agua y {{qty:salt}} de sal y refrigera al menos {{time:240}} hasta que blanqueen. Escúrrelos y alíñalos con {{qty:garlic}} ajos picados, {{qty:parsley}} de perejil y {{qty:olive-oil}} de aceite de oliva. Sirve con {{qty:baguette}} de pan.",
+        "fr": "Couvrez les filets de {{qty:vinegar}} de vinaigre mélangé à 80 ml d’eau et {{qty:salt}} de sel et réfrigérez au moins {{time:240}} jusqu’à ce qu’ils blanchissent. Égouttez et assaisonnez avec {{qty:garlic}} gousses d’ail hachées, {{qty:parsley}} de persil et {{qty:olive-oil}} d’huile d’olive. Servez avec {{qty:baguette}} de pain."
+      },
+      "timerMin": 240
+    }
+  ],
+  "version": 2
+}

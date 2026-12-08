@@ -1,0 +1,91 @@
+{
+  "id": "griessbrei",
+  "title": {
+    "en": "Semolina pudding with berries",
+    "de": "Grießbrei mit Beeren",
+    "es": "Papilla de sémola con frutos rojos",
+    "fr": "Semoule au lait aux fruits rouges"
+  },
+  "summary": {
+    "en": "Soft, vanilla-scented semolina pudding – quick comfort for breakfast or snack.",
+    "de": "Weicher Grießbrei mit Vanille – schnelles Wohlfühlessen zum Frühstück oder Snack.",
+    "es": "Papilla suave de sémola con vainilla, rápida para desayunar o merendar.",
+    "fr": "Semoule au lait vanillée, réconfortante au petit-déjeuner ou au goûter."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "milk",
+      "qty": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "semolina",
+      "qty": 90,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 10,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:milk}} milk with {{qty:sugar}} sugar, {{qty:vanilla-extract}} vanilla, {{qty:salt}} salt and {{qty:butter}} butter to the boil.",
+        "de": "Bringe {{qty:milk}} Milch mit {{qty:sugar}} Zucker, {{qty:vanilla-extract}} Vanille, {{qty:salt}} Salz und {{qty:butter}} Butter zum Kochen.",
+        "es": "Lleva a ebullición {{qty:milk}} de leche con {{qty:sugar}} de azúcar, {{qty:vanilla-extract}} de vainilla, {{qty:salt}} de sal y {{qty:butter}} de mantequilla.",
+        "fr": "Portez à ébullition {{qty:milk}} de lait avec {{qty:sugar}} de sucre, {{qty:vanilla-extract}} de vanille, {{qty:salt}} de sel et {{qty:butter}} de beurre."
+      }
+    },
+    {
+      "text": {
+        "en": "Whisk in {{qty:semolina}} semolina and simmer gently for {{time:5}}, stirring, until thick. Warm {{qty:frozen-berries}} berries in a small pan and spoon over the pudding with a pinch of {{qty:cinnamon}} cinnamon.",
+        "de": "Rühre {{qty:semolina}} Grieß ein und lass ihn unter Rühren {{time:5}} leise köcheln, bis er dick ist. Erwärme {{qty:frozen-berries}} Beeren in einem kleinen Topf und gib sie mit einer Prise {{qty:cinnamon}} Zimt über den Brei.",
+        "es": "Incorpora {{qty:semolina}} de sémola batiendo y cuece suavemente {{time:5}}, sin dejar de remover, hasta que espese. Calienta {{qty:frozen-berries}} de frutos rojos en un cazo y sírvelos por encima con una pizca de {{qty:cinnamon}} de canela.",
+        "fr": "Versez {{qty:semolina}} de semoule en fouettant et laissez cuire doucement {{time:5}} en remuant jusqu’à épaississement. Réchauffez {{qty:frozen-berries}} de fruits rouges et versez-les sur la semoule avec une pincée de {{qty:cinnamon}} de cannelle."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

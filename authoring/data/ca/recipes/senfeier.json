@@ -1,0 +1,110 @@
+{
+  "id": "senfeier",
+  "title": {
+    "en": "Eggs in mustard sauce",
+    "de": "Senfeier",
+    "es": "Huevos en salsa de mostaza",
+    "fr": "Œufs sauce moutarde"
+  },
+  "summary": {
+    "en": "Boiled eggs in a creamy mustard sauce with potatoes – a German weekday classic.",
+    "de": "Gekochte Eier in cremiger Senfsoße mit Salzkartoffeln – ein Alltagsklassiker.",
+    "es": "Huevos cocidos en salsa cremosa de mostaza con patatas, un clásico alemán de diario.",
+    "fr": "Œufs durs dans une sauce crémeuse à la moutarde avec pommes de terre, un classique allemand."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} peeled potatoes in salted water for {{time:20}}. Boil {{qty:eggs}} eggs for {{time:9}}, cool and peel.",
+        "de": "Koche {{qty:potatoes}} geschälte Kartoffeln {{time:20}} in Salzwasser. Koche {{qty:eggs}} Eier {{time:9}}, schrecke sie ab und pelle sie.",
+        "es": "Cuece {{qty:potatoes}} de patatas peladas en agua con sal {{time:20}}. Cuece {{qty:eggs}} huevos {{time:9}}, enfríalos y pélalos.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre épluchées à l’eau salée {{time:20}}. Faites cuire {{qty:eggs}} œufs {{time:9}}, refroidissez-les et écalez-les."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter, stir in {{qty:flour}} flour, then whisk in {{qty:milk}} milk and 200 ml water with {{qty:stock-cubes}} stock cube. Simmer for {{time:5}} and season with {{qty:mustard}} mustard, {{qty:sugar}} sugar and {{qty:salt}} salt.",
+        "de": "Schmelze {{qty:butter}} Butter, rühre {{qty:flour}} Mehl ein und gieße unter Rühren {{qty:milk}} Milch und 200 ml Wasser mit {{qty:stock-cubes}} Brühwürfel dazu. Lass die Soße {{time:5}} köcheln und schmecke sie mit {{qty:mustard}} Senf, {{qty:sugar}} Zucker und {{qty:salt}} Salz ab.",
+        "es": "Derrite {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina y luego, sin dejar de batir, {{qty:milk}} de leche y 200 ml de agua con {{qty:stock-cubes}} pastilla de caldo. Cuece {{time:5}} y sazona con {{qty:mustard}} de mostaza, {{qty:sugar}} de azúcar y {{qty:salt}} de sal.",
+        "fr": "Faites fondre {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine puis, en fouettant, {{qty:milk}} de lait et 200 ml d’eau avec {{qty:stock-cubes}} cube de bouillon. Laissez cuire {{time:5}} et assaisonnez avec {{qty:mustard}} de moutarde, {{qty:sugar}} de sucre et {{qty:salt}} de sel."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Halve the eggs, warm them in the sauce and serve with the potatoes and {{qty:chives}} chopped chives.",
+        "de": "Halbiere die Eier, erwärme sie in der Soße und serviere sie mit den Kartoffeln und {{qty:chives}} geschnittenem Schnittlauch.",
+        "es": "Parte los huevos por la mitad, caliéntalos en la salsa y sírvelos con las patatas y {{qty:chives}} de cebollino picado.",
+        "fr": "Coupez les œufs en deux, réchauffez-les dans la sauce et servez avec les pommes de terre et {{qty:chives}} de ciboulette ciselée."
+      }
+    }
+  ],
+  "version": 1
+}

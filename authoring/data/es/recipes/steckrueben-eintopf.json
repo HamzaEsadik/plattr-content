@@ -1,0 +1,107 @@
+{
+  "id": "steckrueben-eintopf",
+  "title": {
+    "en": "Swede stew with smoked pork",
+    "de": "Steckrübeneintopf",
+    "es": "Guiso de colinabo con cerdo ahumado",
+    "fr": "Potée de rutabaga au porc fumé"
+  },
+  "summary": {
+    "en": "Northern German winter stew of swede, potatoes, carrots and smoked pork.",
+    "de": "Norddeutscher Wintereintopf aus Steckrüben, Kartoffeln, Möhren und Kasseler.",
+    "es": "Guiso invernal del norte de Alemania con colinabo, patata, zanahoria y cerdo ahumado.",
+    "fr": "Potée d’hiver du nord de l’Allemagne au rutabaga, pommes de terre, carottes et porc fumé."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "swede",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "kassler",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in {{qty:vegetable-oil}} oil. Add {{qty:swede}} swede, {{qty:potatoes}} potatoes and {{qty:carrots}} carrots, all in cubes, plus {{qty:kassler}} smoked pork in one piece.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in {{qty:vegetable-oil}} Öl an. Gib {{qty:swede}} Steckrübe, {{qty:potatoes}} Kartoffeln und {{qty:carrots}} Möhren in Würfeln sowie {{qty:kassler}} Kasseler im Stück dazu.",
+        "es": "Pocha {{qty:onion}} cebolla picada en {{qty:vegetable-oil}} de aceite. Añade {{qty:swede}} de colinabo, {{qty:potatoes}} de patatas y {{qty:carrots}} zanahorias en dados y {{qty:kassler}} de cerdo ahumado en una pieza.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans {{qty:vegetable-oil}} d’huile. Ajoutez {{qty:swede}} de rutabaga, {{qty:potatoes}} de pommes de terre et {{qty:carrots}} carottes en cubes ainsi que {{qty:kassler}} de porc fumé en un morceau."
+      }
+    },
+    {
+      "text": {
+        "en": "Add 1.2 litres water, {{qty:stock-cubes}} stock cubes and {{qty:dried-herbs}} marjoram and simmer for {{time:40}}. Take out the meat, cut it into cubes and return it. Season with {{qty:salt}} salt and {{qty:black-pepper}} pepper and serve with {{qty:parsley}} parsley.",
+        "de": "Gieße 1,2 Liter Wasser an, gib {{qty:stock-cubes}} Brühwürfel und {{qty:dried-herbs}} Majoran dazu und lass alles {{time:40}} köcheln. Nimm das Fleisch heraus, schneide es in Würfel und gib es zurück. Mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer abschmecken und mit {{qty:parsley}} Petersilie servieren.",
+        "es": "Añade 1,2 litros de agua, {{qty:stock-cubes}} pastillas de caldo y {{qty:dried-herbs}} de mejorana y cuece {{time:40}}. Saca la carne, córtala en dados y devuélvela a la olla. Sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y sirve con {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez 1,2 litre d’eau, {{qty:stock-cubes}} cubes de bouillon et {{qty:dried-herbs}} de marjolaine et laissez mijoter {{time:40}}. Sortez la viande, coupez-la en dés et remettez-la. Assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et servez avec {{qty:parsley}} de persil."
+      },
+      "timerMin": 40
+    }
+  ],
+  "version": 1
+}

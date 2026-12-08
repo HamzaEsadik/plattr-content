@@ -1,0 +1,118 @@
+{
+  "id": "gulaschsuppe",
+  "title": {
+    "en": "Goulash soup",
+    "de": "Gulaschsuppe",
+    "es": "Sopa de gulash",
+    "fr": "Soupe goulasch"
+  },
+  "summary": {
+    "en": "A spicy, paprika-rich beef and potato soup.",
+    "de": "Würzige Suppe mit Rindfleisch, Kartoffeln und viel Paprika.",
+    "es": "Sopa especiada de ternera y patata con mucho pimentón.",
+    "fr": "Soupe épicée au bœuf, pommes de terre et paprika."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 90,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-strips",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "caraway",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:beef-strips}} beef into small cubes and brown in {{qty:vegetable-oil}} oil for {{time:6}}. Add {{qty:onion}} chopped onions and {{qty:garlic}} garlic cloves and cook for {{time:8}}.",
+        "de": "Schneide {{qty:beef-strips}} Rindfleisch in kleine Würfel und brate es in {{qty:vegetable-oil}} Öl {{time:6}} an. Gib {{qty:onion}} gewürfelte Zwiebeln und {{qty:garlic}} Knoblauchzehen dazu und brate alles {{time:8}}.",
+        "es": "Corta {{qty:beef-strips}} de ternera en dados pequeños y dóralos en {{qty:vegetable-oil}} de aceite {{time:6}}. Añade {{qty:onion}} cebollas picadas y {{qty:garlic}} dientes de ajo y cocina {{time:8}}.",
+        "fr": "Coupez {{qty:beef-strips}} de bœuf en petits dés et faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:6}}. Ajoutez {{qty:onion}} oignons hachés et {{qty:garlic}} gousses d’ail et cuisez {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:tomato-paste}} tomato purée, {{qty:paprika}} paprika and {{qty:caraway}} caraway, add 1.3 litres water and {{qty:stock-cubes}} stock cubes and simmer covered for {{time:50}}.",
+        "de": "Rühre {{qty:tomato-paste}} Tomatenmark, {{qty:paprika}} Paprikapulver und {{qty:caraway}} Kümmel ein, gieße 1,3 Liter Wasser an, gib {{qty:stock-cubes}} Brühwürfel dazu und lass alles zugedeckt {{time:50}} köcheln.",
+        "es": "Incorpora {{qty:tomato-paste}} de concentrado, {{qty:paprika}} de pimentón y {{qty:caraway}} de alcaravea, añade 1,3 litros de agua y {{qty:stock-cubes}} pastillas de caldo y cuece tapado {{time:50}}.",
+        "fr": "Incorporez {{qty:tomato-paste}} de concentré, {{qty:paprika}} de paprika et {{qty:caraway}} de carvi, ajoutez 1,3 litre d’eau et {{qty:stock-cubes}} cubes de bouillon et laissez mijoter à couvert {{time:50}}."
+      },
+      "timerMin": 50
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} diced potatoes and {{qty:red-pepper}} diced peppers and cook for {{time:20}} until tender. Season with {{qty:salt}} salt.",
+        "de": "Gib {{qty:potatoes}} gewürfelte Kartoffeln und {{qty:red-pepper}} gewürfelte Paprika dazu und koche alles {{time:20}}, bis es weich ist. Mit {{qty:salt}} Salz abschmecken.",
+        "es": "Añade {{qty:potatoes}} de patatas y {{qty:red-pepper}} pimientos en dados y cuece {{time:20}} hasta que estén tiernos. Sazona con {{qty:salt}} de sal.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre et {{qty:red-pepper}} poivrons en dés et cuisez {{time:20}} jusqu’à tendreté. Salez avec {{qty:salt}} de sel."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

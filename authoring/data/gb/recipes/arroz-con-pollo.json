@@ -1,0 +1,113 @@
+{
+  "id": "arroz-con-pollo",
+  "title": {
+    "en": "Spanish chicken and rice",
+    "de": "Arroz con pollo (spanischer Hähnchenreis)",
+    "es": "Arroz con pollo",
+    "fr": "Riz au poulet à l’espagnole"
+  },
+  "summary": {
+    "en": "Home-style saucy rice with chicken, peppers and peas.",
+    "de": "Hausgemachter saftiger Reis mit Hähnchen, Paprika und Erbsen.",
+    "es": "Arroz casero meloso con pollo, pimiento y guisantes.",
+    "fr": "Riz moelleux familial au poulet, poivrons et petits pois."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "saffron",
+      "qty": 0.1,
+      "unit": "g"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:chicken-thighs}} chicken pieces seasoned with {{qty:salt}} salt in {{qty:olive-oil}} olive oil for {{time:10}}. Add {{qty:onion}} onion, {{qty:red-pepper}} pepper and {{qty:garlic}} garlic, chopped, and cook for {{time:5}}. Add {{qty:tomatoes}} grated tomato and {{qty:smoked-paprika}} paprika.",
+        "de": "Brate {{qty:chicken-thighs}} mit {{qty:salt}} Salz gewürzte Hähnchenstücke in {{qty:olive-oil}} Olivenöl {{time:10}} an. Gib {{qty:onion}} Zwiebel, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch gehackt dazu und brate alles {{time:5}}. Füge {{qty:tomatoes}} geriebene Tomate und {{qty:smoked-paprika}} Paprikapulver hinzu.",
+        "es": "Dora {{qty:chicken-thighs}} de pollo troceado sazonado con {{qty:salt}} de sal en {{qty:olive-oil}} de aceite de oliva {{time:10}}. Añade {{qty:onion}} cebolla, {{qty:red-pepper}} pimiento y {{qty:garlic}} ajos picados y sofríe {{time:5}}. Incorpora {{qty:tomatoes}} de tomate rallado y {{qty:smoked-paprika}} de pimentón.",
+        "fr": "Faites dorer {{qty:chicken-thighs}} de poulet en morceaux salé avec {{qty:salt}} de sel dans {{qty:olive-oil}} d’huile d’olive {{time:10}}. Ajoutez {{qty:onion}} oignon, {{qty:red-pepper}} poivron et {{qty:garlic}} gousses d’ail hachés et cuisez {{time:5}}. Ajoutez {{qty:tomatoes}} de tomate râpée et {{qty:smoked-paprika}} de paprika."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:rice}} rice, then 900 ml water with {{qty:stock-cubes}} stock cube and {{qty:saffron}} saffron. Simmer for {{time:18}}, adding {{qty:frozen-peas}} peas for the last 5 minutes, until the rice is tender but still saucy.",
+        "de": "Rühre {{qty:rice}} Reis ein und gieße 900 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:saffron}} Safran an. {{time:18}} köcheln lassen und {{qty:frozen-peas}} Erbsen für die letzten 5 Minuten dazugeben, bis der Reis weich, aber noch saftig ist.",
+        "es": "Añade {{qty:rice}} de arroz y luego 900 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:saffron}} de azafrán. Cuece {{time:18}}, añadiendo {{qty:frozen-peas}} de guisantes los últimos 5 minutos, hasta que el arroz esté tierno pero meloso.",
+        "fr": "Ajoutez {{qty:rice}} de riz, puis 900 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:saffron}} de safran. Laissez cuire {{time:18}} en ajoutant {{qty:frozen-peas}} de petits pois pour les 5 dernières minutes, jusqu’à ce que le riz soit tendre mais encore moelleux."
+      },
+      "timerMin": 18
+    }
+  ],
+  "version": 1
+}

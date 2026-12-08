@@ -1,0 +1,94 @@
+{
+  "id": "bircher-muesli",
+  "title": {
+    "en": "Bircher muesli (dairy-free)",
+    "de": "Bircher-Müsli (milchfrei)",
+    "es": "Muesli Bircher (sin lácteos)",
+    "fr": "Muesli Bircher (sans lactose)"
+  },
+  "summary": {
+    "en": "The Swiss-German overnight muesli with grated apple, nuts and raisins, made with soy yoghurt.",
+    "de": "Das schweizerisch-deutsche Übernacht-Müsli mit geriebenem Apfel, Nüssen und Rosinen, mit Sojajoghurt.",
+    "es": "El muesli suizo-alemán de la noche anterior con manzana rallada, frutos secos y pasas, con yogur de soja.",
+    "fr": "Le muesli suisse-allemand préparé la veille, pomme râpée, noix et raisins secs, au yaourt de soja."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 490,
+  "equipment": [],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "gluten-free-oats",
+      "qty": 160,
+      "unit": "g"
+    },
+    {
+      "id": "soy-drink",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "apples",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "soy-yogurt",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "almonds",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "raisins",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:gluten-free-oats}} oats in {{qty:soy-drink}} soy drink overnight in the fridge ({{time:480}}).",
+        "de": "Weiche {{qty:gluten-free-oats}} Haferflocken über Nacht ({{time:480}}) im Kühlschrank in {{qty:soy-drink}} Sojadrink ein.",
+        "es": "Remoja {{qty:gluten-free-oats}} de copos de avena en {{qty:soy-drink}} de bebida de soja en la nevera toda la noche ({{time:480}}).",
+        "fr": "Faites tremper {{qty:gluten-free-oats}} de flocons d’avoine dans {{qty:soy-drink}} de boisson de soja au réfrigérateur toute la nuit ({{time:480}})."
+      },
+      "timerMin": 480
+    },
+    {
+      "text": {
+        "en": "In the morning grate {{qty:apples}} apples, toss with the juice of {{qty:lemon}} lemon and stir into the oats with {{qty:soy-yogurt}} soy yoghurt, {{qty:raisins}} raisins and {{qty:maple-syrup}} maple syrup. Top with {{qty:almonds}} chopped almonds and {{qty:frozen-berries}} thawed berries.",
+        "de": "Reibe am Morgen {{qty:apples}} Äpfel, mische sie mit dem Saft von {{qty:lemon}} Zitrone und rühre sie mit {{qty:soy-yogurt}} Sojajoghurt, {{qty:raisins}} Rosinen und {{qty:maple-syrup}} Ahornsirup unter die Haferflocken. Mit {{qty:almonds}} gehackten Mandeln und {{qty:frozen-berries}} aufgetauten Beeren servieren.",
+        "es": "Por la mañana ralla {{qty:apples}} manzanas, mézclalas con el zumo de {{qty:lemon}} limón e incorpóralas a la avena con {{qty:soy-yogurt}} de yogur de soja, {{qty:raisins}} de pasas y {{qty:maple-syrup}} de sirope de arce. Cubre con {{qty:almonds}} de almendras picadas y {{qty:frozen-berries}} de frutos rojos descongelados.",
+        "fr": "Le matin, râpez {{qty:apples}} pommes, arrosez-les du jus de {{qty:lemon}} citron et incorporez-les à l’avoine avec {{qty:soy-yogurt}} de yaourt de soja, {{qty:raisins}} de raisins secs et {{qty:maple-syrup}} de sirop d’érable. Garnissez de {{qty:almonds}} d’amandes hachées et de {{qty:frozen-berries}} de fruits rouges décongelés."
+      }
+    }
+  ],
+  "version": 1
+}

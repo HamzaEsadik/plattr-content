@@ -1,0 +1,90 @@
+{
+  "id": "philly-cheesesteak",
+  "title": {
+    "en": "Philly cheesesteak",
+    "de": "Philly Cheesesteak",
+    "es": "Philly cheesesteak (bocadillo de ternera y queso)",
+    "fr": "Philly cheesesteak (sandwich bœuf-fromage)"
+  },
+  "summary": {
+    "en": "Thin-sliced steak with fried onions and peppers and melted cheese in a long roll.",
+    "de": "Dünn geschnittenes Steak mit gebratenen Zwiebeln, Paprika und geschmolzenem Käse im langen Brötchen.",
+    "es": "Filete muy fino con cebolla y pimiento fritos y queso fundido en un pan alargado.",
+    "fr": "Steak finement tranché, oignons et poivrons poêlés et fromage fondu dans un pain long."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "rump-steak",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "emmental",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "baguette",
+      "qty": 500,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Freeze {{qty:rump-steak}} steak for 20 minutes, then slice it paper-thin. Fry {{qty:onion}} sliced onions and {{qty:green-pepper}} pepper strips in half of the {{qty:vegetable-oil}} oil for {{time:8}} until soft.",
+        "de": "Friere {{qty:rump-steak}} Steak 20 Minuten an und schneide es dann hauchdünn. Brate {{qty:onion}} Zwiebeln in Streifen und {{qty:green-pepper}} Paprikastreifen in der Hälfte von {{qty:vegetable-oil}} Öl {{time:8}} weich.",
+        "es": "Congela {{qty:rump-steak}} de filete 20 minutos y córtalo muy fino. Fríe {{qty:onion}} cebollas en juliana y {{qty:green-pepper}} pimiento en tiras en la mitad de {{qty:vegetable-oil}} de aceite {{time:8}} hasta que estén tiernos.",
+        "fr": "Placez {{qty:rump-steak}} de steak 20 minutes au congélateur puis tranchez-le très finement. Faites fondre {{qty:onion}} oignons émincés et {{qty:green-pepper}} poivron en lanières dans la moitié de {{qty:vegetable-oil}} d’huile {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Fry the beef in the rest of the oil over high heat for {{time:2}}, season with {{qty:salt}} salt and {{qty:black-pepper}} pepper and mix with the onions. Divide into 4 piles, lay {{qty:emmental}} cheese slices on top and let it melt. Scoop into split lengths of {{qty:baguette}} baguette.",
+        "de": "Brate das Fleisch im restlichen Öl bei starker Hitze {{time:2}}, würze es mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und mische es mit den Zwiebeln. Teile alles in 4 Portionen, lege {{qty:emmental}} Käsescheiben darauf und lass ihn schmelzen. In aufgeschnittene Stücke von {{qty:baguette}} Baguette füllen.",
+        "es": "Saltea la carne en el resto del aceite a fuego fuerte {{time:2}}, salpimienta con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y mézclala con la cebolla. Divide en 4 montones, cubre con {{qty:emmental}} de queso en lonchas y deja que se funda. Rellena trozos abiertos de {{qty:baguette}} de baguette.",
+        "fr": "Saisissez la viande dans le reste de l’huile à feu vif {{time:2}}, assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et mélangez aux oignons. Formez 4 tas, couvrez de {{qty:emmental}} de fromage en tranches et laissez fondre. Garnissez des tronçons ouverts de {{qty:baguette}} de baguette."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

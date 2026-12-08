@@ -1,0 +1,116 @@
+{
+  "id": "potato-black-bean-breakfast-tacos",
+  "title": {
+    "en": "Potato and black bean breakfast tacos",
+    "de": "Frühstückstacos mit Kartoffeln und schwarzen Bohnen",
+    "es": "Tacos de desayuno de patata y frijoles negros",
+    "fr": "Tacos du matin aux pommes de terre et haricots noirs"
+  },
+  "summary": {
+    "en": "Austin-style breakfast tacos on corn tortillas with spiced potatoes, black beans, salsa and avocado.",
+    "de": "Frühstückstacos nach Austin-Art auf Maistortillas mit Würzkartoffeln, schwarzen Bohnen, Salsa und Avocado.",
+    "es": "Tacos de desayuno al estilo de Austin con patatas especiadas, frijoles negros, salsa y aguacate.",
+    "fr": "Tacos du matin façon Austin sur tortillas de maïs, pommes de terre épicées, haricots noirs, salsa et avocat."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "corn-tortillas",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "chili",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "coriander",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "avocado",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:potatoes}} small potato cubes in {{qty:vegetable-oil}} oil for {{time:12}} until crisp. Add {{qty:onion}} chopped onion, {{qty:cumin}} cumin, {{qty:smoked-paprika}} smoked paprika and {{qty:salt}} salt and cook 3 minutes, then stir in {{qty:black-beans}} drained beans to warm through.",
+        "de": "Brate {{qty:potatoes}} kleine Kartoffelwürfel in {{qty:vegetable-oil}} Öl {{time:12}} knusprig. Gib {{qty:onion}} gehackte Zwiebel, {{qty:cumin}} Kreuzkümmel, {{qty:smoked-paprika}} Räucherpaprika und {{qty:salt}} Salz dazu, gare alles 3 Minuten und rühre {{qty:black-beans}} abgetropfte Bohnen zum Erwärmen ein.",
+        "es": "Fríe {{qty:potatoes}} de patatas en daditos en {{qty:vegetable-oil}} de aceite {{time:12}} hasta que estén crujientes. Añade {{qty:onion}} cebolla picada, {{qty:cumin}} de comino, {{qty:smoked-paprika}} de pimentón ahumado y {{qty:salt}} de sal, cocina 3 minutos e incorpora {{qty:black-beans}} de frijoles escurridos para calentarlos.",
+        "fr": "Faites dorer {{qty:potatoes}} de pommes de terre en petits dés dans {{qty:vegetable-oil}} d’huile {{time:12}}. Ajoutez {{qty:onion}} oignon haché, {{qty:cumin}} de cumin, {{qty:smoked-paprika}} de paprika fumé et {{qty:salt}} de sel, cuisez 3 minutes puis ajoutez {{qty:black-beans}} de haricots égouttés pour les réchauffer."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "Chop {{qty:tomatoes}} tomatoes, {{qty:chili}} chilli and {{qty:coriander}} coriander with half of the {{qty:lime}} lime juice for salsa. Warm {{qty:corn-tortillas}} corn tortillas and fill with the potatoes and beans, salsa and {{qty:avocado}} sliced avocado.",
+        "de": "Hacke {{qty:tomatoes}} Tomaten, {{qty:chili}} Chili und {{qty:coriander}} Koriander mit der Hälfte des {{qty:lime}} Limettensafts zu Salsa. Erwärme {{qty:corn-tortillas}} Maistortillas und fülle sie mit Kartoffeln, Bohnen, Salsa und {{qty:avocado}} Avocadoscheiben.",
+        "es": "Pica {{qty:tomatoes}} tomates, {{qty:chili}} guindilla y {{qty:coriander}} de cilantro con la mitad del zumo de {{qty:lime}} lima para la salsa. Calienta {{qty:corn-tortillas}} tortillas de maíz y rellénalas con las patatas y los frijoles, la salsa y {{qty:avocado}} aguacate en láminas.",
+        "fr": "Hachez {{qty:tomatoes}} tomates, {{qty:chili}} piment et {{qty:coriander}} de coriandre avec la moitié du jus de {{qty:lime}} citron vert pour la salsa. Réchauffez {{qty:corn-tortillas}} tortillas de maïs et garnissez de pommes de terre et haricots, de salsa et d’{{qty:avocado}} avocat en tranches."
+      }
+    }
+  ],
+  "version": 1
+}

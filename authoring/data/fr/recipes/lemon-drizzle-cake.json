@@ -1,0 +1,87 @@
+{
+  "id": "lemon-drizzle-cake",
+  "title": {
+    "en": "Lemon drizzle cake",
+    "de": "Lemon Drizzle Cake (Zitronenkuchen mit Zuckerguss)",
+    "es": "Bizcocho de limón glaseado (lemon drizzle)",
+    "fr": "Lemon drizzle cake (cake au citron imbibé)"
+  },
+  "summary": {
+    "en": "Moist lemon loaf soaked with a crunchy lemon-sugar syrup.",
+    "de": "Saftiger Zitronenkuchen, mit knusprigem Zitronen-Zucker-Sirup getränkt.",
+    "es": "Bizcocho jugoso de limón empapado en un almíbar crujiente de limón y azúcar.",
+    "fr": "Cake moelleux au citron imbibé d’un sirop croquant citron-sucre."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 10,
+  "activeMin": 15,
+  "totalMin": 65,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 175,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 260,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 175,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "milk",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Beat {{qty:butter}} soft butter with 175 g of the {{qty:sugar}} sugar until pale. Beat in {{qty:eggs}} eggs and the zest of {{qty:lemon}} lemons, then fold in {{qty:flour}} flour, {{qty:baking-powder}} baking powder and {{qty:milk}} milk. Bake in a lined loaf tin at {{temp:180}} for {{time:45}}.",
+        "de": "Schlage {{qty:butter}} weiche Butter mit 175 g von {{qty:sugar}} Zucker hell auf. Rühre {{qty:eggs}} Eier und die Schale von {{qty:lemon}} Zitronen ein und hebe {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und {{qty:milk}} Milch unter. In einer ausgelegten Kastenform bei {{temp:180}} {{time:45}} backen.",
+        "es": "Bate {{qty:butter}} de mantequilla blanda con 175 g de {{qty:sugar}} de azúcar hasta que blanquee. Añade {{qty:eggs}} huevos y la ralladura de {{qty:lemon}} limones e incorpora {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y {{qty:milk}} de leche. Hornea en un molde rectangular forrado a {{temp:180}} {{time:45}}.",
+        "fr": "Battez {{qty:butter}} de beurre mou avec 175 g de {{qty:sugar}} de sucre jusqu’à blanchiment. Ajoutez {{qty:eggs}} œufs et le zeste de {{qty:lemon}} citrons, puis incorporez {{qty:flour}} de farine, {{qty:baking-powder}} de levure et {{qty:milk}} de lait. Enfournez dans un moule à cake chemisé à {{temp:180}} {{time:45}}."
+      },
+      "timerMin": 45,
+      "tempC": 180
+    },
+    {
+      "text": {
+        "en": "Mix the juice of the lemons with the remaining sugar. Prick the hot cake all over and spoon the drizzle on top; it will set into a crunchy crust as it cools.",
+        "de": "Mische den Saft der Zitronen mit dem restlichen Zucker. Stich den heißen Kuchen rundherum ein und verteile den Guss darauf; beim Abkühlen bildet sich eine knusprige Kruste.",
+        "es": "Mezcla el zumo de los limones con el resto del azúcar. Pincha el bizcocho caliente por toda la superficie y reparte el almíbar; al enfriarse formará una costra crujiente.",
+        "fr": "Mélangez le jus des citrons avec le reste du sucre. Piquez le cake chaud sur toute la surface et versez le sirop; il formera une croûte croquante en refroidissant."
+      }
+    }
+  ],
+  "version": 1
+}

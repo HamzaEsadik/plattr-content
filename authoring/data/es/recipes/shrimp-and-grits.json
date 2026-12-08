@@ -1,0 +1,105 @@
+{
+  "id": "shrimp-and-grits",
+  "title": {
+    "en": "Shrimp and grits",
+    "de": "Shrimp and Grits (Garnelen mit Maisgrieß)",
+    "es": "Gambas con sémola de maíz (shrimp and grits)",
+    "fr": "Crevettes et gruau de maïs (shrimp and grits)"
+  },
+  "summary": {
+    "en": "Lowcountry classic: creamy cheesy grits topped with garlicky prawns and bacon.",
+    "de": "Südstaaten-Klassiker: cremiger Käse-Maisgrieß mit Knoblauchgarnelen und Speck.",
+    "es": "Clásico sureño: sémola de maíz cremosa con queso, gambas al ajillo y beicon.",
+    "fr": "Classique du Sud: gruau de maïs crémeux au fromage, crevettes à l’ail et lardons."
+  },
+  "slots": [
+    "dinner",
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "polenta",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "cheddar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "prawns",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "cajun-seasoning",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 3,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:milk}} milk and 600 ml water with {{qty:salt}} salt to the boil, whisk in {{qty:polenta}} polenta (grits) and cook on low heat for {{time:15}}, stirring often. Stir in {{qty:butter}} butter and {{qty:cheddar}} cheddar.",
+        "de": "Bringe {{qty:milk}} Milch und 600 ml Wasser mit {{qty:salt}} Salz zum Kochen, rühre {{qty:polenta}} Maisgrieß ein und gare ihn bei kleiner Hitze unter häufigem Rühren {{time:15}}. Rühre {{qty:butter}} Butter und {{qty:cheddar}} Cheddar ein.",
+        "es": "Lleva a ebullición {{qty:milk}} de leche y 600 ml de agua con {{qty:salt}} de sal, añade {{qty:polenta}} de sémola de maíz batiendo y cuece a fuego bajo {{time:15}}, removiendo a menudo. Incorpora {{qty:butter}} de mantequilla y {{qty:cheddar}} de cheddar.",
+        "fr": "Portez à ébullition {{qty:milk}} de lait et 600 ml d’eau avec {{qty:salt}} de sel, versez {{qty:polenta}} de semoule de maïs en fouettant et cuisez à feu doux {{time:15}} en remuant souvent. Ajoutez {{qty:butter}} de beurre et {{qty:cheddar}} de cheddar."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} diced bacon until crisp, add {{qty:garlic}} garlic and {{qty:prawns}} prawns tossed in {{qty:cajun-seasoning}} Cajun seasoning and cook for {{time:4}}. Add a squeeze of {{qty:lemon}} lemon and spoon over the grits with {{qty:spring-onions}} spring onions.",
+        "de": "Brate {{qty:bacon}} Speckwürfel knusprig, gib {{qty:garlic}} Knoblauch und {{qty:prawns}} in {{qty:cajun-seasoning}} Cajun-Gewürz gewendete Garnelen dazu und brate sie {{time:4}}. Mit einem Spritzer {{qty:lemon}} Zitrone abschmecken und mit {{qty:spring-onions}} Frühlingszwiebeln auf dem Maisgrieß anrichten.",
+        "es": "Fríe {{qty:bacon}} de beicon en dados hasta que esté crujiente, añade {{qty:garlic}} ajos y {{qty:prawns}} de gambas rebozadas en {{qty:cajun-seasoning}} de especias cajún y cocina {{time:4}}. Añade unas gotas de {{qty:lemon}} limón y sirve sobre la sémola con {{qty:spring-onions}} cebolletas.",
+        "fr": "Faites griller {{qty:bacon}} de lardons, ajoutez {{qty:garlic}} gousses d’ail et {{qty:prawns}} de crevettes enrobées de {{qty:cajun-seasoning}} d’épices cajun et cuisez {{time:4}}. Ajoutez un filet de {{qty:lemon}} citron et servez sur le gruau avec {{qty:spring-onions}} oignons nouveaux."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

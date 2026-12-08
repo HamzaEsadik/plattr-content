@@ -1,0 +1,107 @@
+{
+  "id": "loaded-nachos",
+  "title": {
+    "en": "Loaded nachos",
+    "de": "Überbackene Nachos",
+    "es": "Nachos gratinados con todo",
+    "fr": "Nachos gratinés garnis"
+  },
+  "summary": {
+    "en": "Tortilla chips baked with beans and cheese, topped with salsa, guacamole and sour cream.",
+    "de": "Tortillachips mit Bohnen und Käse überbacken, mit Salsa, Guacamole und Sauerrahm.",
+    "es": "Totopos gratinados con frijoles y queso, con salsa, guacamole y nata agria.",
+    "fr": "Chips de tortilla gratinées aux haricots et fromage, salsa, guacamole et crème aigre."
+  },
+  "slots": [
+    "snack",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "tortilla-chips",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "black-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "cheddar",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "chili",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "coriander",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "avocado",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Spread {{qty:tortilla-chips}} tortilla chips on a tray, scatter with {{qty:black-beans}} drained beans, {{qty:cheddar}} grated cheese and {{qty:chili}} sliced chilli and bake at {{temp:200}} for {{time:8}} until melted.",
+        "de": "Verteile {{qty:tortilla-chips}} Tortillachips auf einem Blech, streue {{qty:black-beans}} abgetropfte Bohnen, {{qty:cheddar}} geriebenen Käse und {{qty:chili}} Chiliringe darüber und backe alles bei {{temp:200}} {{time:8}}, bis der Käse schmilzt.",
+        "es": "Extiende {{qty:tortilla-chips}} de totopos en una bandeja, reparte {{qty:black-beans}} de frijoles escurridos, {{qty:cheddar}} de queso rallado y {{qty:chili}} guindilla en rodajas y hornea a {{temp:200}} {{time:8}} hasta que se funda.",
+        "fr": "Étalez {{qty:tortilla-chips}} de chips sur une plaque, parsemez de {{qty:black-beans}} de haricots égouttés, de {{qty:cheddar}} de fromage râpé et de {{qty:chili}} piment émincé et enfournez à {{temp:200}} {{time:8}}."
+      },
+      "timerMin": 8,
+      "tempC": 200
+    },
+    {
+      "text": {
+        "en": "Chop {{qty:tomatoes}} tomatoes, {{qty:red-onion}} onion and {{qty:coriander}} coriander with half of the {{qty:lime}} lime juice for a salsa. Mash {{qty:avocado}} avocados with the rest of the lime and {{qty:salt}} salt. Top the nachos with salsa, guacamole and {{qty:sour-cream}} sour cream.",
+        "de": "Hacke {{qty:tomatoes}} Tomaten, {{qty:red-onion}} Zwiebel und {{qty:coriander}} Koriander mit der Hälfte des {{qty:lime}} Limettensafts zu einer Salsa. Zerdrücke {{qty:avocado}} Avocados mit dem restlichen Limettensaft und {{qty:salt}} Salz. Toppe die Nachos mit Salsa, Guacamole und {{qty:sour-cream}} Sauerrahm.",
+        "es": "Pica {{qty:tomatoes}} tomates, {{qty:red-onion}} cebolla y {{qty:coriander}} de cilantro con la mitad del zumo de {{qty:lime}} lima para la salsa. Aplasta {{qty:avocado}} aguacates con el resto de la lima y {{qty:salt}} de sal. Cubre los nachos con la salsa, el guacamole y {{qty:sour-cream}} de nata agria.",
+        "fr": "Hachez {{qty:tomatoes}} tomates, {{qty:red-onion}} oignon et {{qty:coriander}} de coriandre avec la moitié du jus de {{qty:lime}} citron vert pour la salsa. Écrasez {{qty:avocado}} avocats avec le reste du citron vert et {{qty:salt}} de sel. Garnissez les nachos de salsa, guacamole et {{qty:sour-cream}} de crème aigre."
+      }
+    }
+  ],
+  "version": 1
+}

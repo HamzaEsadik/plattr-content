@@ -1,0 +1,88 @@
+{
+  "id": "jacket-potato-beans-cheese",
+  "title": {
+    "en": "Jacket potatoes with beans and cheese",
+    "de": "Ofenkartoffeln mit Baked Beans und Käse",
+    "es": "Patatas asadas con alubias y queso",
+    "fr": "Pommes de terre au four, haricots et fromage"
+  },
+  "summary": {
+    "en": "Crisp-skinned baked potatoes filled with baked beans and melting cheddar.",
+    "de": "Ofenkartoffeln mit knuspriger Schale, gefüllt mit Baked Beans und geschmolzenem Cheddar.",
+    "es": "Patatas asadas de piel crujiente rellenas de alubias y cheddar fundido.",
+    "fr": "Pommes de terre au four à peau croustillante, garnies de haricots et de cheddar fondu."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 80,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "baked-beans",
+      "qty": 830,
+      "unit": "g"
+    },
+    {
+      "id": "cheddar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Prick {{qty:potatoes}} large baking potatoes, rub with {{qty:vegetable-oil}} oil and {{qty:salt}} salt and bake at {{temp:200}} for {{time:70}} until crisp outside and soft inside.",
+        "de": "Stich {{qty:potatoes}} große mehlige Kartoffeln mehrmals ein, reibe sie mit {{qty:vegetable-oil}} Öl und {{qty:salt}} Salz ein und backe sie bei {{temp:200}} {{time:70}}, bis sie außen knusprig und innen weich sind.",
+        "es": "Pincha {{qty:potatoes}} patatas grandes, úntalas con {{qty:vegetable-oil}} de aceite y {{qty:salt}} de sal y ásalas a {{temp:200}} {{time:70}} hasta que estén crujientes por fuera y tiernas por dentro.",
+        "fr": "Piquez {{qty:potatoes}} grosses pommes de terre, frottez-les d’{{qty:vegetable-oil}} d’huile et de {{qty:salt}} de sel et enfournez à {{temp:200}} {{time:70}}."
+      },
+      "timerMin": 70,
+      "tempC": 200
+    },
+    {
+      "text": {
+        "en": "Heat {{qty:baked-beans}} beans. Split the potatoes, add {{qty:butter}} butter, spoon over the beans and top with {{qty:cheddar}} grated cheddar. Serve with {{qty:lettuce}} salad.",
+        "de": "Erwärme {{qty:baked-beans}} Bohnen. Schneide die Kartoffeln auf, gib {{qty:butter}} Butter hinein, verteile die Bohnen darauf und bestreue sie mit {{qty:cheddar}} geriebenem Cheddar. Mit {{qty:lettuce}} Salat servieren.",
+        "es": "Calienta {{qty:baked-beans}} de alubias. Abre las patatas, añade {{qty:butter}} de mantequilla, cubre con las alubias y espolvorea {{qty:cheddar}} de cheddar rallado. Sirve con {{qty:lettuce}} lechuga.",
+        "fr": "Réchauffez {{qty:baked-beans}} de haricots. Ouvrez les pommes de terre, ajoutez {{qty:butter}} de beurre, nappez de haricots et parsemez de {{qty:cheddar}} de cheddar râpé. Servez avec une salade de {{qty:lettuce}} laitue."
+      }
+    }
+  ],
+  "version": 1
+}

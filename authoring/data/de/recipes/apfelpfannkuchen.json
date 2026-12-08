@@ -1,0 +1,101 @@
+{
+  "id": "apfelpfannkuchen",
+  "title": {
+    "en": "German apple pancakes",
+    "de": "Apfelpfannkuchen",
+    "es": "Tortitas alemanas de manzana",
+    "fr": "Crêpes épaisses aux pommes à l’allemande"
+  },
+  "summary": {
+    "en": "Thick pancakes baked around apple slices, with cinnamon sugar.",
+    "de": "Dicke Pfannkuchen mit Apfelscheiben und Zimtzucker.",
+    "es": "Tortitas gruesas con rodajas de manzana y azúcar con canela.",
+    "fr": "Crêpes épaisses aux rondelles de pomme et sucre à la cannelle."
+  },
+  "slots": [
+    "breakfast",
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "apples",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:flour}} flour, {{qty:milk}} milk, {{qty:eggs}} eggs, {{qty:salt}} salt and 1 tbsp of the {{qty:sugar}} sugar into a smooth batter and let it rest for {{time:10}}. Core {{qty:apples}} apples and slice into thin rings.",
+        "de": "Verrühre {{qty:flour}} Mehl, {{qty:milk}} Milch, {{qty:eggs}} Eier, {{qty:salt}} Salz und 1 EL von {{qty:sugar}} Zucker zu einem glatten Teig und lass ihn {{time:10}} ruhen. Entkerne {{qty:apples}} Äpfel und schneide sie in dünne Ringe.",
+        "es": "Bate {{qty:flour}} de harina, {{qty:milk}} de leche, {{qty:eggs}} huevos, {{qty:salt}} de sal y 1 cucharada de {{qty:sugar}} de azúcar hasta obtener una masa lisa y déjala reposar {{time:10}}. Descorazona {{qty:apples}} manzanas y córtalas en aros finos.",
+        "fr": "Fouettez {{qty:flour}} de farine, {{qty:milk}} de lait, {{qty:eggs}} œufs, {{qty:salt}} de sel et 1 c. à soupe de {{qty:sugar}} de sucre en une pâte lisse et laissez reposer {{time:10}}. Évidez {{qty:apples}} pommes et coupez-les en fines rondelles."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "For each pancake melt a little {{qty:butter}} butter, lay in a few apple rings, pour a ladle of batter over and cook for {{time:3}} per side until golden.",
+        "de": "Schmelze für jeden Pfannkuchen etwas {{qty:butter}} Butter, lege einige Apfelringe hinein, gieße eine Kelle Teig darüber und backe ihn {{time:3}} pro Seite goldbraun.",
+        "es": "Para cada tortita derrite un poco de {{qty:butter}} de mantequilla, coloca unos aros de manzana, vierte un cucharón de masa y cocina {{time:3}} por lado hasta dorar.",
+        "fr": "Pour chaque crêpe, faites fondre un peu de {{qty:butter}} de beurre, disposez quelques rondelles de pomme, versez une louche de pâte et cuisez {{time:3}} par face jusqu’à ce qu’elle dore."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Mix the remaining sugar with {{qty:cinnamon}} cinnamon and sprinkle over the hot pancakes.",
+        "de": "Mische den restlichen Zucker mit {{qty:cinnamon}} Zimt und streue ihn über die heißen Pfannkuchen.",
+        "es": "Mezcla el resto del azúcar con {{qty:cinnamon}} de canela y espolvorea sobre las tortitas calientes.",
+        "fr": "Mélangez le reste du sucre avec {{qty:cinnamon}} de cannelle et saupoudrez les crêpes chaudes."
+      }
+    }
+  ],
+  "version": 1
+}

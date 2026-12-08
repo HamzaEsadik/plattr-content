@@ -1,0 +1,111 @@
+{
+  "id": "bean-and-egg-breakfast-burritos",
+  "title": {
+    "en": "Black bean and egg breakfast burritos",
+    "de": "Frühstücks-Burritos mit schwarzen Bohnen und Ei",
+    "es": "Burritos de desayuno con frijoles negros y huevo",
+    "fr": "Burritos du matin aux haricots noirs et aux œufs"
+  },
+  "summary": {
+    "en": "Tex-Mex burritos of scrambled eggs, spiced black beans, cheddar and fresh salsa.",
+    "de": "Tex-Mex-Burritos mit Rührei, gewürzten schwarzen Bohnen, Cheddar und frischer Salsa.",
+    "es": "Burritos tex-mex con huevo revuelto, frijoles negros especiados, cheddar y salsa fresca.",
+    "fr": "Burritos tex-mex aux œufs brouillés, haricots noirs épicés, cheddar et salsa fraîche."
+  },
+  "slots": [
+    "breakfast",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "cheddar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "wraps",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "coriander",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lime",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Warm {{qty:black-beans}} drained beans in half of the {{qty:vegetable-oil}} oil with {{qty:cumin}} cumin, {{qty:smoked-paprika}} smoked paprika and a pinch of the {{qty:salt}} salt, mashing a few. Scramble {{qty:eggs}} eggs with the rest of the salt in the remaining oil for {{time:3}} until just set.",
+        "de": "Erwärme {{qty:black-beans}} abgetropfte Bohnen in der Hälfte von {{qty:vegetable-oil}} Öl mit {{qty:cumin}} Kreuzkümmel, {{qty:smoked-paprika}} Räucherpaprika und einer Prise von {{qty:salt}} Salz und zerdrücke einige davon. Brate {{qty:eggs}} Eier mit dem restlichen Salz im restlichen Öl {{time:3}} zu Rührei.",
+        "es": "Calienta {{qty:black-beans}} de frijoles escurridos en la mitad de {{qty:vegetable-oil}} de aceite con {{qty:cumin}} de comino, {{qty:smoked-paprika}} de pimentón ahumado y una pizca de {{qty:salt}} de sal, aplastando algunos. Haz {{qty:eggs}} huevos revueltos con el resto de la sal en el resto del aceite {{time:3}}.",
+        "fr": "Réchauffez {{qty:black-beans}} de haricots égouttés dans la moitié de {{qty:vegetable-oil}} d’huile avec {{qty:cumin}} de cumin, {{qty:smoked-paprika}} de paprika fumé et une pincée de {{qty:salt}} de sel, en écrasant quelques-uns. Brouillez {{qty:eggs}} œufs avec le reste du sel dans le reste de l’huile {{time:3}}."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Chop {{qty:tomatoes}} tomatoes, {{qty:red-onion}} onion and {{qty:coriander}} coriander with {{qty:lime}} lime juice. Warm {{qty:wraps}} tortillas, fill with beans, eggs, {{qty:cheddar}} cheddar and salsa and roll up.",
+        "de": "Hacke {{qty:tomatoes}} Tomaten, {{qty:red-onion}} Zwiebel und {{qty:coriander}} Koriander mit {{qty:lime}} Limettensaft. Erwärme {{qty:wraps}} Tortillas, fülle sie mit Bohnen, Ei, {{qty:cheddar}} Cheddar und Salsa und rolle sie auf.",
+        "es": "Pica {{qty:tomatoes}} tomates, {{qty:red-onion}} cebolla y {{qty:coriander}} de cilantro con zumo de {{qty:lime}} lima. Calienta {{qty:wraps}} tortillas, rellénalas con frijoles, huevo, {{qty:cheddar}} de cheddar y salsa y enróllalas.",
+        "fr": "Hachez {{qty:tomatoes}} tomates, {{qty:red-onion}} oignon et {{qty:coriander}} de coriandre avec le jus de {{qty:lime}} citron vert. Réchauffez {{qty:wraps}} tortillas, garnissez de haricots, d’œufs, de {{qty:cheddar}} de cheddar et de salsa et roulez."
+      }
+    }
+  ],
+  "version": 1
+}

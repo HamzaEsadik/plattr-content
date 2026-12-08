@@ -1,0 +1,94 @@
+{
+  "id": "sardinas-asadas",
+  "title": {
+    "en": "Grilled sardines with tomato salad",
+    "de": "Gegrillte Sardinen mit Tomatensalat",
+    "es": "Sardinas asadas con ensalada de tomate",
+    "fr": "Sardines grillées et salade de tomates"
+  },
+  "summary": {
+    "en": "Whole sardines grilled with coarse salt, served with a simple tomato and onion salad.",
+    "de": "Ganze Sardinen mit grobem Salz gegrillt, dazu einfacher Tomaten-Zwiebel-Salat.",
+    "es": "Sardinas enteras a la plancha con sal gorda y ensalada de tomate y cebolla.",
+    "fr": "Sardines entières grillées au gros sel, avec une salade de tomates et oignon."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "sardines",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "red-onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:tomatoes}} tomatoes and {{qty:red-onion}} red onion and dress with 2 tbsp of the {{qty:olive-oil}} olive oil, {{qty:vinegar}} vinegar and a pinch of the {{qty:salt}} salt.",
+        "de": "Schneide {{qty:tomatoes}} Tomaten und {{qty:red-onion}} rote Zwiebel in Scheiben und mache sie mit 2 EL von {{qty:olive-oil}} Olivenöl, {{qty:vinegar}} Essig und einer Prise von {{qty:salt}} Salz an.",
+        "es": "Corta en rodajas {{qty:tomatoes}} de tomates y {{qty:red-onion}} cebolla morada y aliña con 2 cucharadas de {{qty:olive-oil}} de aceite de oliva, {{qty:vinegar}} de vinagre y una pizca de {{qty:salt}} de sal.",
+        "fr": "Tranchez {{qty:tomatoes}} de tomates et {{qty:red-onion}} oignon rouge et assaisonnez avec 2 c. à soupe d’{{qty:olive-oil}} d’huile d’olive, {{qty:vinegar}} de vinaigre et une pincée de {{qty:salt}} de sel."
+      }
+    },
+    {
+      "text": {
+        "en": "Brush {{qty:sardines}} cleaned sardines with the rest of the oil, sprinkle with the remaining coarse salt and cook on a very hot griddle for {{time:3}} per side. Serve with {{qty:parsley}} parsley, {{qty:lemon}} lemon, the salad and {{qty:baguette}} bread.",
+        "de": "Bestreiche {{qty:sardines}} ausgenommene Sardinen mit dem restlichen Öl, bestreue sie mit dem restlichen groben Salz und grille sie auf einer sehr heißen Grillplatte {{time:3}} pro Seite. Mit {{qty:parsley}} Petersilie, {{qty:lemon}} Zitrone, dem Salat und {{qty:baguette}} Brot servieren.",
+        "es": "Unta {{qty:sardines}} de sardinas limpias con el resto del aceite, espolvorea el resto de la sal gorda y ásalas en una plancha muy caliente {{time:3}} por lado. Sirve con {{qty:parsley}} de perejil, {{qty:lemon}} limón, la ensalada y {{qty:baguette}} de pan.",
+        "fr": "Badigeonnez {{qty:sardines}} de sardines vidées du reste de l’huile, parsemez du reste de gros sel et faites-les griller sur une plancha très chaude {{time:3}} par face. Servez avec {{qty:parsley}} de persil, {{qty:lemon}} citron, la salade et {{qty:baguette}} de pain."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

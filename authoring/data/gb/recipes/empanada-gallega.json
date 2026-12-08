@@ -1,0 +1,125 @@
+{
+  "id": "empanada-gallega",
+  "title": {
+    "en": "Galician tuna empanada",
+    "de": "Galicische Empanada mit Thunfisch",
+    "es": "Empanada gallega de atún",
+    "fr": "Empanada galicienne au thon"
+  },
+  "summary": {
+    "en": "Large pie of bread dough filled with tuna, sweet onions, peppers and egg.",
+    "de": "Große Pastete aus Brotteig, gefüllt mit Thunfisch, Zwiebeln, Paprika und Ei.",
+    "es": "Empanada grande de masa de pan rellena de atún, cebolla, pimiento y huevo.",
+    "fr": "Grande tourte de pâte à pain garnie de thon, d’oignons, de poivrons et d’œuf."
+  },
+  "slots": [
+    "lunch",
+    "dinner",
+    "lunchbox"
+  ],
+  "servings": 8,
+  "activeMin": 40,
+  "totalMin": 130,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "dried-yeast",
+      "qty": 7,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "white-wine",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "tomato-passata",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "tuna",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Knead {{qty:flour}} flour, {{qty:dried-yeast}} yeast, 4 tbsp of the {{qty:olive-oil}} olive oil, {{qty:white-wine}} white wine, half of the {{qty:salt}} salt and 200 ml warm water into a soft dough. Let rise for {{time:60}}.",
+        "de": "Verknete {{qty:flour}} Mehl, {{qty:dried-yeast}} Hefe, 4 EL von {{qty:olive-oil}} Olivenöl, {{qty:white-wine}} Weißwein, die Hälfte von {{qty:salt}} Salz und 200 ml warmes Wasser zu einem weichen Teig. {{time:60}} gehen lassen.",
+        "es": "Amasa {{qty:flour}} de harina, {{qty:dried-yeast}} de levadura, 4 cucharadas de {{qty:olive-oil}} de aceite de oliva, {{qty:white-wine}} de vino blanco, la mitad de {{qty:salt}} de sal y 200 ml de agua tibia hasta obtener una masa blanda. Deja subir {{time:60}}.",
+        "fr": "Pétrissez {{qty:flour}} de farine, {{qty:dried-yeast}} de levure, 4 c. à soupe de {{qty:olive-oil}} d’huile d’olive, {{qty:white-wine}} de vin blanc, la moitié de {{qty:salt}} de sel et 200 ml d’eau tiède en une pâte souple. Laissez lever {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Cook {{qty:onion}} sliced onions, {{qty:red-pepper}} peppers and {{qty:garlic}} garlic slowly in the rest of the oil for {{time:25}}. Add {{qty:smoked-paprika}} paprika, {{qty:tomato-passata}} passata and the rest of the salt and cook 5 minutes. Cool, then mix in {{qty:tuna}} tuna and 2 of the {{qty:eggs}} eggs, hard-boiled and chopped.",
+        "de": "Gare {{qty:onion}} Zwiebeln in Streifen, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch langsam im restlichen Öl {{time:25}}. Gib {{qty:smoked-paprika}} Paprikapulver, {{qty:tomato-passata}} passierte Tomaten und das restliche Salz dazu und gare alles 5 Minuten. Abkühlen lassen und {{qty:tuna}} Thunfisch und 2 von {{qty:eggs}} Eiern, hart gekocht und gehackt, untermischen.",
+        "es": "Pocha lentamente {{qty:onion}} cebollas en juliana, {{qty:red-pepper}} pimientos y {{qty:garlic}} ajos en el resto del aceite {{time:25}}. Añade {{qty:smoked-paprika}} de pimentón, {{qty:tomato-passata}} de tomate triturado y el resto de la sal y cuece 5 minutos. Deja enfriar y mezcla con {{qty:tuna}} de atún y 2 de los {{qty:eggs}} huevos cocidos y picados.",
+        "fr": "Faites fondre lentement {{qty:onion}} oignons émincés, {{qty:red-pepper}} poivrons et {{qty:garlic}} gousses d’ail dans le reste de l’huile {{time:25}}. Ajoutez {{qty:smoked-paprika}} de paprika, {{qty:tomato-passata}} de coulis de tomate et le reste du sel et cuisez 5 minutes. Laissez refroidir puis mélangez avec {{qty:tuna}} de thon et 2 des {{qty:eggs}} œufs durs hachés."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Roll out half of the dough onto a tray, spread the filling, cover with the rest of the dough and seal the edges. Brush with the last egg, beaten, and bake at {{temp:190}} for {{time:35}} until golden.",
+        "de": "Rolle die Hälfte des Teigs auf einem Blech aus, verteile die Füllung darauf, bedecke sie mit dem restlichen Teig und drücke die Ränder fest. Mit dem letzten verquirlten Ei bestreichen und bei {{temp:190}} {{time:35}} goldbraun backen.",
+        "es": "Extiende la mitad de la masa en una bandeja, reparte el relleno, cubre con el resto de la masa y sella los bordes. Pinta con el último huevo batido y hornea a {{temp:190}} {{time:35}} hasta que se dore.",
+        "fr": "Étalez la moitié de la pâte sur une plaque, répartissez la garniture, couvrez avec le reste de pâte et soudez les bords. Dorez avec le dernier œuf battu et enfournez à {{temp:190}} {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

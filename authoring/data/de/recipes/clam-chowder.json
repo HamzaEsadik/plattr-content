@@ -1,0 +1,121 @@
+{
+  "id": "clam-chowder",
+  "title": {
+    "en": "New England clam chowder",
+    "de": "New England Clam Chowder (Muschelsuppe)",
+    "es": "Crema de almejas de Nueva Inglaterra (clam chowder)",
+    "fr": "Clam chowder de Nouvelle-Angleterre"
+  },
+  "summary": {
+    "en": "Creamy soup of clams, potatoes and bacon from the American north-east.",
+    "de": "Cremige Suppe mit Venusmuscheln, Kartoffeln und Speck aus dem Nordosten der USA.",
+    "es": "Sopa cremosa de almejas, patatas y beicon del noreste de EE. UU.",
+    "fr": "Soupe crémeuse aux palourdes, pommes de terre et lard du nord-est des États-Unis."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "clams",
+      "qty": 560,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} diced bacon until crisp, add {{qty:butter}} butter, {{qty:onion}} onion and {{qty:celery}} celery, diced, and cook {{time:5}}. Stir in {{qty:flour}} flour.",
+        "de": "Brate {{qty:bacon}} Speckwürfel knusprig, gib {{qty:butter}} Butter, {{qty:onion}} Zwiebel und {{qty:celery}} Sellerie gewürfelt dazu und gare alles {{time:5}}. Rühre {{qty:flour}} Mehl ein.",
+        "es": "Fríe {{qty:bacon}} de beicon en dados hasta que esté crujiente, añade {{qty:butter}} de mantequilla, {{qty:onion}} cebolla y {{qty:celery}} de apio en dados y cocina {{time:5}}. Incorpora {{qty:flour}} de harina.",
+        "fr": "Faites griller {{qty:bacon}} de lardons, ajoutez {{qty:butter}} de beurre, {{qty:onion}} oignon et {{qty:celery}} de céleri en dés et cuisez {{time:5}}. Ajoutez {{qty:flour}} de farine."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add the juice from {{qty:clams}} clams plus 300 ml water, {{qty:potatoes}} diced potatoes, {{qty:bay-leaves}} bay leaf and {{qty:dried-herbs}} thyme and simmer for {{time:15}}. Add {{qty:milk}} milk, {{qty:cream}} cream and the clams and heat gently without boiling. Season with {{qty:salt}} salt and {{qty:black-pepper}} pepper and sprinkle with {{qty:parsley}} parsley.",
+        "de": "Gib den Saft von {{qty:clams}} Muscheln plus 300 ml Wasser, {{qty:potatoes}} gewürfelte Kartoffeln, {{qty:bay-leaves}} Lorbeerblatt und {{qty:dried-herbs}} Thymian dazu und lass alles {{time:15}} köcheln. Füge {{qty:milk}} Milch, {{qty:cream}} Sahne und die Muscheln hinzu und erwärme alles, ohne es zu kochen. Mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer würzen und mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Añade el jugo de {{qty:clams}} de almejas más 300 ml de agua, {{qty:potatoes}} de patatas en dados, {{qty:bay-leaves}} hoja de laurel y {{qty:dried-herbs}} de tomillo y cuece {{time:15}}. Agrega {{qty:milk}} de leche, {{qty:cream}} de nata y las almejas y calienta sin hervir. Sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez le jus de {{qty:clams}} de palourdes plus 300 ml d’eau, {{qty:potatoes}} de pommes de terre en dés, {{qty:bay-leaves}} feuille de laurier et {{qty:dried-herbs}} de thym et laissez cuire {{time:15}}. Ajoutez {{qty:milk}} de lait, {{qty:cream}} de crème et les palourdes et réchauffez sans bouillir. Assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

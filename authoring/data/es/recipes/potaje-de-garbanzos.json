@@ -1,0 +1,117 @@
+{
+  "id": "potaje-de-garbanzos",
+  "title": {
+    "en": "Chickpea and spinach stew with salt cod",
+    "de": "Potaje de garbanzos (Kichererbseneintopf mit Spinat und Stockfisch)",
+    "es": "Potaje de vigilia",
+    "fr": "Potage de pois chiches, épinards et morue"
+  },
+  "summary": {
+    "en": "Traditional Lenten stew of chickpeas, spinach and salt cod with paprika and egg.",
+    "de": "Traditioneller Fasteneintopf aus Kichererbsen, Spinat und Stockfisch mit Paprika und Ei.",
+    "es": "El tradicional potaje de Cuaresma con garbanzos, espinacas, bacalao y huevo duro.",
+    "fr": "Potage traditionnel du carême aux pois chiches, épinards et morue, paprika et œuf."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 1500,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "salt-cod",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baby-spinach",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:salt-cod}} salt cod for 24 hours ({{time:1440}}), changing the water several times. Flake into pieces.",
+        "de": "Wässere {{qty:salt-cod}} Klippfisch 24 Stunden ({{time:1440}}) und wechsle das Wasser mehrmals. In Stücke zupfen.",
+        "es": "Desala {{qty:salt-cod}} de bacalao 24 horas ({{time:1440}}) cambiando el agua varias veces. Desmígalo.",
+        "fr": "Dessalez {{qty:salt-cod}} de morue 24 heures ({{time:1440}}) en changeant l’eau plusieurs fois. Effeuillez-la."
+      },
+      "timerMin": 1440
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion and {{qty:garlic}} garlic in {{qty:olive-oil}} olive oil, stir in {{qty:smoked-paprika}} paprika and {{qty:tomatoes}} grated tomato. Add {{qty:chickpeas}} chickpeas, {{qty:bay-leaves}} bay leaf and 800 ml water and simmer for {{time:15}}. Boil {{qty:eggs}} eggs for 9 minutes.",
+        "de": "Dünste {{qty:onion}} gehackte Zwiebel und {{qty:garlic}} Knoblauch in {{qty:olive-oil}} Olivenöl an, rühre {{qty:smoked-paprika}} Paprikapulver und {{qty:tomatoes}} geriebene Tomate ein. Gib {{qty:chickpeas}} Kichererbsen, {{qty:bay-leaves}} Lorbeerblatt und 800 ml Wasser dazu und lass alles {{time:15}} köcheln. Koche {{qty:eggs}} Eier 9 Minuten.",
+        "es": "Pocha {{qty:onion}} cebolla picada y {{qty:garlic}} ajos en {{qty:olive-oil}} de aceite de oliva, añade {{qty:smoked-paprika}} de pimentón y {{qty:tomatoes}} de tomate rallado. Agrega {{qty:chickpeas}} de garbanzos, {{qty:bay-leaves}} hoja de laurel y 800 ml de agua y cuece {{time:15}}. Cuece {{qty:eggs}} huevos 9 minutos.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché et {{qty:garlic}} gousses d’ail dans {{qty:olive-oil}} d’huile d’olive, ajoutez {{qty:smoked-paprika}} de paprika et {{qty:tomatoes}} de tomate râpée. Ajoutez {{qty:chickpeas}} de pois chiches, {{qty:bay-leaves}} feuille de laurier et 800 ml d’eau et laissez cuire {{time:15}}. Faites cuire {{qty:eggs}} œufs 9 minutes."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Add the cod and {{qty:baby-spinach}} spinach and simmer for {{time:8}}. Season with {{qty:salt}} salt if needed and serve topped with the chopped eggs.",
+        "de": "Gib den Fisch und {{qty:baby-spinach}} Spinat dazu und lass alles {{time:8}} köcheln. Bei Bedarf mit {{qty:salt}} Salz abschmecken und mit den gehackten Eiern servieren.",
+        "es": "Añade el bacalao y {{qty:baby-spinach}} de espinacas y cuece {{time:8}}. Rectifica de {{qty:salt}} de sal si hace falta y sirve con el huevo duro picado.",
+        "fr": "Ajoutez la morue et {{qty:baby-spinach}} d’épinards et laissez mijoter {{time:8}}. Salez avec {{qty:salt}} de sel si nécessaire et servez avec les œufs hachés."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

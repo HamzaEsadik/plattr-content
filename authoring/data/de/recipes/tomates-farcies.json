@@ -1,0 +1,115 @@
+{
+  "id": "tomates-farcies",
+  "title": {
+    "en": "Stuffed tomatoes, French style",
+    "de": "Gefüllte Tomaten nach französischer Art",
+    "es": "Tomates rellenos a la francesa",
+    "fr": "Tomates farcies"
+  },
+  "summary": {
+    "en": "Big tomatoes filled with herby sausage meat and baked on a bed of rice.",
+    "de": "Große Tomaten mit würzigem Brät gefüllt und auf Reis gebacken.",
+    "es": "Tomates grandes rellenos de carne de salchicha con hierbas, horneados sobre arroz.",
+    "fr": "Grosses tomates farcies à la chair à saucisse aux herbes, cuites sur un lit de riz."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 70,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "tomatoes",
+      "qty": 1600,
+      "unit": "g"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut the tops off 8 large {{qty:tomatoes}} tomatoes, scoop out the insides and chop them. Salt the shells lightly and turn upside down to drain.",
+        "de": "Schneide von 8 großen {{qty:tomatoes}} Tomaten einen Deckel ab, höhle sie aus und hacke das Innere. Salze die Tomaten leicht und lass sie umgedreht abtropfen.",
+        "es": "Corta la tapa de 8 {{qty:tomatoes}} tomates grandes, vacíalos y pica la pulpa. Sala ligeramente los tomates y déjalos escurrir boca abajo.",
+        "fr": "Décalottez 8 grosses {{qty:tomatoes}} tomates, évidez-les et hachez la pulpe. Salez légèrement l’intérieur et retournez-les pour les égoutter."
+      }
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:mixed-mince}} mince with {{qty:onion}} chopped onion, {{qty:garlic}} garlic, {{qty:parsley}} parsley, {{qty:eggs}} egg, {{qty:dried-herbs}} thyme, {{qty:salt}} salt and {{qty:black-pepper}} pepper and fill the tomatoes; replace the lids.",
+        "de": "Vermische {{qty:mixed-mince}} Hackfleisch mit {{qty:onion}} gewürfelter Zwiebel, {{qty:garlic}} Knoblauch, {{qty:parsley}} Petersilie, {{qty:eggs}} Ei, {{qty:dried-herbs}} Thymian, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und fülle die Tomaten damit; setze die Deckel wieder auf.",
+        "es": "Mezcla {{qty:mixed-mince}} de carne picada con {{qty:onion}} cebolla picada, {{qty:garlic}} ajos, {{qty:parsley}} de perejil, {{qty:eggs}} huevo, {{qty:dried-herbs}} de tomillo, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y rellena los tomates; pon las tapas.",
+        "fr": "Mélangez {{qty:mixed-mince}} de chair à saucisse avec {{qty:onion}} oignon haché, {{qty:garlic}} gousses d’ail, {{qty:parsley}} de persil, {{qty:eggs}} œuf, {{qty:dried-herbs}} de thym, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et farcissez les tomates; reposez les chapeaux."
+      }
+    },
+    {
+      "text": {
+        "en": "Spread {{qty:rice}} uncooked rice in a baking dish with the chopped tomato pulp and 200 ml water. Set the tomatoes on top, drizzle with {{qty:olive-oil}} olive oil and bake at {{temp:180}} for {{time:45}}.",
+        "de": "Verteile {{qty:rice}} rohen Reis mit dem gehackten Tomateninneren und 200 ml Wasser in einer Auflaufform. Setze die Tomaten darauf, beträufle sie mit {{qty:olive-oil}} Olivenöl und backe sie bei {{temp:180}} {{time:45}}.",
+        "es": "Extiende {{qty:rice}} de arroz crudo en una fuente con la pulpa picada y 200 ml de agua. Coloca encima los tomates, riega con {{qty:olive-oil}} de aceite de oliva y hornea a {{temp:180}} {{time:45}}.",
+        "fr": "Étalez {{qty:rice}} de riz cru dans un plat avec la pulpe hachée et 200 ml d’eau. Posez les tomates dessus, arrosez de {{qty:olive-oil}} d’huile d’olive et enfournez à {{temp:180}} {{time:45}}."
+      },
+      "timerMin": 45,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

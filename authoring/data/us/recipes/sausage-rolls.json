@@ -1,0 +1,83 @@
+{
+  "id": "sausage-rolls",
+  "title": {
+    "en": "Sausage rolls",
+    "de": "Sausage Rolls (Würstchen im Blätterteig)",
+    "es": "Rollitos de salchicha en hojaldre",
+    "fr": "Feuilletés à la saucisse (sausage rolls)"
+  },
+  "summary": {
+    "en": "Flaky puff pastry wrapped around seasoned sausage meat – picnic and lunchbox classic.",
+    "de": "Blätterteig um gewürztes Wurstbrät – Klassiker für Picknick und Brotdose.",
+    "es": "Hojaldre crujiente relleno de carne de salchicha especiada, clásico de pícnic y fiambrera.",
+    "fr": "Pâte feuilletée enroulée autour de chair à saucisse, classique des pique-niques et lunchbox."
+  },
+  "slots": [
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "pork-sausages",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "puff-pastry",
+      "qty": 275,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Squeeze {{qty:pork-sausages}} sausage meat from the skins and mix with {{qty:onion}} very finely chopped onion, {{qty:dried-herbs}} sage or thyme and {{qty:black-pepper}} pepper.",
+        "de": "Drücke das Brät aus {{qty:pork-sausages}} Würsten und vermische es mit {{qty:onion}} sehr fein gehackter Zwiebel, {{qty:dried-herbs}} Salbei oder Thymian und {{qty:black-pepper}} Pfeffer.",
+        "es": "Saca la carne de {{qty:pork-sausages}} salchichas y mézclala con {{qty:onion}} cebolla muy picada, {{qty:dried-herbs}} de salvia o tomillo y {{qty:black-pepper}} de pimienta.",
+        "fr": "Retirez la chair de {{qty:pork-sausages}} saucisses et mélangez-la avec {{qty:onion}} oignon très finement haché, {{qty:dried-herbs}} de sauge ou de thym et {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Cut {{qty:puff-pastry}} pastry in half lengthways, lay a log of sausage meat along each strip, brush the edge with {{qty:eggs}} beaten egg, roll up and seal. Cut into 12 pieces, brush with egg and bake at {{temp:200}} for {{time:25}} until puffed and golden.",
+        "de": "Halbiere {{qty:puff-pastry}} Blätterteig längs, lege je eine Rolle Brät darauf, bestreiche den Rand mit {{qty:eggs}} verquirltem Ei, rolle den Teig auf und drücke ihn fest. In 12 Stücke schneiden, mit Ei bestreichen und bei {{temp:200}} {{time:25}} goldbraun backen.",
+        "es": "Corta {{qty:puff-pastry}} de hojaldre en dos tiras a lo largo, coloca un cilindro de carne en cada una, pinta el borde con {{qty:eggs}} huevo batido, enrolla y sella. Corta en 12 trozos, pinta con huevo y hornea a {{temp:200}} {{time:25}} hasta que suban y se doren.",
+        "fr": "Coupez {{qty:puff-pastry}} de pâte feuilletée en deux bandes, posez un boudin de chair sur chacune, badigeonnez le bord d’{{qty:eggs}} œuf battu, roulez et soudez. Coupez en 12 morceaux, dorez à l’œuf et enfournez à {{temp:200}} {{time:25}}."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

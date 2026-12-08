@@ -1,0 +1,106 @@
+{
+  "id": "buffalo-wings",
+  "title": {
+    "en": "Buffalo chicken wings",
+    "de": "Buffalo Chicken Wings",
+    "es": "Alitas de pollo búfalo",
+    "fr": "Ailes de poulet Buffalo"
+  },
+  "summary": {
+    "en": "Crispy oven-baked wings tossed in buttery hot sauce, with blue cheese dip and celery.",
+    "de": "Knusprige Ofen-Chickenwings in buttriger scharfer Soße, mit Blauschimmelkäse-Dip und Sellerie.",
+    "es": "Alitas crujientes al horno con salsa picante y mantequilla, con salsa de queso azul y apio.",
+    "fr": "Ailes croustillantes cuites au four, nappées de sauce piquante au beurre, dip au bleu et céleri."
+  },
+  "slots": [
+    "dinner",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-wings",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "hot-sauce",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "blue-cheese",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Pat {{qty:chicken-wings}} wings very dry, toss with {{qty:baking-powder}} baking powder and {{qty:salt}} salt and bake on a rack at {{temp:220}} for {{time:45}}, turning halfway, until crisp.",
+        "de": "Tupfe {{qty:chicken-wings}} Chickenwings gut trocken, mische sie mit {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz und backe sie auf einem Gitter bei {{temp:220}} {{time:45}}, nach der Hälfte wenden, bis sie knusprig sind.",
+        "es": "Seca muy bien {{qty:chicken-wings}} de alitas, mézclalas con {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal y hornéalas sobre una rejilla a {{temp:220}} {{time:45}}, dándoles la vuelta a mitad, hasta que estén crujientes.",
+        "fr": "Séchez bien {{qty:chicken-wings}} d’ailes, enrobez-les de {{qty:baking-powder}} de levure et de {{qty:salt}} de sel et faites-les cuire sur une grille à {{temp:220}} {{time:45}} en les retournant à mi-cuisson."
+      },
+      "timerMin": 45,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter with {{qty:hot-sauce}} hot sauce and toss the hot wings in it. Mash {{qty:blue-cheese}} blue cheese with {{qty:sour-cream}} sour cream, {{qty:mayonnaise}} mayonnaise and a squeeze of {{qty:lemon}} lemon for a dip. Serve with {{qty:celery}} celery and {{qty:carrots}} carrot sticks.",
+        "de": "Schmelze {{qty:butter}} Butter mit {{qty:hot-sauce}} scharfer Soße und schwenke die heißen Wings darin. Zerdrücke {{qty:blue-cheese}} Blauschimmelkäse mit {{qty:sour-cream}} Schmand, {{qty:mayonnaise}} Mayonnaise und einem Spritzer {{qty:lemon}} Zitrone zu einem Dip. Mit {{qty:celery}} Sellerie- und {{qty:carrots}} Möhrensticks servieren.",
+        "es": "Derrite {{qty:butter}} de mantequilla con {{qty:hot-sauce}} de salsa picante y mezcla las alitas calientes. Aplasta {{qty:blue-cheese}} de queso azul con {{qty:sour-cream}} de nata agria, {{qty:mayonnaise}} de mayonesa y unas gotas de {{qty:lemon}} limón para hacer la salsa. Sirve con bastones de {{qty:celery}} de apio y {{qty:carrots}} zanahorias.",
+        "fr": "Faites fondre {{qty:butter}} de beurre avec {{qty:hot-sauce}} de sauce piquante et enrobez-en les ailes chaudes. Écrasez {{qty:blue-cheese}} de bleu avec {{qty:sour-cream}} de crème aigre, {{qty:mayonnaise}} de mayonnaise et un filet de {{qty:lemon}} citron pour le dip. Servez avec des bâtonnets de {{qty:celery}} de céleri et de {{qty:carrots}} carottes."
+      }
+    }
+  ],
+  "version": 1
+}

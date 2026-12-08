@@ -1,0 +1,121 @@
+{
+  "id": "nanaimo-bars",
+  "title": {
+    "en": "Nanaimo bars",
+    "de": "Nanaimo Bars",
+    "es": "Barritas Nanaimo",
+    "fr": "Carrés Nanaimo"
+  },
+  "summary": {
+    "en": "No-bake British Columbia bars: chocolate-coconut base, custard cream filling and chocolate top.",
+    "de": "Kanadische Schnitten ohne Backen: Schoko-Kokos-Boden, Puddingcreme und Schokoladendecke.",
+    "es": "Barritas sin horno de Columbia Británica: base de chocolate y coco, crema pastelera y cobertura de chocolate.",
+    "fr": "Carrés sans cuisson de Colombie-Britannique: base chocolat-coco, crème pâtissière au beurre et chocolat."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "activeMin": 30,
+  "totalMin": 150,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "cocoa-powder",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "digestive-biscuits",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "desiccated-coconut",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "walnuts",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "icing-sugar",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "dark-chocolate",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt 120 g of the {{qty:butter}} butter with {{qty:sugar}} sugar and {{qty:cocoa-powder}} cocoa, whisk in {{qty:eggs}} beaten egg and stir over low heat for {{time:2}} until thick. Mix in {{qty:digestive-biscuits}} crushed biscuits, {{qty:desiccated-coconut}} coconut and {{qty:walnuts}} chopped walnuts, press into a lined 20×20 cm tin and chill.",
+        "de": "Schmelze 120 g von {{qty:butter}} Butter mit {{qty:sugar}} Zucker und {{qty:cocoa-powder}} Kakao, rühre {{qty:eggs}} verquirltes Ei ein und rühre alles bei kleiner Hitze {{time:2}}, bis es dick wird. Mische {{qty:digestive-biscuits}} zerbröselte Kekse, {{qty:desiccated-coconut}} Kokosraspeln und {{qty:walnuts}} gehackte Walnüsse unter, drücke alles in eine ausgelegte Form (20×20 cm) und stelle sie kalt.",
+        "es": "Derrite 120 g de {{qty:butter}} de mantequilla con {{qty:sugar}} de azúcar y {{qty:cocoa-powder}} de cacao, añade {{qty:eggs}} huevo batido y remueve a fuego bajo {{time:2}} hasta que espese. Mezcla con {{qty:digestive-biscuits}} de galletas trituradas, {{qty:desiccated-coconut}} de coco rallado y {{qty:walnuts}} de nueces picadas, presiona en un molde de 20×20 cm forrado y enfría.",
+        "fr": "Faites fondre 120 g de {{qty:butter}} de beurre avec {{qty:sugar}} de sucre et {{qty:cocoa-powder}} de cacao, ajoutez {{qty:eggs}} œuf battu et remuez à feu doux {{time:2}} jusqu’à épaississement. Incorporez {{qty:digestive-biscuits}} de biscuits écrasés, {{qty:desiccated-coconut}} de noix de coco et {{qty:walnuts}} de noix hachées, tassez dans un moule de 20×20 cm chemisé et réfrigérez."
+      },
+      "timerMin": 2
+    },
+    {
+      "text": {
+        "en": "Beat 60 g of the butter with {{qty:cream}} cream, {{qty:cornflour}} cornflour, {{qty:vanilla-extract}} vanilla and {{qty:icing-sugar}} icing sugar until smooth and spread over the base. Chill for {{time:30}}.",
+        "de": "Schlage 60 g Butter mit {{qty:cream}} Sahne, {{qty:cornflour}} Stärke, {{qty:vanilla-extract}} Vanille und {{qty:icing-sugar}} Puderzucker glatt und streiche die Creme auf den Boden. {{time:30}} kalt stellen.",
+        "es": "Bate 60 g de la mantequilla con {{qty:cream}} de nata, {{qty:cornflour}} de maicena, {{qty:vanilla-extract}} de vainilla y {{qty:icing-sugar}} de azúcar glas hasta que quede lisa y extiéndela sobre la base. Enfría {{time:30}}.",
+        "fr": "Battez 60 g de beurre avec {{qty:cream}} de crème, {{qty:cornflour}} de fécule, {{qty:vanilla-extract}} de vanille et {{qty:icing-sugar}} de sucre glace et étalez sur la base. Réfrigérez {{time:30}}."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:dark-chocolate}} chocolate with the remaining butter, spread over the filling and chill for {{time:60}}. Cut into 16 bars with a hot knife.",
+        "de": "Schmelze {{qty:dark-chocolate}} Schokolade mit der restlichen Butter, streiche sie über die Creme und stelle alles {{time:60}} kalt. Mit einem heißen Messer in 16 Schnitten schneiden.",
+        "es": "Funde {{qty:dark-chocolate}} de chocolate con el resto de la mantequilla, extiéndelo sobre la crema y enfría {{time:60}}. Corta en 16 barritas con un cuchillo caliente.",
+        "fr": "Faites fondre {{qty:dark-chocolate}} de chocolat avec le reste du beurre, étalez sur la crème et réfrigérez {{time:60}}. Coupez en 16 carrés avec un couteau chaud."
+      },
+      "timerMin": 60
+    }
+  ],
+  "version": 1
+}

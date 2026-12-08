@@ -1,0 +1,100 @@
+{
+  "id": "flamiche-aux-poireaux",
+  "title": {
+    "en": "Flamiche (leek tart)",
+    "de": "Flamiche (Lauchtarte)",
+    "es": "Flamiche (tarta de puerros)",
+    "fr": "Flamiche aux poireaux"
+  },
+  "summary": {
+    "en": "Northern French leek tart with cream and eggs.",
+    "de": "Nordfranzösische Lauchtarte mit Sahne und Eiern.",
+    "es": "Tarta de puerros del norte de Francia con nata y huevo.",
+    "fr": "Tarte du Nord aux poireaux fondus, crème et œufs."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "leek",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "shortcrust-pastry",
+      "qty": 230,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "gruyere",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:leek}} leeks thinly and cook gently in {{qty:butter}} butter with a pinch of the {{qty:salt}} salt for {{time:15}} until soft.",
+        "de": "Schneide {{qty:leek}} Lauchstangen in dünne Ringe und dünste sie in {{qty:butter}} Butter mit etwas von {{qty:salt}} Salz {{time:15}} weich.",
+        "es": "Corta {{qty:leek}} puerros en rodajas finas y pocha a fuego suave en {{qty:butter}} de mantequilla con una pizca de {{qty:salt}} de sal {{time:15}}.",
+        "fr": "Émincez {{qty:leek}} poireaux et faites-les fondre dans {{qty:butter}} de beurre avec une pincée de {{qty:salt}} de sel {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Line a tart tin with {{qty:shortcrust-pastry}} pastry. Whisk {{qty:eggs}} eggs, {{qty:cream}} cream, {{qty:nutmeg}} nutmeg, {{qty:black-pepper}} pepper and the rest of the salt, stir in the leeks and pour into the case. Sprinkle with {{qty:gruyere}} Gruyère and bake at {{temp:190}} for {{time:35}}.",
+        "de": "Lege eine Tarteform mit {{qty:shortcrust-pastry}} Mürbeteig aus. Verquirle {{qty:eggs}} Eier, {{qty:cream}} Sahne, {{qty:nutmeg}} Muskat, {{qty:black-pepper}} Pfeffer und das restliche Salz, rühre den Lauch unter und fülle alles in die Form. Mit {{qty:gruyere}} Gruyère bestreuen und bei {{temp:190}} {{time:35}} backen.",
+        "es": "Forra un molde con {{qty:shortcrust-pastry}} de masa quebrada. Bate {{qty:eggs}} huevos, {{qty:cream}} de nata, {{qty:nutmeg}} de nuez moscada, {{qty:black-pepper}} de pimienta y el resto de la sal, añade los puerros y vierte en el molde. Espolvorea {{qty:gruyere}} de gruyer y hornea a {{temp:190}} {{time:35}}.",
+        "fr": "Foncez un moule avec {{qty:shortcrust-pastry}} de pâte brisée. Battez {{qty:eggs}} œufs, {{qty:cream}} de crème, {{qty:nutmeg}} de muscade, {{qty:black-pepper}} de poivre et le reste du sel, ajoutez les poireaux et versez dans le fond de tarte. Parsemez de {{qty:gruyere}} de gruyère et enfournez à {{temp:190}} {{time:35}}."
+      },
+      "timerMin": 35,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

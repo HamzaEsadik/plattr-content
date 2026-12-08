@@ -1,0 +1,105 @@
+{
+  "id": "cock-a-leekie",
+  "title": {
+    "en": "Cock-a-leekie soup",
+    "de": "Cock-a-Leekie (schottische Hühner-Lauch-Suppe)",
+    "es": "Cock-a-leekie (sopa escocesa de pollo y puerro)",
+    "fr": "Cock-a-leekie (soupe écossaise poulet-poireaux)"
+  },
+  "summary": {
+    "en": "Scotland’s chicken and leek soup with a little rice and the traditional prunes.",
+    "de": "Schottlands Hühner-Lauch-Suppe mit etwas Reis und den traditionellen Backpflaumen.",
+    "es": "La sopa escocesa de pollo y puerro con un poco de arroz y las tradicionales ciruelas pasas.",
+    "fr": "La soupe écossaise au poulet et aux poireaux, avec un peu de riz et les pruneaux traditionnels."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 90,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chicken-legs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "leek",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "prunes",
+      "qty": 60,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:chicken-legs}} chicken legs in 2 litres water with {{qty:stock-cubes}} stock cubes, {{qty:bay-leaves}} bay leaf and {{qty:dried-herbs}} thyme for {{time:50}}. Lift out, shred the meat and discard skin and bones.",
+        "de": "Lass {{qty:chicken-legs}} Hähnchenkeulen in 2 Litern Wasser mit {{qty:stock-cubes}} Brühwürfeln, {{qty:bay-leaves}} Lorbeerblatt und {{qty:dried-herbs}} Thymian {{time:50}} köcheln. Herausnehmen, das Fleisch zupfen, Haut und Knochen entfernen.",
+        "es": "Cuece {{qty:chicken-legs}} muslos de pollo en 2 litros de agua con {{qty:stock-cubes}} pastillas de caldo, {{qty:bay-leaves}} hoja de laurel y {{qty:dried-herbs}} de tomillo {{time:50}}. Sácalos, desmenuza la carne y desecha piel y huesos.",
+        "fr": "Faites mijoter {{qty:chicken-legs}} cuisses de poulet dans 2 litres d’eau avec {{qty:stock-cubes}} cubes de bouillon, {{qty:bay-leaves}} feuille de laurier et {{qty:dried-herbs}} de thym {{time:50}}. Retirez-les, effilochez la viande et jetez peau et os."
+      },
+      "timerMin": 50
+    },
+    {
+      "text": {
+        "en": "Add {{qty:leek}} sliced leeks, {{qty:carrots}} diced carrots, {{qty:rice}} rice and {{qty:prunes}} prunes (if using) to the broth and simmer for {{time:20}}. Return the chicken, season with {{qty:salt}} salt and serve with {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:leek}} Lauch in Ringen, {{qty:carrots}} gewürfelte Möhren, {{qty:rice}} Reis und nach Belieben {{qty:prunes}} Backpflaumen in die Brühe und lass alles {{time:20}} köcheln. Gib das Hähnchen zurück, würze mit {{qty:salt}} Salz und serviere die Suppe mit {{qty:parsley}} Petersilie.",
+        "es": "Añade al caldo {{qty:leek}} puerros en rodajas, {{qty:carrots}} zanahorias en dados, {{qty:rice}} de arroz y, si quieres, {{qty:prunes}} ciruelas pasas y cuece {{time:20}}. Devuelve el pollo, sazona con {{qty:salt}} de sal y sirve con {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez au bouillon {{qty:leek}} poireaux émincés, {{qty:carrots}} carottes en dés, {{qty:rice}} de riz et, si vous le souhaitez, {{qty:prunes}} pruneaux et laissez cuire {{time:20}}. Remettez le poulet, salez avec {{qty:salt}} de sel et servez avec {{qty:parsley}} de persil."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

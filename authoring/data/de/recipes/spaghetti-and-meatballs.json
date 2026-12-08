@@ -1,0 +1,124 @@
+{
+  "id": "spaghetti-and-meatballs",
+  "title": {
+    "en": "Spaghetti and meatballs",
+    "de": "Spaghetti mit Fleischbällchen",
+    "es": "Espaguetis con albóndigas",
+    "fr": "Spaghettis aux boulettes de viande"
+  },
+  "summary": {
+    "en": "Italian-American Sunday dinner: tender meatballs simmered in marinara over spaghetti.",
+    "de": "Italo-amerikanisches Sonntagsessen: zarte Fleischbällchen in Marinara auf Spaghetti.",
+    "es": "La cena dominical italoamericana: albóndigas tiernas en salsa marinara sobre espaguetis.",
+    "fr": "Le dîner du dimanche italo-américain: boulettes tendres mijotées en sauce marinara sur spaghettis."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable",
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "mixed-mince",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parmesan",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "basil",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "spaghetti",
+      "qty": 400,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:mixed-mince}} mince, {{qty:breadcrumbs}} breadcrumbs soaked in {{qty:milk}} milk, {{qty:eggs}} egg, half of the {{qty:parmesan}} parmesan, 1 of the {{qty:garlic}} garlic cloves (minced), {{qty:parsley}} parsley and {{qty:salt}} salt. Roll into 20 balls and brown in {{qty:olive-oil}} olive oil for {{time:8}}.",
+        "de": "Vermische {{qty:mixed-mince}} Hackfleisch, {{qty:breadcrumbs}} in {{qty:milk}} Milch eingeweichte Semmelbrösel, {{qty:eggs}} Ei, die Hälfte von {{qty:parmesan}} Parmesan, 1 von {{qty:garlic}} Knoblauchzehen (gehackt), {{qty:parsley}} Petersilie und {{qty:salt}} Salz. Forme 20 Bällchen und brate sie in {{qty:olive-oil}} Olivenöl {{time:8}} an.",
+        "es": "Mezcla {{qty:mixed-mince}} de carne picada, {{qty:breadcrumbs}} de pan rallado remojado en {{qty:milk}} de leche, {{qty:eggs}} huevo, la mitad de {{qty:parmesan}} de parmesano, 1 de los {{qty:garlic}} ajos picado, {{qty:parsley}} de perejil y {{qty:salt}} de sal. Forma 20 bolas y dóralas en {{qty:olive-oil}} de aceite de oliva {{time:8}}.",
+        "fr": "Mélangez {{qty:mixed-mince}} de viande hachée, {{qty:breadcrumbs}} de chapelure trempée dans {{qty:milk}} de lait, {{qty:eggs}} œuf, la moitié de {{qty:parmesan}} de parmesan, 1 des {{qty:garlic}} gousses d’ail hachée, {{qty:parsley}} de persil et {{qty:salt}} de sel. Formez 20 boulettes et dorez-les dans {{qty:olive-oil}} d’huile d’olive {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:onion}} chopped onion and the remaining garlic to the pan, then {{qty:chopped-tomatoes}} tomatoes and {{qty:dried-herbs}} oregano. Simmer the meatballs in the sauce for {{time:25}}. Cook {{qty:spaghetti}} spaghetti and serve with the meatballs, the rest of the parmesan and {{qty:basil}} basil.",
+        "de": "Gib {{qty:onion}} gehackte Zwiebel und den restlichen Knoblauch in die Pfanne, dann {{qty:chopped-tomatoes}} Tomaten und {{qty:dried-herbs}} Oregano. Lass die Bällchen {{time:25}} in der Soße köcheln. Koche {{qty:spaghetti}} Spaghetti und serviere sie mit den Bällchen, dem restlichen Parmesan und {{qty:basil}} Basilikum.",
+        "es": "Añade a la sartén {{qty:onion}} cebolla picada y el resto del ajo, luego {{qty:chopped-tomatoes}} de tomate y {{qty:dried-herbs}} de orégano. Cuece las albóndigas en la salsa {{time:25}}. Cuece {{qty:spaghetti}} de espaguetis y sirve con las albóndigas, el resto del parmesano y {{qty:basil}} de albahaca.",
+        "fr": "Ajoutez dans la poêle {{qty:onion}} oignon haché et le reste de l’ail, puis {{qty:chopped-tomatoes}} de tomates et {{qty:dried-herbs}} d’origan. Laissez mijoter les boulettes dans la sauce {{time:25}}. Faites cuire {{qty:spaghetti}} de spaghettis et servez avec les boulettes, le reste de parmesan et {{qty:basil}} de basilic."
+      },
+      "timerMin": 25
+    }
+  ],
+  "version": 1
+}

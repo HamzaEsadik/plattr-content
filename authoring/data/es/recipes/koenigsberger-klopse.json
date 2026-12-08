@@ -1,0 +1,131 @@
+{
+  "id": "koenigsberger-klopse",
+  "title": {
+    "en": "Königsberg meatballs in caper sauce",
+    "de": "Königsberger Klopse",
+    "es": "Albóndigas de Königsberg en salsa de alcaparras",
+    "fr": "Boulettes de Königsberg, sauce aux câpres"
+  },
+  "summary": {
+    "en": "Poached meatballs in a creamy white sauce with capers and lemon.",
+    "de": "Gegarte Fleischklößchen in cremiger weißer Soße mit Kapern und Zitrone.",
+    "es": "Albóndigas cocidas en una salsa blanca cremosa con alcaparras y limón.",
+    "fr": "Boulettes pochées dans une sauce blanche crémeuse aux câpres et au citron."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "bread-rolls",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "capers",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:bread-rolls}} bread roll in water and squeeze it out. Mix with {{qty:mixed-mince}} mince, {{qty:onion}} finely chopped onion, {{qty:eggs}} egg, {{qty:salt}} salt and {{qty:black-pepper}} pepper. Shape 16 meatballs.",
+        "de": "Weiche {{qty:bread-rolls}} Brötchen in Wasser ein und drücke es gut aus. Vermische es mit {{qty:mixed-mince}} Hackfleisch, {{qty:onion}} fein gewürfelter Zwiebel, {{qty:eggs}} Ei, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer. Forme 16 Klopse.",
+        "es": "Remoja {{qty:bread-rolls}} panecillo en agua y escúrrelo. Mézclalo con {{qty:mixed-mince}} de carne picada, {{qty:onion}} cebolla muy picada, {{qty:eggs}} huevo, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Forma 16 albóndigas.",
+        "fr": "Faites tremper {{qty:bread-rolls}} petit pain dans l’eau et essorez-le. Mélangez avec {{qty:mixed-mince}} de viande hachée, {{qty:onion}} oignon finement haché, {{qty:eggs}} œuf, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Formez 16 boulettes."
+      }
+    },
+    {
+      "text": {
+        "en": "Bring 1 litre water with {{qty:stock-cubes}} stock cubes and {{qty:bay-leaves}} bay leaf to a simmer. Poach the meatballs gently for {{time:15}}, then lift them out and keep 500 ml of the broth. Boil {{qty:potatoes}} potatoes meanwhile.",
+        "de": "Bringe 1 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln und {{qty:bay-leaves}} Lorbeerblatt zum Sieden. Lass die Klopse darin {{time:15}} gar ziehen, nimm sie heraus und behalte 500 ml Brühe. Koche währenddessen {{qty:potatoes}} Kartoffeln.",
+        "es": "Lleva a ebullición suave 1 litro de agua con {{qty:stock-cubes}} pastillas de caldo y {{qty:bay-leaves}} hoja de laurel. Cuece las albóndigas a fuego suave {{time:15}}, sácalas y reserva 500 ml de caldo. Mientras, cuece {{qty:potatoes}} de patatas.",
+        "fr": "Portez 1 litre d’eau à frémissement avec {{qty:stock-cubes}} cubes de bouillon et {{qty:bay-leaves}} feuille de laurier. Pochez les boulettes {{time:15}}, retirez-les et gardez 500 ml de bouillon. Faites cuire {{qty:potatoes}} de pommes de terre pendant ce temps."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter, stir in {{qty:flour}} flour, then whisk in the reserved broth and simmer for {{time:5}}. Add {{qty:cream}} cream, {{qty:capers}} capers and the juice of {{qty:lemon}} lemon. Warm the meatballs in the sauce and serve with the potatoes.",
+        "de": "Schmelze {{qty:butter}} Butter, rühre {{qty:flour}} Mehl ein und gieße die Brühe unter Rühren dazu. Lass die Soße {{time:5}} köcheln. Gib {{qty:cream}} Sahne, {{qty:capers}} Kapern und den Saft von {{qty:lemon}} Zitrone dazu. Erwärme die Klopse in der Soße und serviere sie mit den Kartoffeln.",
+        "es": "Derrite {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina y luego el caldo reservado sin dejar de batir; cuece {{time:5}}. Agrega {{qty:cream}} de nata, {{qty:capers}} de alcaparras y el zumo de {{qty:lemon}} limón. Calienta las albóndigas en la salsa y sírvelas con las patatas.",
+        "fr": "Faites fondre {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine puis le bouillon réservé en fouettant; laissez cuire {{time:5}}. Ajoutez {{qty:cream}} de crème, {{qty:capers}} de câpres et le jus de {{qty:lemon}} citron. Réchauffez les boulettes dans la sauce et servez avec les pommes de terre."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

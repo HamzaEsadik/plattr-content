@@ -1,0 +1,124 @@
+{
+  "id": "kartoffelsuppe",
+  "title": {
+    "en": "German potato soup with frankfurters",
+    "de": "Kartoffelsuppe mit Würstchen",
+    "es": "Sopa alemana de patata con salchichas",
+    "fr": "Soupe allemande de pommes de terre aux saucisses"
+  },
+  "summary": {
+    "en": "A thick, homely potato soup with marjoram and sliced sausages.",
+    "de": "Sämige Kartoffelsuppe nach Omas Art mit Majoran und Würstchen.",
+    "es": "Una sopa de patata espesa y casera con mejorana y salchichas.",
+    "fr": "Une soupe de pommes de terre épaisse et familiale à la marjolaine et aux saucisses."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable",
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "celeriac",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "frankfurters",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in {{qty:butter}} butter. Add {{qty:carrots}} carrots, {{qty:celeriac}} celeriac and {{qty:leek}} leek, diced, and cook for {{time:5}}.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in {{qty:butter}} Butter an. Gib {{qty:carrots}} Möhren, {{qty:celeriac}} Sellerie und {{qty:leek}} Lauch klein geschnitten dazu und dünste alles {{time:5}}.",
+        "es": "Pocha {{qty:onion}} cebolla picada en {{qty:butter}} de mantequilla. Añade {{qty:carrots}} zanahorias, {{qty:celeriac}} de apionabo y {{qty:leek}} puerro troceados y rehoga {{time:5}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans {{qty:butter}} de beurre. Ajoutez {{qty:carrots}} carottes, {{qty:celeriac}} de céleri-rave et {{qty:leek}} poireau en dés et cuisez {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} diced potatoes, {{qty:stock-cubes}} stock cubes, {{qty:dried-herbs}} marjoram and 1.2 litres water. Simmer for {{time:25}}, then mash about half of the soup so it turns creamy. Season with {{qty:nutmeg}} nutmeg and {{qty:salt}} salt.",
+        "de": "Gib {{qty:potatoes}} gewürfelte Kartoffeln, {{qty:stock-cubes}} Brühwürfel, {{qty:dried-herbs}} Majoran und 1,2 Liter Wasser dazu. Lass alles {{time:25}} köcheln und stampfe dann etwa die Hälfte grob, damit die Suppe sämig wird. Würze mit {{qty:nutmeg}} Muskat und {{qty:salt}} Salz.",
+        "es": "Añade {{qty:potatoes}} de patatas en dados, {{qty:stock-cubes}} pastillas de caldo, {{qty:dried-herbs}} de mejorana y 1,2 litros de agua. Cuece {{time:25}} y aplasta la mitad para que quede cremosa. Sazona con {{qty:nutmeg}} de nuez moscada y {{qty:salt}} de sal.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre en dés, {{qty:stock-cubes}} cubes de bouillon, {{qty:dried-herbs}} de marjolaine et 1,2 litre d’eau. Laissez cuire {{time:25}}, puis écrasez environ la moitié pour lier la soupe. Assaisonnez avec {{qty:nutmeg}} de muscade et {{qty:salt}} de sel."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Add {{qty:frankfurters}} sliced frankfurters, heat for {{time:5}} and serve sprinkled with {{qty:parsley}} chopped parsley.",
+        "de": "Gib {{qty:frankfurters}} Würstchen in Scheiben dazu, erwärme sie {{time:5}} und serviere die Suppe mit {{qty:parsley}} gehackter Petersilie.",
+        "es": "Añade {{qty:frankfurters}} salchichas en rodajas, calienta {{time:5}} y sirve con {{qty:parsley}} de perejil picado.",
+        "fr": "Ajoutez {{qty:frankfurters}} saucisses en rondelles, réchauffez {{time:5}} et servez parsemé de {{qty:parsley}} de persil haché."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

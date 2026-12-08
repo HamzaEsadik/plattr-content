@@ -1,0 +1,111 @@
+{
+  "id": "tian-provencal",
+  "title": {
+    "en": "Tian provençal",
+    "de": "Tian provençal (Gemüseauflauf)",
+    "es": "Tian provenzal de verduras",
+    "fr": "Tian provençal"
+  },
+  "summary": {
+    "en": "Overlapping rounds of courgette, aubergine and tomato baked with olive oil and thyme.",
+    "de": "Dachziegelartig geschichtete Zucchini, Aubergine und Tomate mit Olivenöl und Thymian gebacken.",
+    "es": "Rodajas de calabacín, berenjena y tomate horneadas con aceite de oliva y tomillo.",
+    "fr": "Rondelles de courgette, aubergine et tomate en rosace, rôties à l’huile d’olive et au thym."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 75,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "aubergine",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "feta",
+      "qty": 150,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} sliced onions and {{qty:garlic}} garlic in 1 tbsp of the {{qty:olive-oil}} olive oil for {{time:8}} and spread in a baking dish.",
+        "de": "Dünste {{qty:onion}} Zwiebeln in Streifen und {{qty:garlic}} Knoblauch in 1 EL von {{qty:olive-oil}} Olivenöl {{time:8}} an und verteile sie in einer Auflaufform.",
+        "es": "Pocha {{qty:onion}} cebollas en juliana y {{qty:garlic}} ajos en 1 cucharada de {{qty:olive-oil}} de aceite de oliva {{time:8}} y extiéndelas en una fuente.",
+        "fr": "Faites fondre {{qty:onion}} oignons émincés et {{qty:garlic}} gousses d’ail dans 1 c. à soupe de {{qty:olive-oil}} d’huile d’olive {{time:8}} et étalez-les dans un plat."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Slice {{qty:courgette}} courgettes, {{qty:aubergine}} aubergine and {{qty:tomatoes}} tomatoes thinly and stand them upright in alternating rows on the onions. Drizzle with the rest of the oil, sprinkle with {{qty:dried-herbs}} thyme, {{qty:salt}} salt and {{qty:black-pepper}} pepper and bake at {{temp:180}} for {{time:60}}. Crumble {{qty:feta}} feta over if you like and serve with {{qty:wholegrain-bread}} bread.",
+        "de": "Schneide {{qty:courgette}} Zucchini, {{qty:aubergine}} Aubergine und {{qty:tomatoes}} Tomaten in dünne Scheiben und stelle sie abwechselnd hochkant auf die Zwiebeln. Mit dem restlichen Öl beträufeln, mit {{qty:dried-herbs}} Thymian, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer bestreuen und bei {{temp:180}} {{time:60}} backen. Nach Belieben {{qty:feta}} Feta darüberbröseln und mit {{qty:wholegrain-bread}} Scheiben Brot servieren.",
+        "es": "Corta en rodajas finas {{qty:courgette}} calabacines, {{qty:aubergine}} berenjena y {{qty:tomatoes}} de tomates y colócalas de pie alternadas sobre la cebolla. Riega con el resto del aceite, espolvorea {{qty:dried-herbs}} de tomillo, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y hornea a {{temp:180}} {{time:60}}. Si quieres, desmenuza {{qty:feta}} de feta por encima y sirve con {{qty:wholegrain-bread}} rebanadas de pan.",
+        "fr": "Tranchez finement {{qty:courgette}} courgettes, {{qty:aubergine}} aubergine et {{qty:tomatoes}} de tomates et dressez-les debout en rangs alternés sur les oignons. Arrosez du reste d’huile, parsemez de {{qty:dried-herbs}} de thym, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et enfournez à {{temp:180}} {{time:60}}. Émiettez {{qty:feta}} de feta si vous le souhaitez et servez avec {{qty:wholegrain-bread}} tranches de pain."
+      },
+      "timerMin": 60,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,91 @@
+{
+  "id": "welsh-cakes",
+  "title": {
+    "en": "Welsh cakes",
+    "de": "Welsh Cakes (walisische Pfannenküchlein)",
+    "es": "Welsh cakes (pastelitos galeses a la plancha)",
+    "fr": "Welsh cakes (petits gâteaux gallois)"
+  },
+  "summary": {
+    "en": "Little griddle cakes with currants and spice, dusted with sugar.",
+    "de": "Kleine Pfannenküchlein mit Rosinen und Gewürz, mit Zucker bestreut.",
+    "es": "Pastelitos hechos a la plancha con pasas y especias, espolvoreados con azúcar.",
+    "fr": "Petits gâteaux cuits à la poêle, aux raisins secs et épices, saupoudrés de sucre."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "activeMin": 25,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "raisins",
+      "qty": 75,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:baking-powder}} baking powder, 80 g of the {{qty:sugar}} sugar and {{qty:cinnamon}} spice, rub in {{qty:butter}} butter, add {{qty:raisins}} raisins, {{qty:eggs}} egg and {{qty:milk}} milk and bring into a dough.",
+        "de": "Vermische {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, 80 g von {{qty:sugar}} Zucker und {{qty:cinnamon}} Gewürz, verreibe {{qty:butter}} Butter darin, gib {{qty:raisins}} Rosinen, {{qty:eggs}} Ei und {{qty:milk}} Milch dazu und knete einen Teig.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, 80 g de {{qty:sugar}} de azúcar y {{qty:cinnamon}} de especias, frota con {{qty:butter}} de mantequilla, añade {{qty:raisins}} de pasas, {{qty:eggs}} huevo y {{qty:milk}} de leche y forma una masa.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:baking-powder}} de levure, 80 g de {{qty:sugar}} de sucre et {{qty:cinnamon}} d’épices, sablez avec {{qty:butter}} de beurre, ajoutez {{qty:raisins}} de raisins secs, {{qty:eggs}} œuf et {{qty:milk}} de lait et formez une pâte."
+      }
+    },
+    {
+      "text": {
+        "en": "Roll out 5 mm thick and cut into 6 cm rounds. Cook on a lightly greased griddle or heavy pan over low-medium heat for {{time:3}} per side until golden. Dust with the remaining sugar while warm.",
+        "de": "Rolle den Teig 5 mm dick aus und steche 6 cm große Kreise aus. Backe sie in einer leicht gefetteten schweren Pfanne bei mittlerer bis kleiner Hitze {{time:3}} pro Seite goldbraun. Noch warm mit dem restlichen Zucker bestreuen.",
+        "es": "Estira la masa a 5 mm y corta círculos de 6 cm. Cuécelos en una plancha o sartén gruesa ligeramente engrasada a fuego medio-bajo {{time:3}} por lado hasta que se doren. Espolvorea el resto del azúcar en caliente.",
+        "fr": "Abaissez la pâte sur 5 mm et découpez des disques de 6 cm. Faites-les cuire dans une poêle épaisse légèrement graissée à feu moyen-doux {{time:3}} par face. Saupoudrez du reste de sucre encore chauds."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

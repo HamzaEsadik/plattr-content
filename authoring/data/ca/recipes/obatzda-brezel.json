@@ -1,0 +1,91 @@
+{
+  "id": "obatzda-brezel",
+  "title": {
+    "en": "Obatzda with pretzels",
+    "de": "Obatzda mit Brezeln",
+    "es": "Obatzda (crema bávara de queso) con pretzels",
+    "fr": "Obatzda (fromage bavarois) et bretzels"
+  },
+  "summary": {
+    "en": "Bavarian beer-garden cheese spread of Camembert, butter, paprika and onion.",
+    "de": "Bayerischer Biergarten-Aufstrich aus Camembert, Butter, Paprika und Zwiebel.",
+    "es": "Crema de queso de cervecería bávara con camembert, mantequilla, pimentón y cebolla.",
+    "fr": "Fromage à tartiner de brasserie bavaroise: camembert, beurre, paprika et oignon."
+  },
+  "slots": [
+    "snack",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "camembert",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "cream-cheese",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "caraway",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "radishes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "pretzels",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mash {{qty:camembert}} ripe Camembert with {{qty:butter}} soft butter and {{qty:cream-cheese}} cream cheese. Stir in {{qty:onion}} very finely chopped onion, {{qty:paprika}} paprika and {{qty:caraway}} caraway.",
+        "de": "Zerdrücke {{qty:camembert}} reifen Camembert mit {{qty:butter}} weicher Butter und {{qty:cream-cheese}} Frischkäse. Rühre {{qty:onion}} sehr fein gewürfelte Zwiebel, {{qty:paprika}} Paprikapulver und {{qty:caraway}} Kümmel ein.",
+        "es": "Aplasta {{qty:camembert}} de camembert maduro con {{qty:butter}} de mantequilla blanda y {{qty:cream-cheese}} de queso crema. Añade {{qty:onion}} de cebolla muy picada, {{qty:paprika}} de pimentón y {{qty:caraway}} de alcaravea.",
+        "fr": "Écrasez {{qty:camembert}} de camembert bien fait avec {{qty:butter}} de beurre mou et {{qty:cream-cheese}} de fromage frais. Incorporez {{qty:onion}} d’oignon très finement haché, {{qty:paprika}} de paprika et {{qty:caraway}} de carvi."
+      }
+    },
+    {
+      "text": {
+        "en": "Sprinkle with {{qty:chives}} chives and serve with {{qty:pretzels}} pretzels and a bunch of {{qty:radishes}} sliced radishes.",
+        "de": "Bestreue den Obatzda mit {{qty:chives}} Schnittlauch und serviere ihn mit {{qty:pretzels}} Brezeln und {{qty:radishes}} Bund Radieschen in Scheiben.",
+        "es": "Espolvorea {{qty:chives}} de cebollino y sirve con {{qty:pretzels}} pretzels y {{qty:radishes}} manojo de rabanitos en rodajas.",
+        "fr": "Parsemez de {{qty:chives}} de ciboulette et servez avec {{qty:pretzels}} bretzels et {{qty:radishes}} botte de radis émincés."
+      }
+    }
+  ],
+  "version": 1
+}

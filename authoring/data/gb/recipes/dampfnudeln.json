@@ -1,0 +1,106 @@
+{
+  "id": "dampfnudeln",
+  "title": {
+    "en": "Steamed yeast dumplings with vanilla sauce",
+    "de": "Dampfnudeln mit Vanillesoße",
+    "es": "Bollos al vapor con salsa de vainilla (Dampfnudeln)",
+    "fr": "Brioches à la vapeur, sauce vanille (Dampfnudeln)"
+  },
+  "summary": {
+    "en": "Soft yeast buns steamed in milk and butter until they form a caramelised crust.",
+    "de": "Weiche Hefeklöße, in Milch und Butter gedämpft, mit karamellisierter Kruste.",
+    "es": "Bollos tiernos de levadura cocidos al vapor en leche y mantequilla con base caramelizada.",
+    "fr": "Brioches moelleuses cuites à l’étouffée dans le lait et le beurre, fond caramélisé."
+  },
+  "slots": [
+    "snack",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 110,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "dried-yeast",
+      "qty": 7,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "sugar",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Knead {{qty:flour}} flour, {{qty:dried-yeast}} yeast, 250 ml of the {{qty:milk}} milk (lukewarm), 2 tbsp of the {{qty:sugar}} sugar, 50 g of the {{qty:butter}} butter, 1 of the {{qty:eggs}} eggs and {{qty:salt}} salt into a soft dough. Let rise for {{time:45}}, shape 8 balls and rise another 20 minutes.",
+        "de": "Verknete {{qty:flour}} Mehl, {{qty:dried-yeast}} Hefe, 250 ml von {{qty:milk}} lauwarmer Milch, 2 EL von {{qty:sugar}} Zucker, 50 g von {{qty:butter}} Butter, 1 von {{qty:eggs}} Eiern und {{qty:salt}} Salz zu einem weichen Teig. {{time:45}} gehen lassen, 8 Kugeln formen und weitere 20 Minuten gehen lassen.",
+        "es": "Amasa {{qty:flour}} de harina, {{qty:dried-yeast}} de levadura, 250 ml de {{qty:milk}} de leche tibia, 2 cucharadas de {{qty:sugar}} de azúcar, 50 g de {{qty:butter}} de mantequilla, 1 de los {{qty:eggs}} huevos y {{qty:salt}} de sal. Deja subir {{time:45}}, forma 8 bolas y deja subir 20 minutos más.",
+        "fr": "Pétrissez {{qty:flour}} de farine, {{qty:dried-yeast}} de levure, 250 ml de {{qty:milk}} de lait tiède, 2 c. à soupe de {{qty:sugar}} de sucre, 50 g de {{qty:butter}} de beurre, 1 des {{qty:eggs}} œufs et {{qty:salt}} de sel. Laissez lever {{time:45}}, formez 8 boules et laissez lever encore 20 minutes."
+      },
+      "timerMin": 45
+    },
+    {
+      "text": {
+        "en": "In a wide pan with a tight lid heat the remaining butter, 1 tbsp sugar and 100 ml milk. Set the dumplings in, cover and cook on low heat for {{time:25}} without lifting the lid, until the milk has gone and the bottoms are caramelised.",
+        "de": "Erhitze in einem breiten Topf mit dicht schließendem Deckel die restliche Butter, 1 EL Zucker und 100 ml Milch. Setze die Nudeln hinein, decke sie zu und gare sie bei kleiner Hitze {{time:25}}, ohne den Deckel zu heben, bis die Milch verkocht und der Boden karamellisiert ist.",
+        "es": "En una cazuela ancha con tapa hermética calienta el resto de la mantequilla, 1 cucharada de azúcar y 100 ml de leche. Coloca los bollos, tapa y cuece a fuego bajo {{time:25}} sin levantar la tapa, hasta que la leche se evapore y la base caramelice.",
+        "fr": "Dans une sauteuse large à couvercle hermétique, chauffez le reste du beurre, 1 c. à soupe de sucre et 100 ml de lait. Posez les brioches, couvrez et cuisez à feu doux {{time:25}} sans soulever le couvercle, jusqu’à ce que le lait s’évapore et que le fond caramélise."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "For the vanilla sauce, whisk the remaining milk, eggs and sugar with {{qty:cornflour}} cornflour and {{qty:vanilla-extract}} vanilla and heat, stirring, for {{time:5}} until thickened. Serve with the dumplings.",
+        "de": "Für die Vanillesoße verquirlst du die restliche Milch, die übrigen Eier und den restlichen Zucker mit {{qty:cornflour}} Stärke und {{qty:vanilla-extract}} Vanille und erhitzt alles unter Rühren {{time:5}}, bis es bindet. Zu den Dampfnudeln servieren.",
+        "es": "Para la salsa, bate el resto de la leche, los huevos y el azúcar con {{qty:cornflour}} de maicena y {{qty:vanilla-extract}} de vainilla y calienta sin dejar de remover {{time:5}} hasta que espese. Sirve con los bollos.",
+        "fr": "Pour la sauce, fouettez le reste du lait, des œufs et du sucre avec {{qty:cornflour}} de fécule et {{qty:vanilla-extract}} de vanille et chauffez en remuant {{time:5}} jusqu’à épaississement. Servez avec les brioches."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

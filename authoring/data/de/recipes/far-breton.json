@@ -1,0 +1,92 @@
+{
+  "id": "far-breton",
+  "title": {
+    "en": "Far breton (prune custard cake)",
+    "de": "Far breton (Pflaumen-Flan aus der Bretagne)",
+    "es": "Far bretón de ciruelas",
+    "fr": "Far breton aux pruneaux"
+  },
+  "summary": {
+    "en": "Dense, custardy Breton cake studded with prunes.",
+    "de": "Dichter, puddingartiger bretonischer Kuchen mit Backpflaumen.",
+    "es": "Pastel bretón denso y cremoso con ciruelas pasas.",
+    "fr": "Gâteau breton dense et crémeux aux pruneaux."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 8,
+  "activeMin": 15,
+  "totalMin": 75,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "milk",
+      "qty": 750,
+      "unit": "ml"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "prunes",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with {{qty:sugar}} sugar, add {{qty:flour}} flour and {{qty:salt}} salt, then whisk in {{qty:milk}} milk and {{qty:vanilla-extract}} vanilla to a smooth, thin batter.",
+        "de": "Verquirle {{qty:eggs}} Eier mit {{qty:sugar}} Zucker, gib {{qty:flour}} Mehl und {{qty:salt}} Salz dazu und rühre {{qty:milk}} Milch und {{qty:vanilla-extract}} Vanille zu einem glatten, flüssigen Teig unter.",
+        "es": "Bate {{qty:eggs}} huevos con {{qty:sugar}} de azúcar, añade {{qty:flour}} de harina y {{qty:salt}} de sal y luego {{qty:milk}} de leche y {{qty:vanilla-extract}} de vainilla hasta obtener una masa fluida y lisa.",
+        "fr": "Fouettez {{qty:eggs}} œufs avec {{qty:sugar}} de sucre, ajoutez {{qty:flour}} de farine et {{qty:salt}} de sel, puis {{qty:milk}} de lait et {{qty:vanilla-extract}} de vanille pour obtenir une pâte lisse et fluide."
+      }
+    },
+    {
+      "text": {
+        "en": "Butter a baking dish generously with {{qty:butter}} butter, scatter in {{qty:prunes}} prunes and pour the batter over. Bake at {{temp:200}} for {{time:15}}, then at 180 °C for another 40 minutes until set and browned. Serve cool.",
+        "de": "Fette eine Form großzügig mit {{qty:butter}} Butter ein, verteile {{qty:prunes}} Trockenpflaumen darin und gieße den Teig darüber. Bei {{temp:200}} {{time:15}} und dann bei 180 °C weitere 40 Minuten backen, bis der Far gestockt und gebräunt ist. Kalt servieren.",
+        "es": "Unta generosamente una fuente con {{qty:butter}} de mantequilla, reparte {{qty:prunes}} de ciruelas pasas y vierte la masa. Hornea a {{temp:200}} {{time:15}} y luego a 180 °C 40 minutos más hasta que cuaje y se dore. Sirve frío.",
+        "fr": "Beurrez généreusement un plat avec {{qty:butter}} de beurre, répartissez {{qty:prunes}} de pruneaux et versez la pâte. Enfournez à {{temp:200}} {{time:15}}, puis à 180 °C encore 40 minutes jusqu’à ce que le far soit pris et doré. Servez froid."
+      },
+      "timerMin": 15,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

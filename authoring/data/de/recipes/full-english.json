@@ -1,0 +1,99 @@
+{
+  "id": "full-english",
+  "title": {
+    "en": "Full English breakfast",
+    "de": "Full English Breakfast",
+    "es": "Desayuno inglés completo",
+    "fr": "Petit-déjeuner anglais complet"
+  },
+  "summary": {
+    "en": "Sausages, bacon, eggs, beans, mushrooms, tomatoes, black pudding and toast.",
+    "de": "Würstchen, Bacon, Eier, Bohnen, Pilze, Tomaten, Blutwurst und Toast.",
+    "es": "Salchichas, beicon, huevos, alubias, champiñones, tomate, morcilla y tostadas.",
+    "fr": "Saucisses, bacon, œufs, haricots, champignons, tomates, boudin noir et toasts."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "pork-sausages",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "black-pudding",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "baked-beans",
+      "qty": 415,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "sandwich-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:pork-sausages}} sausages in {{qty:vegetable-oil}} oil for {{time:15}}, turning. Add {{qty:bacon}} bacon, sliced {{qty:black-pudding}} black pudding, {{qty:tomatoes}} halved tomatoes and {{qty:mushrooms}} mushrooms for the last 8 minutes.",
+        "de": "Brate {{qty:pork-sausages}} Würstchen in {{qty:vegetable-oil}} Öl unter Wenden {{time:15}}. Gib {{qty:bacon}} Bacon, {{qty:black-pudding}} Blutwurst in Scheiben, {{qty:tomatoes}} halbierte Tomaten und {{qty:mushrooms}} Pilze für die letzten 8 Minuten dazu.",
+        "es": "Fríe {{qty:pork-sausages}} salchichas en {{qty:vegetable-oil}} de aceite {{time:15}}, dándoles la vuelta. Añade {{qty:bacon}} de beicon, {{qty:black-pudding}} de morcilla en rodajas, {{qty:tomatoes}} tomates partidos y {{qty:mushrooms}} de champiñones los últimos 8 minutos.",
+        "fr": "Faites cuire {{qty:pork-sausages}} saucisses dans {{qty:vegetable-oil}} d’huile {{time:15}} en les retournant. Ajoutez {{qty:bacon}} de bacon, {{qty:black-pudding}} de boudin noir en tranches, {{qty:tomatoes}} tomates coupées en deux et {{qty:mushrooms}} de champignons pour les 8 dernières minutes."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Heat {{qty:baked-beans}} beans in a small pan. Fry {{qty:eggs}} eggs for {{time:3}}. Toast {{qty:sandwich-bread}} bread and spread with {{qty:butter}} butter. Serve everything together on warm plates.",
+        "de": "Erwärme {{qty:baked-beans}} Bohnen in einem kleinen Topf. Brate {{qty:eggs}} Spiegeleier {{time:3}}. Toaste {{qty:sandwich-bread}} Scheiben Brot und bestreiche sie mit {{qty:butter}} Butter. Alles zusammen auf warmen Tellern servieren.",
+        "es": "Calienta {{qty:baked-beans}} de alubias en un cazo. Fríe {{qty:eggs}} huevos {{time:3}}. Tuesta {{qty:sandwich-bread}} rebanadas de pan y úntalas con {{qty:butter}} de mantequilla. Sirve todo junto en platos calientes.",
+        "fr": "Réchauffez {{qty:baked-beans}} de haricots dans une petite casserole. Faites cuire {{qty:eggs}} œufs au plat {{time:3}}. Grillez {{qty:sandwich-bread}} tranches de pain et beurrez-les avec {{qty:butter}} de beurre. Servez le tout sur des assiettes chaudes."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

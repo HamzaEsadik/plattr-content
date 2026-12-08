@@ -1,0 +1,112 @@
+{
+  "id": "potee-auvergnate",
+  "title": {
+    "en": "Potée auvergnate (pork and cabbage pot)",
+    "de": "Potée auvergnate (Kohleintopf mit Schweinefleisch)",
+    "es": "Potée auvernesa (cocido de cerdo y col)",
+    "fr": "Potée auvergnate"
+  },
+  "summary": {
+    "en": "Auvergne one-pot of smoked pork, sausages, cabbage and root vegetables.",
+    "de": "Eintopf aus der Auvergne mit Kasseler, Würsten, Kohl und Wurzelgemüse.",
+    "es": "Cocido de Auvernia con cerdo ahumado, salchichas, col y verduras de raíz.",
+    "fr": "Potée d’Auvergne au porc fumé, saucisses, chou et légumes racines."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 120,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "kassler",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cloves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "turnips",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "pork-sausages",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Put {{qty:kassler}} smoked pork and {{qty:bacon}} bacon in one piece in a large pot with 3 litres water, {{qty:onion}} onion studded with {{qty:cloves}} cloves, {{qty:bay-leaves}} bay leaves, {{qty:dried-herbs}} thyme and {{qty:black-pepper}} pepper. Simmer for {{time:60}}.",
+        "de": "Gib {{qty:kassler}} Kasseler und {{qty:bacon}} Speck am Stück mit 3 Litern Wasser, {{qty:onion}} mit {{qty:cloves}} Nelken gespickter Zwiebel, {{qty:bay-leaves}} Lorbeerblättern, {{qty:dried-herbs}} Thymian und {{qty:black-pepper}} Pfeffer in einen großen Topf. {{time:60}} köcheln lassen.",
+        "es": "Pon {{qty:kassler}} de cerdo ahumado y {{qty:bacon}} de beicon en una pieza en una olla grande con 3 litros de agua, {{qty:onion}} cebolla con {{qty:cloves}} clavos, {{qty:bay-leaves}} hojas de laurel, {{qty:dried-herbs}} de tomillo y {{qty:black-pepper}} de pimienta. Cuece {{time:60}}.",
+        "fr": "Mettez {{qty:kassler}} de porc fumé et {{qty:bacon}} de lard en un morceau dans un grand faitout avec 3 litres d’eau, {{qty:onion}} oignon piqué de {{qty:cloves}} clous de girofle, {{qty:bay-leaves}} feuilles de laurier, {{qty:dried-herbs}} de thym et {{qty:black-pepper}} de poivre. Laissez frémir {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Add {{qty:white-cabbage}} cabbage in wedges, {{qty:carrots}} carrots, {{qty:turnips}} turnips and {{qty:potatoes}} potatoes and cook for {{time:30}}. Add {{qty:pork-sausages}} sausages for the last 20 minutes. Serve the meat sliced with the vegetables and some broth.",
+        "de": "Gib {{qty:white-cabbage}} Kohl in Spalten, {{qty:carrots}} Möhren, {{qty:turnips}} Rüben und {{qty:potatoes}} Kartoffeln dazu und gare alles {{time:30}}. Lege {{qty:pork-sausages}} Würste für die letzten 20 Minuten hinein. Das Fleisch aufgeschnitten mit Gemüse und etwas Brühe servieren.",
+        "es": "Añade {{qty:white-cabbage}} de col en gajos, {{qty:carrots}} zanahorias, {{qty:turnips}} de nabos y {{qty:potatoes}} de patatas y cuece {{time:30}}. Añade {{qty:pork-sausages}} salchichas los últimos 20 minutos. Sirve la carne en lonchas con las verduras y un poco de caldo.",
+        "fr": "Ajoutez {{qty:white-cabbage}} de chou en quartiers, {{qty:carrots}} carottes, {{qty:turnips}} de navets et {{qty:potatoes}} de pommes de terre et cuisez {{time:30}}. Ajoutez {{qty:pork-sausages}} saucisses pour les 20 dernières minutes. Servez la viande tranchée avec les légumes et un peu de bouillon."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,87 @@
+{
+  "id": "toutons",
+  "title": {
+    "en": "Toutons (Newfoundland fried dough)",
+    "de": "Toutons (frittierter Brotteig aus Neufundland)",
+    "es": "Toutons (masa frita de Terranova)",
+    "fr": "Toutons (pâte frite de Terre-Neuve)"
+  },
+  "summary": {
+    "en": "Pan-fried bread dough served hot with butter and molasses for breakfast.",
+    "de": "In der Pfanne gebackener Brotteig, heiß mit Butter und Melasse zum Frühstück.",
+    "es": "Masa de pan frita en sartén, servida caliente con mantequilla y melaza para desayunar.",
+    "fr": "Pâte à pain frite à la poêle, servie chaude avec beurre et mélasse au petit-déjeuner."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 100,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "dried-yeast",
+      "qty": 7,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "molasses",
+      "qty": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Knead {{qty:flour}} flour, {{qty:dried-yeast}} yeast, {{qty:sugar}} sugar, {{qty:salt}} salt and 260 ml warm water into a soft dough and let rise for {{time:60}}.",
+        "de": "Verknete {{qty:flour}} Mehl, {{qty:dried-yeast}} Hefe, {{qty:sugar}} Zucker, {{qty:salt}} Salz und 260 ml warmes Wasser zu einem weichen Teig und lass ihn {{time:60}} gehen.",
+        "es": "Amasa {{qty:flour}} de harina, {{qty:dried-yeast}} de levadura, {{qty:sugar}} de azúcar, {{qty:salt}} de sal y 260 ml de agua tibia hasta obtener una masa blanda y deja subir {{time:60}}.",
+        "fr": "Pétrissez {{qty:flour}} de farine, {{qty:dried-yeast}} de levure, {{qty:sugar}} de sucre, {{qty:salt}} de sel et 260 ml d’eau tiède en une pâte souple et laissez lever {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Tear off pieces, flatten to 1.5 cm and fry in {{qty:vegetable-oil}} oil and a little of the {{qty:butter}} butter over medium heat for {{time:4}} per side until golden and cooked through. Serve hot with the rest of the butter and {{qty:molasses}} molasses.",
+        "de": "Zupfe Stücke ab, drücke sie 1,5 cm flach und brate sie in {{qty:vegetable-oil}} Öl und etwas von {{qty:butter}} Butter bei mittlerer Hitze {{time:4}} pro Seite goldbraun und durch. Heiß mit der restlichen Butter und {{qty:molasses}} Melasse servieren.",
+        "es": "Separa trozos, aplánalos a 1,5 cm y fríelos en {{qty:vegetable-oil}} de aceite y un poco de {{qty:butter}} de mantequilla a fuego medio {{time:4}} por lado hasta que estén dorados y hechos. Sirve calientes con el resto de la mantequilla y {{qty:molasses}} de melaza.",
+        "fr": "Prélevez des morceaux, aplatissez-les à 1,5 cm et faites-les dorer dans {{qty:vegetable-oil}} d’huile et un peu de {{qty:butter}} de beurre à feu moyen {{time:4}} par face. Servez chaud avec le reste du beurre et {{qty:molasses}} de mélasse."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

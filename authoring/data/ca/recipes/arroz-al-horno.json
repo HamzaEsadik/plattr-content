@@ -1,0 +1,124 @@
+{
+  "id": "arroz-al-horno",
+  "title": {
+    "en": "Valencian baked rice",
+    "de": "Arroz al horno (Ofenreis aus Valencia)",
+    "es": "Arroz al horno",
+    "fr": "Riz au four valencien"
+  },
+  "summary": {
+    "en": "Oven-baked rice with pork, chorizo, black pudding, chickpeas and potato.",
+    "de": "Im Ofen gebackener Reis mit Schweinefleisch, Chorizo, Blutwurst, Kichererbsen und Kartoffel.",
+    "es": "Arroz al horno con costilla, chorizo, morcilla, garbanzos y patata.",
+    "fr": "Riz cuit au four avec porc, chorizo, boudin noir, pois chiches et pomme de terre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "pork-belly",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "chorizo",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "black-pudding",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "chickpeas",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "saffron",
+      "qty": 0.1,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "In an ovenproof dish on the hob, fry {{qty:pork-belly}} pork belly pieces, {{qty:chorizo}} chorizo and {{qty:black-pudding}} black pudding in chunks in {{qty:olive-oil}} olive oil for {{time:8}}. Remove. Fry {{qty:potatoes}} potato in slices and {{qty:tomatoes}} halved tomatoes for 5 minutes.",
+        "de": "Brate in einer ofenfesten Form auf dem Herd {{qty:pork-belly}} Schweinebauch in Stücken, {{qty:chorizo}} Chorizo und {{qty:black-pudding}} Blutwurst in Stücken in {{qty:olive-oil}} Olivenöl {{time:8}} an. Herausnehmen. Brate {{qty:potatoes}} Kartoffel in Scheiben und {{qty:tomatoes}} halbierte Tomaten 5 Minuten an.",
+        "es": "En una cazuela de barro apta para horno, sofríe {{qty:pork-belly}} de panceta en trozos, {{qty:chorizo}} de chorizo y {{qty:black-pudding}} de morcilla en trozos en {{qty:olive-oil}} de aceite de oliva {{time:8}}. Retíralos. Fríe {{qty:potatoes}} patata en rodajas y {{qty:tomatoes}} tomates partidos 5 minutos.",
+        "fr": "Dans un plat allant au four et sur le feu, faites revenir {{qty:pork-belly}} de poitrine de porc en morceaux, {{qty:chorizo}} de chorizo et {{qty:black-pudding}} de boudin noir en tronçons dans {{qty:olive-oil}} d’huile d’olive {{time:8}}. Retirez. Faites revenir {{qty:potatoes}} pomme de terre en rondelles et {{qty:tomatoes}} tomates coupées en deux 5 minutes."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:rice}} rice and {{qty:smoked-paprika}} paprika, add {{qty:chickpeas}} chickpeas and the meats, and pour over 750 ml boiling water with {{qty:stock-cubes}} stock cube, {{qty:saffron}} saffron and {{qty:salt}} salt. Put a whole head of {{qty:garlic}} garlic in the centre and the tomatoes on top.",
+        "de": "Rühre {{qty:rice}} Reis und {{qty:smoked-paprika}} Paprikapulver ein, gib {{qty:chickpeas}} Kichererbsen und das Fleisch dazu und gieße 750 ml kochendes Wasser mit {{qty:stock-cubes}} Brühwürfel, {{qty:saffron}} Safran und {{qty:salt}} Salz an. Setze eine ganze Knolle {{qty:garlic}} Knoblauch in die Mitte und die Tomaten obenauf.",
+        "es": "Añade {{qty:rice}} de arroz y {{qty:smoked-paprika}} de pimentón, incorpora {{qty:chickpeas}} de garbanzos y las carnes y vierte 750 ml de agua hirviendo con {{qty:stock-cubes}} pastilla de caldo, {{qty:saffron}} de azafrán y {{qty:salt}} de sal. Coloca una cabeza de {{qty:garlic}} ajos en el centro y los tomates encima.",
+        "fr": "Ajoutez {{qty:rice}} de riz et {{qty:smoked-paprika}} de paprika, puis {{qty:chickpeas}} de pois chiches et les viandes, et versez 750 ml d’eau bouillante avec {{qty:stock-cubes}} cube de bouillon, {{qty:saffron}} de safran et {{qty:salt}} de sel. Posez une tête d’{{qty:garlic}} ail entière au centre et les tomates dessus."
+      }
+    },
+    {
+      "text": {
+        "en": "Bake at {{temp:220}} for {{time:20}} until the rice is cooked and the top is dry. Rest for 5 minutes before serving.",
+        "de": "Backe alles bei {{temp:220}} {{time:20}}, bis der Reis gar und die Oberfläche trocken ist. 5 Minuten ruhen lassen.",
+        "es": "Hornea a {{temp:220}} {{time:20}} hasta que el arroz esté hecho y la superficie seca. Deja reposar 5 minutos.",
+        "fr": "Enfournez à {{temp:220}} {{time:20}} jusqu’à ce que le riz soit cuit et le dessus sec. Laissez reposer 5 minutes."
+      },
+      "timerMin": 20,
+      "tempC": 220
+    }
+  ],
+  "version": 1
+}

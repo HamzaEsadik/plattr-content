@@ -1,0 +1,114 @@
+{
+  "id": "mac-and-cheese",
+  "title": {
+    "en": "Baked mac and cheese",
+    "de": "Überbackene Mac and Cheese",
+    "es": "Macarrones con queso al horno (mac and cheese)",
+    "fr": "Mac and cheese gratiné"
+  },
+  "summary": {
+    "en": "Creamy American macaroni in a sharp cheddar sauce with a crisp crumb top.",
+    "de": "Cremige amerikanische Makkaroni in würziger Cheddarsoße mit knuspriger Kruste.",
+    "es": "Macarrones americanos cremosos en salsa de cheddar con costra crujiente.",
+    "fr": "Macaronis américains crémeux sauce cheddar, croûte croustillante."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "elbow-macaroni",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 700,
+      "unit": "ml"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cheddar",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "broccoli",
+      "qty": 400,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:elbow-macaroni}} macaroni for 2 minutes less than the packet says and drain.",
+        "de": "Gare {{qty:elbow-macaroni}} Makkaroni 2 Minuten kürzer als angegeben und gieße sie ab.",
+        "es": "Cuece {{qty:elbow-macaroni}} de macarrones 2 minutos menos de lo indicado y escúrrelos.",
+        "fr": "Faites cuire {{qty:elbow-macaroni}} de macaronis 2 minutes de moins qu’indiqué et égouttez."
+      }
+    },
+    {
+      "text": {
+        "en": "Melt 40 g of the {{qty:butter}} butter, stir in {{qty:flour}} flour, whisk in {{qty:milk}} milk and simmer for {{time:5}}. Off the heat stir in {{qty:mustard}} mustard, {{qty:paprika}} paprika, {{qty:salt}} salt and 250 g of the {{qty:cheddar}} cheddar until melted. Mix with the pasta.",
+        "de": "Schmelze 40 g von {{qty:butter}} Butter, rühre {{qty:flour}} Mehl ein, schlage {{qty:milk}} Milch unter und lass alles {{time:5}} köcheln. Vom Herd nehmen und {{qty:mustard}} Senf, {{qty:paprika}} Paprikapulver, {{qty:salt}} Salz und 250 g von {{qty:cheddar}} Cheddar einrühren, bis er geschmolzen ist. Mit den Nudeln mischen.",
+        "es": "Derrite 40 g de {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina, incorpora {{qty:milk}} de leche batiendo y cuece {{time:5}}. Fuera del fuego añade {{qty:mustard}} de mostaza, {{qty:paprika}} de pimentón, {{qty:salt}} de sal y 250 g de {{qty:cheddar}} de cheddar hasta que se funda. Mezcla con la pasta.",
+        "fr": "Faites fondre 40 g de {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine, versez {{qty:milk}} de lait en fouettant et laissez cuire {{time:5}}. Hors du feu, ajoutez {{qty:mustard}} de moutarde, {{qty:paprika}} de paprika, {{qty:salt}} de sel et 250 g de {{qty:cheddar}} de cheddar jusqu’à ce qu’il fonde. Mélangez aux pâtes."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Tip into a dish, top with the rest of the cheese, {{qty:breadcrumbs}} breadcrumbs and the remaining butter in flakes and bake at {{temp:200}} for {{time:20}}. Serve with {{qty:broccoli}} steamed broccoli.",
+        "de": "Fülle alles in eine Form, bestreue es mit dem restlichen Käse, {{qty:breadcrumbs}} Semmelbröseln und der restlichen Butter in Flöckchen und backe es bei {{temp:200}} {{time:20}}. Mit {{qty:broccoli}} gedämpftem Brokkoli servieren.",
+        "es": "Pasa a una fuente, cubre con el resto del queso, {{qty:breadcrumbs}} de pan rallado y el resto de la mantequilla en trocitos y hornea a {{temp:200}} {{time:20}}. Sirve con {{qty:broccoli}} de brócoli al vapor.",
+        "fr": "Versez dans un plat, parsemez du reste de fromage, de {{qty:breadcrumbs}} de chapelure et du reste de beurre en noisettes et enfournez à {{temp:200}} {{time:20}}. Servez avec {{qty:broccoli}} de brocoli vapeur."
+      },
+      "timerMin": 20,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

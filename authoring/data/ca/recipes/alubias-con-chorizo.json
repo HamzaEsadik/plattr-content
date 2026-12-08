@@ -1,0 +1,114 @@
+{
+  "id": "alubias-con-chorizo",
+  "title": {
+    "en": "White beans with chorizo",
+    "de": "Weiße Bohnen mit Chorizo",
+    "es": "Alubias con chorizo",
+    "fr": "Haricots blancs au chorizo"
+  },
+  "summary": {
+    "en": "Quick, smoky stew of white beans, chorizo, potato and paprika.",
+    "de": "Schneller, rauchiger Eintopf aus weißen Bohnen, Chorizo, Kartoffeln und Paprika.",
+    "es": "Guiso rápido y ahumado de alubias, chorizo, patata y pimentón.",
+    "fr": "Ragoût rapide et fumé de haricots blancs, chorizo, pommes de terre et paprika."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chorizo",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "white-beans",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:chorizo}} sliced chorizo in {{qty:olive-oil}} olive oil for {{time:3}}. Add {{qty:onion}} onion, {{qty:red-pepper}} pepper and {{qty:garlic}} garlic, chopped, and cook for {{time:8}}. Stir in {{qty:smoked-paprika}} paprika.",
+        "de": "Brate {{qty:chorizo}} Chorizo in Scheiben in {{qty:olive-oil}} Olivenöl {{time:3}} an. Gib {{qty:onion}} Zwiebel, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch gehackt dazu und gare alles {{time:8}}. Rühre {{qty:smoked-paprika}} Paprikapulver ein.",
+        "es": "Sofríe {{qty:chorizo}} de chorizo en rodajas en {{qty:olive-oil}} de aceite de oliva {{time:3}}. Añade {{qty:onion}} cebolla, {{qty:red-pepper}} pimiento y {{qty:garlic}} ajos picados y pocha {{time:8}}. Incorpora {{qty:smoked-paprika}} de pimentón.",
+        "fr": "Faites revenir {{qty:chorizo}} de chorizo en rondelles dans {{qty:olive-oil}} d’huile d’olive {{time:3}}. Ajoutez {{qty:onion}} oignon, {{qty:red-pepper}} poivron et {{qty:garlic}} gousses d’ail hachés et cuisez {{time:8}}. Ajoutez {{qty:smoked-paprika}} de paprika."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} potatoes broken into chunks, {{qty:white-beans}} drained beans, {{qty:bay-leaves}} bay leaf and 700 ml water with {{qty:stock-cubes}} stock cube. Simmer for {{time:25}} until the potatoes thicken the sauce. Season with {{qty:salt}} salt and serve with {{qty:wholegrain-bread}} bread.",
+        "de": "Gib {{qty:potatoes}} in Stücke gebrochene Kartoffeln, {{qty:white-beans}} abgetropfte Bohnen, {{qty:bay-leaves}} Lorbeerblatt und 700 ml Wasser mit {{qty:stock-cubes}} Brühwürfel dazu. {{time:25}} köcheln lassen, bis die Kartoffeln die Soße binden. Mit {{qty:salt}} Salz abschmecken und mit {{qty:wholegrain-bread}} Scheiben Brot servieren.",
+        "es": "Añade {{qty:potatoes}} de patatas «chascadas», {{qty:white-beans}} de alubias escurridas, {{qty:bay-leaves}} hoja de laurel y 700 ml de agua con {{qty:stock-cubes}} pastilla de caldo. Cuece {{time:25}} hasta que la patata espese el caldo. Sazona con {{qty:salt}} de sal y sirve con {{qty:wholegrain-bread}} rebanadas de pan.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre cassées en morceaux, {{qty:white-beans}} de haricots égouttés, {{qty:bay-leaves}} feuille de laurier et 700 ml d’eau avec {{qty:stock-cubes}} cube de bouillon. Laissez mijoter {{time:25}} jusqu’à ce que les pommes de terre lient la sauce. Salez avec {{qty:salt}} de sel et servez avec {{qty:wholegrain-bread}} tranches de pain."
+      },
+      "timerMin": 25
+    }
+  ],
+  "version": 1
+}

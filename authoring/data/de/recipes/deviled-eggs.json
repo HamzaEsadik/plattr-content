@@ -1,0 +1,86 @@
+{
+  "id": "deviled-eggs",
+  "title": {
+    "en": "Deviled eggs",
+    "de": "Deviled Eggs (gefüllte Eier)",
+    "es": "Huevos endiablados (deviled eggs)",
+    "fr": "Œufs mimosa à l’américaine (deviled eggs)"
+  },
+  "summary": {
+    "en": "American party favourite: egg halves filled with tangy mustard-mayo yolk and paprika.",
+    "de": "Amerikanischer Partyklassiker: Eihälften mit würziger Senf-Mayo-Füllung und Paprika.",
+    "es": "Clásico de fiestas americano: medios huevos rellenos de yema con mostaza, mayonesa y pimentón.",
+    "fr": "Classique des fêtes américaines: demi-œufs farcis au jaune, moutarde, mayonnaise et paprika."
+  },
+  "slots": [
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:10}}, cool in iced water, peel and halve lengthways.",
+        "de": "Koche {{qty:eggs}} Eier {{time:10}}, schrecke sie in Eiswasser ab, pelle sie und halbiere sie längs.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:10}}, enfríalos en agua con hielo, pélalos y córtalos a lo largo.",
+        "fr": "Faites cuire {{qty:eggs}} œufs {{time:10}}, refroidissez-les dans l’eau glacée, écalez-les et coupez-les en deux dans la longueur."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Mash the yolks with {{qty:mayonnaise}} mayonnaise, {{qty:mustard}} mustard, {{qty:vinegar}} vinegar and {{qty:salt}} salt until smooth. Pipe into the whites and sprinkle with {{qty:paprika}} paprika and {{qty:chives}} chives.",
+        "de": "Zerdrücke die Eigelbe mit {{qty:mayonnaise}} Mayonnaise, {{qty:mustard}} Senf, {{qty:vinegar}} Essig und {{qty:salt}} Salz glatt. In die Eiweißhälften spritzen und mit {{qty:paprika}} Paprikapulver und {{qty:chives}} Schnittlauch bestreuen.",
+        "es": "Aplasta las yemas con {{qty:mayonnaise}} de mayonesa, {{qty:mustard}} de mostaza, {{qty:vinegar}} de vinagre y {{qty:salt}} de sal hasta que quede fino. Rellena las claras con manga y espolvorea {{qty:paprika}} de pimentón y {{qty:chives}} de cebollino.",
+        "fr": "Écrasez les jaunes avec {{qty:mayonnaise}} de mayonnaise, {{qty:mustard}} de moutarde, {{qty:vinegar}} de vinaigre et {{qty:salt}} de sel. Garnissez-en les blancs à la poche et saupoudrez de {{qty:paprika}} de paprika et de {{qty:chives}} de ciboulette."
+      }
+    }
+  ],
+  "version": 1
+}

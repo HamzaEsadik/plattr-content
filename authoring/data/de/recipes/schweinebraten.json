@@ -1,0 +1,106 @@
+{
+  "id": "schweinebraten",
+  "title": {
+    "en": "Bavarian roast pork",
+    "de": "Bayerischer Schweinebraten",
+    "es": "Asado de cerdo bávaro",
+    "fr": "Rôti de porc à la bavaroise"
+  },
+  "summary": {
+    "en": "Slow-roasted pork shoulder with caraway, onions and a dark gravy.",
+    "de": "Langsam gebratene Schweineschulter mit Kümmel, Zwiebeln und dunkler Soße.",
+    "es": "Paleta de cerdo asada lentamente con alcaravea, cebolla y salsa oscura.",
+    "fr": "Épaule de porc rôtie lentement au carvi et aux oignons, sauce brune."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 150,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "pork-shoulder",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "caraway",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Rub {{qty:pork-shoulder}} pork with {{qty:salt}} salt, {{qty:caraway}} crushed caraway and {{qty:black-pepper}} pepper. Put it in a roasting dish on {{qty:onion}} quartered onions and {{qty:carrots}} carrots with 400 ml water and {{qty:stock-cubes}} stock cube.",
+        "de": "Reibe {{qty:pork-shoulder}} Schweineschulter mit {{qty:salt}} Salz, {{qty:caraway}} zerstoßenem Kümmel und {{qty:black-pepper}} Pfeffer ein. Lege sie in einen Bräter auf {{qty:onion}} geviertelte Zwiebeln und {{qty:carrots}} Möhren und gieße 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an.",
+        "es": "Frota {{qty:pork-shoulder}} de cerdo con {{qty:salt}} de sal, {{qty:caraway}} de alcaravea machacada y {{qty:black-pepper}} de pimienta. Colócala en una fuente sobre {{qty:onion}} cebollas en cuartos y {{qty:carrots}} zanahorias con 400 ml de agua y {{qty:stock-cubes}} pastilla de caldo.",
+        "fr": "Frottez {{qty:pork-shoulder}} de porc avec {{qty:salt}} de sel, {{qty:caraway}} de carvi écrasé et {{qty:black-pepper}} de poivre. Posez-la dans un plat sur {{qty:onion}} oignons en quartiers et {{qty:carrots}} carottes avec 400 ml d’eau et {{qty:stock-cubes}} cube de bouillon."
+      }
+    },
+    {
+      "text": {
+        "en": "Roast at {{temp:180}} for about {{time:120}}, basting now and then and topping up with water. Boil {{qty:potatoes}} potatoes (or make dumplings) for the last half hour.",
+        "de": "Brate das Fleisch bei {{temp:180}} etwa {{time:120}}, begieße es ab und zu und gieße bei Bedarf Wasser nach. Koche in der letzten halben Stunde {{qty:potatoes}} Kartoffeln (oder Knödel).",
+        "es": "Asa a {{temp:180}} unos {{time:120}}, regando de vez en cuando y añadiendo agua si hace falta. En la última media hora cuece {{qty:potatoes}} de patatas (o haz albóndigas de patata).",
+        "fr": "Rôtissez à {{temp:180}} environ {{time:120}} en arrosant de temps en temps et en rajoutant de l’eau. Faites cuire {{qty:potatoes}} de pommes de terre (ou des knödel) pendant la dernière demi-heure."
+      },
+      "timerMin": 120,
+      "tempC": 180
+    },
+    {
+      "text": {
+        "en": "Strain the roasting juices, pressing the vegetables through, and thicken with {{qty:cornflour}} cornflour mixed with cold water. Slice the roast and serve with gravy and potatoes.",
+        "de": "Passiere den Bratensaft samt Gemüse durch ein Sieb und binde ihn mit {{qty:cornflour}} angerührter Speisestärke. Schneide den Braten auf und serviere ihn mit Soße und Kartoffeln.",
+        "es": "Cuela el jugo presionando las verduras y espésalo con {{qty:cornflour}} de maicena disuelta en agua fría. Corta el asado y sírvelo con la salsa y las patatas.",
+        "fr": "Passez le jus en écrasant les légumes et liez-le avec {{qty:cornflour}} de fécule délayée. Tranchez le rôti et servez avec la sauce et les pommes de terre."
+      }
+    }
+  ],
+  "version": 1
+}

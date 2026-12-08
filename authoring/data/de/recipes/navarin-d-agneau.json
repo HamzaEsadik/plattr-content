@@ -1,0 +1,137 @@
+{
+  "id": "navarin-d-agneau",
+  "title": {
+    "en": "Navarin d’agneau (lamb stew with spring vegetables)",
+    "de": "Navarin d’agneau (Lammragout mit Frühlingsgemüse)",
+    "es": "Navarin de cordero con verduras de primavera",
+    "fr": "Navarin d’agneau printanier"
+  },
+  "summary": {
+    "en": "Lamb braised with tomato and thyme, finished with new potatoes, carrots, turnips and peas.",
+    "de": "Lamm mit Tomate und Thymian geschmort, mit jungen Kartoffeln, Möhren, Rüben und Erbsen.",
+    "es": "Cordero guisado con tomate y tomillo, con patatas nuevas, zanahorias, nabos y guisantes.",
+    "fr": "Agneau mijoté à la tomate et au thym, avec pommes de terre nouvelles, carottes, navets et petits pois."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 120,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "lamb-shoulder",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "white-wine",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "turnips",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:lamb-shoulder}} lamb into large pieces, season with {{qty:salt}} salt and brown in {{qty:vegetable-oil}} oil for {{time:10}}. Add {{qty:onion}} onions and {{qty:garlic}} garlic, sprinkle with {{qty:flour}} flour and stir in {{qty:tomato-paste}} tomato purée.",
+        "de": "Schneide {{qty:lamb-shoulder}} Lammfleisch in große Stücke, salze es mit {{qty:salt}} Salz und brate es in {{qty:vegetable-oil}} Öl {{time:10}} an. Gib {{qty:onion}} Zwiebeln und {{qty:garlic}} Knoblauch dazu, bestäube alles mit {{qty:flour}} Mehl und rühre {{qty:tomato-paste}} Tomatenmark ein.",
+        "es": "Corta {{qty:lamb-shoulder}} de cordero en trozos grandes, sálalo con {{qty:salt}} de sal y dóralo en {{qty:vegetable-oil}} de aceite {{time:10}}. Añade {{qty:onion}} cebollas y {{qty:garlic}} ajos, espolvorea {{qty:flour}} de harina e incorpora {{qty:tomato-paste}} de concentrado.",
+        "fr": "Coupez {{qty:lamb-shoulder}} d’agneau en gros morceaux, salez avec {{qty:salt}} de sel et faites dorer dans {{qty:vegetable-oil}} d’huile {{time:10}}. Ajoutez {{qty:onion}} oignons et {{qty:garlic}} gousses d’ail, saupoudrez de {{qty:flour}} de farine et incorporez {{qty:tomato-paste}} de concentré."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:white-wine}} white wine and 600 ml water with {{qty:stock-cubes}} stock cube, add {{qty:dried-herbs}} thyme and {{qty:bay-leaves}} bay leaf, cover and simmer for {{time:60}}.",
+        "de": "Gieße {{qty:white-wine}} Weißwein und 600 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an, gib {{qty:dried-herbs}} Thymian und {{qty:bay-leaves}} Lorbeerblatt dazu und lass alles zugedeckt {{time:60}} schmoren.",
+        "es": "Vierte {{qty:white-wine}} de vino blanco y 600 ml de agua con {{qty:stock-cubes}} pastilla de caldo, añade {{qty:dried-herbs}} de tomillo y {{qty:bay-leaves}} hoja de laurel, tapa y cuece {{time:60}}.",
+        "fr": "Mouillez avec {{qty:white-wine}} de vin blanc et 600 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, ajoutez {{qty:dried-herbs}} de thym et {{qty:bay-leaves}} feuille de laurier, couvrez et laissez mijoter {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} small potatoes, {{qty:carrots}} carrots and {{qty:turnips}} turnips in chunks and cook for {{time:25}}. Stir in {{qty:frozen-peas}} peas for the last 5 minutes.",
+        "de": "Gib {{qty:potatoes}} kleine Kartoffeln, {{qty:carrots}} Möhren und {{qty:turnips}} Rüben in Stücken dazu und gare alles {{time:25}}. Rühre {{qty:frozen-peas}} Erbsen für die letzten 5 Minuten ein.",
+        "es": "Añade {{qty:potatoes}} de patatas pequeñas, {{qty:carrots}} zanahorias y {{qty:turnips}} de nabos en trozos y cuece {{time:25}}. Incorpora {{qty:frozen-peas}} de guisantes los últimos 5 minutos.",
+        "fr": "Ajoutez {{qty:potatoes}} de petites pommes de terre, {{qty:carrots}} carottes et {{qty:turnips}} de navets en morceaux et cuisez {{time:25}}. Ajoutez {{qty:frozen-peas}} de petits pois pour les 5 dernières minutes."
+      },
+      "timerMin": 25
+    }
+  ],
+  "version": 1
+}

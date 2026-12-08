@@ -1,0 +1,96 @@
+{
+  "id": "welsh-rarebit",
+  "title": {
+    "en": "Welsh rarebit",
+    "de": "Welsh Rarebit (überbackener Käsetoast)",
+    "es": "Welsh rarebit (tostada de queso galesa)",
+    "fr": "Welsh rarebit"
+  },
+  "summary": {
+    "en": "Toast topped with a savoury cheddar, mustard and ale sauce, grilled until bubbling.",
+    "de": "Toast mit würziger Soße aus Cheddar, Senf und Bier, gratiniert.",
+    "es": "Tostadas cubiertas con una salsa de cheddar, mostaza y cerveza, gratinadas.",
+    "fr": "Toasts nappés d’une sauce au cheddar, moutarde et bière, gratinés."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 20,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ale",
+      "qty": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "cheddar",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter, stir in {{qty:flour}} flour, then {{qty:ale}} ale. Add {{qty:cheddar}} grated cheddar, {{qty:mustard}} mustard and {{qty:worcestershire-sauce}} Worcestershire sauce and stir until melted. Off the heat beat in the yolk of {{qty:eggs}} egg.",
+        "de": "Schmelze {{qty:butter}} Butter, rühre {{qty:flour}} Mehl und dann {{qty:ale}} Bier ein. Gib {{qty:cheddar}} geriebenen Cheddar, {{qty:mustard}} Senf und {{qty:worcestershire-sauce}} Worcestershiresauce dazu und rühre, bis alles geschmolzen ist. Vom Herd nehmen und das Eigelb von {{qty:eggs}} Ei unterschlagen.",
+        "es": "Derrite {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina y luego {{qty:ale}} de cerveza. Incorpora {{qty:cheddar}} de cheddar rallado, {{qty:mustard}} de mostaza y {{qty:worcestershire-sauce}} de salsa Worcestershire y remueve hasta que se funda. Fuera del fuego, añade la yema de {{qty:eggs}} huevo.",
+        "fr": "Faites fondre {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine puis {{qty:ale}} de bière. Ajoutez {{qty:cheddar}} de cheddar râpé, {{qty:mustard}} de moutarde et {{qty:worcestershire-sauce}} de sauce Worcestershire et remuez jusqu’à ce que ce soit fondu. Hors du feu, incorporez le jaune d’{{qty:eggs}} œuf."
+      }
+    },
+    {
+      "text": {
+        "en": "Toast {{qty:wholegrain-bread}} bread, spread thickly with the cheese mixture and grill under a hot grill at {{temp:230}} for {{time:4}} until bubbling and golden. Serve with {{qty:tomatoes}} sliced tomatoes.",
+        "de": "Toaste {{qty:wholegrain-bread}} Scheiben Brot, bestreiche sie dick mit der Käsemasse und gratiniere sie unter dem heißen Grill bei {{temp:230}} {{time:4}}, bis sie blubbert und goldbraun ist. Mit {{qty:tomatoes}} Tomatenscheiben servieren.",
+        "es": "Tuesta {{qty:wholegrain-bread}} rebanadas de pan, cúbrelas con una capa gruesa de la mezcla y gratina bajo el grill a {{temp:230}} {{time:4}} hasta que burbujee y se dore. Sirve con {{qty:tomatoes}} tomates en rodajas.",
+        "fr": "Grillez {{qty:wholegrain-bread}} tranches de pain, tartinez-les généreusement du mélange et passez sous le gril à {{temp:230}} {{time:4}} jusqu’à ce que ce soit doré et bouillonnant. Servez avec {{qty:tomatoes}} tomates en tranches."
+      },
+      "timerMin": 4,
+      "tempC": 230
+    }
+  ],
+  "version": 1
+}

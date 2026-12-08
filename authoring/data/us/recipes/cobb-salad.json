@@ -1,0 +1,114 @@
+{
+  "id": "cobb-salad",
+  "title": {
+    "en": "Cobb salad",
+    "de": "Cobb Salad",
+    "es": "Ensalada Cobb",
+    "fr": "Salade Cobb"
+  },
+  "summary": {
+    "en": "Hollywood’s famous chopped salad of chicken, bacon, egg, avocado, tomato and blue cheese.",
+    "de": "Hollywoods berühmter Salat mit Hähnchen, Bacon, Ei, Avocado, Tomate und Blauschimmelkäse.",
+    "es": "La famosa ensalada de Hollywood con pollo, beicon, huevo, aguacate, tomate y queso azul.",
+    "fr": "La célèbre salade de Hollywood: poulet, bacon, œuf, avocat, tomate et bleu."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "avocado",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "blue-cheese",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-breast}} chicken with {{qty:salt}} salt, fry in {{qty:vegetable-oil}} oil for {{time:6}} per side and dice. Fry {{qty:bacon}} bacon until crisp and crumble. Boil {{qty:eggs}} eggs for 9 minutes and chop.",
+        "de": "Würze {{qty:chicken-breast}} Hähnchenbrust mit {{qty:salt}} Salz, brate sie in {{qty:vegetable-oil}} Öl {{time:6}} pro Seite und würfle sie. Brate {{qty:bacon}} Bacon knusprig und zerbrösle ihn. Koche {{qty:eggs}} Eier 9 Minuten und hacke sie.",
+        "es": "Sala {{qty:chicken-breast}} de pechuga con {{qty:salt}} de sal, hazla en {{qty:vegetable-oil}} de aceite {{time:6}} por lado y córtala en dados. Fríe {{qty:bacon}} de beicon hasta que esté crujiente y desmenúzalo. Cuece {{qty:eggs}} huevos 9 minutos y pícalos.",
+        "fr": "Salez {{qty:chicken-breast}} de blanc de poulet avec {{qty:salt}} de sel, faites-le cuire dans {{qty:vegetable-oil}} d’huile {{time:6}} par face et coupez en dés. Faites griller {{qty:bacon}} de bacon et émiettez-le. Faites durcir {{qty:eggs}} œufs 9 minutes et hachez-les."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Arrange chopped {{qty:lettuce}} lettuce on a platter and lay rows of chicken, bacon, egg, {{qty:tomatoes}} diced tomatoes, {{qty:avocado}} avocado and {{qty:blue-cheese}} crumbled blue cheese on top. Whisk {{qty:olive-oil}} olive oil, {{qty:vinegar}} vinegar and {{qty:mustard}} mustard, drizzle over and scatter with {{qty:chives}} chives.",
+        "de": "Verteile gehackten {{qty:lettuce}} Salat auf einer Platte und lege Reihen aus Hähnchen, Bacon, Ei, {{qty:tomatoes}} Tomatenwürfeln, {{qty:avocado}} Avocado und {{qty:blue-cheese}} zerbröseltem Blauschimmelkäse darauf. Verrühre {{qty:olive-oil}} Olivenöl, {{qty:vinegar}} Essig und {{qty:mustard}} Senf, beträufle alles damit und bestreue es mit {{qty:chives}} Schnittlauch.",
+        "es": "Coloca {{qty:lettuce}} lechuga picada en una fuente y dispón encima en filas el pollo, el beicon, el huevo, {{qty:tomatoes}} de tomate en dados, {{qty:avocado}} aguacates y {{qty:blue-cheese}} de queso azul desmenuzado. Bate {{qty:olive-oil}} de aceite de oliva, {{qty:vinegar}} de vinagre y {{qty:mustard}} de mostaza, aliña y espolvorea {{qty:chives}} de cebollino.",
+        "fr": "Disposez {{qty:lettuce}} laitue hachée sur un plat et alignez dessus le poulet, le bacon, l’œuf, {{qty:tomatoes}} de tomates en dés, {{qty:avocado}} avocats et {{qty:blue-cheese}} de bleu émietté. Fouettez {{qty:olive-oil}} d’huile d’olive, {{qty:vinegar}} de vinaigre et {{qty:mustard}} de moutarde, arrosez et parsemez de {{qty:chives}} de ciboulette."
+      }
+    }
+  ],
+  "version": 1
+}

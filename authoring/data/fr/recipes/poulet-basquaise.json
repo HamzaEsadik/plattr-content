@@ -1,0 +1,122 @@
+{
+  "id": "poulet-basquaise",
+  "title": {
+    "en": "Basque chicken with peppers",
+    "de": "Poulet basquaise (Hähnchen nach baskischer Art)",
+    "es": "Pollo a la vasca con pimientos",
+    "fr": "Poulet basquaise"
+  },
+  "summary": {
+    "en": "Chicken simmered with peppers, tomatoes, onions and a touch of chilli.",
+    "de": "Hähnchen geschmort mit Paprika, Tomaten, Zwiebeln und etwas Chili.",
+    "es": "Pollo guisado con pimientos, tomate, cebolla y un toque de guindilla.",
+    "fr": "Poulet mijoté aux poivrons, tomates, oignons et piment d’Espelette."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 70,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chicken-legs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "white-wine",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-legs}} chicken legs with {{qty:salt}} salt and brown in {{qty:olive-oil}} olive oil for {{time:10}}. Set aside.",
+        "de": "Salze {{qty:chicken-legs}} Hähnchenkeulen mit {{qty:salt}} Salz und brate sie in {{qty:olive-oil}} Olivenöl {{time:10}} an. Beiseitestellen.",
+        "es": "Sala {{qty:chicken-legs}} muslos de pollo con {{qty:salt}} de sal y dóralos en {{qty:olive-oil}} de aceite de oliva {{time:10}}. Resérvalos.",
+        "fr": "Salez {{qty:chicken-legs}} cuisses de poulet avec {{qty:salt}} de sel et faites-les dorer dans {{qty:olive-oil}} d’huile d’olive {{time:10}}. Réservez."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "In the same pot cook {{qty:onion}} sliced onions, {{qty:red-pepper}} peppers in strips and {{qty:garlic}} garlic for {{time:10}}. Add {{qty:chopped-tomatoes}} tomatoes, {{qty:white-wine}} white wine, {{qty:chili-flakes}} chilli, {{qty:dried-herbs}} thyme and {{qty:bay-leaves}} bay leaf.",
+        "de": "Gare im selben Topf {{qty:onion}} Zwiebeln in Streifen, {{qty:red-pepper}} Paprika in Streifen und {{qty:garlic}} Knoblauch {{time:10}}. Gib {{qty:chopped-tomatoes}} Tomaten, {{qty:white-wine}} Weißwein, {{qty:chili-flakes}} Chili, {{qty:dried-herbs}} Thymian und {{qty:bay-leaves}} Lorbeerblatt dazu.",
+        "es": "En la misma cazuela pocha {{qty:onion}} cebollas en juliana, {{qty:red-pepper}} pimientos en tiras y {{qty:garlic}} ajos {{time:10}}. Añade {{qty:chopped-tomatoes}} de tomate triturado, {{qty:white-wine}} de vino blanco, {{qty:chili-flakes}} de guindilla, {{qty:dried-herbs}} de tomillo y {{qty:bay-leaves}} hoja de laurel.",
+        "fr": "Dans la même cocotte, faites fondre {{qty:onion}} oignons émincés, {{qty:red-pepper}} poivrons en lanières et {{qty:garlic}} gousses d’ail {{time:10}}. Ajoutez {{qty:chopped-tomatoes}} de tomates concassées, {{qty:white-wine}} de vin blanc, {{qty:chili-flakes}} de piment, {{qty:dried-herbs}} de thym et {{qty:bay-leaves}} feuille de laurier."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Return the chicken, cover and simmer for {{time:40}}. Serve with {{qty:rice}} cooked rice.",
+        "de": "Gib das Hähnchen zurück und lass alles zugedeckt {{time:40}} schmoren. Mit {{qty:rice}} gekochtem Reis servieren.",
+        "es": "Devuelve el pollo, tapa y cuece {{time:40}}. Sirve con {{qty:rice}} de arroz cocido.",
+        "fr": "Remettez le poulet, couvrez et laissez mijoter {{time:40}}. Servez avec {{qty:rice}} de riz cuit."
+      },
+      "timerMin": 40
+    }
+  ],
+  "version": 1
+}

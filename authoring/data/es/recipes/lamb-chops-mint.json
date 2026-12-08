@@ -1,0 +1,99 @@
+{
+  "id": "lamb-chops-mint",
+  "title": {
+    "en": "Lamb chops with mint sauce and new potatoes",
+    "de": "Lammkoteletts mit Minzsoße und Frühkartoffeln",
+    "es": "Chuletas de cordero con salsa de menta y patatas nuevas",
+    "fr": "Côtelettes d’agneau sauce à la menthe et pommes de terre nouvelles"
+  },
+  "summary": {
+    "en": "Quick-grilled lamb chops with a sharp fresh mint sauce, new potatoes and peas.",
+    "de": "Kurz gegrillte Lammkoteletts mit frischer Minzsoße, Frühkartoffeln und Erbsen.",
+    "es": "Chuletas de cordero a la plancha con salsa fresca de menta, patatas nuevas y guisantes.",
+    "fr": "Côtelettes d’agneau grillées, sauce fraîche à la menthe, pommes de terre nouvelles et petits pois."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "mint",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lamb-chops",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} new potatoes for {{time:18}} and toss with {{qty:butter}} butter. For the mint sauce, finely chop {{qty:mint}} mint, mix with {{qty:sugar}} sugar and 2 tbsp boiling water, then stir in {{qty:vinegar}} vinegar.",
+        "de": "Koche {{qty:potatoes}} Frühkartoffeln {{time:18}} und schwenke sie in {{qty:butter}} Butter. Für die Minzsoße hackst du {{qty:mint}} Minze fein, mischst sie mit {{qty:sugar}} Zucker und 2 EL kochendem Wasser und rührst {{qty:vinegar}} Essig ein.",
+        "es": "Cuece {{qty:potatoes}} de patatas nuevas {{time:18}} y saltéalas con {{qty:butter}} de mantequilla. Para la salsa, pica muy fino {{qty:mint}} de menta, mézclala con {{qty:sugar}} de azúcar y 2 cucharadas de agua hirviendo y añade {{qty:vinegar}} de vinagre.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre nouvelles {{time:18}} et enrobez-les de {{qty:butter}} de beurre. Pour la sauce, hachez finement {{qty:mint}} de menthe, mélangez avec {{qty:sugar}} de sucre et 2 c. à soupe d’eau bouillante, puis ajoutez {{qty:vinegar}} de vinaigre."
+      },
+      "timerMin": 18
+    },
+    {
+      "text": {
+        "en": "Rub {{qty:lamb-chops}} lamb chops with {{qty:vegetable-oil}} oil, {{qty:salt}} salt and {{qty:black-pepper}} pepper and cook in a very hot pan for {{time:3}} per side. Rest 3 minutes. Serve with the potatoes, {{qty:frozen-peas}} peas and mint sauce.",
+        "de": "Reibe {{qty:lamb-chops}} Lammkoteletts mit {{qty:vegetable-oil}} Öl, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer ein und brate sie in einer sehr heißen Pfanne {{time:3}} pro Seite. 3 Minuten ruhen lassen. Mit Kartoffeln, {{qty:frozen-peas}} Erbsen und Minzsoße servieren.",
+        "es": "Unta {{qty:lamb-chops}} de chuletas de cordero con {{qty:vegetable-oil}} de aceite, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y hazlas en una sartén muy caliente {{time:3}} por lado. Deja reposar 3 minutos. Sirve con las patatas, {{qty:frozen-peas}} de guisantes y la salsa de menta.",
+        "fr": "Frottez {{qty:lamb-chops}} de côtelettes d’agneau avec {{qty:vegetable-oil}} d’huile, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et saisissez-les dans une poêle très chaude {{time:3}} par face. Laissez reposer 3 minutes. Servez avec les pommes de terre, {{qty:frozen-peas}} de petits pois et la sauce à la menthe."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

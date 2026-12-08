@@ -1,0 +1,97 @@
+{
+  "id": "bread-and-butter-pudding",
+  "title": {
+    "en": "Bread and butter pudding",
+    "de": "Bread and Butter Pudding (Brotauflauf)",
+    "es": "Pudin de pan y mantequilla",
+    "fr": "Bread and butter pudding (pudding au pain beurré)"
+  },
+  "summary": {
+    "en": "Buttered bread layered with raisins and baked in a vanilla custard.",
+    "de": "Gebuttertes Brot mit Rosinen geschichtet und in Vanillecreme gebacken.",
+    "es": "Pan con mantequilla en capas con pasas, horneado en crema de vainilla.",
+    "fr": "Pain beurré en couches avec raisins secs, cuit dans une crème vanillée."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 15,
+  "totalMin": 75,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "sandwich-bread",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "raisins",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Spread {{qty:sandwich-bread}} slices of bread with {{qty:butter}} butter, cut into triangles and layer in a dish with {{qty:raisins}} raisins. Whisk {{qty:milk}} milk, {{qty:cream}} cream, {{qty:eggs}} eggs, {{qty:sugar}} sugar and {{qty:vanilla-extract}} vanilla and pour over. Leave to soak for {{time:20}}.",
+        "de": "Bestreiche {{qty:sandwich-bread}} Scheiben Brot mit {{qty:butter}} Butter, schneide sie in Dreiecke und schichte sie mit {{qty:raisins}} Rosinen in eine Form. Verquirle {{qty:milk}} Milch, {{qty:cream}} Sahne, {{qty:eggs}} Eier, {{qty:sugar}} Zucker und {{qty:vanilla-extract}} Vanille, gieße alles darüber und lass es {{time:20}} einziehen.",
+        "es": "Unta {{qty:sandwich-bread}} rebanadas de pan con {{qty:butter}} de mantequilla, córtalas en triángulos y colócalas en una fuente con {{qty:raisins}} de pasas. Bate {{qty:milk}} de leche, {{qty:cream}} de nata, {{qty:eggs}} huevos, {{qty:sugar}} de azúcar y {{qty:vanilla-extract}} de vainilla y viértelo por encima. Deja empapar {{time:20}}.",
+        "fr": "Beurrez {{qty:sandwich-bread}} tranches de pain avec {{qty:butter}} de beurre, coupez-les en triangles et disposez-les dans un plat avec {{qty:raisins}} de raisins secs. Fouettez {{qty:milk}} de lait, {{qty:cream}} de crème, {{qty:eggs}} œufs, {{qty:sugar}} de sucre et {{qty:vanilla-extract}} de vanille et versez dessus. Laissez imbiber {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Grate {{qty:nutmeg}} nutmeg over the top and bake at {{temp:180}} for {{time:40}} until puffed and golden.",
+        "de": "Reibe {{qty:nutmeg}} Muskat darüber und backe den Pudding bei {{temp:180}} {{time:40}}, bis er aufgegangen und goldbraun ist.",
+        "es": "Ralla {{qty:nutmeg}} de nuez moscada por encima y hornea a {{temp:180}} {{time:40}} hasta que suba y se dore.",
+        "fr": "Râpez {{qty:nutmeg}} de muscade dessus et enfournez à {{temp:180}} {{time:40}} jusqu’à ce que ce soit gonflé et doré."
+      },
+      "timerMin": 40,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

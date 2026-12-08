@@ -1,0 +1,116 @@
+{
+  "id": "wiener-kartoffelsalat",
+  "title": {
+    "en": "Frankfurters with Swabian potato salad",
+    "de": "Wiener Würstchen mit schwäbischem Kartoffelsalat",
+    "es": "Salchichas con ensalada de patata suaba",
+    "fr": "Saucisses et salade de pommes de terre souabe"
+  },
+  "summary": {
+    "en": "Warm potato salad dressed with broth, vinegar and onion, the way it’s made in Swabia.",
+    "de": "Lauwarmer Kartoffelsalat mit Brühe, Essig und Zwiebeln nach schwäbischer Art.",
+    "es": "Ensalada templada de patata aliñada con caldo, vinagre y cebolla, al estilo suabo.",
+    "fr": "Salade tiède de pommes de terre au bouillon, vinaigre et oignon, à la souabe."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "frankfurters",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} waxy potatoes in their skins for {{time:20}}, peel while warm and slice thinly.",
+        "de": "Koche {{qty:potatoes}} festkochende Kartoffeln {{time:20}} mit Schale, pelle sie warm und schneide sie in dünne Scheiben.",
+        "es": "Cuece {{qty:potatoes}} de patatas firmes con piel {{time:20}}, pélalas en caliente y córtalas en rodajas finas.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre à chair ferme en robe des champs {{time:20}}, épluchez-les tièdes et tranchez finement."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Bring 250 ml water with {{qty:stock-cubes}} stock cube and {{qty:onion}} finely chopped onion to the boil, then stir in {{qty:vinegar}} vinegar, {{qty:mustard}} mustard, {{qty:sugar}} sugar, {{qty:salt}} salt and {{qty:black-pepper}} pepper. Pour over the warm potatoes, add {{qty:vegetable-oil}} oil and toss gently. Leave for {{time:15}} to soak up.",
+        "de": "Koche 250 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:onion}} fein gewürfelter Zwiebel auf und rühre {{qty:vinegar}} Essig, {{qty:mustard}} Senf, {{qty:sugar}} Zucker, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer ein. Gieße alles über die warmen Kartoffeln, gib {{qty:vegetable-oil}} Öl dazu und mische vorsichtig. {{time:15}} durchziehen lassen.",
+        "es": "Hierve 250 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:onion}} cebolla muy picada y añade {{qty:vinegar}} de vinagre, {{qty:mustard}} de mostaza, {{qty:sugar}} de azúcar, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Vierte sobre las patatas templadas, añade {{qty:vegetable-oil}} de aceite y mezcla con cuidado. Deja reposar {{time:15}}.",
+        "fr": "Portez à ébullition 250 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:onion}} oignon finement haché, puis ajoutez {{qty:vinegar}} de vinaigre, {{qty:mustard}} de moutarde, {{qty:sugar}} de sucre, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Versez sur les pommes de terre tièdes, ajoutez {{qty:vegetable-oil}} d’huile et mélangez délicatement. Laissez imprégner {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Heat {{qty:frankfurters}} frankfurters in hot (not boiling) water for {{time:8}}. Scatter {{qty:chives}} chives over the salad and serve with the sausages and mustard.",
+        "de": "Erwärme {{qty:frankfurters}} Würstchen {{time:8}} in heißem, nicht kochendem Wasser. Bestreue den Salat mit {{qty:chives}} Schnittlauch und serviere ihn mit den Würstchen und Senf.",
+        "es": "Calienta {{qty:frankfurters}} salchichas en agua caliente sin hervir {{time:8}}. Espolvorea {{qty:chives}} de cebollino sobre la ensalada y sírvela con las salchichas y mostaza.",
+        "fr": "Réchauffez {{qty:frankfurters}} saucisses dans de l’eau chaude non bouillante {{time:8}}. Parsemez la salade de {{qty:chives}} de ciboulette et servez avec les saucisses et de la moutarde."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

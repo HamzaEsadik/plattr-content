@@ -1,0 +1,79 @@
+{
+  "id": "tarte-tatin",
+  "title": {
+    "en": "Tarte tatin",
+    "de": "Tarte Tatin (gestürzter Apfelkuchen)",
+    "es": "Tarta tatin",
+    "fr": "Tarte Tatin"
+  },
+  "summary": {
+    "en": "Upside-down caramelised apple tart on crisp pastry.",
+    "de": "Gestürzte Tarte mit karamellisierten Äpfeln auf knusprigem Teig.",
+    "es": "Tarta invertida de manzanas caramelizadas sobre masa crujiente.",
+    "fr": "Tarte renversée aux pommes caramélisées sur pâte croustillante."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 30,
+  "totalMin": 75,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "sugar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 7,
+      "unit": "pcs"
+    },
+    {
+      "id": "puff-pastry",
+      "qty": 275,
+      "unit": "g"
+    },
+    {
+      "id": "creme-fraiche",
+      "qty": 150,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "In an ovenproof pan melt {{qty:sugar}} sugar until amber, then stir in {{qty:butter}} butter. Peel, core and quarter {{qty:apples}} apples and pack them tightly, rounded side down, in the caramel. Cook for {{time:15}}.",
+        "de": "Lass in einer ofenfesten Pfanne {{qty:sugar}} Zucker hellbraun karamellisieren und rühre {{qty:butter}} Butter ein. Schäle, entkerne und viertle {{qty:apples}} Äpfel und lege sie mit der runden Seite nach unten dicht in das Karamell. {{time:15}} garen.",
+        "es": "En una sartén apta para horno carameliza {{qty:sugar}} de azúcar hasta que esté dorado y añade {{qty:butter}} de mantequilla. Pela, descorazona y cuartea {{qty:apples}} manzanas y colócalas apretadas con la parte redonda hacia abajo. Cocina {{time:15}}.",
+        "fr": "Dans une poêle allant au four, faites cuire {{qty:sugar}} de sucre jusqu’au caramel blond, puis ajoutez {{qty:butter}} de beurre. Épluchez, évidez et coupez en quartiers {{qty:apples}} pommes et serrez-les côté bombé vers le bas dans le caramel. Faites cuire {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Cover with {{qty:puff-pastry}} pastry, tucking in the edges, and bake at {{temp:200}} for {{time:30}}. Let stand 5 minutes, then turn out onto a plate. Serve with {{qty:creme-fraiche}} crème fraîche if you like.",
+        "de": "Lege {{qty:puff-pastry}} Blätterteig darüber, schlage die Ränder ein und backe die Tarte bei {{temp:200}} {{time:30}}. 5 Minuten stehen lassen und auf einen Teller stürzen. Nach Belieben mit {{qty:creme-fraiche}} Crème fraîche servieren.",
+        "es": "Cubre con {{qty:puff-pastry}} de hojaldre, remete los bordes y hornea a {{temp:200}} {{time:30}}. Deja reposar 5 minutos y desmolda sobre un plato. Sirve con {{qty:creme-fraiche}} de crème fraîche si quieres.",
+        "fr": "Couvrez de {{qty:puff-pastry}} de pâte feuilletée en rentrant les bords et enfournez à {{temp:200}} {{time:30}}. Laissez reposer 5 minutes puis retournez sur un plat. Servez avec {{qty:creme-fraiche}} de crème fraîche si vous le souhaitez."
+      },
+      "timerMin": 30,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,120 @@
+{
+  "id": "chicken-and-leek-pie",
+  "title": {
+    "en": "Chicken and leek pie",
+    "de": "Hähnchen-Lauch-Pie",
+    "es": "Pastel de pollo y puerro",
+    "fr": "Tourte au poulet et aux poireaux"
+  },
+  "summary": {
+    "en": "Creamy chicken, leek and ham filling under golden puff pastry.",
+    "de": "Cremige Füllung aus Hähnchen, Lauch und Schinken unter goldenem Blätterteig.",
+    "es": "Relleno cremoso de pollo, puerro y jamón bajo hojaldre dorado.",
+    "fr": "Garniture crémeuse au poulet, poireaux et jambon sous une pâte feuilletée dorée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 70,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "puff-pastry",
+      "qty": 275,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-beans",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:chicken-thighs}} chicken into pieces and fry in {{qty:butter}} butter for {{time:8}}. Add {{qty:leek}} sliced leeks and cook for 5 minutes. Stir in {{qty:flour}} flour, then {{qty:milk}} milk and 200 ml water with {{qty:stock-cubes}} stock cube and simmer for {{time:10}}. Add {{qty:ham}} ham, {{qty:mustard}} mustard, {{qty:dried-herbs}} thyme and {{qty:salt}} salt.",
+        "de": "Schneide {{qty:chicken-thighs}} Hähnchen in Stücke und brate es in {{qty:butter}} Butter {{time:8}} an. Gib {{qty:leek}} Lauch in Ringen dazu und gare ihn 5 Minuten. Rühre {{qty:flour}} Mehl ein, gieße {{qty:milk}} Milch und 200 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an und lass alles {{time:10}} köcheln. Füge {{qty:ham}} Schinken, {{qty:mustard}} Senf, {{qty:dried-herbs}} Thymian und {{qty:salt}} Salz hinzu.",
+        "es": "Trocea {{qty:chicken-thighs}} de pollo y dóralo en {{qty:butter}} de mantequilla {{time:8}}. Añade {{qty:leek}} puerros en rodajas y cocina 5 minutos. Incorpora {{qty:flour}} de harina y luego {{qty:milk}} de leche y 200 ml de agua con {{qty:stock-cubes}} pastilla de caldo y cuece {{time:10}}. Añade {{qty:ham}} de jamón, {{qty:mustard}} de mostaza, {{qty:dried-herbs}} de tomillo y {{qty:salt}} de sal.",
+        "fr": "Coupez {{qty:chicken-thighs}} de poulet en morceaux et faites-les dorer dans {{qty:butter}} de beurre {{time:8}}. Ajoutez {{qty:leek}} poireaux émincés et cuisez 5 minutes. Ajoutez {{qty:flour}} de farine puis {{qty:milk}} de lait et 200 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et laissez cuire {{time:10}}. Ajoutez {{qty:ham}} de jambon, {{qty:mustard}} de moutarde, {{qty:dried-herbs}} de thym et {{qty:salt}} de sel."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Pour into a pie dish, cover with {{qty:puff-pastry}} pastry, brush with {{qty:eggs}} beaten egg and bake at {{temp:200}} for {{time:25}} until golden. Serve with {{qty:green-beans}} green beans.",
+        "de": "Fülle alles in eine Pastetenform, decke es mit {{qty:puff-pastry}} Blätterteig ab, bestreiche ihn mit {{qty:eggs}} verquirltem Ei und backe die Pie bei {{temp:200}} {{time:25}} goldbraun. Mit {{qty:green-beans}} grünen Bohnen servieren.",
+        "es": "Vierte en una fuente, cubre con {{qty:puff-pastry}} de hojaldre, pinta con {{qty:eggs}} huevo batido y hornea a {{temp:200}} {{time:25}} hasta dorar. Sirve con {{qty:green-beans}} de judías verdes.",
+        "fr": "Versez dans un plat à tourte, couvrez de {{qty:puff-pastry}} de pâte feuilletée, dorez avec {{qty:eggs}} œuf battu et enfournez à {{temp:200}} {{time:25}}. Servez avec {{qty:green-beans}} de haricots verts."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

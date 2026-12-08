@@ -1,0 +1,87 @@
+{
+  "id": "bannock",
+  "title": {
+    "en": "Bannock (pan-fried bread)",
+    "de": "Bannock (Pfannenbrot)",
+    "es": "Bannock (pan a la sartén)",
+    "fr": "Bannique (pain à la poêle)"
+  },
+  "summary": {
+    "en": "Simple quick bread cooked in a pan, part of First Nations and Métis cooking across Canada.",
+    "de": "Einfaches schnelles Pfannenbrot, Teil der Küche der First Nations und Métis in ganz Kanada.",
+    "es": "Pan rápido y sencillo hecho en sartén, presente en la cocina de las Primeras Naciones y los métis.",
+    "fr": "Pain rapide et simple cuit à la poêle, présent dans la cuisine des Premières Nations et des Métis."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 6,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "strawberry-jam",
+      "qty": 120,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:baking-powder}} baking powder and {{qty:salt}} salt, stir in {{qty:butter}} melted butter and {{qty:milk}} milk and knead briefly into a soft dough. Pat into a round about 2 cm thick.",
+        "de": "Vermische {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz, rühre {{qty:butter}} geschmolzene Butter und {{qty:milk}} Milch ein und knete alles kurz zu einem weichen Teig. Zu einem etwa 2 cm dicken Fladen formen.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal, incorpora {{qty:butter}} de mantequilla derretida y {{qty:milk}} de leche y amasa brevemente hasta obtener una masa blanda. Forma un disco de unos 2 cm.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:baking-powder}} de levure et {{qty:salt}} de sel, ajoutez {{qty:butter}} de beurre fondu et {{qty:milk}} de lait et pétrissez brièvement en une pâte souple. Abaissez en un disque d’environ 2 cm."
+      }
+    },
+    {
+      "text": {
+        "en": "Cook in {{qty:vegetable-oil}} oil in a heavy pan over medium-low heat for {{time:8}} per side until golden and cooked through. Cut into wedges and serve warm, with {{qty:strawberry-jam}} jam if you like.",
+        "de": "Backe den Fladen in {{qty:vegetable-oil}} Öl in einer schweren Pfanne bei mittlerer bis kleiner Hitze {{time:8}} pro Seite goldbraun und durch. In Stücke schneiden und warm servieren, nach Belieben mit {{qty:strawberry-jam}} Marmelade.",
+        "es": "Cocina en {{qty:vegetable-oil}} de aceite en una sartén gruesa a fuego medio-bajo {{time:8}} por lado hasta que esté dorado y hecho. Corta en porciones y sirve templado, con {{qty:strawberry-jam}} de mermelada si quieres.",
+        "fr": "Faites cuire dans {{qty:vegetable-oil}} d’huile dans une poêle épaisse à feu moyen-doux {{time:8}} par face. Coupez en parts et servez tiède, avec {{qty:strawberry-jam}} de confiture si vous le souhaitez."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,101 @@
+{
+  "id": "poulet-a-la-moutarde",
+  "title": {
+    "en": "Chicken in mustard cream sauce",
+    "de": "Hähnchen in Senf-Sahne-Soße",
+    "es": "Pollo en salsa de mostaza",
+    "fr": "Poulet à la moutarde"
+  },
+  "summary": {
+    "en": "Chicken thighs in a Dijon mustard and crème fraîche sauce, ready in half an hour.",
+    "de": "Hähnchenschenkel in Dijonsenf-Crème-fraîche-Soße, in einer halben Stunde fertig.",
+    "es": "Contramuslos de pollo en salsa de mostaza de Dijon y crème fraîche, listos en media hora.",
+    "fr": "Hauts de cuisse de poulet sauce moutarde de Dijon et crème fraîche, prêts en 30 minutes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-wine",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "mustard",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "creme-fraiche",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:rice}} rice. Season {{qty:chicken-thighs}} chicken thighs with {{qty:salt}} salt and brown in {{qty:butter}} butter for {{time:8}}. Add {{qty:onion}} chopped onion for the last 3 minutes.",
+        "de": "Koche {{qty:rice}} Reis. Salze {{qty:chicken-thighs}} Hähnchenschenkel mit {{qty:salt}} Salz und brate sie in {{qty:butter}} Butter {{time:8}} an. Gib {{qty:onion}} gewürfelte Zwiebel für die letzten 3 Minuten dazu.",
+        "es": "Cuece {{qty:rice}} de arroz. Sala {{qty:chicken-thighs}} de contramuslos con {{qty:salt}} de sal y dóralos en {{qty:butter}} de mantequilla {{time:8}}. Añade {{qty:onion}} cebolla picada los últimos 3 minutos.",
+        "fr": "Faites cuire {{qty:rice}} de riz. Salez {{qty:chicken-thighs}} de hauts de cuisse avec {{qty:salt}} de sel et dorez-les dans {{qty:butter}} de beurre {{time:8}}. Ajoutez {{qty:onion}} oignon haché pour les 3 dernières minutes."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:white-wine}} white wine and let it reduce, then stir in {{qty:mustard}} mustard, {{qty:creme-fraiche}} crème fraîche and {{qty:dried-herbs}} thyme. Cover and simmer for {{time:15}}. Sprinkle with {{qty:parsley}} parsley and serve with the rice.",
+        "de": "Lösche mit {{qty:white-wine}} Weißwein ab, lass ihn einkochen und rühre {{qty:mustard}} Senf, {{qty:creme-fraiche}} Crème fraîche und {{qty:dried-herbs}} Thymian ein. Zugedeckt {{time:15}} köcheln lassen. Mit {{qty:parsley}} Petersilie bestreuen und mit dem Reis servieren.",
+        "es": "Vierte {{qty:white-wine}} de vino blanco y deja reducir; añade {{qty:mustard}} de mostaza, {{qty:creme-fraiche}} de crème fraîche y {{qty:dried-herbs}} de tomillo. Tapa y cuece {{time:15}}. Espolvorea {{qty:parsley}} de perejil y sirve con el arroz.",
+        "fr": "Déglacez avec {{qty:white-wine}} de vin blanc et laissez réduire, puis incorporez {{qty:mustard}} de moutarde, {{qty:creme-fraiche}} de crème fraîche et {{qty:dried-herbs}} de thym. Couvrez et laissez mijoter {{time:15}}. Parsemez de {{qty:parsley}} de persil et servez avec le riz."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,102 @@
+{
+  "id": "pumpkin-pie",
+  "title": {
+    "en": "Pumpkin pie",
+    "de": "Kürbiskuchen (Pumpkin Pie)",
+    "es": "Tarta de calabaza (pumpkin pie)",
+    "fr": "Tarte à la citrouille (pumpkin pie)"
+  },
+  "summary": {
+    "en": "Thanksgiving classic: spiced pumpkin custard in a crisp pastry case.",
+    "de": "Thanksgiving-Klassiker: gewürzte Kürbiscreme in knusprigem Teigboden.",
+    "es": "Clásico de Acción de Gracias: crema de calabaza especiada en masa crujiente.",
+    "fr": "Classique de Thanksgiving: crème de potiron épicée dans une pâte croustillante."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 20,
+  "totalMin": 240,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "shortcrust-pastry",
+      "qty": 230,
+      "unit": "g"
+    },
+    {
+      "id": "pumpkin-puree",
+      "qty": 425,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ginger",
+      "qty": 5,
+      "unit": "g"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "cloves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Line a 23 cm pie dish with {{qty:shortcrust-pastry}} pastry and bake blind at {{temp:200}} for {{time:12}}.",
+        "de": "Lege eine Pieform (23 cm) mit {{qty:shortcrust-pastry}} Mürbeteig aus und backe sie bei {{temp:200}} {{time:12}} blind vor.",
+        "es": "Forra un molde de 23 cm con {{qty:shortcrust-pastry}} de masa quebrada y hornéala en blanco a {{temp:200}} {{time:12}}.",
+        "fr": "Foncez un moule de 23 cm avec {{qty:shortcrust-pastry}} de pâte brisée et faites-la cuire à blanc à {{temp:200}} {{time:12}}."
+      },
+      "timerMin": 12,
+      "tempC": 200
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:pumpkin-puree}} pumpkin purée, {{qty:brown-sugar}} brown sugar, {{qty:eggs}} eggs, {{qty:cream}} cream, {{qty:cinnamon}} cinnamon, {{qty:ginger}} grated ginger, {{qty:nutmeg}} nutmeg, {{qty:cloves}} ground cloves and {{qty:salt}} salt. Pour into the case and bake at 170 °C for about {{time:50}} until just set. Cool completely before slicing.",
+        "de": "Verrühre {{qty:pumpkin-puree}} Kürbispüree, {{qty:brown-sugar}} braunen Zucker, {{qty:eggs}} Eier, {{qty:cream}} Sahne, {{qty:cinnamon}} Zimt, {{qty:ginger}} geriebenen Ingwer, {{qty:nutmeg}} Muskat, {{qty:cloves}} gemahlene Nelken und {{qty:salt}} Salz. In den Boden gießen und bei 170 °C etwa {{time:50}} backen, bis die Füllung gerade gestockt ist. Vor dem Anschneiden vollständig abkühlen lassen.",
+        "es": "Bate {{qty:pumpkin-puree}} de puré de calabaza, {{qty:brown-sugar}} de azúcar moreno, {{qty:eggs}} huevos, {{qty:cream}} de nata, {{qty:cinnamon}} de canela, {{qty:ginger}} de jengibre rallado, {{qty:nutmeg}} de nuez moscada, {{qty:cloves}} clavos molidos y {{qty:salt}} de sal. Vierte en la base y hornea a 170 °C unos {{time:50}} hasta que cuaje. Deja enfriar del todo antes de cortar.",
+        "fr": "Fouettez {{qty:pumpkin-puree}} de purée de potiron, {{qty:brown-sugar}} de cassonade, {{qty:eggs}} œufs, {{qty:cream}} de crème, {{qty:cinnamon}} de cannelle, {{qty:ginger}} de gingembre râpé, {{qty:nutmeg}} de muscade, {{qty:cloves}} clous de girofle moulus et {{qty:salt}} de sel. Versez sur le fond et enfournez à 170 °C environ {{time:50}} jusqu’à ce que la crème soit juste prise. Laissez refroidir complètement avant de couper."
+      },
+      "timerMin": 50
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "salade-chevre-chaud",
+  "title": {
+    "en": "Warm goat’s cheese salad",
+    "de": "Salat mit warmem Ziegenkäse",
+    "es": "Ensalada de queso de cabra caliente",
+    "fr": "Salade de chèvre chaud"
+  },
+  "summary": {
+    "en": "Grilled goat’s cheese on toasted baguette over a dressed green salad with walnuts and honey.",
+    "de": "Überbackener Ziegenkäse auf Baguette mit grünem Salat, Walnüssen und Honig.",
+    "es": "Queso de cabra gratinado sobre pan tostado con ensalada verde, nueces y miel.",
+    "fr": "Chèvre gratiné sur toasts de baguette, salade verte, noix et miel."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "goat-cheese",
+      "qty": 180,
+      "unit": "g"
+    },
+    {
+      "id": "honey",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "walnuts",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:baguette}} baguette into 12 slices and top each with a round of {{qty:goat-cheese}} goat’s cheese. Bake at {{temp:220}} for {{time:7}} until the cheese softens and colours, then drizzle with {{qty:honey}} honey.",
+        "de": "Schneide {{qty:baguette}} Baguette in 12 Scheiben und belege jede mit einer Scheibe {{qty:goat-cheese}} Ziegenkäse. Bei {{temp:220}} {{time:7}} überbacken, bis der Käse weich und leicht gebräunt ist, dann mit {{qty:honey}} Honig beträufeln.",
+        "es": "Corta {{qty:baguette}} de baguette en 12 rebanadas y coloca encima un medallón de {{qty:goat-cheese}} de queso de cabra. Hornea a {{temp:220}} {{time:7}} hasta que se ablande y dore y riega con {{qty:honey}} de miel.",
+        "fr": "Coupez {{qty:baguette}} de baguette en 12 tranches et posez sur chacune une rondelle de {{qty:goat-cheese}} de chèvre. Enfournez à {{temp:220}} {{time:7}} jusqu’à ce que le fromage fonde et dore, puis arrosez de {{qty:honey}} de miel."
+      },
+      "timerMin": 7,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:olive-oil}} olive oil, {{qty:vinegar}} vinegar, {{qty:mustard}} mustard and {{qty:salt}} salt, toss with {{qty:lettuce}} salad leaves and {{qty:walnuts}} walnuts and top with the warm toasts.",
+        "de": "Verrühre {{qty:olive-oil}} Olivenöl, {{qty:vinegar}} Essig, {{qty:mustard}} Senf und {{qty:salt}} Salz, mische den Salat aus {{qty:lettuce}} Salatblättern und {{qty:walnuts}} Walnüssen damit und lege die warmen Toasts darauf.",
+        "es": "Bate {{qty:olive-oil}} de aceite de oliva, {{qty:vinegar}} de vinagre, {{qty:mustard}} de mostaza y {{qty:salt}} de sal, aliña {{qty:lettuce}} lechuga con {{qty:walnuts}} de nueces y coloca encima las tostadas calientes.",
+        "fr": "Fouettez {{qty:olive-oil}} d’huile d’olive, {{qty:vinegar}} de vinaigre, {{qty:mustard}} de moutarde et {{qty:salt}} de sel, assaisonnez {{qty:lettuce}} salade avec {{qty:walnuts}} de noix et posez les toasts chauds dessus."
+      }
+    }
+  ],
+  "version": 1
+}

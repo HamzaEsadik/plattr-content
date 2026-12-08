@@ -1,0 +1,82 @@
+{
+  "id": "creme-brulee",
+  "title": {
+    "en": "Crème brûlée",
+    "de": "Crème brûlée",
+    "es": "Crema quemada (crème brûlée)",
+    "fr": "Crème brûlée"
+  },
+  "summary": {
+    "en": "Silky vanilla custard under a crackling caramelised sugar crust.",
+    "de": "Seidige Vanillecreme unter einer knackigen Karamellkruste.",
+    "es": "Crema de vainilla sedosa bajo una costra crujiente de azúcar caramelizado.",
+    "fr": "Crème vanillée onctueuse sous une croûte de sucre caramélisé croquante."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 240,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "cream",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "milk",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 2,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Heat {{qty:cream}} cream and {{qty:milk}} milk until steaming. Whisk the yolks of {{qty:eggs}} eggs with 70 g of the {{qty:sugar}} sugar and {{qty:vanilla-extract}} vanilla, then whisk in the hot cream.",
+        "de": "Erhitze {{qty:cream}} Sahne und {{qty:milk}} Milch, bis sie dampfen. Verquirle die Eigelbe von {{qty:eggs}} Eiern mit 70 g von {{qty:sugar}} Zucker und {{qty:vanilla-extract}} Vanille und rühre die heiße Sahne unter.",
+        "es": "Calienta {{qty:cream}} de nata y {{qty:milk}} de leche hasta que humeen. Bate las yemas de {{qty:eggs}} huevos con 70 g de {{qty:sugar}} de azúcar y {{qty:vanilla-extract}} de vainilla e incorpora la nata caliente.",
+        "fr": "Chauffez {{qty:cream}} de crème et {{qty:milk}} de lait jusqu’à frémissement. Fouettez les jaunes de {{qty:eggs}} œufs avec 70 g de {{qty:sugar}} de sucre et {{qty:vanilla-extract}} de vanille, puis versez la crème chaude en fouettant."
+      }
+    },
+    {
+      "text": {
+        "en": "Pour into 6 ramekins set in a dish of hot water and bake at {{temp:150}} for {{time:40}} until just set with a slight wobble. Chill for at least {{time:180}}.",
+        "de": "Fülle die Creme in 6 Förmchen, stelle sie in eine Form mit heißem Wasser und gare sie bei {{temp:150}} {{time:40}}, bis sie gerade gestockt ist und leicht wackelt. Mindestens {{time:180}} kalt stellen.",
+        "es": "Reparte en 6 cazuelitas colocadas en una fuente con agua caliente y hornea a {{temp:150}} {{time:40}} hasta que cuaje pero tiemble ligeramente. Enfría al menos {{time:180}}.",
+        "fr": "Répartissez dans 6 ramequins posés dans un bain-marie et enfournez à {{temp:150}} {{time:40}} jusqu’à ce que la crème soit prise mais encore tremblotante. Réfrigérez au moins {{time:180}}."
+      },
+      "timerMin": 180,
+      "tempC": 150
+    },
+    {
+      "text": {
+        "en": "Just before serving sprinkle the remaining sugar over the tops and caramelise with a kitchen torch or under a very hot grill.",
+        "de": "Bestreue die Cremes kurz vor dem Servieren mit dem restlichen Zucker und karamellisiere ihn mit einem Gasbrenner oder unter dem sehr heißen Grill.",
+        "es": "Justo antes de servir espolvorea el resto del azúcar y caramelízalo con un soplete o bajo el grill muy caliente.",
+        "fr": "Juste avant de servir, saupoudrez du reste de sucre et caramélisez au chalumeau ou sous le gril très chaud."
+      }
+    }
+  ],
+  "version": 1
+}

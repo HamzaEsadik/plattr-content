@@ -1,0 +1,92 @@
+{
+  "id": "oeufs-cocotte",
+  "title": {
+    "en": "Oeufs cocotte with ham and cream",
+    "de": "Œufs cocotte mit Schinken und Sahne",
+    "es": "Huevos en cocotte con jamón y nata",
+    "fr": "Œufs cocotte au jambon et à la crème"
+  },
+  "summary": {
+    "en": "Eggs baked in little pots with cream, ham and chives, served with toast soldiers.",
+    "de": "Im Förmchen gebackene Eier mit Sahne, Schinken und Schnittlauch, dazu Toaststreifen.",
+    "es": "Huevos al horno en cazuelitas con nata, jamón y cebollino, con tiras de pan tostado.",
+    "fr": "Œufs cuits en ramequins avec crème, jambon et ciboulette, servis avec des mouillettes."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 10,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "sandwich-bread",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Butter 4 ramekins with {{qty:butter}} butter. Divide {{qty:ham}} chopped ham and half of the {{qty:cream}} cream between them, crack in {{qty:eggs}} eggs and top with the rest of the cream, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Fette 4 Förmchen mit {{qty:butter}} Butter ein. Verteile {{qty:ham}} gewürfelten Schinken und die Hälfte von {{qty:cream}} Sahne darin, schlage je eines von {{qty:eggs}} Eiern hinein und gib die restliche Sahne, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer darüber.",
+        "es": "Unta 4 cazuelitas con {{qty:butter}} de mantequilla. Reparte {{qty:ham}} de jamón picado y la mitad de {{qty:cream}} de nata, casca {{qty:eggs}} huevos y cubre con el resto de la nata, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Beurrez 4 ramequins avec {{qty:butter}} de beurre. Répartissez {{qty:ham}} de jambon haché et la moitié de {{qty:cream}} de crème, cassez {{qty:eggs}} œufs et couvrez du reste de crème, de {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Set the ramekins in a dish of hot water and bake at {{temp:180}} for {{time:12}} until the whites are set. Sprinkle with {{qty:chives}} chives and serve with {{qty:sandwich-bread}} slices of toast cut into strips.",
+        "de": "Stelle die Förmchen in eine Form mit heißem Wasser und backe sie bei {{temp:180}} {{time:12}}, bis das Eiweiß gestockt ist. Mit {{qty:chives}} Schnittlauch bestreuen und mit {{qty:sandwich-bread}} Scheiben Toast in Streifen servieren.",
+        "es": "Coloca las cazuelitas en una fuente con agua caliente y hornea a {{temp:180}} {{time:12}} hasta que cuaje la clara. Espolvorea {{qty:chives}} de cebollino y sirve con {{qty:sandwich-bread}} rebanadas de pan tostado en tiras.",
+        "fr": "Placez les ramequins dans un plat d’eau chaude et enfournez à {{temp:180}} {{time:12}} jusqu’à ce que les blancs soient pris. Parsemez de {{qty:chives}} de ciboulette et servez avec {{qty:sandwich-bread}} tranches de pain grillé en mouillettes."
+      },
+      "timerMin": 12,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

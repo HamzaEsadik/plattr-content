@@ -1,0 +1,111 @@
+{
+  "id": "quarkkeulchen",
+  "title": {
+    "en": "Saxon quark and potato pancakes",
+    "de": "Quarkkeulchen",
+    "es": "Tortitas sajonas de quark y patata",
+    "fr": "Galettes saxonnes au quark et pommes de terre"
+  },
+  "summary": {
+    "en": "Soft little pancakes of potato and quark with raisins, served with apple sauce.",
+    "de": "Kleine weiche Küchlein aus Kartoffeln und Quark mit Rosinen, dazu Apfelmus.",
+    "es": "Tortitas suaves de patata y quark con pasas, servidas con compota de manzana.",
+    "fr": "Petites galettes moelleuses de pommes de terre et quark aux raisins, avec compote."
+  },
+  "slots": [
+    "snack",
+    "breakfast",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "quark",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "raisins",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "apple-sauce",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}}, peel and press or mash them while hot. Let cool.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}}, pelle sie und drücke sie heiß durch die Presse. Abkühlen lassen.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}}, pélalas y aplástalas en caliente. Deja enfriar.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}}, épluchez-les et écrasez-les chaudes. Laissez refroidir."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Knead the potato with {{qty:quark}} quark, {{qty:eggs}} egg, {{qty:flour}} flour, 2 tbsp of the {{qty:sugar}} sugar, {{qty:raisins}} raisins and {{qty:salt}} salt. Shape 12 small flat cakes.",
+        "de": "Verknete die Kartoffeln mit {{qty:quark}} Quark, {{qty:eggs}} Ei, {{qty:flour}} Mehl, 2 EL von {{qty:sugar}} Zucker, {{qty:raisins}} Rosinen und {{qty:salt}} Salz. Forme 12 kleine flache Küchlein.",
+        "es": "Amasa la patata con {{qty:quark}} de quark, {{qty:eggs}} huevo, {{qty:flour}} de harina, 2 cucharadas de {{qty:sugar}} de azúcar, {{qty:raisins}} de pasas y {{qty:salt}} de sal. Forma 12 tortitas planas.",
+        "fr": "Pétrissez la purée avec {{qty:quark}} de quark, {{qty:eggs}} œuf, {{qty:flour}} de farine, 2 c. à soupe de {{qty:sugar}} de sucre, {{qty:raisins}} de raisins secs et {{qty:salt}} de sel. Formez 12 petites galettes."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry in {{qty:vegetable-oil}} oil for {{time:4}} per side until golden. Dust with the remaining sugar mixed with {{qty:cinnamon}} cinnamon and serve with {{qty:apple-sauce}} apple sauce.",
+        "de": "Brate sie in {{qty:vegetable-oil}} Öl {{time:4}} pro Seite goldbraun. Mit dem restlichen Zucker und {{qty:cinnamon}} Zimt bestreuen und mit {{qty:apple-sauce}} Apfelmus servieren.",
+        "es": "Fríelas en {{qty:vegetable-oil}} de aceite {{time:4}} por lado hasta dorarlas. Espolvorea el resto del azúcar mezclado con {{qty:cinnamon}} de canela y sirve con {{qty:apple-sauce}} de compota.",
+        "fr": "Faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:4}} par face. Saupoudrez du reste du sucre mélangé à {{qty:cinnamon}} de cannelle et servez avec {{qty:apple-sauce}} de compote."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

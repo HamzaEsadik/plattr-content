@@ -1,0 +1,129 @@
+{
+  "id": "fish-pie",
+  "title": {
+    "en": "British fish pie",
+    "de": "Britischer Fischauflauf (Fish Pie)",
+    "es": "Pastel de pescado británico",
+    "fr": "Fish pie (gratin de poisson britannique)"
+  },
+  "summary": {
+    "en": "Cod, smoked haddock and prawns in a parsley sauce under cheesy mash.",
+    "de": "Kabeljau, Räucherschellfisch und Garnelen in Petersiliensoße unter Käse-Kartoffelpüree.",
+    "es": "Bacalao, eglefino ahumado y gambas en salsa de perejil bajo puré con queso.",
+    "fr": "Cabillaud, haddock fumé et crevettes en sauce persillée sous une purée au fromage."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 75,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 700,
+      "unit": "ml"
+    },
+    {
+      "id": "cod-fillets",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-haddock",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "prawns",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "cheddar",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with 30 g of the {{qty:butter}} butter, 100 ml of the {{qty:milk}} milk and {{qty:salt}} salt.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit 30 g von {{qty:butter}} Butter, 100 ml von {{qty:milk}} Milch und {{qty:salt}} Salz.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con 30 g de {{qty:butter}} de mantequilla, 100 ml de {{qty:milk}} de leche y {{qty:salt}} de sal.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec 30 g de {{qty:butter}} de beurre, 100 ml de {{qty:milk}} de lait et {{qty:salt}} de sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Poach {{qty:cod-fillets}} cod and {{qty:smoked-haddock}} haddock in the rest of the milk with {{qty:bay-leaves}} bay leaf for {{time:5}}. Lift out, flake into a dish with {{qty:prawns}} prawns and keep the milk. Melt the remaining butter, stir in {{qty:flour}} flour, whisk in the milk and cook for 3 minutes. Add {{qty:parsley}} parsley and {{qty:lemon}} lemon juice and pour over the fish.",
+        "de": "Gare {{qty:cod-fillets}} Kabeljau und {{qty:smoked-haddock}} Schellfisch in der restlichen Milch mit {{qty:bay-leaves}} Lorbeerblatt {{time:5}}. Herausnehmen, mit {{qty:prawns}} Garnelen in eine Form zupfen und die Milch aufheben. Schmelze die restliche Butter, rühre {{qty:flour}} Mehl ein, schlage die Milch unter und koche alles 3 Minuten. Mit {{qty:parsley}} Petersilie und {{qty:lemon}} Zitronensaft würzen und über den Fisch gießen.",
+        "es": "Cuece {{qty:cod-fillets}} de bacalao y {{qty:smoked-haddock}} de eglefino en el resto de la leche con {{qty:bay-leaves}} hoja de laurel {{time:5}}. Sácalos, desmígalos en una fuente con {{qty:prawns}} de gambas y reserva la leche. Derrite el resto de la mantequilla, añade {{qty:flour}} de harina, incorpora la leche batiendo y cuece 3 minutos. Añade {{qty:parsley}} de perejil y el zumo de {{qty:lemon}} limón y vierte sobre el pescado.",
+        "fr": "Pochez {{qty:cod-fillets}} de cabillaud et {{qty:smoked-haddock}} de haddock dans le reste du lait avec {{qty:bay-leaves}} feuille de laurier {{time:5}}. Effeuillez-les dans un plat avec {{qty:prawns}} de crevettes et gardez le lait. Faites fondre le reste du beurre, ajoutez {{qty:flour}} de farine, versez le lait en fouettant et cuisez 3 minutes. Ajoutez {{qty:parsley}} de persil et le jus de {{qty:lemon}} citron et versez sur le poisson."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Top with the mash, sprinkle with {{qty:cheddar}} cheddar and bake at {{temp:200}} for {{time:30}} until golden. Serve with {{qty:frozen-peas}} peas.",
+        "de": "Verteile das Püree darauf, bestreue es mit {{qty:cheddar}} Cheddar und backe alles bei {{temp:200}} {{time:30}} goldbraun. Mit {{qty:frozen-peas}} Erbsen servieren.",
+        "es": "Cubre con el puré, espolvorea {{qty:cheddar}} de cheddar y hornea a {{temp:200}} {{time:30}} hasta dorar. Sirve con {{qty:frozen-peas}} de guisantes.",
+        "fr": "Couvrez de purée, parsemez de {{qty:cheddar}} de cheddar et enfournez à {{temp:200}} {{time:30}}. Servez avec {{qty:frozen-peas}} de petits pois."
+      },
+      "timerMin": 30,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

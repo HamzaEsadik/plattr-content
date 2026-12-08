@@ -1,0 +1,99 @@
+{
+  "id": "pipirrana",
+  "title": {
+    "en": "Pipirrana (Andalusian chopped salad)",
+    "de": "Pipirrana (andalusischer Gemüsesalat)",
+    "es": "Pipirrana jiennense",
+    "fr": "Pipirrana (salade andalouse)"
+  },
+  "summary": {
+    "en": "Finely diced tomato, pepper, cucumber and onion with tuna and egg in olive oil.",
+    "de": "Fein gewürfelte Tomaten, Paprika, Gurke und Zwiebel mit Thunfisch und Ei in Olivenöl.",
+    "es": "Tomate, pimiento, pepino y cebolla picados finos con atún y huevo, aliñados con aceite.",
+    "fr": "Tomate, poivron, concombre et oignon en petits dés avec thon et œuf à l’huile d’olive."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tuna",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "baguette",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:10}}, cool and chop. Finely dice {{qty:tomatoes}} tomatoes, {{qty:green-pepper}} green pepper, {{qty:cucumber}} cucumber and {{qty:onion}} onion.",
+        "de": "Koche {{qty:eggs}} Eier {{time:10}}, schrecke sie ab und hacke sie. Würfle {{qty:tomatoes}} Tomaten, {{qty:green-pepper}} grüne Paprika, {{qty:cucumber}} Gurke und {{qty:onion}} Zwiebel fein.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:10}}, enfríalos y pícalos. Pica fino {{qty:tomatoes}} de tomates, {{qty:green-pepper}} pimiento verde, {{qty:cucumber}} pepino y {{qty:onion}} cebolla.",
+        "fr": "Faites durcir {{qty:eggs}} œufs {{time:10}}, refroidissez et hachez. Coupez finement {{qty:tomatoes}} de tomates, {{qty:green-pepper}} poivron vert, {{qty:cucumber}} concombre et {{qty:onion}} oignon."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:tuna}} tuna and the eggs, dress with {{qty:olive-oil}} olive oil, {{qty:vinegar}} vinegar and {{qty:salt}} salt and serve cold with {{qty:baguette}} bread for dipping.",
+        "de": "Vermische alles mit {{qty:tuna}} Thunfisch und den Eiern, mache es mit {{qty:olive-oil}} Olivenöl, {{qty:vinegar}} Essig und {{qty:salt}} Salz an und serviere es kalt mit {{qty:baguette}} Brot zum Tunken.",
+        "es": "Mezcla con {{qty:tuna}} de atún y el huevo, aliña con {{qty:olive-oil}} de aceite de oliva, {{qty:vinegar}} de vinagre y {{qty:salt}} de sal y sirve frío con {{qty:baguette}} de pan para mojar.",
+        "fr": "Mélangez avec {{qty:tuna}} de thon et les œufs, assaisonnez avec {{qty:olive-oil}} d’huile d’olive, {{qty:vinegar}} de vinaigre et {{qty:salt}} de sel et servez frais avec {{qty:baguette}} de pain."
+      }
+    }
+  ],
+  "version": 1
+}

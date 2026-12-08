@@ -1,0 +1,98 @@
+{
+  "id": "cornbread",
+  "title": {
+    "en": "Skillet cornbread",
+    "de": "Maisbrot aus der Pfanne (Cornbread)",
+    "es": "Pan de maíz (cornbread)",
+    "fr": "Pain de maïs à la poêle (cornbread)"
+  },
+  "summary": {
+    "en": "Golden, slightly sweet Southern cornbread baked in a hot pan – great with chili or soup.",
+    "de": "Goldenes, leicht süßes Maisbrot aus den Südstaaten – passt zu Chili oder Suppe.",
+    "es": "Pan de maíz sureño dorado y ligeramente dulce, ideal con chili o sopa.",
+    "fr": "Pain de maïs doré et légèrement sucré du Sud, parfait avec un chili ou une soupe."
+  },
+  "slots": [
+    "snack",
+    "breakfast"
+  ],
+  "servings": 8,
+  "activeMin": 10,
+  "totalMin": 35,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "polenta",
+      "qty": 180,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "id": "buttermilk",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "honey",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Put an ovenproof pan or tin with 20 g of the {{qty:butter}} butter in the oven at {{temp:220}}. Mix {{qty:polenta}} cornmeal, {{qty:flour}} flour, {{qty:sugar}} sugar, {{qty:baking-powder}} baking powder and {{qty:salt}} salt. Whisk in {{qty:buttermilk}} buttermilk, {{qty:eggs}} eggs and the rest of the butter, melted.",
+        "de": "Stelle eine ofenfeste Pfanne oder Form mit 20 g von {{qty:butter}} Butter bei {{temp:220}} in den Ofen. Vermische {{qty:polenta}} Maisgrieß, {{qty:flour}} Mehl, {{qty:sugar}} Zucker, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz. Rühre {{qty:buttermilk}} Buttermilch, {{qty:eggs}} Eier und die restliche geschmolzene Butter ein.",
+        "es": "Mete en el horno a {{temp:220}} una sartén o molde apto con 20 g de {{qty:butter}} de mantequilla. Mezcla {{qty:polenta}} de harina de maíz, {{qty:flour}} de harina, {{qty:sugar}} de azúcar, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal. Incorpora {{qty:buttermilk}} de buttermilk, {{qty:eggs}} huevos y el resto de la mantequilla derretida.",
+        "fr": "Mettez une poêle ou un moule allant au four avec 20 g de {{qty:butter}} de beurre dans le four à {{temp:220}}. Mélangez {{qty:polenta}} de semoule de maïs, {{qty:flour}} de farine, {{qty:sugar}} de sucre, {{qty:baking-powder}} de levure et {{qty:salt}} de sel. Ajoutez {{qty:buttermilk}} de babeurre, {{qty:eggs}} œufs et le reste du beurre fondu."
+      },
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Pour the batter into the sizzling pan and bake for {{time:20}} until golden and a skewer comes out clean. Brush with {{qty:honey}} honey and serve warm.",
+        "de": "Gieße den Teig in die heiße Pfanne und backe ihn {{time:20}}, bis er goldbraun ist und ein Holzstäbchen sauber herauskommt. Mit {{qty:honey}} Honig bestreichen und warm servieren.",
+        "es": "Vierte la masa en la sartén caliente y hornea {{time:20}} hasta que se dore y un palillo salga limpio. Pinta con {{qty:honey}} de miel y sirve templado.",
+        "fr": "Versez la pâte dans la poêle brûlante et enfournez {{time:20}} jusqu’à ce qu’elle soit dorée et qu’une pique en ressorte sèche. Badigeonnez de {{qty:honey}} de miel et servez tiède."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

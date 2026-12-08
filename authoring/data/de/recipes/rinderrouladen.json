@@ -1,0 +1,138 @@
+{
+  "id": "rinderrouladen",
+  "title": {
+    "en": "Beef roulades",
+    "de": "Rinderrouladen",
+    "es": "Rollitos de ternera alemanes (Rouladen)",
+    "fr": "Paupiettes de bœuf à l’allemande (Rouladen)"
+  },
+  "summary": {
+    "en": "Thin beef rolled around mustard, bacon, onion and gherkin, braised in a rich gravy.",
+    "de": "Dünnes Rindfleisch mit Senf, Speck, Zwiebel und Gewürzgurke gerollt und in kräftiger Soße geschmort.",
+    "es": "Ternera fina enrollada con mostaza, beicon, cebolla y pepinillo, guisada en una salsa intensa.",
+    "fr": "Bœuf fin roulé avec moutarde, lard, oignon et cornichon, braisé dans une sauce corsée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 120,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-topside",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "red-wine",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Lay out {{qty:beef-topside}} beef slices, season with {{qty:salt}} salt and {{qty:black-pepper}} pepper and spread with {{qty:mustard}} mustard. Top each with {{qty:bacon}} bacon, 1 onion in strips and {{qty:gherkins}} gherkins cut in strips. Roll up tightly and close with toothpicks or string.",
+        "de": "Lege {{qty:beef-topside}} Rouladenfleisch aus, würze mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und bestreiche es mit {{qty:mustard}} Senf. Belege jede Scheibe mit {{qty:bacon}} Speck, 1 Zwiebel in Streifen und {{qty:gherkins}} Gewürzgurken in Streifen. Rolle sie fest auf und stecke sie mit Zahnstochern oder Küchengarn fest.",
+        "es": "Extiende {{qty:beef-topside}} de ternera, salpimienta con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y unta con {{qty:mustard}} de mostaza. Cubre con {{qty:bacon}} de beicon, 1 cebolla en tiras y {{qty:gherkins}} pepinillos en tiras. Enrolla bien y sujeta con palillos o hilo.",
+        "fr": "Étalez {{qty:beef-topside}} de bœuf, salez avec {{qty:salt}} de sel, poivrez avec {{qty:black-pepper}} de poivre et tartinez de {{qty:mustard}} de moutarde. Garnissez de {{qty:bacon}} de lard, 1 oignon en lanières et {{qty:gherkins}} cornichons en lanières. Roulez serré et fermez avec des cure-dents ou de la ficelle."
+      }
+    },
+    {
+      "text": {
+        "en": "Brown the rolls on all sides in {{qty:vegetable-oil}} oil for {{time:8}}. Add the remaining {{qty:onion}} onions, chopped, and {{qty:tomato-paste}} tomato purée and fry briefly.",
+        "de": "Brate die Rouladen in {{qty:vegetable-oil}} Öl rundherum {{time:8}} scharf an. Gib die übrigen {{qty:onion}} Zwiebeln gewürfelt und {{qty:tomato-paste}} Tomatenmark dazu und röste kurz mit.",
+        "es": "Dora los rollos por todos lados en {{qty:vegetable-oil}} de aceite durante {{time:8}}. Añade el resto de las {{qty:onion}} cebollas picadas y {{qty:tomato-paste}} de concentrado de tomate y sofríe un momento.",
+        "fr": "Faites dorer les paupiettes de tous côtés dans {{qty:vegetable-oil}} d’huile pendant {{time:8}}. Ajoutez le reste des {{qty:onion}} oignons hachés et {{qty:tomato-paste}} de concentré de tomate et faites revenir brièvement."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Deglaze with {{qty:red-wine}} red wine, add 400 ml water, {{qty:stock-cubes}} stock cube and {{qty:bay-leaves}} bay leaves. Cover and braise gently for {{time:90}}. Meanwhile boil {{qty:potatoes}} potatoes.",
+        "de": "Lösche mit {{qty:red-wine}} Rotwein ab, gieße 400 ml Wasser an und gib {{qty:stock-cubes}} Brühwürfel und {{qty:bay-leaves}} Lorbeerblätter dazu. Schmore alles zugedeckt bei kleiner Hitze {{time:90}}. Koche währenddessen {{qty:potatoes}} Kartoffeln.",
+        "es": "Desglasa con {{qty:red-wine}} de vino tinto, añade 400 ml de agua, {{qty:stock-cubes}} pastilla de caldo y {{qty:bay-leaves}} hojas de laurel. Tapa y guisa a fuego suave {{time:90}}. Mientras, cuece {{qty:potatoes}} de patatas.",
+        "fr": "Déglacez avec {{qty:red-wine}} de vin rouge, ajoutez 400 ml d’eau, {{qty:stock-cubes}} cube de bouillon et {{qty:bay-leaves}} feuilles de laurier. Couvrez et laissez braiser doucement {{time:90}}. Pendant ce temps, faites cuire {{qty:potatoes}} de pommes de terre."
+      },
+      "timerMin": 90
+    },
+    {
+      "text": {
+        "en": "Lift out the rolls, strain or blend the sauce and thicken it with {{qty:cornflour}} cornflour mixed with a little cold water. Serve the roulades with the gravy and potatoes.",
+        "de": "Nimm die Rouladen heraus, passiere oder püriere die Soße und binde sie mit {{qty:cornflour}} Speisestärke, die du mit etwas kaltem Wasser angerührt hast. Serviere die Rouladen mit Soße und Kartoffeln.",
+        "es": "Saca los rollos, cuela o tritura la salsa y espésala con {{qty:cornflour}} de maicena disuelta en un poco de agua fría. Sirve los rollos con la salsa y las patatas.",
+        "fr": "Retirez les paupiettes, passez ou mixez la sauce et liez-la avec {{qty:cornflour}} de fécule délayée dans un peu d’eau froide. Servez avec la sauce et les pommes de terre."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,107 @@
+{
+  "id": "himmel-und-erde",
+  "title": {
+    "en": "Heaven and earth with black pudding",
+    "de": "Himmel und Erde mit Blutwurst",
+    "es": "«Cielo y tierra» con morcilla",
+    "fr": "«Ciel et terre» au boudin noir"
+  },
+  "summary": {
+    "en": "Rhineland mash of potatoes and apples, topped with fried black pudding and onions.",
+    "de": "Rheinisches Püree aus Kartoffeln und Äpfeln mit gebratener Blutwurst und Zwiebeln.",
+    "es": "Puré renano de patata y manzana con morcilla frita y cebolla.",
+    "fr": "Purée rhénane de pommes de terre et pommes, avec boudin noir et oignons poêlés."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pudding",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} peeled potatoes in salted water for {{time:20}}. Meanwhile simmer {{qty:apples}} peeled, chopped apples with {{qty:sugar}} sugar and a splash of water for {{time:10}}.",
+        "de": "Koche {{qty:potatoes}} geschälte Kartoffeln {{time:20}} in Salzwasser. Dünste währenddessen {{qty:apples}} geschälte, gewürfelte Äpfel mit {{qty:sugar}} Zucker und etwas Wasser {{time:10}}.",
+        "es": "Cuece {{qty:potatoes}} de patatas peladas en agua con sal {{time:20}}. Mientras, cuece {{qty:apples}} manzanas peladas y troceadas con {{qty:sugar}} de azúcar y un poco de agua {{time:10}}.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre épluchées à l’eau salée {{time:20}}. Pendant ce temps, faites compoter {{qty:apples}} pommes épluchées en morceaux avec {{qty:sugar}} de sucre et un peu d’eau {{time:10}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Mash the potatoes with half of the {{qty:butter}} butter, {{qty:milk}} warm milk, {{qty:salt}} salt and {{qty:nutmeg}} nutmeg, then fold in the apples.",
+        "de": "Stampfe die Kartoffeln mit der Hälfte von {{qty:butter}} Butter, {{qty:milk}} warmer Milch, {{qty:salt}} Salz und {{qty:nutmeg}} Muskat und hebe die Äpfel unter.",
+        "es": "Aplasta las patatas con la mitad de {{qty:butter}} de mantequilla, {{qty:milk}} de leche caliente, {{qty:salt}} de sal y {{qty:nutmeg}} de nuez moscada e incorpora la manzana.",
+        "fr": "Écrasez les pommes de terre avec la moitié de {{qty:butter}} de beurre, {{qty:milk}} de lait chaud, {{qty:salt}} de sel et {{qty:nutmeg}} de muscade, puis incorporez la compote."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion rings in the rest of the butter until golden. Slice {{qty:black-pudding}} black pudding and fry it in {{qty:vegetable-oil}} oil for {{time:4}} per side. Serve on the mash with the onions.",
+        "de": "Brate {{qty:onion}} Zwiebelringe in der restlichen Butter goldbraun. Schneide {{qty:black-pudding}} Blutwurst in Scheiben und brate sie in {{qty:vegetable-oil}} Öl {{time:4}} pro Seite. Serviere sie mit den Zwiebeln auf dem Püree.",
+        "es": "Fríe {{qty:onion}} cebollas en aros en el resto de la mantequilla hasta dorarlas. Corta {{qty:black-pudding}} de morcilla en rodajas y fríela en {{qty:vegetable-oil}} de aceite {{time:4}} por lado. Sirve sobre el puré con la cebolla.",
+        "fr": "Faites dorer {{qty:onion}} oignons en rondelles dans le reste du beurre. Coupez {{qty:black-pudding}} de boudin en tranches et poêlez-les dans {{qty:vegetable-oil}} d’huile {{time:4}} par face. Servez sur la purée avec les oignons."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

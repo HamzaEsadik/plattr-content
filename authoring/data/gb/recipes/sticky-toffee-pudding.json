@@ -1,0 +1,94 @@
+{
+  "id": "sticky-toffee-pudding",
+  "title": {
+    "en": "Sticky toffee pudding",
+    "de": "Sticky Toffee Pudding",
+    "es": "Pudin de dátiles con toffee (sticky toffee pudding)",
+    "fr": "Sticky toffee pudding (gâteau aux dattes, sauce caramel)"
+  },
+  "summary": {
+    "en": "Moist date sponge drenched in a buttery toffee sauce.",
+    "de": "Saftiger Dattelkuchen mit buttriger Toffeesoße.",
+    "es": "Bizcocho jugoso de dátiles bañado en salsa toffee de mantequilla.",
+    "fr": "Gâteau moelleux aux dattes nappé d’une sauce caramel au beurre."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "dates",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 175,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 175,
+      "unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cream",
+      "qty": 300,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Pour 250 ml boiling water over {{qty:dates}} chopped dates and leave for {{time:10}}. Beat 75 g of the {{qty:butter}} butter with 150 g of the {{qty:brown-sugar}} sugar, add {{qty:eggs}} eggs and {{qty:vanilla-extract}} vanilla, then fold in {{qty:flour}} flour, {{qty:baking-powder}} baking powder and the dates with their liquid.",
+        "de": "Übergieße {{qty:dates}} gehackte Datteln mit 250 ml kochendem Wasser und lass sie {{time:10}} ziehen. Schlage 75 g von {{qty:butter}} Butter mit 150 g von {{qty:brown-sugar}} Zucker auf, rühre {{qty:eggs}} Eier und {{qty:vanilla-extract}} Vanille ein und hebe {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und die Datteln samt Flüssigkeit unter.",
+        "es": "Vierte 250 ml de agua hirviendo sobre {{qty:dates}} de dátiles picados y deja {{time:10}}. Bate 75 g de {{qty:butter}} de mantequilla con 150 g de {{qty:brown-sugar}} de azúcar, añade {{qty:eggs}} huevos y {{qty:vanilla-extract}} de vainilla e incorpora {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y los dátiles con su líquido.",
+        "fr": "Versez 250 ml d’eau bouillante sur {{qty:dates}} de dattes hachées et laissez {{time:10}}. Battez 75 g de {{qty:butter}} de beurre avec 150 g de {{qty:brown-sugar}} de cassonade, ajoutez {{qty:eggs}} œufs et {{qty:vanilla-extract}} de vanille, puis incorporez {{qty:flour}} de farine, {{qty:baking-powder}} de levure et les dattes avec leur liquide."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Bake in a buttered dish at {{temp:180}} for {{time:30}}. For the sauce simmer the remaining butter and sugar with {{qty:cream}} cream for 5 minutes until glossy. Pour half over the hot pudding and serve the rest alongside.",
+        "de": "Backe den Teig in einer gebutterten Form bei {{temp:180}} {{time:30}}. Lass für die Soße die restliche Butter und den restlichen Zucker mit {{qty:cream}} Sahne 5 Minuten köcheln, bis sie glänzt. Gieße die Hälfte über den heißen Pudding und reiche den Rest dazu.",
+        "es": "Hornea en una fuente engrasada a {{temp:180}} {{time:30}}. Para la salsa, cuece el resto de la mantequilla y del azúcar con {{qty:cream}} de nata 5 minutos hasta que brille. Vierte la mitad sobre el pudin caliente y sirve el resto aparte.",
+        "fr": "Enfournez dans un plat beurré à {{temp:180}} {{time:30}}. Pour la sauce, faites bouillonner le reste du beurre et de la cassonade avec {{qty:cream}} de crème 5 minutes. Versez la moitié sur le gâteau chaud et servez le reste à part."
+      },
+      "timerMin": 30,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,105 @@
+{
+  "id": "steak-au-poivre",
+  "title": {
+    "en": "Steak au poivre with fries",
+    "de": "Steak au poivre mit Pommes",
+    "es": "Filete a la pimienta con patatas fritas",
+    "fr": "Steak au poivre et frites"
+  },
+  "summary": {
+    "en": "Pepper-crusted steak with a creamy pan sauce – the French bistro classic.",
+    "de": "Steak mit Pfefferkruste und cremiger Pfannensoße – der französische Bistroklassiker.",
+    "es": "Filete con costra de pimienta y salsa cremosa, el clásico de bistró francés.",
+    "fr": "Steak en croûte de poivre et sauce crémeuse, le grand classique de bistrot."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "frozen-fries",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "rump-steak",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bake {{qty:frozen-fries}} fries at {{temp:220}} for {{time:25}}. Crush {{qty:black-pepper}} peppercorns coarsely and press onto both sides of {{qty:rump-steak}} steaks. Salt with {{qty:salt}} salt.",
+        "de": "Backe {{qty:frozen-fries}} Pommes bei {{temp:220}} {{time:25}}. Zerstoße {{qty:black-pepper}} Pfefferkörner grob und drücke sie auf beide Seiten von {{qty:rump-steak}} Steaks. Mit {{qty:salt}} Salz würzen.",
+        "es": "Hornea {{qty:frozen-fries}} de patatas a {{temp:220}} {{time:25}}. Machaca {{qty:black-pepper}} de pimienta en grano y presiónala sobre ambas caras de {{qty:rump-steak}} de filetes. Sala con {{qty:salt}} de sal.",
+        "fr": "Faites cuire {{qty:frozen-fries}} de frites à {{temp:220}} {{time:25}}. Concassez {{qty:black-pepper}} de poivre en grains et pressez-le sur les deux faces de {{qty:rump-steak}} de steaks. Salez avec {{qty:salt}} de sel."
+      },
+      "timerMin": 25,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Fry the steaks in {{qty:vegetable-oil}} oil and {{qty:butter}} butter for {{time:3}} per side for medium-rare. Rest them on a warm plate.",
+        "de": "Brate die Steaks in {{qty:vegetable-oil}} Öl und {{qty:butter}} Butter {{time:3}} pro Seite für medium-rare. Auf einem warmen Teller ruhen lassen.",
+        "es": "Fríe los filetes en {{qty:vegetable-oil}} de aceite y {{qty:butter}} de mantequilla {{time:3}} por lado para que queden al punto menos. Déjalos reposar en un plato caliente.",
+        "fr": "Saisissez les steaks dans {{qty:vegetable-oil}} d’huile et {{qty:butter}} de beurre {{time:3}} par face pour une cuisson saignante. Laissez reposer sur une assiette chaude."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Add 100 ml water with {{qty:stock-cubes}} stock cube to the pan, scrape up the juices, then add {{qty:cream}} cream and simmer for {{time:3}}. Spoon over the steaks and serve with fries and {{qty:lettuce}} salad.",
+        "de": "Gib 100 ml Wasser mit {{qty:stock-cubes}} Brühwürfel in die Pfanne, löse den Bratensatz, gib {{qty:cream}} Sahne dazu und lass die Soße {{time:3}} köcheln. Über die Steaks geben und mit Pommes und {{qty:lettuce}} Salat servieren.",
+        "es": "Añade 100 ml de agua con {{qty:stock-cubes}} pastilla de caldo a la sartén, rasca el fondo, añade {{qty:cream}} de nata y cuece {{time:3}}. Napa los filetes y sirve con las patatas y {{qty:lettuce}} lechuga.",
+        "fr": "Versez 100 ml d’eau avec {{qty:stock-cubes}} cube de bouillon dans la poêle, déglacez, ajoutez {{qty:cream}} de crème et laissez réduire {{time:3}}. Nappez les steaks et servez avec les frites et une salade de {{qty:lettuce}} laitue."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

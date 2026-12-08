@@ -1,0 +1,131 @@
+{
+  "id": "pichelsteiner",
+  "title": {
+    "en": "Pichelsteiner stew",
+    "de": "Pichelsteiner Eintopf",
+    "es": "Guiso Pichelsteiner",
+    "fr": "Potée de Pichelstein"
+  },
+  "summary": {
+    "en": "Bavarian one-pot of layered meats, potatoes and vegetables.",
+    "de": "Bayerischer Eintopf mit geschichtetem Fleisch, Kartoffeln und Gemüse.",
+    "es": "Guiso bávaro en una olla con capas de carne, patatas y verduras.",
+    "fr": "Potée bavaroise de viandes, pommes de terre et légumes en couches."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 100,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-strips",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "pork-shoulder",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "celeriac",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:beef-strips}} beef and {{qty:pork-shoulder}} pork into cubes and brown them in {{qty:vegetable-oil}} oil for {{time:8}}. Add {{qty:onion}} sliced onions and cook for 3 minutes.",
+        "de": "Schneide {{qty:beef-strips}} Rindfleisch und {{qty:pork-shoulder}} Schweinefleisch in Würfel und brate sie in {{qty:vegetable-oil}} Öl {{time:8}} an. Gib {{qty:onion}} Zwiebeln in Streifen dazu und brate sie 3 Minuten mit.",
+        "es": "Corta {{qty:beef-strips}} de ternera y {{qty:pork-shoulder}} de cerdo en dados y dóralos en {{qty:vegetable-oil}} de aceite {{time:8}}. Añade {{qty:onion}} cebollas en juliana y cocina 3 minutos.",
+        "fr": "Coupez {{qty:beef-strips}} de bœuf et {{qty:pork-shoulder}} de porc en cubes et faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:8}}. Ajoutez {{qty:onion}} oignons émincés et cuisez 3 minutes."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Layer {{qty:potatoes}} potatoes, {{qty:carrots}} carrots, {{qty:celeriac}} celeriac, {{qty:leek}} leek and {{qty:white-cabbage}} cabbage, all in chunks, over the meat, seasoning each layer with {{qty:salt}} salt, {{qty:black-pepper}} pepper and {{qty:dried-herbs}} marjoram.",
+        "de": "Schichte {{qty:potatoes}} Kartoffeln, {{qty:carrots}} Möhren, {{qty:celeriac}} Sellerie, {{qty:leek}} Lauch und {{qty:white-cabbage}} Weißkohl, alles in Stücken, auf das Fleisch und würze jede Schicht mit {{qty:salt}} Salz, {{qty:black-pepper}} Pfeffer und {{qty:dried-herbs}} Majoran.",
+        "es": "Coloca por capas sobre la carne {{qty:potatoes}} de patatas, {{qty:carrots}} zanahorias, {{qty:celeriac}} de apionabo, {{qty:leek}} puerro y {{qty:white-cabbage}} de col, todo troceado, sazonando cada capa con {{qty:salt}} de sal, {{qty:black-pepper}} de pimienta y {{qty:dried-herbs}} de mejorana.",
+        "fr": "Disposez en couches sur la viande {{qty:potatoes}} de pommes de terre, {{qty:carrots}} carottes, {{qty:celeriac}} de céleri-rave, {{qty:leek}} poireau et {{qty:white-cabbage}} de chou, en morceaux, en assaisonnant chaque couche avec {{qty:salt}} de sel, {{qty:black-pepper}} de poivre et {{qty:dried-herbs}} de marjolaine."
+      }
+    },
+    {
+      "text": {
+        "en": "Pour in 800 ml water with {{qty:stock-cubes}} stock cubes, cover tightly and simmer without stirring for {{time:75}}. Serve sprinkled with {{qty:parsley}} parsley.",
+        "de": "Gieße 800 ml Wasser mit {{qty:stock-cubes}} Brühwürfeln an, decke den Topf fest zu und lass alles ohne Umrühren {{time:75}} köcheln. Mit {{qty:parsley}} Petersilie bestreut servieren.",
+        "es": "Vierte 800 ml de agua con {{qty:stock-cubes}} pastillas de caldo, tapa bien y cuece sin remover {{time:75}}. Sirve con {{qty:parsley}} de perejil.",
+        "fr": "Versez 800 ml d’eau avec {{qty:stock-cubes}} cubes de bouillon, couvrez hermétiquement et laissez mijoter sans remuer {{time:75}}. Servez parsemé de {{qty:parsley}} de persil."
+      },
+      "timerMin": 75
+    }
+  ],
+  "version": 1
+}

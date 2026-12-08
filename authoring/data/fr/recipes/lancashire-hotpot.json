@@ -1,0 +1,118 @@
+{
+  "id": "lancashire-hotpot",
+  "title": {
+    "en": "Lancashire hotpot",
+    "de": "Lancashire Hotpot (Lammeintopf mit Kartoffeldach)",
+    "es": "Lancashire hotpot (guiso de cordero con patatas)",
+    "fr": "Lancashire hotpot (ragoût d’agneau sous pommes de terre)"
+  },
+  "summary": {
+    "en": "Lamb and onions slow-baked under overlapping crisp potato slices.",
+    "de": "Lamm und Zwiebeln langsam unter einer Haube aus knusprigen Kartoffelscheiben gebacken.",
+    "es": "Cordero y cebolla horneados lentamente bajo rodajas de patata crujientes.",
+    "fr": "Agneau et oignons cuits lentement sous des rondelles de pommes de terre croustillantes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 175,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "lamb-shoulder",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 400,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toss {{qty:lamb-shoulder}} lamb in chunks with {{qty:flour}} flour and {{qty:salt}} salt and brown in {{qty:vegetable-oil}} oil. Add {{qty:onion}} sliced onions and {{qty:carrots}} carrots and cook 5 minutes. Add {{qty:worcestershire-sauce}} Worcestershire sauce, 500 ml water with {{qty:stock-cubes}} stock cube, {{qty:bay-leaves}} bay leaves and {{qty:dried-herbs}} thyme and transfer to a casserole.",
+        "de": "Wende {{qty:lamb-shoulder}} Lammfleisch in Stücken in {{qty:flour}} Mehl und {{qty:salt}} Salz und brate es in {{qty:vegetable-oil}} Öl an. Gib {{qty:onion}} Zwiebeln in Streifen und {{qty:carrots}} Möhren dazu und brate alles 5 Minuten. Füge {{qty:worcestershire-sauce}} Worcestershiresauce, 500 ml Wasser mit {{qty:stock-cubes}} Brühwürfel, {{qty:bay-leaves}} Lorbeerblätter und {{qty:dried-herbs}} Thymian hinzu und fülle alles in einen Schmortopf.",
+        "es": "Reboza {{qty:lamb-shoulder}} de cordero en trozos con {{qty:flour}} de harina y {{qty:salt}} de sal y dóralo en {{qty:vegetable-oil}} de aceite. Añade {{qty:onion}} cebollas en juliana y {{qty:carrots}} zanahorias y cocina 5 minutos. Agrega {{qty:worcestershire-sauce}} de salsa Worcestershire, 500 ml de agua con {{qty:stock-cubes}} pastilla de caldo, {{qty:bay-leaves}} hojas de laurel y {{qty:dried-herbs}} de tomillo y pasa todo a una cazuela para horno.",
+        "fr": "Enrobez {{qty:lamb-shoulder}} d’agneau en morceaux de {{qty:flour}} de farine et {{qty:salt}} de sel et faites-les dorer dans {{qty:vegetable-oil}} d’huile. Ajoutez {{qty:onion}} oignons émincés et {{qty:carrots}} carottes et cuisez 5 minutes. Ajoutez {{qty:worcestershire-sauce}} de sauce Worcestershire, 500 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, {{qty:bay-leaves}} feuilles de laurier et {{qty:dried-herbs}} de thym et transférez dans une cocotte."
+      }
+    },
+    {
+      "text": {
+        "en": "Cover with {{qty:potatoes}} thinly sliced potatoes in overlapping layers, brush with melted {{qty:butter}} butter, cover and bake at {{temp:170}} for {{time:120}}. Uncover and bake 30 minutes more at 200 °C until the top is crisp. Serve with {{qty:white-cabbage}} buttered cabbage.",
+        "de": "Bedecke alles dachziegelartig mit {{qty:potatoes}} dünnen Kartoffelscheiben, bestreiche sie mit geschmolzener {{qty:butter}} Butter, decke den Topf zu und gare alles bei {{temp:170}} {{time:120}}. Deckel abnehmen und 30 Minuten bei 200 °C knusprig backen. Mit {{qty:white-cabbage}} Butterkohl servieren.",
+        "es": "Cubre con {{qty:potatoes}} de patatas en rodajas finas superpuestas, pinta con {{qty:butter}} de mantequilla derretida, tapa y hornea a {{temp:170}} {{time:120}}. Destapa y hornea 30 minutos más a 200 °C hasta que esté crujiente. Sirve con {{qty:white-cabbage}} de col salteada con mantequilla.",
+        "fr": "Couvrez de {{qty:potatoes}} de pommes de terre en fines rondelles qui se chevauchent, badigeonnez de {{qty:butter}} de beurre fondu, couvrez et enfournez à {{temp:170}} {{time:120}}. Découvrez et poursuivez 30 minutes à 200 °C jusqu’à ce que le dessus croustille. Servez avec {{qty:white-cabbage}} de chou au beurre."
+      },
+      "timerMin": 120,
+      "tempC": 170
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,90 @@
+{
+  "id": "salmorejo",
+  "title": {
+    "en": "Salmorejo (Cordoba cold tomato soup)",
+    "de": "Salmorejo (kalte Tomatencreme aus Córdoba)",
+    "es": "Salmorejo cordobés",
+    "fr": "Salmorejo (crème froide de tomate de Cordoue)"
+  },
+  "summary": {
+    "en": "Thick chilled tomato and bread cream topped with egg and ham.",
+    "de": "Dicke, kalte Creme aus Tomaten und Brot mit Ei und Schinken.",
+    "es": "Crema fría y espesa de tomate y pan con huevo y jamón.",
+    "fr": "Crème froide et épaisse de tomates et pain, garnie d’œuf et de jambon."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 75,
+  "equipment": [
+    "blender",
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "tomatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "baguette",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 60,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Blend {{qty:tomatoes}} ripe tomatoes until smooth. Add {{qty:baguette}} day-old bread in pieces, {{qty:garlic}} garlic, {{qty:vinegar}} vinegar and {{qty:salt}} salt, soak for 10 minutes, then blend again while pouring in {{qty:olive-oil}} olive oil until thick and creamy.",
+        "de": "Püriere {{qty:tomatoes}} reife Tomaten fein. Gib {{qty:baguette}} altbackenes Brot in Stücken, {{qty:garlic}} Knoblauch, {{qty:vinegar}} Essig und {{qty:salt}} Salz dazu, lass alles 10 Minuten einweichen und püriere es erneut, während du {{qty:olive-oil}} Olivenöl einlaufen lässt, bis es dick und cremig ist.",
+        "es": "Tritura {{qty:tomatoes}} de tomates maduros. Añade {{qty:baguette}} de pan del día anterior en trozos, {{qty:garlic}} ajo, {{qty:vinegar}} de vinagre y {{qty:salt}} de sal, deja reposar 10 minutos y vuelve a triturar añadiendo {{qty:olive-oil}} de aceite de oliva en hilo hasta que quede espeso y cremoso.",
+        "fr": "Mixez {{qty:tomatoes}} de tomates mûres. Ajoutez {{qty:baguette}} de pain rassis en morceaux, {{qty:garlic}} gousse d’ail, {{qty:vinegar}} de vinaigre et {{qty:salt}} de sel, laissez tremper 10 minutes puis mixez à nouveau en versant {{qty:olive-oil}} d’huile d’olive en filet jusqu’à obtenir une crème épaisse."
+      }
+    },
+    {
+      "text": {
+        "en": "Chill for at least {{time:60}}. Boil {{qty:eggs}} eggs for 10 minutes, chop them and serve on top with {{qty:serrano-ham}} chopped ham and a drizzle of oil.",
+        "de": "Mindestens {{time:60}} kalt stellen. Koche {{qty:eggs}} Eier 10 Minuten, hacke sie und serviere sie mit {{qty:serrano-ham}} gehacktem Schinken und einem Schuss Öl auf der Creme.",
+        "es": "Enfría al menos {{time:60}}. Cuece {{qty:eggs}} huevos 10 minutos, pícalos y sírvelos por encima con {{qty:serrano-ham}} de jamón picado y un chorrito de aceite.",
+        "fr": "Réfrigérez au moins {{time:60}}. Faites durcir {{qty:eggs}} œufs 10 minutes, hachez-les et servez-les sur la crème avec {{qty:serrano-ham}} de jambon haché et un filet d’huile."
+      },
+      "timerMin": 60
+    }
+  ],
+  "version": 1
+}

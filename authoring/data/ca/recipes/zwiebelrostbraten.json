@@ -1,0 +1,108 @@
+{
+  "id": "zwiebelrostbraten",
+  "title": {
+    "en": "Steak with crispy onions",
+    "de": "Zwiebelrostbraten",
+    "es": "Filete con cebolla crujiente (Zwiebelrostbraten)",
+    "fr": "Steak aux oignons croustillants (Zwiebelrostbraten)"
+  },
+  "summary": {
+    "en": "Swabian rump steak with gravy and a pile of crispy fried onions.",
+    "de": "Schwäbischer Rostbraten mit Bratensoße und knusprigen Röstzwiebeln.",
+    "es": "Filete suabo con salsa y un montón de cebolla frita crujiente.",
+    "fr": "Rumsteck souabe en sauce, couronné d’oignons frits croustillants."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 6,
+      "unit": "tbsp"
+    },
+    {
+      "id": "rump-steak",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "schupfnudeln",
+      "qty": 500,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:onion}} onions into thin rings, toss in 2 tbsp of the {{qty:flour}} flour and fry in 4 tbsp of the {{qty:vegetable-oil}} oil for {{time:8}} until crisp. Drain on paper.",
+        "de": "Schneide {{qty:onion}} Zwiebeln in dünne Ringe, wende sie in 2 EL von {{qty:flour}} Mehl und frittiere sie in 4 EL von {{qty:vegetable-oil}} Öl {{time:8}} knusprig. Auf Küchenpapier abtropfen lassen.",
+        "es": "Corta {{qty:onion}} cebollas en aros finos, rebózalos en 2 cucharadas de {{qty:flour}} de harina y fríelos en 4 cucharadas de {{qty:vegetable-oil}} de aceite {{time:8}} hasta que estén crujientes. Escúrrelos sobre papel.",
+        "fr": "Émincez {{qty:onion}} oignons en fines rondelles, farinez-les avec 2 c. à soupe de {{qty:flour}} de farine et faites-les frire dans 4 c. à soupe de {{qty:vegetable-oil}} d’huile {{time:8}}. Égouttez sur du papier."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Season {{qty:rump-steak}} steaks with {{qty:salt}} salt and {{qty:black-pepper}} pepper, brush with {{qty:mustard}} mustard and fry in the remaining oil for {{time:3}} per side. Keep warm. Fry {{qty:schupfnudeln}} potato noodles in {{qty:butter}} butter until golden.",
+        "de": "Würze {{qty:rump-steak}} Steaks mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer, bestreiche sie mit {{qty:mustard}} Senf und brate sie im restlichen Öl {{time:3}} pro Seite. Warm stellen. Brate {{qty:schupfnudeln}} Schupfnudeln in {{qty:butter}} Butter goldbraun.",
+        "es": "Salpimienta {{qty:rump-steak}} de filetes con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta, úntalos con {{qty:mustard}} de mostaza y fríelos en el resto del aceite {{time:3}} por lado. Resérvalos calientes. Dora {{qty:schupfnudeln}} de schupfnudeln en {{qty:butter}} de mantequilla.",
+        "fr": "Assaisonnez {{qty:rump-steak}} de steaks avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre, badigeonnez de {{qty:mustard}} de moutarde et saisissez dans le reste de l’huile {{time:3}} par face. Gardez au chaud. Faites dorer {{qty:schupfnudeln}} de schupfnudeln dans {{qty:butter}} de beurre."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Dust the pan with the rest of the flour, add 250 ml water with {{qty:stock-cubes}} stock cube and simmer for {{time:3}} to a gravy. Serve the steaks with gravy, crispy onions and the potato noodles.",
+        "de": "Bestäube die Pfanne mit dem restlichen Mehl, gieße 250 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an und koche alles {{time:3}} zu einer Soße. Serviere die Steaks mit Soße, Röstzwiebeln und Schupfnudeln.",
+        "es": "Espolvorea la sartén con el resto de la harina, añade 250 ml de agua con {{qty:stock-cubes}} pastilla de caldo y cuece {{time:3}} hasta obtener una salsa. Sirve los filetes con la salsa, la cebolla crujiente y los schupfnudeln.",
+        "fr": "Saupoudrez la poêle du reste de farine, versez 250 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et laissez réduire {{time:3}} en sauce. Servez les steaks avec la sauce, les oignons croustillants et les schupfnudeln."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

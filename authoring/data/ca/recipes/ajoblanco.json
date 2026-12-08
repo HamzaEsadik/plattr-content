@@ -1,0 +1,84 @@
+{
+  "id": "ajoblanco",
+  "title": {
+    "en": "Ajoblanco (chilled almond and garlic soup)",
+    "de": "Ajoblanco (kalte Mandel-Knoblauch-Suppe)",
+    "es": "Ajoblanco malagueño",
+    "fr": "Ajoblanco (soupe froide amandes-ail)"
+  },
+  "summary": {
+    "en": "Málaga’s white gazpacho of almonds, bread, garlic and olive oil, served with grapes.",
+    "de": "Weißer Gazpacho aus Málaga mit Mandeln, Brot, Knoblauch und Olivenöl, dazu Trauben.",
+    "es": "El gazpacho blanco de Málaga con almendra, pan, ajo y aceite, servido con uvas.",
+    "fr": "Le gaspacho blanc de Malaga aux amandes, pain, ail et huile d’olive, servi avec des raisins."
+  },
+  "slots": [
+    "lunch",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 75,
+  "equipment": [
+    "blender"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "almonds",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baguette",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "grapes",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:baguette}} bread in water and squeeze it out. Blend {{qty:almonds}} blanched almonds, the bread, {{qty:garlic}} garlic and {{qty:salt}} salt with 300 ml cold water until smooth, then add {{qty:olive-oil}} olive oil, {{qty:vinegar}} vinegar and another 500 ml cold water.",
+        "de": "Weiche {{qty:baguette}} Brot in Wasser ein und drücke es aus. Püriere {{qty:almonds}} blanchierte Mandeln, das Brot, {{qty:garlic}} Knoblauch und {{qty:salt}} Salz mit 300 ml kaltem Wasser fein und gib dann {{qty:olive-oil}} Olivenöl, {{qty:vinegar}} Essig und weitere 500 ml kaltes Wasser dazu.",
+        "es": "Remoja {{qty:baguette}} de pan en agua y escúrrelo. Tritura {{qty:almonds}} de almendras crudas peladas, el pan, {{qty:garlic}} ajo y {{qty:salt}} de sal con 300 ml de agua fría hasta que quede fino y añade {{qty:olive-oil}} de aceite de oliva, {{qty:vinegar}} de vinagre y otros 500 ml de agua fría.",
+        "fr": "Faites tremper {{qty:baguette}} de pain et essorez-le. Mixez {{qty:almonds}} d’amandes émondées, le pain, {{qty:garlic}} gousse d’ail et {{qty:salt}} de sel avec 300 ml d’eau froide, puis ajoutez {{qty:olive-oil}} d’huile d’olive, {{qty:vinegar}} de vinaigre et encore 500 ml d’eau froide."
+      }
+    },
+    {
+      "text": {
+        "en": "Chill for at least {{time:60}} and serve very cold with {{qty:grapes}} grapes floating on top.",
+        "de": "Mindestens {{time:60}} kalt stellen und eiskalt mit {{qty:grapes}} Trauben obenauf servieren.",
+        "es": "Enfría al menos {{time:60}} y sirve muy frío con {{qty:grapes}} de uvas por encima.",
+        "fr": "Réfrigérez au moins {{time:60}} et servez très frais avec {{qty:grapes}} de raisins en surface."
+      },
+      "timerMin": 60
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,102 @@
+{
+  "id": "pouding-chomeur",
+  "title": {
+    "en": "Pouding chômeur (maple pudding cake)",
+    "de": "Pouding chômeur (Ahornsirup-Kuchen)",
+    "es": "Pouding chômeur (bizcocho al sirope de arce)",
+    "fr": "Pouding chômeur"
+  },
+  "summary": {
+    "en": "Québec’s “poor man’s pudding”: simple cake baked in a pool of maple syrup sauce.",
+    "de": "Québecs „Arme-Leute-Pudding“: einfacher Kuchen in Ahornsirupsoße gebacken.",
+    "es": "El «pudin del desempleado» de Quebec: bizcocho sencillo horneado en salsa de sirope de arce.",
+    "fr": "Le pouding du chômeur: gâteau simple cuit dans une sauce au sirop d’érable."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 8,
+  "activeMin": 15,
+  "totalMin": 55,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "maple-syrup",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:maple-syrup}} maple syrup and {{qty:cream}} cream to the boil and pour into a baking dish.",
+        "de": "Bringe {{qty:maple-syrup}} Ahornsirup und {{qty:cream}} Sahne zum Kochen und gieße beides in eine Auflaufform.",
+        "es": "Lleva a ebullición {{qty:maple-syrup}} de sirope de arce y {{qty:cream}} de nata y viértelo en una fuente.",
+        "fr": "Portez à ébullition {{qty:maple-syrup}} de sirop d’érable et {{qty:cream}} de crème et versez dans un plat."
+      }
+    },
+    {
+      "text": {
+        "en": "Beat {{qty:butter}} soft butter with {{qty:sugar}} sugar, add {{qty:eggs}} egg and {{qty:vanilla-extract}} vanilla, then stir in {{qty:flour}} flour, {{qty:baking-powder}} baking powder, {{qty:salt}} salt and {{qty:milk}} milk. Drop spoonfuls of batter into the hot syrup and bake at {{temp:180}} for {{time:35}} until golden. Serve warm.",
+        "de": "Schlage {{qty:butter}} weiche Butter mit {{qty:sugar}} Zucker auf, rühre {{qty:eggs}} Ei und {{qty:vanilla-extract}} Vanille ein und dann {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, {{qty:salt}} Salz und {{qty:milk}} Milch. Setze Teighäufchen in den heißen Sirup und backe alles bei {{temp:180}} {{time:35}} goldbraun. Warm servieren.",
+        "es": "Bate {{qty:butter}} de mantequilla blanda con {{qty:sugar}} de azúcar, añade {{qty:eggs}} huevo y {{qty:vanilla-extract}} de vainilla e incorpora {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, {{qty:salt}} de sal y {{qty:milk}} de leche. Deja caer cucharadas de masa en el almíbar caliente y hornea a {{temp:180}} {{time:35}} hasta dorar. Sirve templado.",
+        "fr": "Battez {{qty:butter}} de beurre mou avec {{qty:sugar}} de sucre, ajoutez {{qty:eggs}} œuf et {{qty:vanilla-extract}} de vanille, puis {{qty:flour}} de farine, {{qty:baking-powder}} de levure, {{qty:salt}} de sel et {{qty:milk}} de lait. Déposez la pâte à la cuillère dans le sirop chaud et enfournez à {{temp:180}} {{time:35}}. Servez tiède."
+      },
+      "timerMin": 35,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

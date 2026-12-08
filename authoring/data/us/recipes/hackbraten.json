@@ -1,0 +1,123 @@
+{
+  "id": "hackbraten",
+  "title": {
+    "en": "German meatloaf",
+    "de": "Hackbraten",
+    "es": "Pastel de carne alemán (Hackbraten)",
+    "fr": "Pain de viande à l’allemande"
+  },
+  "summary": {
+    "en": "Juicy mince roast with a hidden row of boiled eggs, served with gravy.",
+    "de": "Saftiger Hackbraten mit eingebackenen Eiern und Soße.",
+    "es": "Pastel de carne jugoso con huevos duros en el centro, servido con salsa.",
+    "fr": "Pain de viande moelleux avec des œufs durs au cœur, servi avec une sauce."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 85,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "bread-rolls",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cream",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Hard-boil 3 of the {{qty:eggs}} eggs for {{time:9}} and peel. Soak {{qty:bread-rolls}} bread roll in water and squeeze it out. Mix it with {{qty:mixed-mince}} mince, {{qty:onion}} finely chopped onions, the 2 remaining raw eggs, {{qty:mustard}} mustard, {{qty:paprika}} paprika, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Koche 3 von {{qty:eggs}} Eiern {{time:9}} hart und pelle sie. Weiche {{qty:bread-rolls}} Brötchen ein und drücke es aus. Vermenge es mit {{qty:mixed-mince}} Hackfleisch, {{qty:onion}} fein gewürfelten Zwiebeln, den 2 übrigen rohen Eiern, {{qty:mustard}} Senf, {{qty:paprika}} Paprikapulver, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer.",
+        "es": "Cuece 3 de los {{qty:eggs}} huevos {{time:9}} y pélalos. Remoja {{qty:bread-rolls}} panecillo y escúrrelo. Mézclalo con {{qty:mixed-mince}} de carne picada, {{qty:onion}} cebollas muy picadas, los 2 huevos crudos restantes, {{qty:mustard}} de mostaza, {{qty:paprika}} de pimentón, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites durcir 3 des {{qty:eggs}} œufs {{time:9}} et écalez-les. Trempez {{qty:bread-rolls}} petit pain et essorez-le. Mélangez-le avec {{qty:mixed-mince}} de viande hachée, {{qty:onion}} oignons finement hachés, les 2 œufs crus restants, {{qty:mustard}} de moutarde, {{qty:paprika}} de paprika, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 9
+    },
+    {
+      "text": {
+        "en": "Shape half of the mince into a loaf in a roasting dish, lay the boiled eggs in a row on top and cover with the rest. Pour 300 ml water with {{qty:stock-cubes}} stock cube around it and roast at {{temp:190}} for {{time:60}}. Boil {{qty:potatoes}} potatoes meanwhile.",
+        "de": "Forme die Hälfte des Hackteigs in einer Bräter zu einem Laib, lege die gekochten Eier in einer Reihe darauf und bedecke sie mit dem Rest. Gieße 300 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an und gare den Braten bei {{temp:190}} {{time:60}}. Koche währenddessen {{qty:potatoes}} Kartoffeln.",
+        "es": "Forma con la mitad de la carne un pan en una fuente, coloca encima los huevos duros en fila y cúbrelos con el resto. Vierte alrededor 300 ml de agua con {{qty:stock-cubes}} pastilla de caldo y hornea a {{temp:190}} {{time:60}}. Mientras, cuece {{qty:potatoes}} de patatas.",
+        "fr": "Formez un pain avec la moitié de la viande dans un plat, alignez les œufs durs dessus et recouvrez du reste. Versez autour 300 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et enfournez à {{temp:190}} {{time:60}}. Faites cuire {{qty:potatoes}} de pommes de terre pendant ce temps."
+      },
+      "timerMin": 60,
+      "tempC": 190
+    },
+    {
+      "text": {
+        "en": "Pour the roasting juices into a pan, add {{qty:cream}} cream and thicken with {{qty:cornflour}} cornflour mixed with cold water. Slice the meatloaf and serve with the gravy and potatoes.",
+        "de": "Gieße den Bratensaft in einen Topf, gib {{qty:cream}} Sahne dazu und binde die Soße mit {{qty:cornflour}} angerührter Speisestärke. Schneide den Hackbraten auf und serviere ihn mit Soße und Kartoffeln.",
+        "es": "Pasa el jugo del asado a un cazo, añade {{qty:cream}} de nata y espesa con {{qty:cornflour}} de maicena disuelta en agua fría. Corta el pastel en lonchas y sírvelo con la salsa y las patatas.",
+        "fr": "Versez le jus de cuisson dans une casserole, ajoutez {{qty:cream}} de crème et liez avec {{qty:cornflour}} de fécule délayée. Tranchez le pain de viande et servez avec la sauce et les pommes de terre."
+      }
+    }
+  ],
+  "version": 1
+}

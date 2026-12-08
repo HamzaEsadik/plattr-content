@@ -1,0 +1,91 @@
+{
+  "id": "waldorf-salad",
+  "title": {
+    "en": "Waldorf salad",
+    "de": "Waldorfsalat",
+    "es": "Ensalada Waldorf",
+    "fr": "Salade Waldorf"
+  },
+  "summary": {
+    "en": "New York’s crisp salad of apple, celery, walnuts and grapes in a light mayonnaise.",
+    "de": "New Yorks knackiger Salat aus Apfel, Sellerie, Walnüssen und Trauben in leichter Mayonnaise.",
+    "es": "La crujiente ensalada neoyorquina de manzana, apio, nueces y uvas con mayonesa ligera.",
+    "fr": "La salade croquante de New York: pomme, céleri, noix et raisins, mayonnaise légère."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "apples",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "grapes",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "walnuts",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Core and dice {{qty:apples}} apples and toss with the juice of {{qty:lemon}} lemon. Add {{qty:celery}} sliced celery, {{qty:grapes}} halved grapes and {{qty:walnuts}} toasted walnuts.",
+        "de": "Entkerne {{qty:apples}} Äpfel, würfle sie und mische sie mit dem Saft von {{qty:lemon}} Zitrone. Gib {{qty:celery}} Sellerie in Scheiben, {{qty:grapes}} halbierte Trauben und {{qty:walnuts}} geröstete Walnüsse dazu.",
+        "es": "Descorazona y trocea {{qty:apples}} manzanas y mézclalas con el zumo de {{qty:lemon}} limón. Añade {{qty:celery}} de apio en rodajas, {{qty:grapes}} de uvas partidas y {{qty:walnuts}} de nueces tostadas.",
+        "fr": "Évidez et coupez en dés {{qty:apples}} pommes et arrosez-les du jus de {{qty:lemon}} citron. Ajoutez {{qty:celery}} de céleri émincé, {{qty:grapes}} de raisins coupés en deux et {{qty:walnuts}} de noix grillées."
+      }
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:mayonnaise}} mayonnaise with {{qty:natural-yogurt}} yoghurt and {{qty:salt}} salt, fold through and serve on {{qty:lettuce}} lettuce leaves.",
+        "de": "Verrühre {{qty:mayonnaise}} Mayonnaise mit {{qty:natural-yogurt}} Joghurt und {{qty:salt}} Salz, hebe alles unter und serviere es auf {{qty:lettuce}} Salatblättern.",
+        "es": "Mezcla {{qty:mayonnaise}} de mayonesa con {{qty:natural-yogurt}} de yogur y {{qty:salt}} de sal, incorpora a la ensalada y sirve sobre hojas de {{qty:lettuce}} lechuga.",
+        "fr": "Mélangez {{qty:mayonnaise}} de mayonnaise avec {{qty:natural-yogurt}} de yaourt et {{qty:salt}} de sel, incorporez et servez sur des feuilles de {{qty:lettuce}} laitue."
+      }
+    }
+  ],
+  "version": 1
+}

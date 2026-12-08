@@ -1,0 +1,115 @@
+{
+  "id": "pate-au-saumon",
+  "title": {
+    "en": "Pâté au saumon (Québec salmon pie)",
+    "de": "Pâté au saumon (Lachspastete aus Québec)",
+    "es": "Pâté au saumon (pastel de salmón de Quebec)",
+    "fr": "Pâté au saumon"
+  },
+  "summary": {
+    "en": "Simple Québec pie of salmon and mashed potato in flaky pastry, served with white sauce.",
+    "de": "Einfache Pastete aus Québec mit Lachs und Kartoffelpüree im Mürbeteig, dazu weiße Soße.",
+    "es": "Pastel sencillo de Quebec con salmón y puré de patata en masa quebrada, con salsa blanca.",
+    "fr": "Pâté québécois tout simple au saumon et à la purée dans une pâte brisée, servi avec une sauce blanche."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 80,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tinned-salmon",
+      "qty": 426,
+      "unit": "g"
+    },
+    {
+      "id": "dill",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "shortcrust-pastry",
+      "qty": 460,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with 15 g of the {{qty:butter}} butter. Soften {{qty:onion}} chopped onion in a little butter and mix into the mash with {{qty:tinned-salmon}} flaked salmon, {{qty:dill}} dill, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit 15 g von {{qty:butter}} Butter. Dünste {{qty:onion}} gehackte Zwiebel in etwas Butter an und mische sie mit {{qty:tinned-salmon}} zerpflücktem Lachs, {{qty:dill}} Dill, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer unter das Püree.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con 15 g de {{qty:butter}} de mantequilla. Pocha {{qty:onion}} cebolla picada en un poco de mantequilla y mézclala con el puré, {{qty:tinned-salmon}} de salmón desmigado, {{qty:dill}} de eneldo, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec 15 g de {{qty:butter}} de beurre. Faites fondre {{qty:onion}} oignon haché dans un peu de beurre et mélangez à la purée avec {{qty:tinned-salmon}} de saumon émietté, {{qty:dill}} d’aneth, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Line a pie dish with half of the {{qty:shortcrust-pastry}} pastry, fill, cover with the rest and brush with {{qty:eggs}} beaten egg. Bake at {{temp:200}} for {{time:35}}. For the sauce make a roux with the remaining butter and {{qty:flour}} flour and whisk in {{qty:milk}} milk. Serve with {{qty:frozen-peas}} peas.",
+        "de": "Lege eine Form mit der Hälfte von {{qty:shortcrust-pastry}} Mürbeteig aus, fülle sie, decke sie mit dem restlichen Teig ab und bestreiche ihn mit {{qty:eggs}} verquirltem Ei. Bei {{temp:200}} {{time:35}} backen. Bereite für die Soße eine Mehlschwitze aus der restlichen Butter und {{qty:flour}} Mehl und schlage {{qty:milk}} Milch unter. Mit {{qty:frozen-peas}} Erbsen servieren.",
+        "es": "Forra un molde con la mitad de {{qty:shortcrust-pastry}} de masa quebrada, rellena, cubre con el resto y pinta con {{qty:eggs}} huevo batido. Hornea a {{temp:200}} {{time:35}}. Para la salsa, haz un roux con el resto de la mantequilla y {{qty:flour}} de harina e incorpora {{qty:milk}} de leche. Sirve con {{qty:frozen-peas}} de guisantes.",
+        "fr": "Foncez un moule avec la moitié de {{qty:shortcrust-pastry}} de pâte brisée, garnissez, couvrez du reste et dorez avec {{qty:eggs}} œuf battu. Enfournez à {{temp:200}} {{time:35}}. Pour la sauce, faites un roux avec le reste du beurre et {{qty:flour}} de farine et ajoutez {{qty:milk}} de lait en fouettant. Servez avec {{qty:frozen-peas}} de petits pois."
+      },
+      "timerMin": 35,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,105 @@
+{
+  "id": "flaedlesuppe",
+  "title": {
+    "en": "Pancake strip soup",
+    "de": "Flädlesuppe",
+    "es": "Sopa de tiras de crepe",
+    "fr": "Soupe aux lanières de crêpes"
+  },
+  "summary": {
+    "en": "Swabian clear broth with thin strips of herb pancake.",
+    "de": "Schwäbische klare Brühe mit dünnen Pfannkuchenstreifen und Schnittlauch.",
+    "es": "Caldo claro suabo con tiras finas de crepe y cebollino.",
+    "fr": "Bouillon clair souabe aux fines lanières de crêpes et ciboulette."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:flour}} flour, {{qty:milk}} milk, {{qty:eggs}} eggs, {{qty:salt}} salt and {{qty:nutmeg}} nutmeg. Cook 4 thin pancakes in {{qty:butter}} butter, about {{time:2}} per side.",
+        "de": "Verrühre {{qty:flour}} Mehl, {{qty:milk}} Milch, {{qty:eggs}} Eier, {{qty:salt}} Salz und {{qty:nutmeg}} Muskat. Backe in {{qty:butter}} Butter 4 dünne Pfannkuchen, etwa {{time:2}} pro Seite.",
+        "es": "Bate {{qty:flour}} de harina, {{qty:milk}} de leche, {{qty:eggs}} huevos, {{qty:salt}} de sal y {{qty:nutmeg}} de nuez moscada. Haz 4 crepes finas en {{qty:butter}} de mantequilla, unos {{time:2}} por lado.",
+        "fr": "Fouettez {{qty:flour}} de farine, {{qty:milk}} de lait, {{qty:eggs}} œufs, {{qty:salt}} de sel et {{qty:nutmeg}} de muscade. Faites 4 crêpes fines dans {{qty:butter}} de beurre, environ {{time:2}} par face."
+      },
+      "timerMin": 2
+    },
+    {
+      "text": {
+        "en": "Roll the pancakes up and cut into thin strips. Bring 1.2 litres water with {{qty:stock-cubes}} stock cubes and {{qty:carrots}} carrot in fine strips to the boil and simmer for {{time:5}}.",
+        "de": "Rolle die Pfannkuchen auf und schneide sie in feine Streifen. Bringe 1,2 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln und {{qty:carrots}} Möhre in feinen Streifen zum Kochen und lass alles {{time:5}} köcheln.",
+        "es": "Enrolla las crepes y córtalas en tiras finas. Lleva a ebullición 1,2 litros de agua con {{qty:stock-cubes}} pastillas de caldo y {{qty:carrots}} zanahoria en tiras finas y cuece {{time:5}}.",
+        "fr": "Roulez les crêpes et coupez-les en fines lanières. Portez à ébullition 1,2 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et {{qty:carrots}} carotte en julienne et laissez cuire {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Divide the pancake strips between bowls, pour the hot broth over and sprinkle with {{qty:chives}} chives.",
+        "de": "Verteile die Flädle auf Teller, gieße die heiße Brühe darüber und bestreue sie mit {{qty:chives}} Schnittlauch.",
+        "es": "Reparte las tiras en los platos, vierte el caldo caliente y espolvorea {{qty:chives}} de cebollino.",
+        "fr": "Répartissez les lanières dans les bols, versez le bouillon chaud et parsemez de {{qty:chives}} de ciboulette."
+      }
+    }
+  ],
+  "version": 1
+}

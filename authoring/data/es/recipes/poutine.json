@@ -1,0 +1,102 @@
+{
+  "id": "poutine",
+  "title": {
+    "en": "Poutine",
+    "de": "Poutine",
+    "es": "Poutine",
+    "fr": "Poutine"
+  },
+  "summary": {
+    "en": "Québec’s famous fries with squeaky cheese curds and hot gravy.",
+    "de": "Québecs berühmte Pommes mit quietschendem Käsebruch und heißer Bratensoße.",
+    "es": "Las famosas patatas fritas de Quebec con queso en granos y salsa caliente.",
+    "fr": "Les célèbres frites québécoises avec fromage en grains et sauce brune chaude."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 40,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "frozen-fries",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "ketchup",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cheese-curds",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bake {{qty:frozen-fries}} fries at {{temp:220}} for {{time:25}} until very crisp.",
+        "de": "Backe {{qty:frozen-fries}} Pommes bei {{temp:220}} {{time:25}} sehr knusprig.",
+        "es": "Hornea {{qty:frozen-fries}} de patatas a {{temp:220}} {{time:25}} hasta que estén muy crujientes.",
+        "fr": "Faites cuire {{qty:frozen-fries}} de frites à {{temp:220}} {{time:25}} jusqu’à ce qu’elles soient bien croustillantes."
+      },
+      "timerMin": 25,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "For the gravy melt {{qty:butter}} butter, stir in {{qty:flour}} flour and cook until nut-brown, about {{time:4}}. Whisk in 500 ml water with {{qty:stock-cubes}} beef stock cubes, {{qty:ketchup}} ketchup, {{qty:worcestershire-sauce}} Worcestershire sauce and {{qty:black-pepper}} pepper and simmer until thick.",
+        "de": "Schmelze für die Soße {{qty:butter}} Butter, rühre {{qty:flour}} Mehl ein und röste es etwa {{time:4}} nussbraun. Schlage 500 ml Wasser mit {{qty:stock-cubes}} Rinderbrühwürfeln, {{qty:ketchup}} Ketchup, {{qty:worcestershire-sauce}} Worcestershiresauce und {{qty:black-pepper}} Pfeffer unter und lass alles dick einkochen.",
+        "es": "Para la salsa, derrite {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina y tuéstala unos {{time:4}} hasta que tome color avellana. Incorpora batiendo 500 ml de agua con {{qty:stock-cubes}} pastillas de caldo de carne, {{qty:ketchup}} de kétchup, {{qty:worcestershire-sauce}} de salsa Worcestershire y {{qty:black-pepper}} de pimienta y cuece hasta que espese.",
+        "fr": "Pour la sauce, faites fondre {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine et faites roussir environ {{time:4}}. Versez en fouettant 500 ml d’eau avec {{qty:stock-cubes}} cubes de bouillon de bœuf, {{qty:ketchup}} de ketchup, {{qty:worcestershire-sauce}} de sauce Worcestershire et {{qty:black-pepper}} de poivre et laissez épaissir."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Pile the hot fries in bowls, scatter with {{qty:cheese-curds}} cheese curds and pour over the very hot gravy so the curds soften.",
+        "de": "Verteile die heißen Pommes auf Schalen, streue {{qty:cheese-curds}} Käsebruch darüber und gieße die sehr heiße Soße darüber, damit der Käse weich wird.",
+        "es": "Reparte las patatas calientes en cuencos, esparce {{qty:cheese-curds}} de queso en granos y vierte la salsa muy caliente para que el queso se ablande.",
+        "fr": "Répartissez les frites chaudes dans des bols, parsemez de {{qty:cheese-curds}} de fromage en grains et nappez de sauce bien chaude pour attendrir le fromage."
+      }
+    }
+  ],
+  "version": 1
+}

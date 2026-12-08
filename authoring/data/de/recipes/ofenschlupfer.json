@@ -1,0 +1,97 @@
+{
+  "id": "ofenschlupfer",
+  "title": {
+    "en": "Swabian apple bread pudding",
+    "de": "Ofenschlupfer",
+    "es": "Pudin suabo de pan y manzana",
+    "fr": "Pudding souabe au pain et aux pommes"
+  },
+  "summary": {
+    "en": "Old bread rolls and apples baked in a vanilla custard – a thrifty Swabian dessert.",
+    "de": "Altbackene Brötchen und Äpfel in Vanillemilch gebacken – sparsamer schwäbischer Klassiker.",
+    "es": "Panecillos del día anterior y manzanas horneados en crema de vainilla, postre suabo de aprovechamiento.",
+    "fr": "Petits pains rassis et pommes cuits dans une crème vanillée, dessert souabe économique."
+  },
+  "slots": [
+    "snack",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 60,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "bread-rolls",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "apples",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "raisins",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:bread-rolls}} day-old bread rolls and {{qty:apples}} cored apples thinly. Layer them in a buttered dish with {{qty:raisins}} raisins, sprinkling with {{qty:cinnamon}} cinnamon.",
+        "de": "Schneide {{qty:bread-rolls}} altbackene Brötchen und {{qty:apples}} entkernte Äpfel in dünne Scheiben. Schichte sie mit {{qty:raisins}} Rosinen in eine gebutterte Form und bestreue sie mit {{qty:cinnamon}} Zimt.",
+        "es": "Corta en rodajas finas {{qty:bread-rolls}} panecillos del día anterior y {{qty:apples}} manzanas sin corazón. Colócalos por capas en una fuente engrasada con {{qty:raisins}} de pasas, espolvoreando {{qty:cinnamon}} de canela.",
+        "fr": "Tranchez finement {{qty:bread-rolls}} petits pains rassis et {{qty:apples}} pommes évidées. Disposez-les en couches dans un plat beurré avec {{qty:raisins}} de raisins secs en saupoudrant de {{qty:cinnamon}} de cannelle."
+      }
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:milk}} milk, {{qty:eggs}} eggs, {{qty:sugar}} sugar and {{qty:vanilla-extract}} vanilla, pour over, dot with {{qty:butter}} butter and bake at {{temp:180}} for {{time:45}} until golden and set.",
+        "de": "Verquirle {{qty:milk}} Milch, {{qty:eggs}} Eier, {{qty:sugar}} Zucker und {{qty:vanilla-extract}} Vanille, gieße alles darüber, setze {{qty:butter}} Butterflöckchen darauf und backe den Auflauf bei {{temp:180}} {{time:45}} goldbraun.",
+        "es": "Bate {{qty:milk}} de leche, {{qty:eggs}} huevos, {{qty:sugar}} de azúcar y {{qty:vanilla-extract}} de vainilla, viértelo por encima, añade {{qty:butter}} de mantequilla en trocitos y hornea a {{temp:180}} {{time:45}} hasta que se dore y cuaje.",
+        "fr": "Fouettez {{qty:milk}} de lait, {{qty:eggs}} œufs, {{qty:sugar}} de sucre et {{qty:vanilla-extract}} de vanille, versez sur le pain, parsemez de {{qty:butter}} de beurre en noisettes et enfournez à {{temp:180}} {{time:45}} jusqu’à ce que ce soit doré et pris."
+      },
+      "timerMin": 45,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,85 @@
+{
+  "id": "maple-oatmeal-blueberries",
+  "title": {
+    "en": "Maple oatmeal with blueberries",
+    "de": "Haferbrei mit Ahornsirup und Heidelbeeren",
+    "es": "Gachas de avena con sirope de arce y arándanos",
+    "fr": "Gruau à l’érable et aux bleuets"
+  },
+  "summary": {
+    "en": "Warm Canadian oatmeal made with oat or soy drink, sweetened with maple syrup and topped with blueberries.",
+    "de": "Warmer kanadischer Haferbrei mit Pflanzendrink, Ahornsirup und Heidelbeeren.",
+    "es": "Gachas canadienses calientes con bebida vegetal, sirope de arce y arándanos.",
+    "fr": "Gruau canadien chaud à la boisson végétale, sucré au sirop d’érable et garni de bleuets."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 5,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "gluten-free-oats",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "soy-drink",
+      "qty": 600,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "blueberries",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "walnuts",
+      "qty": 40,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:gluten-free-oats}} oats (certified gluten-free if needed), {{qty:soy-drink}} soy or oat drink, 300 ml water, {{qty:salt}} salt and {{qty:cinnamon}} cinnamon to the boil and simmer for {{time:6}}, stirring, until creamy.",
+        "de": "Bringe {{qty:gluten-free-oats}} Haferflocken (bei Bedarf glutenfrei zertifiziert), {{qty:soy-drink}} Soja- oder Haferdrink, 300 ml Wasser, {{qty:salt}} Salz und {{qty:cinnamon}} Zimt zum Kochen und lass alles unter Rühren {{time:6}} cremig köcheln.",
+        "es": "Lleva a ebullición {{qty:gluten-free-oats}} de copos de avena (certificados sin gluten si hace falta), {{qty:soy-drink}} de bebida de soja o avena, 300 ml de agua, {{qty:salt}} de sal y {{qty:cinnamon}} de canela y cuece {{time:6}}, removiendo, hasta que quede cremoso.",
+        "fr": "Portez à ébullition {{qty:gluten-free-oats}} de flocons d’avoine (certifiés sans gluten si nécessaire), {{qty:soy-drink}} de boisson de soja ou d’avoine, 300 ml d’eau, {{qty:salt}} de sel et {{qty:cinnamon}} de cannelle et laissez cuire {{time:6}} en remuant."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Spoon into bowls and top with {{qty:blueberries}} blueberries, {{qty:walnuts}} chopped walnuts and a drizzle of {{qty:maple-syrup}} maple syrup.",
+        "de": "In Schalen füllen und mit {{qty:blueberries}} Heidelbeeren, {{qty:walnuts}} gehackten Walnüssen und einem Schuss {{qty:maple-syrup}} Ahornsirup servieren.",
+        "es": "Sirve en cuencos con {{qty:blueberries}} de arándanos, {{qty:walnuts}} de nueces picadas y un chorrito de {{qty:maple-syrup}} de sirope de arce.",
+        "fr": "Servez dans des bols avec {{qty:blueberries}} de bleuets, {{qty:walnuts}} de noix hachées et un filet de {{qty:maple-syrup}} de sirop d’érable."
+      }
+    }
+  ],
+  "version": 1
+}

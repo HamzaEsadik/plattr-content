@@ -1,0 +1,141 @@
+{
+  "id": "coq-au-vin",
+  "title": {
+    "en": "Coq au vin",
+    "de": "Coq au vin (Huhn in Rotwein)",
+    "es": "Pollo al vino tinto (coq au vin)",
+    "fr": "Coq au vin"
+  },
+  "summary": {
+    "en": "Chicken braised in red wine with bacon, mushrooms and small onions.",
+    "de": "Hähnchen in Rotwein geschmort mit Speck, Pilzen und Zwiebeln.",
+    "es": "Pollo guisado en vino tinto con beicon, champiñones y cebollitas.",
+    "fr": "Poulet mijoté au vin rouge, lardons, champignons et petits oignons."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 100,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chicken-legs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-wine",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-legs}} chicken legs with {{qty:salt}} salt and {{qty:black-pepper}} pepper and dust with {{qty:flour}} flour. Fry {{qty:bacon}} lardons in {{qty:vegetable-oil}} oil, then brown the chicken for {{time:10}}.",
+        "de": "Würze {{qty:chicken-legs}} Hähnchenkeulen mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und bestäube sie mit {{qty:flour}} Mehl. Brate {{qty:bacon}} Speckwürfel in {{qty:vegetable-oil}} Öl aus und brate dann das Hähnchen {{time:10}} rundherum an.",
+        "es": "Salpimienta {{qty:chicken-legs}} muslos de pollo con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y enharínalos con {{qty:flour}} de harina. Sofríe {{qty:bacon}} de beicon en {{qty:vegetable-oil}} de aceite y dora el pollo {{time:10}}.",
+        "fr": "Assaisonnez {{qty:chicken-legs}} cuisses de poulet avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et farinez-les avec {{qty:flour}} de farine. Faites rissoler {{qty:bacon}} de lardons dans {{qty:vegetable-oil}} d’huile, puis dorez le poulet {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:onion}} onions in wedges and {{qty:garlic}} garlic, then {{qty:red-wine}} red wine, {{qty:stock-cubes}} stock cube, {{qty:bay-leaves}} bay leaf and {{qty:dried-herbs}} thyme. Cover and simmer for {{time:60}}.",
+        "de": "Gib {{qty:onion}} Zwiebeln in Spalten und {{qty:garlic}} Knoblauch dazu, dann {{qty:red-wine}} Rotwein, {{qty:stock-cubes}} Brühwürfel, {{qty:bay-leaves}} Lorbeerblatt und {{qty:dried-herbs}} Thymian. Zugedeckt {{time:60}} schmoren.",
+        "es": "Añade {{qty:onion}} cebollas en gajos y {{qty:garlic}} ajos y luego {{qty:red-wine}} de vino tinto, {{qty:stock-cubes}} pastilla de caldo, {{qty:bay-leaves}} hoja de laurel y {{qty:dried-herbs}} de tomillo. Tapa y cuece {{time:60}}.",
+        "fr": "Ajoutez {{qty:onion}} oignons en quartiers et {{qty:garlic}} gousses d’ail, puis {{qty:red-wine}} de vin rouge, {{qty:stock-cubes}} cube de bouillon, {{qty:bay-leaves}} feuille de laurier et {{qty:dried-herbs}} de thym. Couvrez et laissez mijoter {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:mushrooms}} mushrooms in {{qty:butter}} butter and add for the last 15 minutes. Boil {{qty:potatoes}} potatoes and serve with the chicken, sauce and {{qty:parsley}} parsley.",
+        "de": "Brate {{qty:mushrooms}} Champignons in {{qty:butter}} Butter und gib sie für die letzten 15 Minuten dazu. Koche {{qty:potatoes}} Kartoffeln und serviere sie mit Hähnchen, Soße und {{qty:parsley}} Petersilie.",
+        "es": "Saltea {{qty:mushrooms}} de champiñones en {{qty:butter}} de mantequilla y añádelos los últimos 15 minutos. Cuece {{qty:potatoes}} de patatas y sirve con el pollo, la salsa y {{qty:parsley}} de perejil.",
+        "fr": "Faites sauter {{qty:mushrooms}} de champignons dans {{qty:butter}} de beurre et ajoutez-les pour les 15 dernières minutes. Faites cuire {{qty:potatoes}} de pommes de terre et servez avec le poulet, la sauce et {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

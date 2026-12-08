@@ -1,0 +1,113 @@
+{
+  "id": "matjes-hausfrauenart",
+  "title": {
+    "en": "Herring in creamy apple-onion sauce",
+    "de": "Matjes nach Hausfrauenart",
+    "es": "Arenque a la casera con salsa de manzana y cebolla",
+    "fr": "Harengs à la ménagère, sauce crème pomme-oignon"
+  },
+  "summary": {
+    "en": "Mild herring fillets in a sour-cream sauce with apple, onion and gherkin, with boiled potatoes.",
+    "de": "Matjesfilets in Schmandsoße mit Apfel, Zwiebel und Gewürzgurke, dazu Pellkartoffeln.",
+    "es": "Filetes de arenque en salsa de nata agria con manzana, cebolla y pepinillo, con patatas cocidas.",
+    "fr": "Filets de hareng dans une sauce à la crème aigre, pomme, oignon et cornichon, avec pommes de terre."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "pickled-herring",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "natural-yogurt",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "apples",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "gherkins",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "dill",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes in their skins for {{time:20}}.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} mit Schale.",
+        "es": "Cuece {{qty:potatoes}} de patatas con piel {{time:20}}.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en robe des champs {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Stir {{qty:sour-cream}} sour cream with {{qty:natural-yogurt}} yoghurt, the juice of half the {{qty:lemon}} lemon, {{qty:sugar}} sugar and {{qty:black-pepper}} pepper. Add {{qty:apples}} diced apple, {{qty:onion}} onion in thin rings and {{qty:gherkins}} diced gherkins.",
+        "de": "Verrühre {{qty:sour-cream}} Schmand mit {{qty:natural-yogurt}} Joghurt, dem Saft einer halben {{qty:lemon}} Zitrone, {{qty:sugar}} Zucker und {{qty:black-pepper}} Pfeffer. Gib {{qty:apples}} gewürfelten Apfel, {{qty:onion}} Zwiebel in dünnen Ringen und {{qty:gherkins}} gewürfelte Gewürzgurken dazu.",
+        "es": "Mezcla {{qty:sour-cream}} de nata agria con {{qty:natural-yogurt}} de yogur, el zumo de medio {{qty:lemon}} limón, {{qty:sugar}} de azúcar y {{qty:black-pepper}} de pimienta. Añade {{qty:apples}} manzana en dados, {{qty:onion}} cebolla en aros finos y {{qty:gherkins}} pepinillos en dados.",
+        "fr": "Mélangez {{qty:sour-cream}} de crème aigre avec {{qty:natural-yogurt}} de yaourt, le jus d’un demi-{{qty:lemon}} citron, {{qty:sugar}} de sucre et {{qty:black-pepper}} de poivre. Ajoutez {{qty:apples}} pomme en dés, {{qty:onion}} oignon en fines rondelles et {{qty:gherkins}} cornichons en dés."
+      }
+    },
+    {
+      "text": {
+        "en": "Fold in {{qty:pickled-herring}} herring fillets cut into pieces, chill for {{time:10}} and serve with the warm potatoes and {{qty:dill}} dill.",
+        "de": "Hebe {{qty:pickled-herring}} Matjesfilets in Stücken unter, lass alles {{time:10}} kühl ziehen und serviere es mit den warmen Kartoffeln und {{qty:dill}} Dill.",
+        "es": "Incorpora {{qty:pickled-herring}} filetes de arenque troceados, deja reposar en frío {{time:10}} y sirve con las patatas calientes y {{qty:dill}} de eneldo.",
+        "fr": "Incorporez {{qty:pickled-herring}} filets de hareng en morceaux, laissez reposer au frais {{time:10}} et servez avec les pommes de terre chaudes et {{qty:dill}} d’aneth."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,110 @@
+{
+  "id": "pate-chinois",
+  "title": {
+    "en": "Pâté chinois (Québec shepherd’s pie)",
+    "de": "Pâté chinois (Auflauf aus Québec)",
+    "es": "Pâté chinois (pastel de carne de Quebec)",
+    "fr": "Pâté chinois"
+  },
+  "summary": {
+    "en": "Québec family bake of beef, corn and mashed potato in three layers.",
+    "de": "Familienauflauf aus Québec mit drei Schichten: Rinderhack, Mais und Kartoffelpüree.",
+    "es": "Gratinado familiar de Quebec en tres capas: carne picada, maíz y puré de patata.",
+    "fr": "Gratin familial québécois en trois étages: bœuf haché, maïs et purée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "minced-beef",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "canned-corn",
+      "qty": 285,
+      "unit": "g"
+    },
+    {
+      "id": "creamed-corn",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with {{qty:butter}} butter, {{qty:milk}} milk and half of the {{qty:salt}} salt. Brown {{qty:minced-beef}} beef with {{qty:onion}} chopped onion in {{qty:vegetable-oil}} oil for {{time:10}} and season with the rest of the salt and {{qty:black-pepper}} pepper.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit {{qty:butter}} Butter, {{qty:milk}} Milch und der Hälfte von {{qty:salt}} Salz. Brate {{qty:minced-beef}} Rinderhack mit {{qty:onion}} gehackter Zwiebel in {{qty:vegetable-oil}} Öl {{time:10}} an und würze es mit dem restlichen Salz und {{qty:black-pepper}} Pfeffer.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con {{qty:butter}} de mantequilla, {{qty:milk}} de leche y la mitad de {{qty:salt}} de sal. Dora {{qty:minced-beef}} de carne picada con {{qty:onion}} cebolla picada en {{qty:vegetable-oil}} de aceite {{time:10}} y sazona con el resto de la sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec {{qty:butter}} de beurre, {{qty:milk}} de lait et la moitié de {{qty:salt}} de sel. Faites dorer {{qty:minced-beef}} de bœuf haché avec {{qty:onion}} oignon haché dans {{qty:vegetable-oil}} d’huile {{time:10}} et assaisonnez avec le reste du sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Layer the beef in a baking dish, then {{qty:canned-corn}} drained corn mixed with {{qty:creamed-corn}} creamed corn, then the mash. Dust with {{qty:paprika}} paprika and bake at {{temp:190}} for {{time:30}}.",
+        "de": "Schichte das Fleisch in eine Auflaufform, darauf {{qty:canned-corn}} abgetropften Mais gemischt mit {{qty:creamed-corn}} Rahmmais und obenauf das Püree. Mit {{qty:paprika}} Paprikapulver bestäuben und bei {{temp:190}} {{time:30}} backen.",
+        "es": "Coloca la carne en una fuente, después {{qty:canned-corn}} de maíz escurrido mezclado con {{qty:creamed-corn}} de maíz cremoso y por último el puré. Espolvorea {{qty:paprika}} de pimentón y hornea a {{temp:190}} {{time:30}}.",
+        "fr": "Étalez le bœuf dans un plat, puis {{qty:canned-corn}} de maïs égoutté mélangé à {{qty:creamed-corn}} de maïs en crème, puis la purée. Saupoudrez de {{qty:paprika}} de paprika et enfournez à {{temp:190}} {{time:30}}."
+      },
+      "timerMin": 30,
+      "tempC": 190
+    }
+  ],
+  "version": 1
+}

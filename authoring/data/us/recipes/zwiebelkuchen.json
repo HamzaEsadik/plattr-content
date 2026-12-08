@@ -1,0 +1,114 @@
+{
+  "id": "zwiebelkuchen",
+  "title": {
+    "en": "German onion tart",
+    "de": "Zwiebelkuchen",
+    "es": "Tarta alemana de cebolla",
+    "fr": "Tarte à l’oignon allemande"
+  },
+  "summary": {
+    "en": "Yeasted tart piled with soft onions, bacon and a sour-cream custard – a harvest-time favourite.",
+    "de": "Hefeteig mit weichen Zwiebeln, Speck und Schmandguss – ein Klassiker zur Weinlese.",
+    "es": "Masa de levadura con cebolla pochada, beicon y crema agria, típica de la vendimia.",
+    "fr": "Pâte levée garnie d’oignons fondants, de lard et d’un appareil à la crème aigre, classique des vendanges."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 40,
+  "totalMin": 110,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "dried-yeast",
+      "qty": 7,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "caraway",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:dried-yeast}} yeast, {{qty:milk}} lukewarm milk, 1 tbsp of the {{qty:vegetable-oil}} oil and half of the {{qty:salt}} salt into a smooth dough. Cover and let rise for {{time:45}}.",
+        "de": "Verknete {{qty:flour}} Mehl, {{qty:dried-yeast}} Trockenhefe, {{qty:milk}} lauwarme Milch, 1 EL von {{qty:vegetable-oil}} Öl und die Hälfte von {{qty:salt}} Salz zu einem glatten Teig. Zugedeckt {{time:45}} gehen lassen.",
+        "es": "Amasa {{qty:flour}} de harina, {{qty:dried-yeast}} de levadura, {{qty:milk}} de leche tibia, 1 cucharada de {{qty:vegetable-oil}} de aceite y la mitad de {{qty:salt}} de sal hasta obtener una masa lisa. Tápala y déjala subir {{time:45}}.",
+        "fr": "Pétrissez {{qty:flour}} de farine, {{qty:dried-yeast}} de levure, {{qty:milk}} de lait tiède, 1 c. à soupe de {{qty:vegetable-oil}} d’huile et la moitié de {{qty:salt}} de sel en une pâte lisse. Couvrez et laissez lever {{time:45}}."
+      },
+      "timerMin": 45
+    },
+    {
+      "text": {
+        "en": "Meanwhile fry {{qty:bacon}} diced bacon, add {{qty:onion}} onions in thin rings and the rest of the oil and cook gently for {{time:20}} until soft. Let cool a little, then mix with {{qty:sour-cream}} sour cream, {{qty:eggs}} eggs, {{qty:caraway}} caraway and the remaining salt.",
+        "de": "Brate währenddessen {{qty:bacon}} Speckwürfel an, gib {{qty:onion}} Zwiebeln in dünnen Ringen und das restliche Öl dazu und dünste sie {{time:20}}, bis sie weich sind. Etwas abkühlen lassen und mit {{qty:sour-cream}} Schmand, {{qty:eggs}} Eiern, {{qty:caraway}} Kümmel und dem restlichen Salz verrühren.",
+        "es": "Mientras, sofríe {{qty:bacon}} de beicon en dados, añade {{qty:onion}} de cebolla en aros finos y el resto del aceite y pocha {{time:20}} hasta que esté tierna. Deja templar y mezcla con {{qty:sour-cream}} de nata agria, {{qty:eggs}} huevos, {{qty:caraway}} de alcaravea y el resto de la sal.",
+        "fr": "Pendant ce temps, faites revenir {{qty:bacon}} de lardons, ajoutez {{qty:onion}} d’oignons en fines rondelles et le reste de l’huile et faites fondre {{time:20}}. Laissez tiédir puis mélangez avec {{qty:sour-cream}} de crème aigre, {{qty:eggs}} œufs, {{qty:caraway}} de carvi et le reste du sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Roll the dough out onto a lined baking tray, spread the onion mixture on top and bake at {{temp:200}} for {{time:35}} until golden. Serve warm.",
+        "de": "Rolle den Teig auf einem mit Backpapier belegten Blech aus, verteile die Zwiebelmasse darauf und backe den Kuchen bei {{temp:200}} {{time:35}} goldbraun. Warm servieren.",
+        "es": "Extiende la masa sobre una bandeja con papel, reparte la mezcla de cebolla y hornea a {{temp:200}} {{time:35}} hasta que se dore. Sirve templada.",
+        "fr": "Étalez la pâte sur une plaque recouverte de papier, répartissez la garniture et enfournez à {{temp:200}} {{time:35}} jusqu’à ce qu’elle soit dorée. Servez tiède."
+      },
+      "timerMin": 35,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

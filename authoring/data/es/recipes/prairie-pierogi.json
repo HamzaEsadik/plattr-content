@@ -1,0 +1,106 @@
+{
+  "id": "prairie-pierogi",
+  "title": {
+    "en": "Potato and cheese pierogi",
+    "de": "Pierogi mit Kartoffel-Käse-Füllung",
+    "es": "Pierogi de patata y queso",
+    "fr": "Pierogis pommes de terre-fromage"
+  },
+  "summary": {
+    "en": "Ukrainian-Canadian dumplings filled with potato and cheddar, fried with onions and served with sour cream.",
+    "de": "Ukrainisch-kanadische Teigtaschen mit Kartoffel-Cheddar-Füllung, mit Zwiebeln gebraten und mit Schmand serviert.",
+    "es": "Empanadillas ucraniano-canadienses de patata y cheddar, salteadas con cebolla y servidas con nata agria.",
+    "fr": "Raviolis ukraino-canadiens farcis pommes de terre-cheddar, poêlés aux oignons et servis avec crème aigre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 60,
+  "totalMin": 90,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "cheddar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Knead {{qty:flour}} flour, {{qty:eggs}} egg, 80 g of the {{qty:sour-cream}} sour cream, half of the {{qty:salt}} salt and about 100 ml water into a smooth dough; rest for {{time:30}}. Boil {{qty:potatoes}} potatoes for {{time:20}}, mash with {{qty:cheddar}} cheddar, the rest of the salt and {{qty:black-pepper}} pepper.",
+        "de": "Verknete {{qty:flour}} Mehl, {{qty:eggs}} Ei, 80 g von {{qty:sour-cream}} Schmand, die Hälfte von {{qty:salt}} Salz und etwa 100 ml Wasser zu einem glatten Teig; {{time:30}} ruhen lassen. Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit {{qty:cheddar}} Cheddar, dem restlichen Salz und {{qty:black-pepper}} Pfeffer.",
+        "es": "Amasa {{qty:flour}} de harina, {{qty:eggs}} huevo, 80 g de {{qty:sour-cream}} de nata agria, la mitad de {{qty:salt}} de sal y unos 100 ml de agua hasta obtener una masa lisa; deja reposar {{time:30}}. Cuece {{qty:potatoes}} de patatas {{time:20}} y aplástalas con {{qty:cheddar}} de cheddar, el resto de la sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Pétrissez {{qty:flour}} de farine, {{qty:eggs}} œuf, 80 g de {{qty:sour-cream}} de crème aigre, la moitié de {{qty:salt}} de sel et environ 100 ml d’eau en une pâte lisse; laissez reposer {{time:30}}. Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec {{qty:cheddar}} de cheddar, le reste du sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Roll the dough thinly, cut 7 cm rounds, fill each with a spoonful of potato, fold and pinch shut. Boil in batches until they float plus 2 minutes, about {{time:5}}.",
+        "de": "Rolle den Teig dünn aus, steche Kreise (7 cm) aus, gib je einen Löffel Füllung darauf, klappe sie zu und drücke die Ränder fest. Portionsweise kochen, bis sie oben schwimmen, plus 2 Minuten, etwa {{time:5}}.",
+        "es": "Estira la masa fina, corta círculos de 7 cm, rellena cada uno con una cucharada de patata, dobla y sella. Cuécelos por tandas hasta que floten y 2 minutos más, unos {{time:5}}.",
+        "fr": "Abaissez finement la pâte, découpez des disques de 7 cm, garnissez chacun d’une cuillerée de purée, repliez et pincez. Faites-les cuire par fournées jusqu’à ce qu’ils remontent, plus 2 minutes, environ {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} sliced onions in {{qty:butter}} butter until golden, add the drained pierogi and fry for {{time:4}} until crisp. Serve with the rest of the sour cream.",
+        "de": "Brate {{qty:onion}} Zwiebeln in Streifen in {{qty:butter}} Butter goldbraun, gib die abgetropften Pierogi dazu und brate sie {{time:4}} knusprig. Mit dem restlichen Schmand servieren.",
+        "es": "Dora {{qty:onion}} cebollas en juliana en {{qty:butter}} de mantequilla, añade los pierogi escurridos y saltéalos {{time:4}} hasta que estén crujientes. Sirve con el resto de la nata agria.",
+        "fr": "Faites dorer {{qty:onion}} oignons émincés dans {{qty:butter}} de beurre, ajoutez les pierogis égouttés et poêlez-les {{time:4}}. Servez avec le reste de la crème aigre."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

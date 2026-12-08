@@ -1,0 +1,106 @@
+{
+  "id": "chicken-salad-sandwich",
+  "title": {
+    "en": "Classic chicken salad sandwiches",
+    "de": "Klassische Hähnchensalat-Sandwiches",
+    "es": "Sándwiches de ensalada de pollo",
+    "fr": "Sandwichs à la salade de poulet"
+  },
+  "summary": {
+    "en": "Creamy chicken salad with celery and grapes on soft bread – a lunchbox staple.",
+    "de": "Cremiger Hähnchensalat mit Sellerie und Trauben auf weichem Brot – ein Brotdosen-Klassiker.",
+    "es": "Ensalada cremosa de pollo con apio y uvas en pan tierno, clásica de fiambrera.",
+    "fr": "Salade de poulet crémeuse au céleri et aux raisins sur pain moelleux, un classique de lunchbox."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 90,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "grapes",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Poach {{qty:chicken-breast}} chicken in water with {{qty:stock-cubes}} stock cube for {{time:15}}, cool and dice.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchenbrust in Wasser mit {{qty:stock-cubes}} Brühwürfel {{time:15}}, lass sie abkühlen und würfle sie.",
+        "es": "Cuece {{qty:chicken-breast}} de pechuga en agua con {{qty:stock-cubes}} pastilla de caldo {{time:15}}, deja enfriar y córtala en dados.",
+        "fr": "Pochez {{qty:chicken-breast}} de blanc de poulet dans l’eau avec {{qty:stock-cubes}} cube de bouillon {{time:15}}, laissez refroidir et coupez en dés."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Mix with {{qty:mayonnaise}} mayonnaise, {{qty:mustard}} mustard, a squeeze of {{qty:lemon}} lemon, {{qty:celery}} diced celery, {{qty:grapes}} halved grapes, {{qty:salt}} salt and {{qty:black-pepper}} pepper. Fill {{qty:wholegrain-bread}} bread with the salad and {{qty:lettuce}} lettuce.",
+        "de": "Vermische alles mit {{qty:mayonnaise}} Mayonnaise, {{qty:mustard}} Senf, einem Spritzer {{qty:lemon}} Zitrone, {{qty:celery}} gewürfeltem Sellerie, {{qty:grapes}} halbierten Trauben, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer. Belege {{qty:wholegrain-bread}} Scheiben Brot mit dem Salat und {{qty:lettuce}} Salatblättern.",
+        "es": "Mezcla con {{qty:mayonnaise}} de mayonesa, {{qty:mustard}} de mostaza, unas gotas de {{qty:lemon}} limón, {{qty:celery}} de apio en dados, {{qty:grapes}} de uvas partidas, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Rellena {{qty:wholegrain-bread}} rebanadas de pan con la ensalada y {{qty:lettuce}} lechuga.",
+        "fr": "Mélangez avec {{qty:mayonnaise}} de mayonnaise, {{qty:mustard}} de moutarde, un filet de {{qty:lemon}} citron, {{qty:celery}} de céleri en dés, {{qty:grapes}} de raisins coupés en deux, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Garnissez {{qty:wholegrain-bread}} tranches de pain avec la salade et {{qty:lettuce}} laitue."
+      }
+    }
+  ],
+  "version": 1
+}

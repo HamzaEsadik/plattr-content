@@ -1,0 +1,102 @@
+{
+  "id": "croque-monsieur",
+  "title": {
+    "en": "Croque monsieur",
+    "de": "Croque Monsieur",
+    "es": "Croque monsieur",
+    "fr": "Croque-monsieur"
+  },
+  "summary": {
+    "en": "Toasted ham and Gruyère sandwich topped with béchamel and grilled until bubbling.",
+    "de": "Überbackenes Schinken-Käse-Sandwich mit Béchamel und Gruyère.",
+    "es": "Sándwich de jamón y gruyer con bechamel gratinado.",
+    "fr": "Sandwich jambon-gruyère nappé de béchamel et gratiné."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.1,
+      "unit": "tsp"
+    },
+    {
+      "id": "sandwich-bread",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "gruyere",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt 20 g of the {{qty:butter}} butter, stir in {{qty:flour}} flour and whisk in {{qty:milk}} milk. Simmer for {{time:4}} until thick and season with {{qty:nutmeg}} nutmeg.",
+        "de": "Schmelze 20 g von {{qty:butter}} Butter, rühre {{qty:flour}} Mehl ein und schlage {{qty:milk}} Milch unter. {{time:4}} köcheln, bis die Soße dick ist, und mit {{qty:nutmeg}} Muskat würzen.",
+        "es": "Derrite 20 g de {{qty:butter}} de mantequilla, añade {{qty:flour}} de harina y bate con {{qty:milk}} de leche. Cuece {{time:4}} hasta que espese y sazona con {{qty:nutmeg}} de nuez moscada.",
+        "fr": "Faites fondre 20 g de {{qty:butter}} de beurre, ajoutez {{qty:flour}} de farine puis {{qty:milk}} de lait en fouettant. Laissez épaissir {{time:4}} et relevez de {{qty:nutmeg}} de muscade."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Butter {{qty:sandwich-bread}} slices of bread on the outside. Spread 4 slices with a little béchamel and {{qty:mustard}} mustard, add {{qty:ham}} ham and half of the {{qty:gruyere}} Gruyère and close.",
+        "de": "Bestreiche {{qty:sandwich-bread}} Toastscheiben außen mit Butter. Bestreiche 4 Scheiben innen mit etwas Béchamel und {{qty:mustard}} Senf, belege sie mit {{qty:ham}} Schinken und der Hälfte von {{qty:gruyere}} Gruyère und klappe sie zu.",
+        "es": "Unta con mantequilla el exterior de {{qty:sandwich-bread}} rebanadas de pan. Unta 4 rebanadas con un poco de bechamel y {{qty:mustard}} de mostaza, añade {{qty:ham}} de jamón y la mitad de {{qty:gruyere}} de gruyer y cierra.",
+        "fr": "Beurrez l’extérieur de {{qty:sandwich-bread}} tranches de pain de mie. Tartinez 4 tranches d’un peu de béchamel et de {{qty:mustard}} de moutarde, garnissez de {{qty:ham}} de jambon et de la moitié de {{qty:gruyere}} de gruyère et refermez."
+      }
+    },
+    {
+      "text": {
+        "en": "Spread the rest of the béchamel on top, sprinkle with the remaining cheese and bake at {{temp:220}} for {{time:12}} until golden and bubbling.",
+        "de": "Streiche die restliche Béchamel obenauf, bestreue sie mit dem restlichen Käse und backe die Sandwiches bei {{temp:220}} {{time:12}} goldbraun.",
+        "es": "Cubre con el resto de la bechamel, espolvorea el queso restante y hornea a {{temp:220}} {{time:12}} hasta que se dore y burbujee.",
+        "fr": "Nappez du reste de béchamel, parsemez du reste de fromage et enfournez à {{temp:220}} {{time:12}} jusqu’à ce que ce soit doré et bouillonnant."
+      },
+      "timerMin": 12,
+      "tempC": 220
+    }
+  ],
+  "version": 1
+}

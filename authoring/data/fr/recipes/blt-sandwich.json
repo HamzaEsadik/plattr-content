@@ -1,0 +1,81 @@
+{
+  "id": "blt-sandwich",
+  "title": {
+    "en": "BLT sandwich",
+    "de": "BLT-Sandwich (Bacon, Salat, Tomate)",
+    "es": "Sándwich BLT (beicon, lechuga y tomate)",
+    "fr": "Sandwich BLT (bacon, laitue, tomate)"
+  },
+  "summary": {
+    "en": "Crispy bacon, lettuce and ripe tomato on toast with mayonnaise.",
+    "de": "Knuspriger Bacon, Salat und reife Tomate auf Toast mit Mayonnaise.",
+    "es": "Beicon crujiente, lechuga y tomate maduro en pan tostado con mayonesa.",
+    "fr": "Bacon croustillant, laitue et tomate mûre sur pain grillé avec mayonnaise."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sandwich-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} bacon for {{time:8}} until crisp and drain on paper. Toast {{qty:sandwich-bread}} bread.",
+        "de": "Brate {{qty:bacon}} Bacon {{time:8}} knusprig und lass ihn auf Küchenpapier abtropfen. Toaste {{qty:sandwich-bread}} Scheiben Brot.",
+        "es": "Fríe {{qty:bacon}} de beicon {{time:8}} hasta que esté crujiente y escúrrelo. Tuesta {{qty:sandwich-bread}} rebanadas de pan.",
+        "fr": "Faites griller {{qty:bacon}} de bacon {{time:8}} et égouttez-le. Grillez {{qty:sandwich-bread}} tranches de pain."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Spread the toast with {{qty:mayonnaise}} mayonnaise and layer with {{qty:lettuce}} lettuce, {{qty:tomatoes}} sliced tomatoes seasoned with {{qty:black-pepper}} pepper and the bacon. Close and cut in half.",
+        "de": "Bestreiche den Toast mit {{qty:mayonnaise}} Mayonnaise und belege ihn mit {{qty:lettuce}} Salat, {{qty:tomatoes}} Tomatenscheiben mit {{qty:black-pepper}} Pfeffer und dem Bacon. Zuklappen und halbieren.",
+        "es": "Unta las tostadas con {{qty:mayonnaise}} de mayonesa y monta con {{qty:lettuce}} lechuga, {{qty:tomatoes}} tomates en rodajas con {{qty:black-pepper}} de pimienta y el beicon. Cierra y corta por la mitad.",
+        "fr": "Tartinez les toasts de {{qty:mayonnaise}} de mayonnaise et garnissez de {{qty:lettuce}} laitue, de {{qty:tomatoes}} tomates en tranches poivrées avec {{qty:black-pepper}} de poivre et du bacon. Refermez et coupez en deux."
+      }
+    }
+  ],
+  "version": 1
+}

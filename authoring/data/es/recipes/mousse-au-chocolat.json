@@ -1,0 +1,73 @@
+{
+  "id": "mousse-au-chocolat",
+  "title": {
+    "en": "Chocolate mousse",
+    "de": "Mousse au Chocolat",
+    "es": "Mousse de chocolate",
+    "fr": "Mousse au chocolat"
+  },
+  "summary": {
+    "en": "Classic airy French chocolate mousse made with just chocolate, eggs and sugar.",
+    "de": "Klassische luftige Mousse au Chocolat nur aus Schokolade, Eiern und Zucker.",
+    "es": "Mousse de chocolate francesa clásica y aireada, solo con chocolate, huevo y azúcar.",
+    "fr": "La mousse au chocolat classique et aérienne: chocolat, œufs et sucre."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 200,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "dark-chocolate",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt {{qty:dark-chocolate}} chocolate with {{qty:butter}} butter over a pan of simmering water, then let cool slightly. Separate {{qty:eggs}} eggs and stir the yolks into the chocolate.",
+        "de": "Schmelze {{qty:dark-chocolate}} Schokolade mit {{qty:butter}} Butter über einem Wasserbad und lass sie etwas abkühlen. Trenne {{qty:eggs}} Eier und rühre die Eigelbe in die Schokolade.",
+        "es": "Derrite {{qty:dark-chocolate}} de chocolate con {{qty:butter}} de mantequilla al baño maría y deja templar. Separa {{qty:eggs}} huevos e incorpora las yemas al chocolate.",
+        "fr": "Faites fondre {{qty:dark-chocolate}} de chocolat avec {{qty:butter}} de beurre au bain-marie et laissez tiédir. Séparez {{qty:eggs}} œufs et incorporez les jaunes au chocolat."
+      }
+    },
+    {
+      "text": {
+        "en": "Whisk the whites with {{qty:salt}} salt to soft peaks, add {{qty:sugar}} sugar and whisk until firm. Fold into the chocolate in three goes. Spoon into glasses and chill for at least {{time:180}}.",
+        "de": "Schlage das Eiweiß mit {{qty:salt}} Salz halbsteif, gib {{qty:sugar}} Zucker dazu und schlage es fest. Hebe es in drei Portionen unter die Schokolade. In Gläser füllen und mindestens {{time:180}} kalt stellen.",
+        "es": "Monta las claras con {{qty:salt}} de sal, añade {{qty:sugar}} de azúcar y bate hasta que estén firmes. Incorpóralas al chocolate en tres veces con movimientos envolventes. Reparte en vasos y enfría al menos {{time:180}}.",
+        "fr": "Montez les blancs avec {{qty:salt}} de sel, ajoutez {{qty:sugar}} de sucre et fouettez jusqu’à ce qu’ils soient fermes. Incorporez-les au chocolat en trois fois. Répartissez dans des verres et réfrigérez au moins {{time:180}}."
+      },
+      "timerMin": 180
+    }
+  ],
+  "version": 1
+}

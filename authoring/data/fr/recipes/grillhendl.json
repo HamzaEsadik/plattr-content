@@ -1,0 +1,92 @@
+{
+  "id": "grillhendl",
+  "title": {
+    "en": "Bavarian roast chicken",
+    "de": "Grillhendl",
+    "es": "Pollo asado bávaro",
+    "fr": "Poulet rôti à la bavaroise"
+  },
+  "summary": {
+    "en": "Beer-garden style whole chicken rubbed with paprika butter and roasted crisp.",
+    "de": "Ganzes Hähnchen wie auf dem Volksfest, mit Paprikabutter eingerieben und knusprig gebraten.",
+    "es": "Pollo entero al estilo de las cervecerías, untado con mantequilla al pimentón y asado crujiente.",
+    "fr": "Poulet entier façon fête de la bière, frotté de beurre au paprika et rôti croustillant."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 85,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "whole-chicken",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:butter}} soft butter with {{qty:paprika}} paprika, {{qty:salt}} salt and {{qty:black-pepper}} pepper. Stuff {{qty:parsley}} parsley into {{qty:whole-chicken}} chicken and rub the paprika butter all over.",
+        "de": "Verknete {{qty:butter}} weiche Butter mit {{qty:paprika}} Paprikapulver, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer. Fülle {{qty:parsley}} Petersilie in {{qty:whole-chicken}} Hähnchen und reibe es rundherum mit der Paprikabutter ein.",
+        "es": "Mezcla {{qty:butter}} de mantequilla blanda con {{qty:paprika}} de pimentón, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Rellena {{qty:whole-chicken}} de pollo con {{qty:parsley}} de perejil y úntalo por completo con la mantequilla.",
+        "fr": "Mélangez {{qty:butter}} de beurre mou avec {{qty:paprika}} de paprika, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Glissez {{qty:parsley}} de persil dans {{qty:whole-chicken}} de poulet et enduisez-le du beurre."
+      }
+    },
+    {
+      "text": {
+        "en": "Roast at {{temp:200}} for {{time:70}}, with {{qty:potatoes}} potato wedges tossed in {{qty:vegetable-oil}} oil around it, until the skin is crisp and the juices run clear.",
+        "de": "Brate es bei {{temp:200}} {{time:70}} mit {{qty:potatoes}} Kartoffelspalten in {{qty:vegetable-oil}} Öl drumherum, bis die Haut knusprig ist und klarer Saft austritt.",
+        "es": "Ásalo a {{temp:200}} {{time:70}} con {{qty:potatoes}} de patatas en gajos con {{qty:vegetable-oil}} de aceite alrededor, hasta que la piel esté crujiente y el jugo salga claro.",
+        "fr": "Rôtissez à {{temp:200}} {{time:70}} entouré de {{qty:potatoes}} de pommes de terre en quartiers huilées avec {{qty:vegetable-oil}} d’huile, jusqu’à ce que la peau soit croustillante et le jus clair."
+      },
+      "timerMin": 70,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

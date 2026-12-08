@@ -1,0 +1,91 @@
+{
+  "id": "leche-frita",
+  "title": {
+    "en": "Leche frita (fried milk custard)",
+    "de": "Leche frita (gebackene Milchcreme)",
+    "es": "Leche frita",
+    "fr": "Leche frita (crème frite)"
+  },
+  "summary": {
+    "en": "Firm cinnamon-lemon custard squares coated in egg, fried and rolled in cinnamon sugar.",
+    "de": "Feste Zimt-Zitronen-Creme in Würfeln, in Ei gewendet, ausgebacken und in Zimtzucker gewälzt.",
+    "es": "Cuadrados de crema firme de canela y limón rebozados, fritos y pasados por azúcar y canela.",
+    "fr": "Carrés de crème ferme à la cannelle et au citron, enrobés d’œuf, frits et roulés dans le sucre à la cannelle."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 200,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "milk",
+      "qty": 750,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "sugar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "cornflour",
+      "qty": 90,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 200,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Infuse 600 ml of the {{qty:milk}} milk with {{qty:lemon}} lemon peel and half of the {{qty:cinnamon}} cinnamon. Mix 100 g of the {{qty:sugar}} sugar, {{qty:cornflour}} cornflour and the remaining cold milk, stir into the hot milk and cook for {{time:8}} into a very thick cream. Spread 2 cm thick in a dish and chill for {{time:180}}.",
+        "de": "Lass 600 ml von {{qty:milk}} Milch mit {{qty:lemon}} Zitronenschale und der Hälfte von {{qty:cinnamon}} Zimt ziehen. Verrühre 100 g von {{qty:sugar}} Zucker, {{qty:cornflour}} Stärke und die restliche kalte Milch, rühre alles in die heiße Milch und koche es {{time:8}} zu einer sehr dicken Creme. 2 cm dick in eine Form streichen und {{time:180}} kalt stellen.",
+        "es": "Infusiona 600 ml de {{qty:milk}} de leche con piel de {{qty:lemon}} limón y la mitad de {{qty:cinnamon}} de canela. Mezcla 100 g de {{qty:sugar}} de azúcar, {{qty:cornflour}} de maicena y el resto de la leche fría, incorpóralo a la leche caliente y cuece {{time:8}} hasta obtener una crema muy espesa. Extiéndela en una fuente con 2 cm de grosor y enfría {{time:180}}.",
+        "fr": "Faites infuser 600 ml de {{qty:milk}} de lait avec le zeste de {{qty:lemon}} citron et la moitié de {{qty:cinnamon}} de cannelle. Mélangez 100 g de {{qty:sugar}} de sucre, {{qty:cornflour}} de fécule et le reste du lait froid, versez dans le lait chaud et cuisez {{time:8}} en une crème très épaisse. Étalez sur 2 cm dans un plat et réfrigérez {{time:180}}."
+      },
+      "timerMin": 180
+    },
+    {
+      "text": {
+        "en": "Cut into squares, coat in {{qty:flour}} flour and {{qty:eggs}} beaten eggs and fry in {{qty:olive-oil}} hot oil for {{time:2}} per side. Roll in the remaining sugar mixed with the rest of the cinnamon.",
+        "de": "Schneide die Creme in Quadrate, wende sie in {{qty:flour}} Mehl und {{qty:eggs}} verquirlten Eiern und backe sie in {{qty:olive-oil}} heißem Öl {{time:2}} pro Seite aus. Im restlichen Zucker mit dem restlichen Zimt wälzen.",
+        "es": "Corta en cuadrados, pásalos por {{qty:flour}} de harina y {{qty:eggs}} huevos batidos y fríelos en {{qty:olive-oil}} de aceite caliente {{time:2}} por lado. Rebózalos en el resto del azúcar con la canela restante.",
+        "fr": "Coupez en carrés, passez-les dans {{qty:flour}} de farine et {{qty:eggs}} œufs battus et faites-les frire dans {{qty:olive-oil}} d’huile chaude {{time:2}} par face. Roulez-les dans le reste du sucre mélangé au reste de cannelle."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

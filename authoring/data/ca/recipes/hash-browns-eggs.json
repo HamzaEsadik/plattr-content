@@ -1,0 +1,93 @@
+{
+  "id": "hash-browns-eggs",
+  "title": {
+    "en": "Hash browns with fried eggs",
+    "de": "Hash Browns mit Spiegeleiern",
+    "es": "Hash browns con huevos fritos",
+    "fr": "Hash browns et œufs au plat"
+  },
+  "summary": {
+    "en": "Crispy shredded potato cakes with eggs and bacon – an American diner breakfast.",
+    "de": "Knusprige Rösti aus geraspelten Kartoffeln mit Eiern und Bacon – Diner-Frühstück.",
+    "es": "Tortitas crujientes de patata rallada con huevos y beicon, desayuno de cafetería americana.",
+    "fr": "Galettes croustillantes de pommes de terre râpées avec œufs et bacon, petit-déjeuner de diner."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "ketchup",
+      "qty": 4,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Grate {{qty:potatoes}} potatoes and {{qty:onion}} onion coarsely, squeeze out as much liquid as possible in a cloth and season with {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Raspele {{qty:potatoes}} Kartoffeln und {{qty:onion}} Zwiebel grob, drücke sie in einem Tuch kräftig aus und würze sie mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer.",
+        "es": "Ralla grueso {{qty:potatoes}} de patatas y {{qty:onion}} cebolla, escúrrelas bien en un paño y sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Râpez grossièrement {{qty:potatoes}} de pommes de terre et {{qty:onion}} oignon, pressez bien dans un torchon et assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Fry flat cakes in {{qty:vegetable-oil}} oil and {{qty:butter}} butter over medium heat for {{time:6}} per side until deep golden. Fry {{qty:bacon}} bacon and {{qty:eggs}} eggs alongside and serve with {{qty:ketchup}} ketchup.",
+        "de": "Brate flache Rösti in {{qty:vegetable-oil}} Öl und {{qty:butter}} Butter bei mittlerer Hitze {{time:6}} pro Seite goldbraun. Brate {{qty:bacon}} Bacon und {{qty:eggs}} Spiegeleier daneben und serviere alles mit {{qty:ketchup}} Ketchup.",
+        "es": "Fríe tortitas planas en {{qty:vegetable-oil}} de aceite y {{qty:butter}} de mantequilla a fuego medio {{time:6}} por lado hasta que estén bien doradas. Fríe {{qty:bacon}} de beicon y {{qty:eggs}} huevos al lado y sirve con {{qty:ketchup}} de kétchup.",
+        "fr": "Faites cuire des galettes plates dans {{qty:vegetable-oil}} d’huile et {{qty:butter}} de beurre à feu moyen {{time:6}} par face. Faites cuire à côté {{qty:bacon}} de bacon et {{qty:eggs}} œufs et servez avec {{qty:ketchup}} de ketchup."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

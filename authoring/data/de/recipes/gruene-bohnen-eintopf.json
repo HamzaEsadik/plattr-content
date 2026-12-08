@@ -1,0 +1,103 @@
+{
+  "id": "gruene-bohnen-eintopf",
+  "title": {
+    "en": "Green bean stew",
+    "de": "Grüner Bohneneintopf",
+    "es": "Potaje de judías verdes",
+    "fr": "Potée aux haricots verts"
+  },
+  "summary": {
+    "en": "Summer stew of green beans, potatoes and savory-scented broth with smoked sausage.",
+    "de": "Sommerlicher Eintopf aus grünen Bohnen, Kartoffeln und Bohnenkraut mit Räucherwurst.",
+    "es": "Potaje veraniego de judías verdes y patata con ajedrea y salchicha ahumada.",
+    "fr": "Potée d’été aux haricots verts et pommes de terre, parfumée à la sarriette, avec saucisse fumée."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-beans",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "smoked-sausage",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in {{qty:vegetable-oil}} oil. Add {{qty:green-beans}} beans cut into pieces, {{qty:potatoes}} diced potatoes and {{qty:carrots}} sliced carrots.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in {{qty:vegetable-oil}} Öl an. Gib {{qty:green-beans}} Bohnen in Stücken, {{qty:potatoes}} gewürfelte Kartoffeln und {{qty:carrots}} Möhren in Scheiben dazu.",
+        "es": "Pocha {{qty:onion}} cebolla picada en {{qty:vegetable-oil}} de aceite. Añade {{qty:green-beans}} de judías troceadas, {{qty:potatoes}} de patatas en dados y {{qty:carrots}} zanahorias en rodajas.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans {{qty:vegetable-oil}} d’huile. Ajoutez {{qty:green-beans}} de haricots en tronçons, {{qty:potatoes}} de pommes de terre en dés et {{qty:carrots}} carottes en rondelles."
+      }
+    },
+    {
+      "text": {
+        "en": "Pour in 1.2 litres water with {{qty:stock-cubes}} stock cubes and {{qty:dried-herbs}} savory and simmer for {{time:20}}. Add {{qty:smoked-sausage}} sliced sausage and cook for {{time:10}} more. Season with {{qty:salt}} salt and finish with {{qty:parsley}} parsley.",
+        "de": "Gieße 1,2 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln an, gib {{qty:dried-herbs}} Bohnenkraut dazu und lass alles {{time:20}} köcheln. Gib {{qty:smoked-sausage}} Wurst in Scheiben dazu und gare alles weitere {{time:10}}. Mit {{qty:salt}} Salz abschmecken und mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Vierte 1,2 litros de agua con {{qty:stock-cubes}} pastillas de caldo y {{qty:dried-herbs}} de ajedrea y cuece {{time:20}}. Añade {{qty:smoked-sausage}} de salchicha en rodajas y cuece {{time:10}} más. Sazona con {{qty:salt}} de sal y termina con {{qty:parsley}} de perejil.",
+        "fr": "Versez 1,2 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et {{qty:dried-herbs}} de sarriette et laissez mijoter {{time:20}}. Ajoutez {{qty:smoked-sausage}} de saucisse en rondelles et cuisez {{time:10}} de plus. Salez avec {{qty:salt}} de sel et parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

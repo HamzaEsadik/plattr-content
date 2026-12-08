@@ -1,0 +1,109 @@
+{
+  "id": "glamorgan-sausages",
+  "title": {
+    "en": "Glamorgan sausages",
+    "de": "Glamorgan-Würstchen (vegetarische Käsewürstchen)",
+    "es": "Salchichas de Glamorgan (vegetarianas de queso)",
+    "fr": "Saucisses de Glamorgan (végétariennes au fromage)"
+  },
+  "summary": {
+    "en": "Welsh vegetarian sausages of cheese, leek and breadcrumbs, fried until golden.",
+    "de": "Walisische vegetarische Würstchen aus Käse, Lauch und Semmelbröseln, goldbraun gebraten.",
+    "es": "Salchichas vegetarianas galesas de queso, puerro y pan rallado, fritas hasta dorar.",
+    "fr": "Saucisses végétariennes galloises au fromage, poireau et chapelure, dorées à la poêle."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "leek",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "cheddar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:leek}} finely chopped leek in {{qty:butter}} butter for {{time:6}}. Mix with 150 g of the {{qty:breadcrumbs}} breadcrumbs, {{qty:cheddar}} grated cheese, {{qty:mustard}} mustard, {{qty:parsley}} parsley, {{qty:salt}} salt and 2 of the {{qty:eggs}} eggs. Shape 8 sausages and chill for {{time:20}}.",
+        "de": "Dünste {{qty:leek}} fein gehackten Lauch in {{qty:butter}} Butter {{time:6}} an. Vermische ihn mit 150 g von {{qty:breadcrumbs}} Semmelbröseln, {{qty:cheddar}} geriebenem Käse, {{qty:mustard}} Senf, {{qty:parsley}} Petersilie, {{qty:salt}} Salz und 2 von {{qty:eggs}} Eiern. Forme 8 Würstchen und stelle sie {{time:20}} kalt.",
+        "es": "Pocha {{qty:leek}} puerro muy picado en {{qty:butter}} de mantequilla {{time:6}}. Mézclalo con 150 g de {{qty:breadcrumbs}} de pan rallado, {{qty:cheddar}} de queso rallado, {{qty:mustard}} de mostaza, {{qty:parsley}} de perejil, {{qty:salt}} de sal y 2 de los {{qty:eggs}} huevos. Forma 8 salchichas y enfríalas {{time:20}}.",
+        "fr": "Faites fondre {{qty:leek}} poireau finement haché dans {{qty:butter}} de beurre {{time:6}}. Mélangez avec 150 g de {{qty:breadcrumbs}} de chapelure, {{qty:cheddar}} de fromage râpé, {{qty:mustard}} de moutarde, {{qty:parsley}} de persil, {{qty:salt}} de sel et 2 des {{qty:eggs}} œufs. Formez 8 saucisses et réfrigérez {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Roll in the last egg, beaten, and the remaining breadcrumbs and fry in {{qty:vegetable-oil}} oil for {{time:8}}, turning, until golden. Serve with {{qty:tomatoes}} grilled tomatoes and {{qty:lettuce}} salad.",
+        "de": "Wende sie im letzten verquirlten Ei und den restlichen Semmelbröseln und brate sie in {{qty:vegetable-oil}} Öl unter Wenden {{time:8}} goldbraun. Mit {{qty:tomatoes}} gegrillten Tomaten und {{qty:lettuce}} Salat servieren.",
+        "es": "Rebózalas en el último huevo batido y el resto del pan rallado y fríelas en {{qty:vegetable-oil}} de aceite {{time:8}}, dándoles la vuelta, hasta dorarlas. Sirve con {{qty:tomatoes}} de tomates a la plancha y {{qty:lettuce}} lechuga.",
+        "fr": "Roulez-les dans le dernier œuf battu et le reste de chapelure et faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:8}} en les retournant. Servez avec {{qty:tomatoes}} de tomates grillées et une salade de {{qty:lettuce}} laitue."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,100 @@
+{
+  "id": "date-squares",
+  "title": {
+    "en": "Date squares (matrimonial cake)",
+    "de": "Dattelschnitten (Matrimonial Cake)",
+    "es": "Cuadrados de dátiles (matrimonial cake)",
+    "fr": "Carrés aux dattes"
+  },
+  "summary": {
+    "en": "Prairie bakery classic: sweet date filling between two layers of buttery oat crumble.",
+    "de": "Klassiker aus den Prärien: süße Dattelfüllung zwischen zwei Lagen Haferstreusel.",
+    "es": "Clásico de las praderas: relleno dulce de dátiles entre dos capas de crumble de avena.",
+    "fr": "Classique des Prairies: garniture de dattes entre deux couches de croustade à l’avoine."
+  },
+  "slots": [
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 16,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "dates",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "oats",
+      "qty": 180,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 170,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:dates}} chopped dates with 250 ml water, {{qty:sugar}} sugar and the juice of {{qty:lemon}} lemon for {{time:10}} until thick and jammy.",
+        "de": "Lass {{qty:dates}} gehackte Datteln mit 250 ml Wasser, {{qty:sugar}} Zucker und dem Saft von {{qty:lemon}} Zitrone {{time:10}} köcheln, bis eine dicke, marmeladenartige Masse entsteht.",
+        "es": "Cuece {{qty:dates}} de dátiles picados con 250 ml de agua, {{qty:sugar}} de azúcar y el zumo de {{qty:lemon}} limón {{time:10}} hasta obtener una pasta espesa.",
+        "fr": "Faites cuire {{qty:dates}} de dattes hachées avec 250 ml d’eau, {{qty:sugar}} de sucre et le jus de {{qty:lemon}} citron {{time:10}} jusqu’à obtenir une purée épaisse."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:oats}} oats, {{qty:flour}} flour, {{qty:brown-sugar}} brown sugar, {{qty:baking-powder}} baking powder and {{qty:salt}} salt and rub in {{qty:butter}} butter. Press half into a lined 20×20 cm tin, spread with the dates and scatter the rest on top. Bake at {{temp:180}} for {{time:30}}. Cool and cut into 16 squares.",
+        "de": "Vermische {{qty:oats}} Haferflocken, {{qty:flour}} Mehl, {{qty:brown-sugar}} braunen Zucker, {{qty:baking-powder}} Backpulver und {{qty:salt}} Salz und verreibe {{qty:butter}} Butter darin. Drücke die Hälfte in eine ausgelegte Form (20×20 cm), streiche die Datteln darauf und verteile den Rest obenauf. Bei {{temp:180}} {{time:30}} backen. Abkühlen lassen und in 16 Quadrate schneiden.",
+        "es": "Mezcla {{qty:oats}} de copos de avena, {{qty:flour}} de harina, {{qty:brown-sugar}} de azúcar moreno, {{qty:baking-powder}} de levadura química y {{qty:salt}} de sal y frota con {{qty:butter}} de mantequilla. Presiona la mitad en un molde de 20×20 cm forrado, extiende los dátiles y reparte el resto por encima. Hornea a {{temp:180}} {{time:30}}. Deja enfriar y corta en 16 cuadrados.",
+        "fr": "Mélangez {{qty:oats}} de flocons d’avoine, {{qty:flour}} de farine, {{qty:brown-sugar}} de cassonade, {{qty:baking-powder}} de levure et {{qty:salt}} de sel et sablez avec {{qty:butter}} de beurre. Tassez la moitié dans un moule de 20×20 cm chemisé, étalez les dattes et répartissez le reste dessus. Enfournez à {{temp:180}} {{time:30}}. Laissez refroidir et coupez en 16 carrés."
+      },
+      "timerMin": 30,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

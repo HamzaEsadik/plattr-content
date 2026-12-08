@@ -1,0 +1,80 @@
+{
+  "id": "huevos-rotos",
+  "title": {
+    "en": "Huevos rotos (broken eggs over fries)",
+    "de": "Huevos rotos (Spiegeleier auf Bratkartoffeln)",
+    "es": "Huevos rotos con jamón",
+    "fr": "Huevos rotos (œufs cassés sur frites)"
+  },
+  "summary": {
+    "en": "Fried eggs broken over olive-oil fried potatoes with Serrano ham.",
+    "de": "In Olivenöl gebratene Kartoffeln mit Spiegeleiern, die man aufbricht, und Serranoschinken.",
+    "es": "Huevos fritos rotos sobre patatas fritas en aceite de oliva con jamón serrano.",
+    "fr": "Œufs au plat cassés sur des pommes de terre frites à l’huile d’olive, avec jambon serrano."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:potatoes}} potatoes into thin wedges or slices and fry slowly in {{qty:olive-oil}} olive oil for {{time:20}}, then turn up the heat to crisp them. Drain and sprinkle with {{qty:salt}} salt.",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln in dünne Spalten oder Scheiben und brate sie langsam in {{qty:olive-oil}} Olivenöl {{time:20}}; zum Schluss die Hitze erhöhen, damit sie knusprig werden. Abtropfen lassen und mit {{qty:salt}} Salz bestreuen.",
+        "es": "Corta {{qty:potatoes}} de patatas en gajos o rodajas finas y fríelas despacio en {{qty:olive-oil}} de aceite de oliva {{time:20}}; sube el fuego al final para que queden crujientes. Escúrrelas y sálalas con {{qty:salt}} de sal.",
+        "fr": "Coupez {{qty:potatoes}} de pommes de terre en fines lamelles et faites-les cuire doucement dans {{qty:olive-oil}} d’huile d’olive {{time:20}}, puis montez le feu pour les dorer. Égouttez et salez avec {{qty:salt}} de sel."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:eggs}} eggs in some of the hot oil for {{time:2}}, keeping the yolks runny. Lay them over the potatoes with {{qty:serrano-ham}} ham, dust with {{qty:smoked-paprika}} paprika and break the yolks at the table.",
+        "de": "Brate {{qty:eggs}} Eier in etwas heißem Öl {{time:2}}, sodass das Eigelb flüssig bleibt. Lege sie mit {{qty:serrano-ham}} Schinken auf die Kartoffeln, bestäube sie mit {{qty:smoked-paprika}} Paprikapulver und brich das Eigelb am Tisch auf.",
+        "es": "Fríe {{qty:eggs}} huevos en parte del aceite caliente {{time:2}}, con la yema líquida. Colócalos sobre las patatas con {{qty:serrano-ham}} de jamón, espolvorea {{qty:smoked-paprika}} de pimentón y rompe las yemas en la mesa.",
+        "fr": "Faites frire {{qty:eggs}} œufs dans un peu d’huile chaude {{time:2}} en gardant le jaune coulant. Posez-les sur les pommes de terre avec {{qty:serrano-ham}} de jambon, saupoudrez de {{qty:smoked-paprika}} de paprika et cassez les jaunes à table."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

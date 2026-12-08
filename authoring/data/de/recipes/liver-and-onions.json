@@ -1,0 +1,109 @@
+{
+  "id": "liver-and-onions",
+  "title": {
+    "en": "Liver and onions with mash",
+    "de": "Leber mit Zwiebeln und Püree",
+    "es": "Hígado encebollado con puré",
+    "fr": "Foie aux oignons et purée"
+  },
+  "summary": {
+    "en": "Thinly sliced liver fried quickly, with slow-cooked onions, gravy and mash.",
+    "de": "Dünn geschnittene Leber kurz gebraten, mit geschmorten Zwiebeln, Soße und Püree.",
+    "es": "Hígado fino frito rápidamente con cebolla pochada, salsa y puré.",
+    "fr": "Foie émincé saisi rapidement, oignons fondus, sauce et purée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "calves-liver",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes for {{time:20}} and mash with {{qty:milk}} milk, half of the {{qty:butter}} butter and half of the {{qty:salt}} salt. Cook {{qty:onion}} sliced onions in the rest of the butter with {{qty:sugar}} sugar for {{time:20}} until soft and golden.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln {{time:20}} und stampfe sie mit {{qty:milk}} Milch, der Hälfte von {{qty:butter}} Butter und der Hälfte von {{qty:salt}} Salz. Gare {{qty:onion}} Zwiebeln in Streifen in der restlichen Butter mit {{qty:sugar}} Zucker {{time:20}} weich und goldbraun.",
+        "es": "Cuece {{qty:potatoes}} de patatas {{time:20}} y haz un puré con {{qty:milk}} de leche, la mitad de {{qty:butter}} de mantequilla y la mitad de {{qty:salt}} de sal. Pocha {{qty:onion}} cebollas en juliana en el resto de la mantequilla con {{qty:sugar}} de azúcar {{time:20}} hasta que estén doradas.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}} et écrasez-les avec {{qty:milk}} de lait, la moitié de {{qty:butter}} de beurre et la moitié de {{qty:salt}} de sel. Faites fondre {{qty:onion}} oignons émincés dans le reste du beurre avec {{qty:sugar}} de sucre {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Dust {{qty:calves-liver}} sliced liver with {{qty:flour}} flour seasoned with the remaining salt and {{qty:black-pepper}} pepper and fry in {{qty:vegetable-oil}} oil for {{time:2}} per side, keeping it pink. Add 250 ml water with {{qty:stock-cubes}} stock cube to the onions for a gravy. Serve with the mash and {{qty:frozen-peas}} peas.",
+        "de": "Wende {{qty:calves-liver}} Leberscheiben in {{qty:flour}} Mehl, gewürzt mit dem restlichen Salz und {{qty:black-pepper}} Pfeffer, und brate sie in {{qty:vegetable-oil}} Öl {{time:2}} pro Seite, sodass sie innen rosa bleiben. Gib 250 ml Wasser mit {{qty:stock-cubes}} Brühwürfel zu den Zwiebeln für eine Soße. Mit Püree und {{qty:frozen-peas}} Erbsen servieren.",
+        "es": "Enharina {{qty:calves-liver}} de hígado en filetes con {{qty:flour}} de harina sazonada con el resto de la sal y {{qty:black-pepper}} de pimienta y fríelo en {{qty:vegetable-oil}} de aceite {{time:2}} por lado para que quede rosado. Añade a la cebolla 250 ml de agua con {{qty:stock-cubes}} pastilla de caldo para hacer una salsa. Sirve con el puré y {{qty:frozen-peas}} de guisantes.",
+        "fr": "Farinez {{qty:calves-liver}} de foie en tranches avec {{qty:flour}} de farine assaisonnée du reste du sel et de {{qty:black-pepper}} de poivre et saisissez dans {{qty:vegetable-oil}} d’huile {{time:2}} par face en le gardant rosé. Ajoutez aux oignons 250 ml d’eau avec {{qty:stock-cubes}} cube de bouillon pour une sauce. Servez avec la purée et {{qty:frozen-peas}} de petits pois."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

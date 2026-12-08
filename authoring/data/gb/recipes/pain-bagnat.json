@@ -1,0 +1,115 @@
+{
+  "id": "pain-bagnat",
+  "title": {
+    "en": "Pain bagnat (Niçoise tuna sandwich)",
+    "de": "Pan Bagnat (Thunfisch-Sandwich aus Nizza)",
+    "es": "Pan bagnat (bocadillo nizardo de atún)",
+    "fr": "Pan bagnat"
+  },
+  "summary": {
+    "en": "The salade niçoise in a crusty roll, pressed so the juices soak in – ideal for packed lunches.",
+    "de": "Salade niçoise im knusprigen Brötchen, gepresst, damit es saftig wird – ideal zum Mitnehmen.",
+    "es": "La ensalada nizarda dentro de un pan crujiente, prensado para que absorba los jugos; ideal para llevar.",
+    "fr": "La salade niçoise dans un pain croustillant, pressé pour qu’il s’imbibe, parfait à emporter."
+  },
+  "slots": [
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bread-rolls",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tuna",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "olives",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "anchovies",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "basil",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:eggs}} eggs for {{time:9}}, cool and slice. Halve {{qty:bread-rolls}} crusty rolls, rub the cut sides with {{qty:garlic}} garlic and drizzle with {{qty:olive-oil}} olive oil and {{qty:vinegar}} vinegar.",
+        "de": "Koche {{qty:eggs}} Eier {{time:9}}, schrecke sie ab und schneide sie in Scheiben. Halbiere {{qty:bread-rolls}} knusprige Brötchen, reibe die Schnittflächen mit {{qty:garlic}} Knoblauch ein und beträufle sie mit {{qty:olive-oil}} Olivenöl und {{qty:vinegar}} Essig.",
+        "es": "Cuece {{qty:eggs}} huevos {{time:9}}, enfríalos y córtalos en rodajas. Abre {{qty:bread-rolls}} panecillos crujientes, frota el interior con {{qty:garlic}} ajo y riégalo con {{qty:olive-oil}} de aceite de oliva y {{qty:vinegar}} de vinagre.",
+        "fr": "Faites cuire {{qty:eggs}} œufs {{time:9}}, refroidissez et tranchez. Ouvrez {{qty:bread-rolls}} pains ronds croustillants, frottez la mie d’{{qty:garlic}} ail et arrosez d’{{qty:olive-oil}} d’huile d’olive et de {{qty:vinegar}} de vinaigre."
+      },
+      "timerMin": 9
+    },
+    {
+      "text": {
+        "en": "Fill with {{qty:tomatoes}} sliced tomatoes, {{qty:red-pepper}} pepper strips, {{qty:red-onion}} red onion, {{qty:tuna}} tuna, the eggs, {{qty:olives}} olives, {{qty:anchovies}} anchovies and {{qty:basil}} basil, season with {{qty:salt}} salt, close and wrap tightly. Press under a weight for {{time:10}} or more before eating.",
+        "de": "Belege sie mit {{qty:tomatoes}} Tomatenscheiben, {{qty:red-pepper}} Paprikastreifen, {{qty:red-onion}} roter Zwiebel, {{qty:tuna}} Thunfisch, den Eiern, {{qty:olives}} Oliven, {{qty:anchovies}} Sardellen und {{qty:basil}} Basilikum, salze mit {{qty:salt}} Salz, klappe sie zu und wickle sie fest ein. Mindestens {{time:10}} unter einem Gewicht pressen.",
+        "es": "Rellena con {{qty:tomatoes}} de tomate en rodajas, {{qty:red-pepper}} pimiento en tiras, {{qty:red-onion}} cebolla morada, {{qty:tuna}} de atún, los huevos, {{qty:olives}} de aceitunas, {{qty:anchovies}} anchoas y {{qty:basil}} de albahaca, sala con {{qty:salt}} de sal, cierra y envuelve bien. Presiona bajo un peso {{time:10}} o más.",
+        "fr": "Garnissez de {{qty:tomatoes}} de tomates en rondelles, {{qty:red-pepper}} poivron en lanières, {{qty:red-onion}} oignon rouge, {{qty:tuna}} de thon, les œufs, {{qty:olives}} d’olives, {{qty:anchovies}} anchois et {{qty:basil}} de basilic, salez avec {{qty:salt}} de sel, refermez et emballez serré. Pressez sous un poids au moins {{time:10}}."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,96 @@
+{
+  "id": "churros-con-chocolate",
+  "title": {
+    "en": "Churros with hot chocolate",
+    "de": "Churros mit heißer Schokolade",
+    "es": "Churros con chocolate",
+    "fr": "Churros et chocolat chaud"
+  },
+  "summary": {
+    "en": "Crisp fried dough sticks dusted with sugar, dipped in thick Spanish hot chocolate.",
+    "de": "Knusprig frittierte Teigstangen mit Zucker, in dicke spanische Trinkschokolade getunkt.",
+    "es": "Churros crujientes con azúcar para mojar en chocolate espeso.",
+    "fr": "Bâtonnets de pâte frits et sucrés à tremper dans un chocolat chaud épais."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "sugar",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "milk",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "dark-chocolate",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring 300 ml water with {{qty:salt}} salt to the boil, tip in {{qty:flour}} flour all at once and stir hard for {{time:1}} into a smooth, stiff dough. Let cool a little.",
+        "de": "Bringe 300 ml Wasser mit {{qty:salt}} Salz zum Kochen, schütte {{qty:flour}} Mehl auf einmal hinein und rühre {{time:1}} kräftig, bis ein glatter, fester Teig entsteht. Etwas abkühlen lassen.",
+        "es": "Lleva a ebullición 300 ml de agua con {{qty:salt}} de sal, echa de golpe {{qty:flour}} de harina y remueve con fuerza {{time:1}} hasta obtener una masa lisa y firme. Deja templar.",
+        "fr": "Portez à ébullition 300 ml d’eau avec {{qty:salt}} de sel, versez {{qty:flour}} de farine d’un coup et remuez vigoureusement {{time:1}} pour obtenir une pâte lisse et ferme. Laissez tiédir."
+      },
+      "timerMin": 1
+    },
+    {
+      "text": {
+        "en": "Pipe the dough through a star nozzle into {{qty:vegetable-oil}} hot oil in long strips and fry for {{time:3}} until golden. Drain and roll in 2 tbsp of the {{qty:sugar}} sugar.",
+        "de": "Spritze den Teig mit einer Sterntülle in langen Strängen in {{qty:vegetable-oil}} heißes Öl und frittiere ihn {{time:3}} goldbraun. Abtropfen lassen und in 2 EL von {{qty:sugar}} Zucker wälzen.",
+        "es": "Pasa la masa por una churrera o manga con boquilla rizada y fríe tiras largas en {{qty:vegetable-oil}} de aceite caliente {{time:3}} hasta dorarlas. Escúrrelas y rebózalas en 2 cucharadas de {{qty:sugar}} de azúcar.",
+        "fr": "Poussez la pâte à la poche à douille cannelée en longs boudins dans {{qty:vegetable-oil}} d’huile chaude et faites frire {{time:3}}. Égouttez et roulez dans 2 c. à soupe de {{qty:sugar}} de sucre."
+      },
+      "timerMin": 3
+    },
+    {
+      "text": {
+        "en": "Heat {{qty:milk}} milk with {{qty:dark-chocolate}} chocolate and the rest of the sugar, then stir in {{qty:cornflour}} cornflour mixed with a little cold milk and cook for {{time:3}} until thick. Serve with the churros.",
+        "de": "Erhitze {{qty:milk}} Milch mit {{qty:dark-chocolate}} Schokolade und dem restlichen Zucker, rühre {{qty:cornflour}} mit etwas kalter Milch angerührte Stärke ein und koche alles {{time:3}}, bis es dick ist. Zu den Churros servieren.",
+        "es": "Calienta {{qty:milk}} de leche con {{qty:dark-chocolate}} de chocolate y el resto del azúcar, añade {{qty:cornflour}} de maicena disuelta en un poco de leche fría y cuece {{time:3}} hasta que espese. Sirve con los churros.",
+        "fr": "Chauffez {{qty:milk}} de lait avec {{qty:dark-chocolate}} de chocolat et le reste du sucre, ajoutez {{qty:cornflour}} de fécule délayée dans un peu de lait froid et cuisez {{time:3}} jusqu’à épaississement. Servez avec les churros."
+      },
+      "timerMin": 3
+    }
+  ],
+  "version": 1
+}

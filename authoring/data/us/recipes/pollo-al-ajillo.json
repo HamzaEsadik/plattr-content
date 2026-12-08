@@ -1,0 +1,91 @@
+{
+  "id": "pollo-al-ajillo",
+  "title": {
+    "en": "Garlic chicken",
+    "de": "Pollo al ajillo (Knoblauchhähnchen)",
+    "es": "Pollo al ajillo",
+    "fr": "Poulet à l’ail à l’espagnole"
+  },
+  "summary": {
+    "en": "Chicken pieces fried with lots of garlic, white wine and bay.",
+    "de": "Hähnchenstücke mit viel Knoblauch, Weißwein und Lorbeer gebraten.",
+    "es": "Pollo troceado frito con mucho ajo, vino blanco y laurel.",
+    "fr": "Morceaux de poulet poêlés avec beaucoup d’ail, du vin blanc et du laurier."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 10,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "white-wine",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-thighs}} chicken pieces with {{qty:salt}} salt and fry in {{qty:olive-oil}} olive oil for {{time:20}}, turning, until golden and cooked through. Fry {{qty:potatoes}} potatoes in cubes alongside or roast them.",
+        "de": "Würze {{qty:chicken-thighs}} Hähnchenstücke mit {{qty:salt}} Salz und brate sie in {{qty:olive-oil}} Olivenöl unter Wenden {{time:20}} goldbraun und gar. Brate oder backe {{qty:potatoes}} Kartoffeln in Würfeln dazu.",
+        "es": "Sala {{qty:chicken-thighs}} de pollo troceado con {{qty:salt}} de sal y fríelo en {{qty:olive-oil}} de aceite de oliva {{time:20}}, dándole la vuelta, hasta que esté dorado y hecho. Fríe o asa {{qty:potatoes}} de patatas en dados como guarnición.",
+        "fr": "Salez {{qty:chicken-thighs}} de poulet en morceaux avec {{qty:salt}} de sel et faites-les dorer dans {{qty:olive-oil}} d’huile d’olive {{time:20}} en les retournant. Faites sauter ou rôtir {{qty:potatoes}} de pommes de terre en cubes en accompagnement."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Add {{qty:garlic}} lightly crushed garlic cloves and {{qty:bay-leaves}} bay leaves and fry for 3 minutes. Pour in {{qty:white-wine}} white wine and let it reduce for {{time:5}}. Sprinkle with {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:garlic}} leicht angedrückte Knoblauchzehen und {{qty:bay-leaves}} Lorbeerblätter dazu und brate sie 3 Minuten. Gieße {{qty:white-wine}} Weißwein an und lass ihn {{time:5}} einkochen. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Añade {{qty:garlic}} dientes de ajo chafados y {{qty:bay-leaves}} hojas de laurel y sofríe 3 minutos. Vierte {{qty:white-wine}} de vino blanco y deja reducir {{time:5}}. Espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez {{qty:garlic}} gousses d’ail écrasées et {{qty:bay-leaves}} feuilles de laurier et faites revenir 3 minutes. Versez {{qty:white-wine}} de vin blanc et laissez réduire {{time:5}}. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

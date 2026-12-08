@@ -1,0 +1,90 @@
+{
+  "id": "corned-beef-hash",
+  "title": {
+    "en": "Corned beef hash with fried eggs",
+    "de": "Corned-Beef-Hash mit Spiegeleiern",
+    "es": "Picadillo de corned beef con huevos fritos",
+    "fr": "Hachis de corned-beef et œufs au plat"
+  },
+  "summary": {
+    "en": "Crisp-fried potatoes, onion and corned beef topped with runny eggs.",
+    "de": "Knusprig gebratene Kartoffeln, Zwiebeln und Corned Beef mit Spiegeleiern.",
+    "es": "Patatas, cebolla y corned beef fritos y crujientes con huevos fritos encima.",
+    "fr": "Pommes de terre, oignon et corned-beef poêlés et croustillants, avec œufs au plat."
+  },
+  "slots": [
+    "breakfast",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "corned-beef",
+      "qty": 340,
+      "unit": "g"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} diced potatoes for {{time:8}} and drain. Fry them with {{qty:onion}} chopped onion in {{qty:vegetable-oil}} oil for {{time:10}} until golden.",
+        "de": "Koche {{qty:potatoes}} gewürfelte Kartoffeln {{time:8}} und gieße sie ab. Brate sie mit {{qty:onion}} gewürfelter Zwiebel in {{qty:vegetable-oil}} Öl {{time:10}} goldbraun.",
+        "es": "Cuece {{qty:potatoes}} de patatas en dados {{time:8}} y escúrrelas. Fríelas con {{qty:onion}} cebolla picada en {{qty:vegetable-oil}} de aceite {{time:10}} hasta dorarlas.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en dés {{time:8}} et égouttez. Faites-les dorer avec {{qty:onion}} oignon haché dans {{qty:vegetable-oil}} d’huile {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:corned-beef}} corned beef in chunks, {{qty:worcestershire-sauce}} Worcestershire sauce and {{qty:black-pepper}} pepper, press down and fry without stirring for {{time:5}} to form a crust. Make 4 wells, crack in {{qty:eggs}} eggs, cover and cook until set. Sprinkle with {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:corned-beef}} Corned Beef in Stücken, {{qty:worcestershire-sauce}} Worcestershiresauce und {{qty:black-pepper}} Pfeffer dazu, drücke alles flach und brate es ohne Rühren {{time:5}}, bis sich eine Kruste bildet. Drücke 4 Mulden hinein, schlage {{qty:eggs}} Eier hinein und lass sie zugedeckt stocken. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Añade {{qty:corned-beef}} de corned beef en trozos, {{qty:worcestershire-sauce}} de salsa Worcestershire y {{qty:black-pepper}} de pimienta, aplasta y fríe sin remover {{time:5}} para que se forme costra. Haz 4 huecos, casca {{qty:eggs}} huevos, tapa y cocina hasta que cuajen. Espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez {{qty:corned-beef}} de corned-beef en morceaux, {{qty:worcestershire-sauce}} de sauce Worcestershire et {{qty:black-pepper}} de poivre, tassez et laissez dorer sans remuer {{time:5}}. Creusez 4 puits, cassez-y {{qty:eggs}} œufs, couvrez et laissez prendre. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,94 @@
+{
+  "id": "diner-veggie-omelette",
+  "title": {
+    "en": "Diner-style three-egg veggie omelette",
+    "de": "Diner-Omelett mit drei Eiern, Gemüse und Cheddar",
+    "es": "Tortilla francesa de tres huevos con verduras y cheddar al estilo diner",
+    "fr": "Omelette de diner aux trois œufs, légumes et cheddar"
+  },
+  "summary": {
+    "en": "Classic American three-egg omelette filled with peppers, onion, mushrooms and cheddar, with toast.",
+    "de": "Klassisches amerikanisches Omelett aus drei Eiern mit Paprika, Zwiebel, Pilzen und Cheddar, dazu Toast.",
+    "es": "Clásica tortilla americana de tres huevos rellena de pimiento, cebolla, champiñones y cheddar, con tostadas.",
+    "fr": "Omelette américaine classique de trois œufs garnie de poivron, oignon, champignons et cheddar, avec toasts."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 20,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "cheddar",
+      "qty": 70,
+      "unit": "g"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} onion, {{qty:green-pepper}} pepper and {{qty:mushrooms}} mushrooms, diced, in half of the {{qty:butter}} butter for {{time:5}}; set aside.",
+        "de": "Brate {{qty:onion}} Zwiebel, {{qty:green-pepper}} Paprika und {{qty:mushrooms}} Pilze gewürfelt in der Hälfte von {{qty:butter}} Butter {{time:5}} an; beiseitestellen.",
+        "es": "Saltea {{qty:onion}} cebolla, {{qty:green-pepper}} pimiento y {{qty:mushrooms}} de champiñones en dados en la mitad de {{qty:butter}} de mantequilla {{time:5}}; resérvalos.",
+        "fr": "Faites revenir {{qty:onion}} oignon, {{qty:green-pepper}} poivron et {{qty:mushrooms}} de champignons en dés dans la moitié de {{qty:butter}} de beurre {{time:5}}; réservez."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "For each omelette beat 3 of the {{qty:eggs}} eggs with a pinch of {{qty:salt}} salt and {{qty:black-pepper}} pepper and cook in a little of the remaining butter over medium heat for {{time:2}}, pulling the edges in. Fill one half with vegetables and {{qty:cheddar}} cheddar, fold over and cook 1 minute more. Serve with {{qty:wholegrain-bread}} toast.",
+        "de": "Verquirle für jedes Omelett 3 von {{qty:eggs}} Eiern mit einer Prise {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und stocke sie in etwas der restlichen Butter bei mittlerer Hitze {{time:2}}, dabei die Ränder zur Mitte schieben. Eine Hälfte mit Gemüse und {{qty:cheddar}} Cheddar belegen, zuklappen und 1 Minute weitergaren. Mit {{qty:wholegrain-bread}} Toast servieren.",
+        "es": "Para cada tortilla bate 3 de los {{qty:eggs}} huevos con una pizca de {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y cuájalos en un poco del resto de la mantequilla a fuego medio {{time:2}}, llevando los bordes al centro. Rellena una mitad con las verduras y {{qty:cheddar}} de cheddar, dobla y cocina 1 minuto más. Sirve con {{qty:wholegrain-bread}} tostadas.",
+        "fr": "Pour chaque omelette, battez 3 des {{qty:eggs}} œufs avec une pincée de {{qty:salt}} de sel et de {{qty:black-pepper}} de poivre et faites-les prendre dans un peu du reste de beurre à feu moyen {{time:2}} en ramenant les bords au centre. Garnissez une moitié de légumes et de {{qty:cheddar}} de cheddar, repliez et cuisez 1 minute. Servez avec {{qty:wholegrain-bread}} toasts."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

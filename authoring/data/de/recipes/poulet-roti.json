@@ -1,0 +1,97 @@
+{
+  "id": "poulet-roti",
+  "title": {
+    "en": "French roast chicken with pan juices",
+    "de": "Französisches Brathähnchen mit Bratensaft",
+    "es": "Pollo asado a la francesa con su jugo",
+    "fr": "Poulet rôti et son jus"
+  },
+  "summary": {
+    "en": "Sunday roast chicken with garlic and thyme, potatoes roasted in the juices.",
+    "de": "Sonntagshähnchen mit Knoblauch und Thymian, Kartoffeln im Bratensaft geröstet.",
+    "es": "Pollo asado de domingo con ajo y tomillo y patatas asadas en su jugo.",
+    "fr": "Le poulet du dimanche à l’ail et au thym, pommes de terre rôties dans le jus."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 90,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "whole-chicken",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Rub {{qty:whole-chicken}} chicken with {{qty:butter}} soft butter, {{qty:salt}} salt, {{qty:black-pepper}} pepper and {{qty:dried-herbs}} thyme. Put {{qty:lemon}} halved lemon inside.",
+        "de": "Reibe {{qty:whole-chicken}} Hähnchen mit {{qty:butter}} weicher Butter, {{qty:salt}} Salz, {{qty:black-pepper}} Pfeffer und {{qty:dried-herbs}} Thymian ein. Lege {{qty:lemon}} halbierte Zitrone hinein.",
+        "es": "Unta {{qty:whole-chicken}} de pollo con {{qty:butter}} de mantequilla blanda, {{qty:salt}} de sal, {{qty:black-pepper}} de pimienta y {{qty:dried-herbs}} de tomillo. Mete dentro {{qty:lemon}} limón partido.",
+        "fr": "Enduisez {{qty:whole-chicken}} de poulet de {{qty:butter}} de beurre mou, {{qty:salt}} de sel, {{qty:black-pepper}} de poivre et {{qty:dried-herbs}} de thym. Glissez {{qty:lemon}} citron coupé en deux à l’intérieur."
+      }
+    },
+    {
+      "text": {
+        "en": "Surround with {{qty:potatoes}} potatoes in chunks and {{qty:garlic}} unpeeled garlic cloves tossed in {{qty:olive-oil}} oil. Roast at {{temp:200}} for {{time:75}}, basting twice. Rest the chicken 10 minutes, then serve with the potatoes and the juices.",
+        "de": "Lege {{qty:potatoes}} Kartoffeln in Stücken und {{qty:garlic}} ungeschälte Knoblauchzehen mit {{qty:olive-oil}} Öl vermischt drumherum. Brate alles bei {{temp:200}} {{time:75}} und begieße das Hähnchen zweimal. 10 Minuten ruhen lassen und mit Kartoffeln und Bratensaft servieren.",
+        "es": "Rodéalo de {{qty:potatoes}} de patatas en trozos y {{qty:garlic}} dientes de ajo sin pelar con {{qty:olive-oil}} de aceite. Asa a {{temp:200}} {{time:75}}, regando dos veces. Deja reposar 10 minutos y sirve con las patatas y el jugo.",
+        "fr": "Entourez de {{qty:potatoes}} de pommes de terre en morceaux et {{qty:garlic}} gousses d’ail en chemise mélangées à {{qty:olive-oil}} d’huile. Rôtissez à {{temp:200}} {{time:75}} en arrosant deux fois. Laissez reposer 10 minutes et servez avec les pommes de terre et le jus."
+      },
+      "timerMin": 75,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

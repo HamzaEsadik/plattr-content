@@ -1,0 +1,132 @@
+{
+  "id": "sauerbraten",
+  "title": {
+    "en": "Sauerbraten",
+    "de": "Sauerbraten",
+    "es": "Sauerbraten (asado agridulce alemán)",
+    "fr": "Sauerbraten (rôti mariné aigre-doux)"
+  },
+  "summary": {
+    "en": "Beef marinated for days in vinegar and spices, braised into a sweet-sour gravy with raisins.",
+    "de": "Rindfleisch, tagelang in Essig und Gewürzen mariniert und in süß-saurer Rosinensoße geschmort.",
+    "es": "Ternera marinada varios días en vinagre y especias, guisada en salsa agridulce con pasas.",
+    "fr": "Bœuf mariné plusieurs jours au vinaigre et aux épices, braisé en sauce aigre-douce aux raisins."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 4500,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "red-wine",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "vinegar",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cloves",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "raisins",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:red-wine}} red wine, {{qty:vinegar}} vinegar, 250 ml water, {{qty:onion}} sliced onions, {{qty:carrots}} carrots, {{qty:bay-leaves}} bay leaves, {{qty:cloves}} cloves and {{qty:black-pepper}} peppercorns to the boil, let cool and pour over {{qty:beef-roast}} beef. Marinate in the fridge for 3 days ({{time:4320}}), turning daily.",
+        "de": "Koche {{qty:red-wine}} Rotwein, {{qty:vinegar}} Essig, 250 ml Wasser, {{qty:onion}} Zwiebeln in Scheiben, {{qty:carrots}} Möhren, {{qty:bay-leaves}} Lorbeerblätter, {{qty:cloves}} Nelken und {{qty:black-pepper}} Pfefferkörner auf, lass alles abkühlen und gieße es über {{qty:beef-roast}} Rindfleisch. 3 Tage ({{time:4320}}) im Kühlschrank marinieren und täglich wenden.",
+        "es": "Hierve {{qty:red-wine}} de vino tinto, {{qty:vinegar}} de vinagre, 250 ml de agua, {{qty:onion}} cebollas en rodajas, {{qty:carrots}} zanahorias, {{qty:bay-leaves}} hojas de laurel, {{qty:cloves}} clavos y {{qty:black-pepper}} de pimienta en grano, deja enfriar y vierte sobre {{qty:beef-roast}} de ternera. Marina en la nevera 3 días ({{time:4320}}), girándola a diario.",
+        "fr": "Portez à ébullition {{qty:red-wine}} de vin rouge, {{qty:vinegar}} de vinaigre, 250 ml d’eau, {{qty:onion}} oignons émincés, {{qty:carrots}} carottes, {{qty:bay-leaves}} feuilles de laurier, {{qty:cloves}} clous de girofle et {{qty:black-pepper}} de poivre en grains, laissez refroidir et versez sur {{qty:beef-roast}} de bœuf. Marinez 3 jours ({{time:4320}}) au réfrigérateur en retournant chaque jour."
+      },
+      "timerMin": 4320
+    },
+    {
+      "text": {
+        "en": "Pat the meat dry, season with {{qty:salt}} salt and brown in {{qty:vegetable-oil}} oil. Add the strained marinade and vegetables, cover and braise gently for {{time:150}}. Boil {{qty:potatoes}} potatoes (or make dumplings) towards the end.",
+        "de": "Tupfe das Fleisch trocken, salze es mit {{qty:salt}} Salz und brate es in {{qty:vegetable-oil}} Öl rundherum an. Gib die abgeseihte Marinade und das Gemüse dazu und schmore alles zugedeckt bei kleiner Hitze {{time:150}}. Koche gegen Ende {{qty:potatoes}} Kartoffeln (oder Klöße).",
+        "es": "Seca la carne, sálala con {{qty:salt}} de sal y dórala en {{qty:vegetable-oil}} de aceite. Añade la marinada colada y las verduras, tapa y guisa a fuego suave {{time:150}}. Hacia el final cuece {{qty:potatoes}} de patatas.",
+        "fr": "Séchez la viande, salez-la avec {{qty:salt}} de sel et faites-la dorer dans {{qty:vegetable-oil}} d’huile. Ajoutez la marinade filtrée et les légumes, couvrez et braisez doucement {{time:150}}. Faites cuire {{qty:potatoes}} de pommes de terre vers la fin."
+      },
+      "timerMin": 150
+    },
+    {
+      "text": {
+        "en": "Lift out the meat. Strain the sauce, add {{qty:raisins}} raisins and {{qty:sugar}} sugar, simmer for {{time:5}} and thicken with {{qty:cornflour}} cornflour mixed with water. Slice the beef and serve with the sauce.",
+        "de": "Nimm das Fleisch heraus. Passiere die Soße, gib {{qty:raisins}} Rosinen und {{qty:sugar}} Zucker dazu, lass sie {{time:5}} köcheln und binde sie mit {{qty:cornflour}} angerührter Stärke. Schneide den Braten auf und serviere ihn mit der Soße.",
+        "es": "Saca la carne. Cuela la salsa, añade {{qty:raisins}} de pasas y {{qty:sugar}} de azúcar, cuece {{time:5}} y espesa con {{qty:cornflour}} de maicena disuelta. Corta la carne y sírvela con la salsa.",
+        "fr": "Retirez la viande. Passez la sauce, ajoutez {{qty:raisins}} de raisins secs et {{qty:sugar}} de sucre, laissez cuire {{time:5}} et liez avec {{qty:cornflour}} de fécule délayée. Tranchez le bœuf et servez avec la sauce."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

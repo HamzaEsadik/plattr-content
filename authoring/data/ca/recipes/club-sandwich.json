@@ -1,0 +1,93 @@
+{
+  "id": "club-sandwich",
+  "title": {
+    "en": "Club sandwich",
+    "de": "Clubsandwich",
+    "es": "Sándwich club",
+    "fr": "Club sandwich"
+  },
+  "summary": {
+    "en": "Triple-decker toast with chicken, bacon, egg, lettuce and tomato.",
+    "de": "Dreistöckiges Sandwich mit Hähnchen, Bacon, Ei, Salat und Tomate.",
+    "es": "Sándwich de tres pisos con pollo, beicon, huevo, lechuga y tomate.",
+    "fr": "Sandwich à trois étages: poulet, bacon, œuf, laitue et tomate."
+  },
+  "slots": [
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bacon",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "sandwich-bread",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-breast}} chicken with {{qty:salt}} salt and fry in {{qty:vegetable-oil}} oil for {{time:6}} per side; slice. Fry {{qty:bacon}} bacon until crisp. Boil {{qty:eggs}} eggs for 9 minutes and slice.",
+        "de": "Würze {{qty:chicken-breast}} Hähnchenbrust mit {{qty:salt}} Salz, brate sie in {{qty:vegetable-oil}} Öl {{time:6}} pro Seite und schneide sie in Scheiben. Brate {{qty:bacon}} Bacon knusprig. Koche {{qty:eggs}} Eier 9 Minuten und schneide sie in Scheiben.",
+        "es": "Sala {{qty:chicken-breast}} de pechuga con {{qty:salt}} de sal y hazla en {{qty:vegetable-oil}} de aceite {{time:6}} por lado; córtala en lonchas. Fríe {{qty:bacon}} de beicon hasta que esté crujiente. Cuece {{qty:eggs}} huevos 9 minutos y córtalos en rodajas.",
+        "fr": "Salez {{qty:chicken-breast}} de blanc de poulet avec {{qty:salt}} de sel et faites-le cuire dans {{qty:vegetable-oil}} d’huile {{time:6}} par face; tranchez. Faites griller {{qty:bacon}} de bacon. Faites durcir {{qty:eggs}} œufs 9 minutes et tranchez-les."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Toast {{qty:sandwich-bread}} bread and spread with {{qty:mayonnaise}} mayonnaise. Build two layers per sandwich: chicken, {{qty:lettuce}} lettuce and {{qty:tomatoes}} tomato, then bacon and egg. Secure with cocktail sticks and cut into triangles.",
+        "de": "Toaste {{qty:sandwich-bread}} Scheiben Brot und bestreiche sie mit {{qty:mayonnaise}} Mayonnaise. Baue pro Sandwich zwei Lagen: Hähnchen, {{qty:lettuce}} Salat und {{qty:tomatoes}} Tomate, dann Bacon und Ei. Mit Spießchen fixieren und in Dreiecke schneiden.",
+        "es": "Tuesta {{qty:sandwich-bread}} rebanadas de pan y úntalas con {{qty:mayonnaise}} de mayonesa. Monta dos pisos por sándwich: pollo, {{qty:lettuce}} lechuga y {{qty:tomatoes}} tomate; después beicon y huevo. Sujeta con palillos y corta en triángulos.",
+        "fr": "Grillez {{qty:sandwich-bread}} tranches de pain et tartinez-les de {{qty:mayonnaise}} de mayonnaise. Montez deux étages par sandwich: poulet, {{qty:lettuce}} laitue et {{qty:tomatoes}} tomate, puis bacon et œuf. Piquez de cure-dents et coupez en triangles."
+      }
+    }
+  ],
+  "version": 1
+}

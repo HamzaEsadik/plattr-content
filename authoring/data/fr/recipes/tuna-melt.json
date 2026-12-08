@@ -1,0 +1,97 @@
+{
+  "id": "tuna-melt",
+  "title": {
+    "en": "Tuna melt",
+    "de": "Tuna Melt (überbackenes Thunfisch-Sandwich)",
+    "es": "Tuna melt (sándwich de atún gratinado)",
+    "fr": "Tuna melt (sandwich au thon gratiné)"
+  },
+  "summary": {
+    "en": "Tuna salad on toast topped with melted cheddar – a diner classic.",
+    "de": "Thunfischsalat auf Toast mit geschmolzenem Cheddar – ein Diner-Klassiker.",
+    "es": "Ensalada de atún sobre pan tostado con cheddar fundido, un clásico de cafetería.",
+    "fr": "Salade de thon sur toast avec cheddar fondu, un classique des diners."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 15,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "tuna",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "celery",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.25,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "cheddar",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:tuna}} drained tuna with {{qty:mayonnaise}} mayonnaise, {{qty:celery}} finely diced celery, {{qty:red-onion}} red onion, a squeeze of {{qty:lemon}} lemon and {{qty:black-pepper}} pepper.",
+        "de": "Vermische {{qty:tuna}} abgetropften Thunfisch mit {{qty:mayonnaise}} Mayonnaise, {{qty:celery}} fein gewürfeltem Sellerie, {{qty:red-onion}} roter Zwiebel, einem Spritzer {{qty:lemon}} Zitrone und {{qty:black-pepper}} Pfeffer.",
+        "es": "Mezcla {{qty:tuna}} de atún escurrido con {{qty:mayonnaise}} de mayonesa, {{qty:celery}} de apio en daditos, {{qty:red-onion}} cebolla morada, unas gotas de {{qty:lemon}} limón y {{qty:black-pepper}} de pimienta.",
+        "fr": "Mélangez {{qty:tuna}} de thon égoutté avec {{qty:mayonnaise}} de mayonnaise, {{qty:celery}} de céleri en petits dés, {{qty:red-onion}} oignon rouge, un filet de {{qty:lemon}} citron et {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Toast {{qty:wholegrain-bread}} bread, spread with the tuna, add {{qty:tomatoes}} tomato slices and {{qty:cheddar}} cheddar and grill at {{temp:230}} for {{time:4}} until bubbling.",
+        "de": "Toaste {{qty:wholegrain-bread}} Scheiben Brot, bestreiche sie mit dem Thunfisch, belege sie mit {{qty:tomatoes}} Tomatenscheiben und {{qty:cheddar}} Cheddar und gratiniere sie bei {{temp:230}} {{time:4}}.",
+        "es": "Tuesta {{qty:wholegrain-bread}} rebanadas de pan, cúbrelas con el atún, añade {{qty:tomatoes}} tomate en rodajas y {{qty:cheddar}} de cheddar y gratina a {{temp:230}} {{time:4}}.",
+        "fr": "Grillez {{qty:wholegrain-bread}} tranches de pain, garnissez de thon, ajoutez {{qty:tomatoes}} tomate en tranches et {{qty:cheddar}} de cheddar et gratinez à {{temp:230}} {{time:4}}."
+      },
+      "timerMin": 4,
+      "tempC": 230
+    }
+  ],
+  "version": 1
+}

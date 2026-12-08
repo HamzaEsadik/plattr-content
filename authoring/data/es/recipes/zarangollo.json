@@ -1,0 +1,85 @@
+{
+  "id": "zarangollo",
+  "title": {
+    "en": "Zarangollo (Murcian courgette and egg scramble)",
+    "de": "Zarangollo (Zucchini-Zwiebel-Rührei aus Murcia)",
+    "es": "Zarangollo murciano",
+    "fr": "Zarangollo (brouillade de courgettes de Murcie)"
+  },
+  "summary": {
+    "en": "Courgettes and onion cooked slowly in olive oil and bound with eggs.",
+    "de": "Zucchini und Zwiebeln langsam in Olivenöl gegart und mit Eiern gebunden.",
+    "es": "Calabacín y cebolla pochados lentamente en aceite de oliva y cuajados con huevo.",
+    "fr": "Courgettes et oignon fondus à l’huile d’olive et liés aux œufs."
+  },
+  "slots": [
+    "dinner",
+    "lunch",
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "courgette",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:onion}} thinly sliced onions in {{qty:olive-oil}} olive oil for {{time:10}}. Add {{qty:courgette}} courgettes in thin half-moons and {{qty:salt}} salt and cook gently for {{time:15}} until very soft.",
+        "de": "Gare {{qty:onion}} Zwiebeln in dünnen Streifen in {{qty:olive-oil}} Olivenöl {{time:10}}. Gib {{qty:courgette}} Zucchini in dünnen Halbmonden und {{qty:salt}} Salz dazu und gare alles sanft {{time:15}}, bis es sehr weich ist.",
+        "es": "Pocha {{qty:onion}} cebollas en juliana fina en {{qty:olive-oil}} de aceite de oliva {{time:10}}. Añade {{qty:courgette}} calabacines en medias lunas finas y {{qty:salt}} de sal y cocina a fuego suave {{time:15}} hasta que estén muy tiernos.",
+        "fr": "Faites fondre {{qty:onion}} oignons émincés dans {{qty:olive-oil}} d’huile d’olive {{time:10}}. Ajoutez {{qty:courgette}} courgettes en fines demi-lunes et {{qty:salt}} de sel et cuisez doucement {{time:15}} jusqu’à ce qu’elles soient très tendres."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:eggs}} beaten eggs with {{qty:dried-herbs}} oregano and stir gently until just set. Serve with {{qty:baguette}} bread.",
+        "de": "Gieße {{qty:eggs}} verquirlte Eier mit {{qty:dried-herbs}} Oregano darüber und rühre sanft, bis sie gerade gestockt sind. Mit {{qty:baguette}} Brot servieren.",
+        "es": "Vierte {{qty:eggs}} huevos batidos con {{qty:dried-herbs}} de orégano y remueve suavemente hasta que cuajen. Sirve con {{qty:baguette}} de pan.",
+        "fr": "Versez {{qty:eggs}} œufs battus avec {{qty:dried-herbs}} d’origan et remuez doucement jusqu’à ce qu’ils prennent. Servez avec {{qty:baguette}} de pain."
+      }
+    }
+  ],
+  "version": 1
+}

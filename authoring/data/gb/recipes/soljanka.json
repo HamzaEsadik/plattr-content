@@ -1,0 +1,122 @@
+{
+  "id": "soljanka",
+  "title": {
+    "en": "Solyanka",
+    "de": "Soljanka",
+    "es": "Solianka",
+    "fr": "Soliante (soljanka)"
+  },
+  "summary": {
+    "en": "East German sweet-and-sour soup with smoked sausage, peppers and gherkins.",
+    "de": "Säuerlich-würzige Suppe aus der DDR-Küche mit Räucherwurst, Paprika und Gewürzgurken.",
+    "es": "Sopa agridulce de Alemania del Este con salchicha ahumada, pimiento y pepinillos.",
+    "fr": "Soupe aigre-douce d’Allemagne de l’Est à la saucisse fumée, poivron et cornichons."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "smoked-sausage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "ham",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "gherkins",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Dice {{qty:smoked-sausage}} smoked sausage and {{qty:ham}} ham and brown them in {{qty:vegetable-oil}} oil for {{time:5}}. Add {{qty:onion}} onions and {{qty:red-pepper}} peppers in strips and cook for another {{time:5}}.",
+        "de": "Würfle {{qty:smoked-sausage}} Räucherwurst und {{qty:ham}} Schinken und brate sie in {{qty:vegetable-oil}} Öl {{time:5}} an. Gib {{qty:onion}} Zwiebeln und {{qty:red-pepper}} Paprika in Streifen dazu und brate sie weitere {{time:5}}.",
+        "es": "Corta en dados {{qty:smoked-sausage}} de salchicha ahumada y {{qty:ham}} de jamón y dóralos en {{qty:vegetable-oil}} de aceite {{time:5}}. Añade {{qty:onion}} cebollas y {{qty:red-pepper}} pimientos en tiras y cocina otros {{time:5}}.",
+        "fr": "Coupez en dés {{qty:smoked-sausage}} de saucisse fumée et {{qty:ham}} de jambon et faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:5}}. Ajoutez {{qty:onion}} oignons et {{qty:red-pepper}} poivrons en lanières et cuisez encore {{time:5}}."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:tomato-paste}} tomato purée and {{qty:paprika}} paprika. Add {{qty:gherkins}} sliced gherkins with a splash of their brine, {{qty:stock-cubes}} stock cubes, {{qty:bay-leaves}} bay leaf and 1.2 litres water. Simmer for {{time:25}}.",
+        "de": "Rühre {{qty:tomato-paste}} Tomatenmark und {{qty:paprika}} Paprikapulver ein. Gib {{qty:gherkins}} Gewürzgurken in Scheiben mit einem Schuss Gurkenwasser, {{qty:stock-cubes}} Brühwürfel, {{qty:bay-leaves}} Lorbeerblatt und 1,2 Liter Wasser dazu. Lass alles {{time:25}} köcheln.",
+        "es": "Incorpora {{qty:tomato-paste}} de concentrado de tomate y {{qty:paprika}} de pimentón. Añade {{qty:gherkins}} pepinillos en rodajas con un chorrito de su líquido, {{qty:stock-cubes}} pastillas de caldo, {{qty:bay-leaves}} hoja de laurel y 1,2 litros de agua. Cuece {{time:25}}.",
+        "fr": "Incorporez {{qty:tomato-paste}} de concentré de tomate et {{qty:paprika}} de paprika. Ajoutez {{qty:gherkins}} cornichons en rondelles avec un peu de leur jus, {{qty:stock-cubes}} cubes de bouillon, {{qty:bay-leaves}} feuille de laurier et 1,2 litre d’eau. Laissez mijoter {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Serve each bowl with a slice of {{qty:lemon}} lemon and a spoonful of {{qty:sour-cream}} sour cream.",
+        "de": "Serviere jeden Teller mit einer Scheibe {{qty:lemon}} Zitrone und einem Klecks {{qty:sour-cream}} Schmand.",
+        "es": "Sirve cada plato con una rodaja de {{qty:lemon}} limón y una cucharada de {{qty:sour-cream}} de nata agria.",
+        "fr": "Servez chaque bol avec une rondelle de {{qty:lemon}} citron et une cuillerée de {{qty:sour-cream}} de crème aigre."
+      }
+    }
+  ],
+  "version": 1
+}

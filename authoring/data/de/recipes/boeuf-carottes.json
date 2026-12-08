@@ -1,0 +1,123 @@
+{
+  "id": "boeuf-carottes",
+  "title": {
+    "en": "Beef and carrot stew",
+    "de": "Bœuf carottes (Rindfleisch mit Möhren)",
+    "es": "Ternera guisada con zanahorias",
+    "fr": "Bœuf carottes"
+  },
+  "summary": {
+    "en": "Humble French braise of beef and plenty of carrots, cooked until spoon-tender.",
+    "de": "Einfaches französisches Schmorgericht aus Rindfleisch und vielen Möhren, butterzart gegart.",
+    "es": "Guiso francés sencillo de ternera y mucha zanahoria, cocinado hasta quedar tierno.",
+    "fr": "Braisé familial de bœuf et de carottes, cuit jusqu’à être fondant."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 180,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "white-wine",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "carrots",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:beef-roast}} beef in large cubes in {{qty:vegetable-oil}} oil for {{time:10}}. Add {{qty:onion}} sliced onions and {{qty:garlic}} garlic, sprinkle with {{qty:flour}} flour and pour in {{qty:white-wine}} white wine and 600 ml water with {{qty:stock-cubes}} stock cube.",
+        "de": "Brate {{qty:beef-roast}} Rindfleisch in großen Würfeln in {{qty:vegetable-oil}} Öl {{time:10}} an. Gib {{qty:onion}} Zwiebeln in Streifen und {{qty:garlic}} Knoblauch dazu, bestäube mit {{qty:flour}} Mehl und gieße {{qty:white-wine}} Weißwein und 600 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an.",
+        "es": "Dora {{qty:beef-roast}} de ternera en dados grandes en {{qty:vegetable-oil}} de aceite {{time:10}}. Añade {{qty:onion}} cebollas en juliana y {{qty:garlic}} ajos, espolvorea {{qty:flour}} de harina y vierte {{qty:white-wine}} de vino blanco y 600 ml de agua con {{qty:stock-cubes}} pastilla de caldo.",
+        "fr": "Faites dorer {{qty:beef-roast}} de bœuf en gros cubes dans {{qty:vegetable-oil}} d’huile {{time:10}}. Ajoutez {{qty:onion}} oignons émincés et {{qty:garlic}} gousses d’ail, saupoudrez de {{qty:flour}} de farine et mouillez avec {{qty:white-wine}} de vin blanc et 600 ml d’eau avec {{qty:stock-cubes}} cube de bouillon."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:bay-leaves}} bay leaves, {{qty:dried-herbs}} thyme, {{qty:salt}} salt and {{qty:black-pepper}} pepper, cover and simmer for {{time:90}}. Add {{qty:carrots}} carrots in thick slices and cook {{time:60}} more. Boil {{qty:potatoes}} potatoes and serve with {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:bay-leaves}} Lorbeerblätter, {{qty:dried-herbs}} Thymian, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer dazu und lass alles zugedeckt {{time:90}} schmoren. Füge {{qty:carrots}} Möhren in dicken Scheiben hinzu und gare alles weitere {{time:60}}. Koche {{qty:potatoes}} Kartoffeln und serviere alles mit {{qty:parsley}} Petersilie.",
+        "es": "Añade {{qty:bay-leaves}} hojas de laurel, {{qty:dried-herbs}} de tomillo, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta, tapa y cuece {{time:90}}. Agrega {{qty:carrots}} de zanahorias en rodajas gruesas y cuece {{time:60}} más. Cuece {{qty:potatoes}} de patatas y sirve con {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez {{qty:bay-leaves}} feuilles de laurier, {{qty:dried-herbs}} de thym, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre, couvrez et laissez mijoter {{time:90}}. Ajoutez {{qty:carrots}} de carottes en grosses rondelles et poursuivez {{time:60}}. Faites cuire {{qty:potatoes}} de pommes de terre et servez avec {{qty:parsley}} de persil."
+      },
+      "timerMin": 90
+    }
+  ],
+  "version": 1
+}

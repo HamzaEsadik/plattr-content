@@ -1,0 +1,130 @@
+{
+  "id": "ground-beef-tacos",
+  "title": {
+    "en": "Ground beef tacos",
+    "de": "Tacos mit Rinderhack",
+    "es": "Tacos de carne picada al estilo americano",
+    "fr": "Tacos au bœuf haché"
+  },
+  "summary": {
+    "en": "Tex-Mex family tacos with spiced beef, lettuce, tomato, cheese and sour cream.",
+    "de": "Tex-Mex-Familientacos mit gewürztem Hackfleisch, Salat, Tomate, Käse und Sauerrahm.",
+    "es": "Tacos tex-mex familiares con carne especiada, lechuga, tomate, queso y nata agria.",
+    "fr": "Tacos tex-mex familiaux au bœuf épicé, laitue, tomate, fromage et crème aigre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "minced-beef",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cumin",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "corn-tortillas",
+      "qty": 12,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "cheddar",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "sour-cream",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "lime",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:minced-beef}} beef with {{qty:onion}} onion and {{qty:garlic}} garlic in {{qty:vegetable-oil}} oil for {{time:8}}. Stir in {{qty:cumin}} cumin, {{qty:paprika}} paprika, {{qty:chili-flakes}} chilli, {{qty:dried-herbs}} oregano, {{qty:tomato-paste}} tomato purée, {{qty:salt}} salt and 100 ml water and simmer for {{time:5}}.",
+        "de": "Brate {{qty:minced-beef}} Rinderhack mit {{qty:onion}} Zwiebel und {{qty:garlic}} Knoblauch in {{qty:vegetable-oil}} Öl {{time:8}} an. Rühre {{qty:cumin}} Kreuzkümmel, {{qty:paprika}} Paprikapulver, {{qty:chili-flakes}} Chili, {{qty:dried-herbs}} Oregano, {{qty:tomato-paste}} Tomatenmark, {{qty:salt}} Salz und 100 ml Wasser ein und lass alles {{time:5}} köcheln.",
+        "es": "Dora {{qty:minced-beef}} de carne picada con {{qty:onion}} cebolla y {{qty:garlic}} ajos en {{qty:vegetable-oil}} de aceite {{time:8}}. Añade {{qty:cumin}} de comino, {{qty:paprika}} de pimentón, {{qty:chili-flakes}} de guindilla, {{qty:dried-herbs}} de orégano, {{qty:tomato-paste}} de concentrado, {{qty:salt}} de sal y 100 ml de agua y cuece {{time:5}}.",
+        "fr": "Faites dorer {{qty:minced-beef}} de bœuf haché avec {{qty:onion}} oignon et {{qty:garlic}} gousses d’ail dans {{qty:vegetable-oil}} d’huile {{time:8}}. Ajoutez {{qty:cumin}} de cumin, {{qty:paprika}} de paprika, {{qty:chili-flakes}} de piment, {{qty:dried-herbs}} d’origan, {{qty:tomato-paste}} de concentré, {{qty:salt}} de sel et 100 ml d’eau et laissez mijoter {{time:5}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:corn-tortillas}} tortillas and fill with the beef, shredded {{qty:lettuce}} lettuce, {{qty:tomatoes}} diced tomato, {{qty:cheddar}} grated cheese and {{qty:sour-cream}} sour cream. Serve with {{qty:lime}} lime wedges.",
+        "de": "Erwärme {{qty:corn-tortillas}} Tortillas und fülle sie mit dem Hackfleisch, {{qty:lettuce}} Salat in Streifen, {{qty:tomatoes}} Tomatenwürfeln, {{qty:cheddar}} geriebenem Käse und {{qty:sour-cream}} Sauerrahm. Mit {{qty:lime}} Limettenspalten servieren.",
+        "es": "Calienta {{qty:corn-tortillas}} tortillas y rellénalas con la carne, {{qty:lettuce}} lechuga en tiras, {{qty:tomatoes}} tomates en dados, {{qty:cheddar}} de queso rallado y {{qty:sour-cream}} de nata agria. Sirve con gajos de {{qty:lime}} lima.",
+        "fr": "Réchauffez {{qty:corn-tortillas}} tortillas et garnissez de bœuf, de {{qty:lettuce}} laitue émincée, de {{qty:tomatoes}} tomates en dés, de {{qty:cheddar}} de fromage râpé et de {{qty:sour-cream}} de crème aigre. Servez avec des quartiers de {{qty:lime}} citron vert."
+      }
+    }
+  ],
+  "version": 1
+}

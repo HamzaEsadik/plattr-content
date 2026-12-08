@@ -1,0 +1,109 @@
+{
+  "id": "feves-au-lard",
+  "title": {
+    "en": "Fèves au lard (Québec maple baked beans)",
+    "de": "Fèves au lard (gebackene Bohnen mit Ahorn)",
+    "es": "Fèves au lard (alubias al horno con arce)",
+    "fr": "Fèves au lard"
+  },
+  "summary": {
+    "en": "Beans slow-baked with salt pork, maple syrup and molasses – a sugar-shack classic.",
+    "de": "Bohnen, langsam mit Speck, Ahornsirup und Melasse gebacken – Klassiker der Zuckerhütte.",
+    "es": "Alubias horneadas lentamente con tocino, sirope de arce y melaza, clásico de las cabañas de azúcar.",
+    "fr": "Haricots cuits longuement avec lard salé, sirop d’érable et mélasse, classique de la cabane à sucre."
+  },
+  "slots": [
+    "breakfast",
+    "dinner"
+  ],
+  "servings": 8,
+  "activeMin": 20,
+  "totalMin": 1200,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 4,
+  "ingredients": [
+    {
+      "id": "dried-white-beans",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bacon",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "maple-syrup",
+      "qty": 80,
+      "unit": "ml"
+    },
+    {
+      "id": "molasses",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 8,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:dried-white-beans}} beans overnight ({{time:720}}), then simmer in fresh water for {{time:45}} until the skins split when you blow on them. Drain, keeping the water.",
+        "de": "Weiche {{qty:dried-white-beans}} Bohnen über Nacht ({{time:720}}) ein und koche sie in frischem Wasser {{time:45}}, bis die Haut aufplatzt, wenn man darauf pustet. Abgießen und das Kochwasser aufheben.",
+        "es": "Remoja {{qty:dried-white-beans}} de alubias toda la noche ({{time:720}}) y cuécelas en agua nueva {{time:45}} hasta que la piel se abra al soplar sobre ellas. Escúrrelas guardando el agua.",
+        "fr": "Faites tremper {{qty:dried-white-beans}} de haricots toute la nuit ({{time:720}}), puis faites-les cuire dans de l’eau fraîche {{time:45}} jusqu’à ce que la peau éclate quand on souffle dessus. Égouttez en gardant l’eau."
+      },
+      "timerMin": 720
+    },
+    {
+      "text": {
+        "en": "Put {{qty:onion}} whole onion and half of the {{qty:bacon}} salt pork in a casserole, add the beans and lay the rest of the pork on top. Mix {{qty:maple-syrup}} maple syrup, {{qty:molasses}} molasses, {{qty:mustard}} mustard, {{qty:salt}} salt and {{qty:black-pepper}} pepper with 500 ml of the cooking water and pour over.",
+        "de": "Lege {{qty:onion}} ganze Zwiebel und die Hälfte von {{qty:bacon}} Speck in einen Schmortopf, gib die Bohnen dazu und den restlichen Speck obenauf. Verrühre {{qty:maple-syrup}} Ahornsirup, {{qty:molasses}} Melasse, {{qty:mustard}} Senf, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer mit 500 ml Kochwasser und gieße es darüber.",
+        "es": "Pon {{qty:onion}} cebolla entera y la mitad de {{qty:bacon}} de tocino en una cazuela, añade las alubias y coloca encima el resto del tocino. Mezcla {{qty:maple-syrup}} de sirope de arce, {{qty:molasses}} de melaza, {{qty:mustard}} de mostaza, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta con 500 ml del agua de cocción y viértelo por encima.",
+        "fr": "Mettez {{qty:onion}} oignon entier et la moitié de {{qty:bacon}} de lard salé dans une cocotte, ajoutez les haricots et le reste du lard dessus. Mélangez {{qty:maple-syrup}} de sirop d’érable, {{qty:molasses}} de mélasse, {{qty:mustard}} de moutarde, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre avec 500 ml d’eau de cuisson et versez."
+      }
+    },
+    {
+      "text": {
+        "en": "Cover and bake at {{temp:150}} for {{time:360}}, adding a little water if they dry out. Serve with {{qty:wholegrain-bread}} toast.",
+        "de": "Decke den Topf zu und gare alles bei {{temp:150}} {{time:360}}; bei Bedarf etwas Wasser nachgießen. Mit {{qty:wholegrain-bread}} Toast servieren.",
+        "es": "Tapa y hornea a {{temp:150}} {{time:360}}, añadiendo un poco de agua si se secan. Sirve con {{qty:wholegrain-bread}} tostadas.",
+        "fr": "Couvrez et enfournez à {{temp:150}} {{time:360}} en ajoutant un peu d’eau si nécessaire. Servez avec {{qty:wholegrain-bread}} tranches de pain grillé."
+      },
+      "timerMin": 360,
+      "tempC": 150
+    }
+  ],
+  "version": 1
+}

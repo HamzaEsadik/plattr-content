@@ -1,0 +1,105 @@
+{
+  "id": "gigot-d-agneau",
+  "title": {
+    "en": "Roast leg of lamb with garlic and white beans",
+    "de": "Lammkeule mit Knoblauch und weißen Bohnen",
+    "es": "Pierna de cordero asada con ajo y alubias",
+    "fr": "Gigot d’agneau à l’ail et aux flageolets"
+  },
+  "summary": {
+    "en": "Easter classic: garlic-studded lamb roasted pink, served with herby beans.",
+    "de": "Osterklassiker: mit Knoblauch gespickte Lammkeule, rosa gebraten, mit Kräuterbohnen.",
+    "es": "Clásico de Pascua: pierna de cordero mechada con ajo, asada al punto, con alubias a las hierbas.",
+    "fr": "Classique de Pâques: gigot piqué d’ail rôti rosé, avec des haricots aux herbes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 90,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "lamb-leg",
+      "qty": 1800,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "white-beans",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Make small cuts in {{qty:lamb-leg}} lamb and push in 4 of the {{qty:garlic}} garlic cloves in slivers. Rub with {{qty:olive-oil}} olive oil, {{qty:dried-herbs}} rosemary and thyme, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Stich die {{qty:lamb-leg}} Lammkeule mehrmals ein und spicke sie mit 4 von {{qty:garlic}} Knoblauchzehen in Stiften. Reibe sie mit {{qty:olive-oil}} Olivenöl, {{qty:dried-herbs}} Rosmarin und Thymian, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer ein.",
+        "es": "Haz pequeños cortes en {{qty:lamb-leg}} de pierna de cordero y mételes 4 de los {{qty:garlic}} ajos en láminas. Úntala con {{qty:olive-oil}} de aceite de oliva, {{qty:dried-herbs}} de romero y tomillo, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Piquez {{qty:lamb-leg}} de gigot avec 4 des {{qty:garlic}} gousses d’ail en éclats. Frottez-le avec {{qty:olive-oil}} d’huile d’olive, {{qty:dried-herbs}} de romarin et thym, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Roast at {{temp:210}} for {{time:15}}, then at 180 °C for about 45 minutes more for pink meat. Rest for 15 minutes under foil.",
+        "de": "Brate die Keule bei {{temp:210}} {{time:15}} und dann bei 180 °C weitere etwa 45 Minuten, damit sie rosa bleibt. 15 Minuten unter Alufolie ruhen lassen.",
+        "es": "Asa a {{temp:210}} {{time:15}} y luego a 180 °C unos 45 minutos más para que quede rosada. Déjala reposar 15 minutos tapada con papel de aluminio.",
+        "fr": "Rôtissez à {{temp:210}} {{time:15}}, puis à 180 °C encore environ 45 minutes pour une cuisson rosée. Laissez reposer 15 minutes sous une feuille d’aluminium."
+      },
+      "timerMin": 15,
+      "tempC": 210
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:white-beans}} drained beans with the remaining garlic, {{qty:butter}} butter and the roasting juices for {{time:5}}. Add {{qty:parsley}} parsley and serve with the sliced lamb.",
+        "de": "Erwärme {{qty:white-beans}} abgetropfte Bohnen mit dem restlichen Knoblauch, {{qty:butter}} Butter und dem Bratensaft {{time:5}}. Gib {{qty:parsley}} Petersilie dazu und serviere sie mit der aufgeschnittenen Keule.",
+        "es": "Calienta {{qty:white-beans}} de alubias escurridas con el resto del ajo, {{qty:butter}} de mantequilla y el jugo del asado {{time:5}}. Añade {{qty:parsley}} de perejil y sirve con el cordero en lonchas.",
+        "fr": "Réchauffez {{qty:white-beans}} de haricots égouttés avec le reste de l’ail, {{qty:butter}} de beurre et le jus de cuisson {{time:5}}. Ajoutez {{qty:parsley}} de persil et servez avec le gigot tranché."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

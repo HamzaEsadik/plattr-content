@@ -1,0 +1,112 @@
+{
+  "id": "saucisses-aux-lentilles",
+  "title": {
+    "en": "Sausages with lentils",
+    "de": "Würste mit Linsen nach französischer Art",
+    "es": "Salchichas con lentejas a la francesa",
+    "fr": "Saucisses aux lentilles"
+  },
+  "summary": {
+    "en": "Green lentils simmered with carrots and onion, topped with browned sausages.",
+    "de": "Grüne Linsen mit Möhren und Zwiebel geschmort, dazu gebratene Würste.",
+    "es": "Lentejas verdinas guisadas con zanahoria y cebolla, con salchichas doradas.",
+    "fr": "Lentilles vertes mijotées aux carottes et à l’oignon, avec saucisses dorées."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "pork-sausages",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bacon",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "green-lentils",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:pork-sausages}} sausages in {{qty:vegetable-oil}} oil for {{time:8}}; set aside. In the same pot fry {{qty:bacon}} lardons, {{qty:onion}} chopped onion and {{qty:carrots}} diced carrots for {{time:5}}.",
+        "de": "Brate {{qty:pork-sausages}} Würste in {{qty:vegetable-oil}} Öl {{time:8}} an und stelle sie beiseite. Brate im selben Topf {{qty:bacon}} Speckwürfel, {{qty:onion}} gewürfelte Zwiebel und {{qty:carrots}} gewürfelte Möhren {{time:5}} an.",
+        "es": "Dora {{qty:pork-sausages}} salchichas en {{qty:vegetable-oil}} de aceite {{time:8}} y resérvalas. En la misma cazuela sofríe {{qty:bacon}} de beicon, {{qty:onion}} cebolla picada y {{qty:carrots}} zanahorias en dados {{time:5}}.",
+        "fr": "Faites dorer {{qty:pork-sausages}} saucisses dans {{qty:vegetable-oil}} d’huile {{time:8}} et réservez. Dans la même cocotte, faites revenir {{qty:bacon}} de lardons, {{qty:onion}} oignon haché et {{qty:carrots}} carottes en dés {{time:5}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:green-lentils}} lentils, {{qty:bay-leaves}} bay leaf, {{qty:dried-herbs}} thyme, {{qty:stock-cubes}} stock cube and 900 ml water. Lay the sausages on top, cover and simmer for {{time:30}}. Stir in {{qty:mustard}} mustard and {{qty:salt}} salt and finish with {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:green-lentils}} Linsen, {{qty:bay-leaves}} Lorbeerblatt, {{qty:dried-herbs}} Thymian, {{qty:stock-cubes}} Brühwürfel und 900 ml Wasser dazu. Lege die Würste obenauf und lass alles zugedeckt {{time:30}} köcheln. Rühre {{qty:mustard}} Senf und {{qty:salt}} Salz ein und bestreue alles mit {{qty:parsley}} Petersilie.",
+        "es": "Añade {{qty:green-lentils}} de lentejas, {{qty:bay-leaves}} hoja de laurel, {{qty:dried-herbs}} de tomillo, {{qty:stock-cubes}} pastilla de caldo y 900 ml de agua. Coloca encima las salchichas, tapa y cuece {{time:30}}. Incorpora {{qty:mustard}} de mostaza y {{qty:salt}} de sal y termina con {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez {{qty:green-lentils}} de lentilles, {{qty:bay-leaves}} feuille de laurier, {{qty:dried-herbs}} de thym, {{qty:stock-cubes}} cube de bouillon et 900 ml d’eau. Posez les saucisses dessus, couvrez et laissez mijoter {{time:30}}. Incorporez {{qty:mustard}} de moutarde et {{qty:salt}} de sel et parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

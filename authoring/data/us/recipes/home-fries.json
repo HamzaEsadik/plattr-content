@@ -1,0 +1,96 @@
+{
+  "id": "home-fries",
+  "title": {
+    "en": "Diner home fries",
+    "de": "Home Fries (Bratkartoffeln nach Diner-Art)",
+    "es": "Home fries (patatas salteadas de cafetería)",
+    "fr": "Home fries (pommes de terre sautées façon diner)"
+  },
+  "summary": {
+    "en": "Crispy pan-fried potato cubes with onion, peppers and paprika – the American diner breakfast side.",
+    "de": "Knusprige Kartoffelwürfel mit Zwiebeln, Paprika und Paprikapulver – das Frühstück im amerikanischen Diner.",
+    "es": "Dados de patata crujientes con cebolla, pimiento y pimentón, el desayuno de cafetería americana.",
+    "fr": "Dés de pommes de terre croustillants aux oignons, poivrons et paprika, le petit-déjeuner des diners américains."
+  },
+  "slots": [
+    "breakfast"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 900,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes in 2 cm cubes for {{time:6}} until just tender and drain well.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln in 2-cm-Würfeln {{time:6}}, bis sie gerade gar sind, und lass sie gut abtropfen.",
+        "es": "Cuece {{qty:potatoes}} de patatas en dados de 2 cm {{time:6}} hasta que estén justo tiernas y escúrrelas bien.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre en dés de 2 cm {{time:6}} jusqu’à ce qu’elles soient juste tendres et égouttez bien."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Fry in {{qty:vegetable-oil}} oil for {{time:10}} without stirring too often, until golden. Add {{qty:onion}} onion, {{qty:green-pepper}} green pepper and {{qty:red-pepper}} red pepper, diced, with {{qty:paprika}} paprika, {{qty:salt}} salt and {{qty:black-pepper}} pepper and fry 8 minutes more. Sprinkle with {{qty:parsley}} parsley.",
+        "de": "Brate sie in {{qty:vegetable-oil}} Öl {{time:10}}, ohne zu oft zu wenden, bis sie goldbraun sind. Gib {{qty:onion}} Zwiebel, {{qty:green-pepper}} grüne und {{qty:red-pepper}} rote Paprika gewürfelt mit {{qty:paprika}} Paprikapulver, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer dazu und brate alles 8 weitere Minuten. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Fríelas en {{qty:vegetable-oil}} de aceite {{time:10}}, sin remover demasiado, hasta que se doren. Añade {{qty:onion}} cebolla, {{qty:green-pepper}} pimiento verde y {{qty:red-pepper}} pimiento rojo en dados con {{qty:paprika}} de pimentón, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y fríe 8 minutos más. Espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Faites-les dorer dans {{qty:vegetable-oil}} d’huile {{time:10}} sans trop remuer. Ajoutez {{qty:onion}} oignon, {{qty:green-pepper}} poivron vert et {{qty:red-pepper}} poivron rouge en dés avec {{qty:paprika}} de paprika, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et poursuivez 8 minutes. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

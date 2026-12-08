@@ -1,0 +1,87 @@
+{
+  "id": "smoked-mackerel-pate",
+  "title": {
+    "en": "Smoked mackerel pâté on toast",
+    "de": "Räuchermakrelen-Pastete auf Toast",
+    "es": "Paté de caballa ahumada con tostadas",
+    "fr": "Rillettes de maquereau fumé sur toasts"
+  },
+  "summary": {
+    "en": "Quick, punchy spread of smoked mackerel, cream cheese, lemon and horseradish-style mustard.",
+    "de": "Schneller, kräftiger Aufstrich aus Räuchermakrele, Frischkäse, Zitrone und Senf.",
+    "es": "Paté rápido e intenso de caballa ahumada, queso crema, limón y mostaza.",
+    "fr": "Tartinade rapide et relevée au maquereau fumé, fromage frais, citron et moutarde."
+  },
+  "slots": [
+    "snack",
+    "lunch",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "smoked-mackerel",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "cream-cheese",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Remove the skin from {{qty:smoked-mackerel}} mackerel and mash the fish with {{qty:cream-cheese}} cream cheese, the juice of half the {{qty:lemon}} lemon, {{qty:mustard}} mustard, {{qty:black-pepper}} pepper and {{qty:chives}} chives.",
+        "de": "Entferne die Haut von {{qty:smoked-mackerel}} Makrele und zerdrücke den Fisch mit {{qty:cream-cheese}} Frischkäse, dem Saft einer halben {{qty:lemon}} Zitrone, {{qty:mustard}} Senf, {{qty:black-pepper}} Pfeffer und {{qty:chives}} Schnittlauch.",
+        "es": "Quita la piel a {{qty:smoked-mackerel}} de caballa y aplasta el pescado con {{qty:cream-cheese}} de queso crema, el zumo de medio {{qty:lemon}} limón, {{qty:mustard}} de mostaza, {{qty:black-pepper}} de pimienta y {{qty:chives}} de cebollino.",
+        "fr": "Retirez la peau de {{qty:smoked-mackerel}} de maquereau et écrasez le poisson avec {{qty:cream-cheese}} de fromage frais, le jus d’un demi-{{qty:lemon}} citron, {{qty:mustard}} de moutarde, {{qty:black-pepper}} de poivre et {{qty:chives}} de ciboulette."
+      }
+    },
+    {
+      "text": {
+        "en": "Serve on {{qty:wholegrain-bread}} toast with {{qty:cucumber}} cucumber slices and lemon wedges.",
+        "de": "Auf {{qty:wholegrain-bread}} Toast mit {{qty:cucumber}} Gurkenscheiben und Zitronenspalten servieren.",
+        "es": "Sirve sobre {{qty:wholegrain-bread}} tostadas con {{qty:cucumber}} pepino en rodajas y gajos de limón.",
+        "fr": "Servez sur {{qty:wholegrain-bread}} toasts avec {{qty:cucumber}} concombre en rondelles et des quartiers de citron."
+      }
+    }
+  ],
+  "version": 1
+}

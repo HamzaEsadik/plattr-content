@@ -1,0 +1,89 @@
+{
+  "id": "caldo-gallego",
+  "title": {
+    "en": "Caldo gallego (Galician greens and bean soup)",
+    "de": "Caldo gallego (galicische Suppe mit Grünkohl und Bohnen)",
+    "es": "Caldo gallego",
+    "fr": "Caldo gallego (soupe galicienne)"
+  },
+  "summary": {
+    "en": "Galician broth of greens, white beans, potatoes and a little pork.",
+    "de": "Galicische Brühe mit Blattkohl, weißen Bohnen, Kartoffeln und etwas Schweinefleisch.",
+    "es": "Caldo gallego con grelos o berza, alubias, patatas y un poco de cerdo.",
+    "fr": "Bouillon galicien aux feuilles de chou, haricots blancs, pommes de terre et un peu de porc."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 90,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "pork-belly",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "chorizo",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "white-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "kale",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Simmer {{qty:pork-belly}} pork belly and {{qty:chorizo}} chorizo in 2.5 litres water for {{time:45}}.",
+        "de": "Lass {{qty:pork-belly}} Schweinebauch und {{qty:chorizo}} Chorizo in 2,5 Litern Wasser {{time:45}} köcheln.",
+        "es": "Cuece {{qty:pork-belly}} de panceta y {{qty:chorizo}} de chorizo en 2,5 litros de agua {{time:45}}.",
+        "fr": "Faites cuire {{qty:pork-belly}} de poitrine de porc et {{qty:chorizo}} de chorizo dans 2,5 litres d’eau {{time:45}}."
+      },
+      "timerMin": 45
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} potatoes in chunks, {{qty:white-beans}} drained white beans and {{qty:kale}} greens, shredded, and cook for {{time:30}}. Season with {{qty:salt}} salt, stir in {{qty:olive-oil}} olive oil and serve with the meat cut into pieces.",
+        "de": "Gib {{qty:potatoes}} Kartoffeln in Stücken, {{qty:white-beans}} abgetropfte weiße Bohnen und {{qty:kale}} Blattkohl in Streifen dazu und koche alles {{time:30}}. Mit {{qty:salt}} Salz würzen, {{qty:olive-oil}} Olivenöl unterrühren und mit dem klein geschnittenen Fleisch servieren.",
+        "es": "Añade {{qty:potatoes}} de patatas en trozos, {{qty:white-beans}} de alubias blancas escurridas y {{qty:kale}} de grelos o berza en tiras y cuece {{time:30}}. Sazona con {{qty:salt}} de sal, añade {{qty:olive-oil}} de aceite de oliva y sirve con la carne troceada.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre en morceaux, {{qty:white-beans}} de haricots blancs égouttés et {{qty:kale}} de feuilles de chou émincées et cuisez {{time:30}}. Salez avec {{qty:salt}} de sel, ajoutez {{qty:olive-oil}} d’huile d’olive et servez avec la viande coupée en morceaux."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,93 @@
+{
+  "id": "stovies",
+  "title": {
+    "en": "Stovies",
+    "de": "Stovies (schottischer Kartoffeleintopf)",
+    "es": "Stovies (guiso escocés de patatas)",
+    "fr": "Stovies (pommes de terre étuvées écossaises)"
+  },
+  "summary": {
+    "en": "Scottish one-pot of potatoes slowly stewed with onions and leftover beef.",
+    "de": "Schottischer Eintopf aus langsam geschmorten Kartoffeln mit Zwiebeln und Rindfleischresten.",
+    "es": "Guiso escocés de patatas cocidas lentamente con cebolla y restos de carne.",
+    "fr": "Plat écossais de pommes de terre étuvées lentement avec oignons et restes de bœuf."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "corned-beef",
+      "qty": 340,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} sliced onions in {{qty:butter}} butter for {{time:8}}. Add {{qty:potatoes}} potatoes in thick slices and 300 ml water with {{qty:stock-cubes}} stock cube, cover and cook gently for {{time:35}}, stirring occasionally so some potatoes break down.",
+        "de": "Dünste {{qty:onion}} Zwiebeln in Streifen in {{qty:butter}} Butter {{time:8}} an. Gib {{qty:potatoes}} Kartoffeln in dicken Scheiben und 300 ml Wasser mit {{qty:stock-cubes}} Brühwürfel dazu und gare alles zugedeckt sanft {{time:35}}; ab und zu umrühren, damit einige Kartoffeln zerfallen.",
+        "es": "Pocha {{qty:onion}} cebollas en juliana en {{qty:butter}} de mantequilla {{time:8}}. Añade {{qty:potatoes}} de patatas en rodajas gruesas y 300 ml de agua con {{qty:stock-cubes}} pastilla de caldo, tapa y cuece suave {{time:35}}, removiendo de vez en cuando para que algunas se deshagan.",
+        "fr": "Faites fondre {{qty:onion}} oignons émincés dans {{qty:butter}} de beurre {{time:8}}. Ajoutez {{qty:potatoes}} de pommes de terre en grosses tranches et 300 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, couvrez et cuisez doucement {{time:35}} en remuant de temps en temps pour qu’une partie s’écrase."
+      },
+      "timerMin": 35
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:corned-beef}} corned beef (or leftover roast beef) in chunks and heat for {{time:8}}. Season with {{qty:salt}} salt and {{qty:black-pepper}} pepper and serve with {{qty:gherkins}} pickles.",
+        "de": "Rühre {{qty:corned-beef}} Corned Beef (oder Bratenreste) in Stücken unter und erwärme alles {{time:8}}. Mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer abschmecken und mit {{qty:gherkins}} Gewürzgurken servieren.",
+        "es": "Incorpora {{qty:corned-beef}} de corned beef (o restos de asado) en trozos y calienta {{time:8}}. Sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y sirve con {{qty:gherkins}} pepinillos.",
+        "fr": "Ajoutez {{qty:corned-beef}} de corned-beef (ou des restes de rôti) en morceaux et réchauffez {{time:8}}. Assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et servez avec {{qty:gherkins}} cornichons."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

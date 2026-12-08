@@ -1,0 +1,127 @@
+{
+  "id": "soupe-au-pistou",
+  "title": {
+    "en": "Soupe au pistou",
+    "de": "Soupe au pistou (provenzalische Gemüsesuppe)",
+    "es": "Sopa al pistou",
+    "fr": "Soupe au pistou"
+  },
+  "summary": {
+    "en": "Provençal summer vegetable and bean soup with a garlicky basil pistou.",
+    "de": "Provenzalische Sommergemüsesuppe mit Bohnen und Basilikum-Knoblauch-Pistou.",
+    "es": "Sopa provenzal de verduras de verano y alubias con pistou de albahaca y ajo.",
+    "fr": "Soupe provençale de légumes d’été et haricots, relevée d’un pistou au basilic."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 55,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "courgette",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-beans",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "white-beans",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "spaghetti",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "basil",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "parmesan",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in 1 tbsp of the {{qty:olive-oil}} olive oil. Add {{qty:carrots}} carrots, {{qty:potatoes}} potatoes, {{qty:courgette}} courgettes, {{qty:green-beans}} beans and {{qty:tomatoes}} tomatoes, all diced, with 1.8 litres water and {{qty:salt}} salt. Simmer for {{time:25}}.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in 1 EL von {{qty:olive-oil}} Olivenöl an. Gib {{qty:carrots}} Möhren, {{qty:potatoes}} Kartoffeln, {{qty:courgette}} Zucchini, {{qty:green-beans}} Bohnen und {{qty:tomatoes}} Tomaten, alles gewürfelt, mit 1,8 Litern Wasser und {{qty:salt}} Salz dazu. {{time:25}} köcheln lassen.",
+        "es": "Pocha {{qty:onion}} cebolla picada en 1 cucharada de {{qty:olive-oil}} de aceite de oliva. Añade {{qty:carrots}} zanahorias, {{qty:potatoes}} de patatas, {{qty:courgette}} calabacines, {{qty:green-beans}} de judías verdes y {{qty:tomatoes}} de tomates en dados con 1,8 litros de agua y {{qty:salt}} de sal. Cuece {{time:25}}.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans 1 c. à soupe de {{qty:olive-oil}} d’huile d’olive. Ajoutez {{qty:carrots}} carottes, {{qty:potatoes}} de pommes de terre, {{qty:courgette}} courgettes, {{qty:green-beans}} de haricots verts et {{qty:tomatoes}} de tomates en dés avec 1,8 litre d’eau et {{qty:salt}} de sel. Laissez cuire {{time:25}}."
+      },
+      "timerMin": 25
+    },
+    {
+      "text": {
+        "en": "Add {{qty:white-beans}} drained white beans and {{qty:spaghetti}} spaghetti broken into short pieces and cook for {{time:10}}.",
+        "de": "Gib {{qty:white-beans}} abgetropfte weiße Bohnen und {{qty:spaghetti}} in kurze Stücke gebrochene Spaghetti dazu und koche alles {{time:10}}.",
+        "es": "Añade {{qty:white-beans}} de alubias blancas escurridas y {{qty:spaghetti}} de espaguetis partidos y cuece {{time:10}}.",
+        "fr": "Ajoutez {{qty:white-beans}} de haricots blancs égouttés et {{qty:spaghetti}} de spaghettis cassés en petits morceaux et cuisez {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Pound or blend {{qty:basil}} basil, {{qty:garlic}} garlic, {{qty:parmesan}} parmesan and the remaining olive oil into a pistou. Stir a spoonful into each bowl of soup.",
+        "de": "Zerstoße oder püriere {{qty:basil}} Basilikum, {{qty:garlic}} Knoblauch, {{qty:parmesan}} Parmesan und das restliche Olivenöl zu Pistou. Rühre in jeden Teller einen Löffel davon ein.",
+        "es": "Machaca o tritura {{qty:basil}} de albahaca, {{qty:garlic}} ajos, {{qty:parmesan}} de parmesano y el resto del aceite para hacer el pistou. Añade una cucharada a cada plato.",
+        "fr": "Pilez ou mixez {{qty:basil}} de basilic, {{qty:garlic}} gousses d’ail, {{qty:parmesan}} de parmesan et le reste de l’huile en pistou. Ajoutez-en une cuillerée dans chaque bol."
+      }
+    }
+  ],
+  "version": 1
+}

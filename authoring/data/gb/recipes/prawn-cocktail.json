@@ -1,0 +1,96 @@
+{
+  "id": "prawn-cocktail",
+  "title": {
+    "en": "Prawn cocktail",
+    "de": "Krabbencocktail",
+    "es": "Cóctel de gambas",
+    "fr": "Cocktail de crevettes"
+  },
+  "summary": {
+    "en": "Retro British starter: prawns in Marie Rose sauce on crisp lettuce with brown bread.",
+    "de": "Britischer Retro-Klassiker: Garnelen in Marie-Rose-Soße auf knackigem Salat mit Schwarzbrot.",
+    "es": "Entrante británico retro: gambas en salsa rosa sobre lechuga crujiente con pan integral.",
+    "fr": "Entrée britannique rétro: crevettes sauce Marie-Rose sur laitue croquante, pain complet."
+  },
+  "slots": [
+    "lunch",
+    "snack"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "mayonnaise",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "ketchup",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "paprika",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "prawns",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cucumber",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:mayonnaise}} mayonnaise, {{qty:ketchup}} ketchup, {{qty:worcestershire-sauce}} Worcestershire sauce and a squeeze of {{qty:lemon}} lemon for a Marie Rose sauce. Stir in {{qty:prawns}} cooked prawns.",
+        "de": "Verrühre {{qty:mayonnaise}} Mayonnaise, {{qty:ketchup}} Ketchup, {{qty:worcestershire-sauce}} Worcestershiresauce und einen Spritzer {{qty:lemon}} Zitrone zu Marie-Rose-Soße. Rühre {{qty:prawns}} gekochte Garnelen unter.",
+        "es": "Mezcla {{qty:mayonnaise}} de mayonesa, {{qty:ketchup}} de kétchup, {{qty:worcestershire-sauce}} de salsa Worcestershire y unas gotas de {{qty:lemon}} limón para la salsa rosa. Incorpora {{qty:prawns}} de gambas cocidas.",
+        "fr": "Mélangez {{qty:mayonnaise}} de mayonnaise, {{qty:ketchup}} de ketchup, {{qty:worcestershire-sauce}} de sauce Worcestershire et un filet de {{qty:lemon}} citron pour la sauce Marie-Rose. Incorporez {{qty:prawns}} de crevettes cuites."
+      }
+    },
+    {
+      "text": {
+        "en": "Spoon over shredded {{qty:lettuce}} lettuce and {{qty:cucumber}} diced cucumber in glasses, dust with {{qty:paprika}} paprika and serve with {{qty:wholegrain-bread}} brown bread and {{qty:butter}} butter.",
+        "de": "Verteile die Garnelen in Gläsern auf {{qty:lettuce}} Salat in Streifen und {{qty:cucumber}} gewürfelter Gurke, bestäube sie mit {{qty:paprika}} Paprikapulver und serviere sie mit {{qty:wholegrain-bread}} Schwarzbrot und {{qty:butter}} Butter.",
+        "es": "Sirve en copas sobre {{qty:lettuce}} lechuga en tiras y {{qty:cucumber}} pepino en dados, espolvorea {{qty:paprika}} de pimentón y acompaña con {{qty:wholegrain-bread}} rebanadas de pan integral y {{qty:butter}} de mantequilla.",
+        "fr": "Dressez dans des verres sur {{qty:lettuce}} laitue émincée et {{qty:cucumber}} concombre en dés, saupoudrez de {{qty:paprika}} de paprika et servez avec {{qty:wholegrain-bread}} tranches de pain complet et {{qty:butter}} de beurre."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,108 @@
+{
+  "id": "currywurst-pommes",
+  "title": {
+    "en": "Currywurst with fries",
+    "de": "Currywurst mit Pommes",
+    "es": "Currywurst con patatas fritas",
+    "fr": "Currywurst et frites"
+  },
+  "summary": {
+    "en": "Berlin’s favourite: sliced sausage in a spiced curry-ketchup sauce.",
+    "de": "Berliner Klassiker: Bratwurst in Scheiben mit würziger Curry-Ketchup-Soße.",
+    "es": "El clásico de Berlín: salchicha en rodajas con salsa de kétchup al curry.",
+    "fr": "Le classique berlinois: saucisse en rondelles, sauce ketchup au curry."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 30,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "frozen-fries",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "bratwurst",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "ketchup",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bake {{qty:frozen-fries}} fries at {{temp:220}} for about {{time:25}}, turning once.",
+        "de": "Backe {{qty:frozen-fries}} Pommes bei {{temp:220}} etwa {{time:25}} und wende sie einmal.",
+        "es": "Hornea {{qty:frozen-fries}} de patatas a {{temp:220}} unos {{time:25}}, dándoles la vuelta una vez.",
+        "fr": "Faites cuire {{qty:frozen-fries}} de frites à {{temp:220}} environ {{time:25}} en les retournant une fois."
+      },
+      "timerMin": 25,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:bratwurst}} sausages in {{qty:vegetable-oil}} oil for {{time:10}} until browned. Remove and slice.",
+        "de": "Brate {{qty:bratwurst}} Bratwurst in {{qty:vegetable-oil}} Öl {{time:10}} braun. Nimm sie heraus und schneide sie in Scheiben.",
+        "es": "Fríe {{qty:bratwurst}} de salchichas en {{qty:vegetable-oil}} de aceite {{time:10}} hasta dorarlas. Sácalas y córtalas en rodajas.",
+        "fr": "Faites dorer {{qty:bratwurst}} de saucisses dans {{qty:vegetable-oil}} d’huile {{time:10}}. Retirez-les et coupez-les en rondelles."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "In the same pan soften {{qty:onion}} finely chopped onion, stir in {{qty:curry-powder}} curry powder and {{qty:paprika}} paprika, then add {{qty:ketchup}} ketchup, {{qty:sugar}} sugar, {{qty:vinegar}} vinegar and a splash of water. Simmer for {{time:5}}, pour over the sausage, dust with a little extra curry powder and serve with the fries.",
+        "de": "Dünste in derselben Pfanne {{qty:onion}} fein gewürfelte Zwiebel an, rühre {{qty:curry-powder}} Currypulver und {{qty:paprika}} Paprikapulver ein und gib {{qty:ketchup}} Ketchup, {{qty:sugar}} Zucker, {{qty:vinegar}} Essig und einen Schuss Wasser dazu. Lass alles {{time:5}} köcheln, gieße die Soße über die Wurst, bestäube sie mit etwas Curry und serviere sie mit den Pommes.",
+        "es": "En la misma sartén pocha {{qty:onion}} cebolla muy picada, añade {{qty:curry-powder}} de curry y {{qty:paprika}} de pimentón y luego {{qty:ketchup}} de kétchup, {{qty:sugar}} de azúcar, {{qty:vinegar}} de vinagre y un chorrito de agua. Cuece {{time:5}}, vierte la salsa sobre la salchicha, espolvorea un poco más de curry y sirve con las patatas.",
+        "fr": "Dans la même poêle, faites fondre {{qty:onion}} oignon finement haché, ajoutez {{qty:curry-powder}} de curry et {{qty:paprika}} de paprika, puis {{qty:ketchup}} de ketchup, {{qty:sugar}} de sucre, {{qty:vinegar}} de vinaigre et un peu d’eau. Laissez mijoter {{time:5}}, nappez la saucisse, saupoudrez d’un peu de curry et servez avec les frites."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

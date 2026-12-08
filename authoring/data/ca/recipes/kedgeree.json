@@ -1,0 +1,101 @@
+{
+  "id": "kedgeree",
+  "title": {
+    "en": "Kedgeree",
+    "de": "Kedgeree (Curryreis mit Räucherfisch und Ei)",
+    "es": "Kedgeree (arroz al curry con pescado ahumado y huevo)",
+    "fr": "Kedgeree (riz au curry, haddock et œufs)"
+  },
+  "summary": {
+    "en": "Anglo-Indian rice with smoked haddock, curry spices, boiled eggs and parsley.",
+    "de": "Anglo-indischer Reis mit geräuchertem Schellfisch, Currygewürzen, Eiern und Petersilie.",
+    "es": "Arroz anglo-indio con eglefino ahumado, curry, huevo duro y perejil.",
+    "fr": "Riz anglo-indien au haddock fumé, épices au curry, œufs durs et persil."
+  },
+  "slots": [
+    "breakfast",
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "smoked-haddock",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "curry-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "rice",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Poach {{qty:smoked-haddock}} haddock in {{qty:milk}} milk for {{time:5}}, then flake. Boil {{qty:eggs}} eggs for 8 minutes and quarter.",
+        "de": "Gare {{qty:smoked-haddock}} Schellfisch in {{qty:milk}} Milch {{time:5}} und zerpflücke ihn. Koche {{qty:eggs}} Eier 8 Minuten und viertle sie.",
+        "es": "Cuece {{qty:smoked-haddock}} de eglefino en {{qty:milk}} de leche {{time:5}} y desmígalo. Cuece {{qty:eggs}} huevos 8 minutos y córtalos en cuartos.",
+        "fr": "Pochez {{qty:smoked-haddock}} de haddock dans {{qty:milk}} de lait {{time:5}} puis effeuillez-le. Faites cuire {{qty:eggs}} œufs 8 minutes et coupez-les en quartiers."
+      },
+      "timerMin": 5
+    },
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion in {{qty:butter}} butter, stir in {{qty:curry-powder}} curry powder and {{qty:rice}} rice, then add 600 ml water with {{qty:stock-cubes}} stock cube. Cover and cook gently for {{time:15}}. Fold in the fish and {{qty:parsley}} parsley, top with the eggs and serve with {{qty:lemon}} lemon wedges.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel in {{qty:butter}} Butter an, rühre {{qty:curry-powder}} Currypulver und {{qty:rice}} Reis ein und gieße 600 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an. Zugedeckt sanft {{time:15}} garen. Fisch und {{qty:parsley}} Petersilie unterheben, mit den Eiern belegen und mit {{qty:lemon}} Zitronenspalten servieren.",
+        "es": "Pocha {{qty:onion}} cebolla picada en {{qty:butter}} de mantequilla, añade {{qty:curry-powder}} de curry y {{qty:rice}} de arroz y luego 600 ml de agua con {{qty:stock-cubes}} pastilla de caldo. Tapa y cuece suave {{time:15}}. Incorpora el pescado y {{qty:parsley}} de perejil, coloca los huevos encima y sirve con gajos de {{qty:lemon}} limón.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché dans {{qty:butter}} de beurre, ajoutez {{qty:curry-powder}} de curry et {{qty:rice}} de riz, puis 600 ml d’eau avec {{qty:stock-cubes}} cube de bouillon. Couvrez et cuisez doucement {{time:15}}. Incorporez le poisson et {{qty:parsley}} de persil, garnissez des œufs et servez avec des quartiers de {{qty:lemon}} citron."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

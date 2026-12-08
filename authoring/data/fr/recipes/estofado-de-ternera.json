@@ -1,0 +1,123 @@
+{
+  "id": "estofado-de-ternera",
+  "title": {
+    "en": "Spanish beef stew",
+    "de": "Spanischer Rindereintopf (Estofado)",
+    "es": "Estofado de ternera",
+    "fr": "Estofado de bœuf à l’espagnole"
+  },
+  "summary": {
+    "en": "Beef slowly stewed with red wine, carrots, peas and potatoes.",
+    "de": "Rindfleisch langsam geschmort mit Rotwein, Möhren, Erbsen und Kartoffeln.",
+    "es": "Ternera guisada lentamente con vino tinto, zanahorias, guisantes y patatas.",
+    "fr": "Bœuf mijoté longuement au vin rouge avec carottes, petits pois et pommes de terre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 150,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "red-wine",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:beef-roast}} beef cubes seasoned with {{qty:salt}} salt in {{qty:olive-oil}} olive oil for {{time:10}}. Add {{qty:onion}} onions, {{qty:garlic}} garlic, {{qty:red-pepper}} pepper and {{qty:carrots}} carrots, chopped, and cook 5 minutes. Stir in {{qty:tomato-paste}} tomato purée and {{qty:smoked-paprika}} paprika.",
+        "de": "Brate {{qty:beef-roast}} mit {{qty:salt}} Salz gewürzte Rindfleischwürfel in {{qty:olive-oil}} Olivenöl {{time:10}} an. Gib {{qty:onion}} Zwiebeln, {{qty:garlic}} Knoblauch, {{qty:red-pepper}} Paprika und {{qty:carrots}} Möhren gehackt dazu und gare alles 5 Minuten. Rühre {{qty:tomato-paste}} Tomatenmark und {{qty:smoked-paprika}} Paprikapulver ein.",
+        "es": "Dora {{qty:beef-roast}} de ternera en dados sazonada con {{qty:salt}} de sal en {{qty:olive-oil}} de aceite de oliva {{time:10}}. Añade {{qty:onion}} cebollas, {{qty:garlic}} ajos, {{qty:red-pepper}} pimiento y {{qty:carrots}} zanahorias picados y rehoga 5 minutos. Incorpora {{qty:tomato-paste}} de concentrado y {{qty:smoked-paprika}} de pimentón.",
+        "fr": "Faites dorer {{qty:beef-roast}} de bœuf en cubes salé avec {{qty:salt}} de sel dans {{qty:olive-oil}} d’huile d’olive {{time:10}}. Ajoutez {{qty:onion}} oignons, {{qty:garlic}} gousses d’ail, {{qty:red-pepper}} poivron et {{qty:carrots}} carottes hachés et cuisez 5 minutes. Incorporez {{qty:tomato-paste}} de concentré et {{qty:smoked-paprika}} de paprika."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Pour in {{qty:red-wine}} red wine and 500 ml water with {{qty:stock-cubes}} stock cube, add {{qty:bay-leaves}} bay leaves, cover and simmer for {{time:90}}. Add {{qty:potatoes}} potatoes in chunks and cook 25 minutes more, stirring in {{qty:frozen-peas}} peas at the end.",
+        "de": "Gieße {{qty:red-wine}} Rotwein und 500 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an, gib {{qty:bay-leaves}} Lorbeerblätter dazu und lass alles zugedeckt {{time:90}} schmoren. Gib {{qty:potatoes}} Kartoffeln in Stücken dazu, gare alles 25 Minuten weiter und rühre am Ende {{qty:frozen-peas}} Erbsen ein.",
+        "es": "Vierte {{qty:red-wine}} de vino tinto y 500 ml de agua con {{qty:stock-cubes}} pastilla de caldo, añade {{qty:bay-leaves}} hojas de laurel, tapa y cuece {{time:90}}. Agrega {{qty:potatoes}} de patatas en trozos y cuece 25 minutos más, añadiendo {{qty:frozen-peas}} de guisantes al final.",
+        "fr": "Mouillez avec {{qty:red-wine}} de vin rouge et 500 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, ajoutez {{qty:bay-leaves}} feuilles de laurier, couvrez et laissez mijoter {{time:90}}. Ajoutez {{qty:potatoes}} de pommes de terre en morceaux, poursuivez 25 minutes et ajoutez {{qty:frozen-peas}} de petits pois à la fin."
+      },
+      "timerMin": 90
+    }
+  ],
+  "version": 1
+}

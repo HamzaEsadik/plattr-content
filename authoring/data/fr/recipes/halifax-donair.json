@@ -1,0 +1,117 @@
+{
+  "id": "halifax-donair",
+  "title": {
+    "en": "Halifax donair",
+    "de": "Halifax Donair",
+    "es": "Donair de Halifax",
+    "fr": "Donair d’Halifax"
+  },
+  "summary": {
+    "en": "Nova Scotia’s spiced beef loaf, sliced into pitas with tomato, onion and sweet garlic sauce.",
+    "de": "Gewürzter Rindfleischlaib aus Nova Scotia in Pita mit Tomate, Zwiebel und süßer Knoblauchsoße.",
+    "es": "Pan de ternera especiado de Nueva Escocia en pita con tomate, cebolla y salsa dulce de ajo.",
+    "fr": "Pain de bœuf épicé de Nouvelle-Écosse, tranché dans une pita avec tomate, oignon et sauce douce à l’ail."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 90,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "chili-flakes",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "condensed-milk",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "vinegar",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "pita-bread",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Knead {{qty:minced-beef}} beef with {{qty:breadcrumbs}} breadcrumbs, {{qty:paprika}} paprika, {{qty:dried-herbs}} oregano, 1 of the {{qty:garlic}} garlic cloves (grated), {{qty:salt}} salt, {{qty:black-pepper}} pepper and {{qty:chili-flakes}} chilli for 5 minutes until very fine. Shape a tight loaf and bake at {{temp:180}} for {{time:60}}. Cool slightly and slice very thinly.",
+        "de": "Knete {{qty:minced-beef}} Rinderhack mit {{qty:breadcrumbs}} Semmelbröseln, {{qty:paprika}} Paprikapulver, {{qty:dried-herbs}} Oregano, 1 von {{qty:garlic}} Knoblauchzehen (gerieben), {{qty:salt}} Salz, {{qty:black-pepper}} Pfeffer und {{qty:chili-flakes}} Chili 5 Minuten, bis die Masse sehr fein ist. Zu einem festen Laib formen und bei {{temp:180}} {{time:60}} backen. Etwas abkühlen lassen und hauchdünn aufschneiden.",
+        "es": "Amasa {{qty:minced-beef}} de carne picada con {{qty:breadcrumbs}} de pan rallado, {{qty:paprika}} de pimentón, {{qty:dried-herbs}} de orégano, 1 de los {{qty:garlic}} ajos rallado, {{qty:salt}} de sal, {{qty:black-pepper}} de pimienta y {{qty:chili-flakes}} de guindilla 5 minutos hasta que quede muy fina. Forma un pan compacto y hornea a {{temp:180}} {{time:60}}. Deja templar y corta en lonchas muy finas.",
+        "fr": "Pétrissez {{qty:minced-beef}} de bœuf haché avec {{qty:breadcrumbs}} de chapelure, {{qty:paprika}} de paprika, {{qty:dried-herbs}} d’origan, 1 des {{qty:garlic}} gousses d’ail râpée, {{qty:salt}} de sel, {{qty:black-pepper}} de poivre et {{qty:chili-flakes}} de piment pendant 5 minutes. Formez un pain compact et enfournez à {{temp:180}} {{time:60}}. Laissez tiédir et tranchez très finement."
+      },
+      "timerMin": 60,
+      "tempC": 180
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:condensed-milk}} condensed milk with {{qty:vinegar}} vinegar and the remaining garlic, grated, until it thickens. Fry the meat slices briefly until crisp at the edges, warm {{qty:pita-bread}} pitas and fill with meat, {{qty:tomatoes}} diced tomato, {{qty:onion}} onion and the sweet sauce.",
+        "de": "Verrühre {{qty:condensed-milk}} Kondensmilch mit {{qty:vinegar}} Essig und dem restlichen geriebenen Knoblauch, bis die Soße dick wird. Brate die Fleischscheiben kurz an, bis die Ränder knusprig sind, erwärme {{qty:pita-bread}} Pitas und fülle sie mit Fleisch, {{qty:tomatoes}} Tomatenwürfeln, {{qty:onion}} Zwiebel und der süßen Soße.",
+        "es": "Bate {{qty:condensed-milk}} de leche condensada con {{qty:vinegar}} de vinagre y el resto del ajo rallado hasta que espese. Dora brevemente las lonchas de carne, calienta {{qty:pita-bread}} panes de pita y rellénalos con la carne, {{qty:tomatoes}} tomates en dados, {{qty:onion}} cebolla y la salsa dulce.",
+        "fr": "Fouettez {{qty:condensed-milk}} de lait concentré avec {{qty:vinegar}} de vinaigre et le reste de l’ail râpé jusqu’à épaississement. Faites saisir les tranches de viande, réchauffez {{qty:pita-bread}} pitas et garnissez de viande, de {{qty:tomatoes}} tomates en dés, d’{{qty:onion}} oignon et de sauce douce."
+      }
+    }
+  ],
+  "version": 1
+}

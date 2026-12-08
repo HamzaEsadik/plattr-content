@@ -1,0 +1,89 @@
+{
+  "id": "magdalenas",
+  "title": {
+    "en": "Spanish magdalenas (lemon muffins)",
+    "de": "Magdalenas (spanische Zitronenmuffins)",
+    "es": "Magdalenas",
+    "fr": "Magdalenas (muffins espagnols au citron)"
+  },
+  "summary": {
+    "en": "Light, domed Spanish cupcakes made with olive oil and lemon zest – a breakfast favourite.",
+    "de": "Luftige spanische Muffins mit Olivenöl und Zitronenschale – ein Frühstücksklassiker.",
+    "es": "Magdalenas esponjosas con aceite de oliva y ralladura de limón, ideales para el desayuno.",
+    "fr": "Petits gâteaux espagnols légers à l’huile d’olive et au zeste de citron, pour le petit-déjeuner."
+  },
+  "slots": [
+    "breakfast",
+    "snack"
+  ],
+  "servings": 12,
+  "activeMin": 15,
+  "totalMin": 90,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "sugar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "milk",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with 130 g of the {{qty:sugar}} sugar until pale and thick. Beat in {{qty:olive-oil}} olive oil, {{qty:milk}} milk and the zest of {{qty:lemon}} lemon, then fold in {{qty:flour}} flour and {{qty:baking-powder}} baking powder. Rest the batter in the fridge for {{time:60}}.",
+        "de": "Schlage {{qty:eggs}} Eier mit 130 g von {{qty:sugar}} Zucker hell und dick auf. Rühre {{qty:olive-oil}} Olivenöl, {{qty:milk}} Milch und die Schale von {{qty:lemon}} Zitrone ein und hebe {{qty:flour}} Mehl und {{qty:baking-powder}} Backpulver unter. Den Teig {{time:60}} im Kühlschrank ruhen lassen.",
+        "es": "Bate {{qty:eggs}} huevos con 130 g de {{qty:sugar}} de azúcar hasta que blanqueen y espesen. Añade {{qty:olive-oil}} de aceite de oliva, {{qty:milk}} de leche y la ralladura de {{qty:lemon}} limón e incorpora {{qty:flour}} de harina y {{qty:baking-powder}} de levadura química. Deja reposar la masa en la nevera {{time:60}}.",
+        "fr": "Fouettez {{qty:eggs}} œufs avec 130 g de {{qty:sugar}} de sucre jusqu’à ce que le mélange blanchisse et épaississe. Ajoutez {{qty:olive-oil}} d’huile d’olive, {{qty:milk}} de lait et le zeste de {{qty:lemon}} citron, puis incorporez {{qty:flour}} de farine et {{qty:baking-powder}} de levure chimique. Laissez reposer la pâte au réfrigérateur {{time:60}}."
+      },
+      "timerMin": 60
+    },
+    {
+      "text": {
+        "en": "Fill 12 paper cases two-thirds full, sprinkle with the remaining sugar and bake at {{temp:200}} for {{time:18}} until domed and golden.",
+        "de": "Fülle 12 Papierförmchen zu zwei Dritteln, bestreue sie mit dem restlichen Zucker und backe sie bei {{temp:200}} {{time:18}}, bis sie gewölbt und goldbraun sind.",
+        "es": "Llena 12 cápsulas de papel hasta dos tercios, espolvorea el resto del azúcar y hornea a {{temp:200}} {{time:18}} hasta que suban y se doren.",
+        "fr": "Remplissez 12 caissettes aux deux tiers, saupoudrez du reste de sucre et enfournez à {{temp:200}} {{time:18}} jusqu’à ce qu’elles soient bombées et dorées."
+      },
+      "timerMin": 18,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

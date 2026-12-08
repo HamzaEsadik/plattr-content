@@ -1,0 +1,120 @@
+{
+  "id": "fish-and-chips",
+  "title": {
+    "en": "Fish and chips with mushy peas",
+    "de": "Fish and Chips mit Erbsenpüree",
+    "es": "Fish and chips con puré de guisantes",
+    "fr": "Fish and chips et purée de petits pois"
+  },
+  "summary": {
+    "en": "Cod in crisp beer batter with chunky chips and minted mushy peas.",
+    "de": "Kabeljau im knusprigen Bierteig mit dicken Pommes und Minz-Erbsenpüree.",
+    "es": "Bacalao rebozado en cerveza con patatas gruesas y puré de guisantes con menta.",
+    "fr": "Cabillaud en pâte à la bière croustillante, grosses frites et purée de petits pois à la menthe."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1000,
+      "unit": "ml"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "ale",
+      "qty": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "cod-fillets",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "mint",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "vinegar",
+      "qty": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:potatoes}} potatoes into thick chips, rinse and dry. Fry in {{qty:vegetable-oil}} oil at 140 °C for {{time:8}} until soft but pale; drain.",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln in dicke Stäbchen, wasche und trockne sie. Frittiere sie in {{qty:vegetable-oil}} Öl bei 140 °C {{time:8}}, bis sie weich, aber hell sind; abtropfen lassen.",
+        "es": "Corta {{qty:potatoes}} de patatas en bastones gruesos, lávalas y sécalas. Fríelas en {{qty:vegetable-oil}} de aceite a 140 °C {{time:8}} hasta que estén blandas pero sin color; escúrrelas.",
+        "fr": "Coupez {{qty:potatoes}} de pommes de terre en grosses frites, rincez et séchez. Faites-les cuire dans {{qty:vegetable-oil}} d’huile à 140 °C {{time:8}} sans coloration; égouttez."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:flour}} flour, {{qty:baking-powder}} baking powder, half of the {{qty:salt}} salt and {{qty:ale}} cold ale into a thick batter. Heat the oil to 180 °C. Dip {{qty:cod-fillets}} cod in the batter and fry for {{time:6}} until golden. Then fry the chips again for 3–4 minutes until crisp. Salt them.",
+        "de": "Verrühre {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver, die Hälfte von {{qty:salt}} Salz und {{qty:ale}} kaltes Bier zu einem dicken Teig. Erhitze das Öl auf 180 °C. Ziehe {{qty:cod-fillets}} Kabeljau durch den Teig und frittiere ihn {{time:6}} goldbraun. Frittiere dann die Pommes 3–4 Minuten knusprig nach und salze sie.",
+        "es": "Bate {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química, la mitad de {{qty:salt}} de sal y {{qty:ale}} de cerveza fría en una masa espesa. Calienta el aceite a 180 °C. Reboza {{qty:cod-fillets}} de bacalao y fríelo {{time:6}} hasta que se dore. Vuelve a freír las patatas 3–4 minutos hasta que estén crujientes y sálalas.",
+        "fr": "Fouettez {{qty:flour}} de farine, {{qty:baking-powder}} de levure chimique, la moitié de {{qty:salt}} de sel et {{qty:ale}} de bière froide en une pâte épaisse. Chauffez l’huile à 180 °C. Trempez {{qty:cod-fillets}} de cabillaud dans la pâte et faites frire {{time:6}}. Refaites frire les frites 3–4 minutes pour les rendre croustillantes et salez."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Boil {{qty:frozen-peas}} peas for {{time:4}}, drain and mash roughly with {{qty:butter}} butter, chopped {{qty:mint}} mint and the rest of the salt. Serve with the fish, chips, {{qty:lemon}} lemon wedges and {{qty:vinegar}} malt vinegar.",
+        "de": "Koche {{qty:frozen-peas}} Erbsen {{time:4}}, gieße sie ab und zerdrücke sie grob mit {{qty:butter}} Butter, gehackter {{qty:mint}} Minze und dem restlichen Salz. Mit Fisch, Pommes, {{qty:lemon}} Zitronenspalten und {{qty:vinegar}} Malzessig servieren.",
+        "es": "Cuece {{qty:frozen-peas}} de guisantes {{time:4}}, escúrrelos y aplástalos con {{qty:butter}} de mantequilla, {{qty:mint}} de menta picada y el resto de la sal. Sirve con el pescado, las patatas, gajos de {{qty:lemon}} limón y {{qty:vinegar}} de vinagre de malta.",
+        "fr": "Faites cuire {{qty:frozen-peas}} de petits pois {{time:4}}, égouttez et écrasez grossièrement avec {{qty:butter}} de beurre, {{qty:mint}} de menthe hachée et le reste du sel. Servez avec le poisson, les frites, des quartiers de {{qty:lemon}} citron et {{qty:vinegar}} de vinaigre de malt."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

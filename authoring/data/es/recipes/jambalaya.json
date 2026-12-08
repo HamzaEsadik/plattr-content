@@ -1,0 +1,122 @@
+{
+  "id": "jambalaya",
+  "title": {
+    "en": "Jambalaya",
+    "de": "Jambalaya",
+    "es": "Jambalaya",
+    "fr": "Jambalaya"
+  },
+  "summary": {
+    "en": "Spicy Creole rice with chicken, smoked sausage, prawns and peppers.",
+    "de": "Würziger kreolischer Reis mit Hähnchen, Räucherwurst, Garnelen und Paprika.",
+    "es": "Arroz criollo picante con pollo, salchicha ahumada, gambas y pimientos.",
+    "fr": "Riz créole épicé au poulet, saucisse fumée, crevettes et poivrons."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chicken-thighs",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-sausage",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cajun-seasoning",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "rice",
+      "qty": 350,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "prawns",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 3,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:chicken-thighs}} chicken pieces and {{qty:smoked-sausage}} sliced sausage in {{qty:vegetable-oil}} oil for {{time:8}}. Add {{qty:onion}} onion, {{qty:green-pepper}} pepper, {{qty:celery}} celery and {{qty:garlic}} garlic and cook 5 minutes, then stir in {{qty:cajun-seasoning}} Cajun seasoning.",
+        "de": "Brate {{qty:chicken-thighs}} Hähnchenstücke und {{qty:smoked-sausage}} Wurst in Scheiben in {{qty:vegetable-oil}} Öl {{time:8}} an. Gib {{qty:onion}} Zwiebel, {{qty:green-pepper}} Paprika, {{qty:celery}} Sellerie und {{qty:garlic}} Knoblauch dazu, gare alles 5 Minuten und rühre {{qty:cajun-seasoning}} Cajun-Gewürz ein.",
+        "es": "Dora {{qty:chicken-thighs}} de pollo troceado y {{qty:smoked-sausage}} de salchicha en rodajas en {{qty:vegetable-oil}} de aceite {{time:8}}. Añade {{qty:onion}} cebolla, {{qty:green-pepper}} pimiento, {{qty:celery}} de apio y {{qty:garlic}} ajos, cocina 5 minutos e incorpora {{qty:cajun-seasoning}} de especias cajún.",
+        "fr": "Faites dorer {{qty:chicken-thighs}} de poulet en morceaux et {{qty:smoked-sausage}} de saucisse en rondelles dans {{qty:vegetable-oil}} d’huile {{time:8}}. Ajoutez {{qty:onion}} oignon, {{qty:green-pepper}} poivron, {{qty:celery}} de céleri et {{qty:garlic}} gousses d’ail, cuisez 5 minutes puis ajoutez {{qty:cajun-seasoning}} d’épices cajun."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:chopped-tomatoes}} tomatoes, {{qty:rice}} rice, 700 ml water with {{qty:stock-cubes}} stock cubes and {{qty:bay-leaves}} bay leaf. Cover and simmer for {{time:20}}. Stir in {{qty:prawns}} prawns and cook 5 more minutes. Serve with {{qty:spring-onions}} spring onions.",
+        "de": "Gib {{qty:chopped-tomatoes}} Tomaten, {{qty:rice}} Reis, 700 ml Wasser mit {{qty:stock-cubes}} Brühwürfeln und {{qty:bay-leaves}} Lorbeerblatt dazu. Zugedeckt {{time:20}} köcheln lassen. Rühre {{qty:prawns}} Garnelen ein und gare alles weitere 5 Minuten. Mit {{qty:spring-onions}} Frühlingszwiebeln servieren.",
+        "es": "Añade {{qty:chopped-tomatoes}} de tomate, {{qty:rice}} de arroz, 700 ml de agua con {{qty:stock-cubes}} pastillas de caldo y {{qty:bay-leaves}} hoja de laurel. Tapa y cuece {{time:20}}. Incorpora {{qty:prawns}} de gambas y cocina 5 minutos más. Sirve con {{qty:spring-onions}} cebolletas.",
+        "fr": "Ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:rice}} de riz, 700 ml d’eau avec {{qty:stock-cubes}} cubes de bouillon et {{qty:bay-leaves}} feuille de laurier. Couvrez et laissez cuire {{time:20}}. Ajoutez {{qty:prawns}} de crevettes et poursuivez 5 minutes. Servez avec {{qty:spring-onions}} oignons nouveaux."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

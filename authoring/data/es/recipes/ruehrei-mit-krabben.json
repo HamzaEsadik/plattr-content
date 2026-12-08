@@ -1,0 +1,89 @@
+{
+  "id": "ruehrei-mit-krabben",
+  "title": {
+    "en": "Scrambled eggs with North Sea prawns",
+    "de": "Rührei mit Krabben",
+    "es": "Huevos revueltos con gambitas del Mar del Norte",
+    "fr": "Œufs brouillés aux crevettes de la mer du Nord"
+  },
+  "summary": {
+    "en": "Soft scrambled eggs with small prawns and chives on rye bread – a Büsum breakfast.",
+    "de": "Cremiges Rührei mit Krabben und Schnittlauch auf Schwarzbrot – Frühstück wie in Büsum.",
+    "es": "Huevos revueltos cremosos con gambitas y cebollino sobre pan de centeno.",
+    "fr": "Œufs brouillés crémeux aux petites crevettes et ciboulette sur pain de seigle."
+  },
+  "slots": [
+    "breakfast",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 10,
+  "totalMin": 10,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 5,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "prawns",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "chives",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "wholegrain-bread",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:eggs}} eggs with {{qty:milk}} milk, {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Verquirle {{qty:eggs}} Eier mit {{qty:milk}} Milch, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer.",
+        "es": "Bate {{qty:eggs}} huevos con {{qty:milk}} de leche, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Battez {{qty:eggs}} œufs avec {{qty:milk}} de lait, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      }
+    },
+    {
+      "text": {
+        "en": "Melt {{qty:butter}} butter over low heat, add the eggs and stir slowly for {{time:4}} until just set. Fold in {{qty:prawns}} cooked prawns and warm for a minute. Serve on {{qty:wholegrain-bread}} slices of bread with {{qty:chives}} chives.",
+        "de": "Schmelze {{qty:butter}} Butter bei kleiner Hitze, gib die Eier dazu und rühre sie {{time:4}} langsam, bis sie gerade gestockt sind. Hebe {{qty:prawns}} gekochte Krabben unter und erwärme sie kurz. Auf {{qty:wholegrain-bread}} Scheiben Brot mit {{qty:chives}} Schnittlauch servieren.",
+        "es": "Derrite {{qty:butter}} de mantequilla a fuego bajo, añade los huevos y remueve despacio {{time:4}} hasta que cuajen apenas. Incorpora {{qty:prawns}} de gambitas cocidas y calienta un minuto. Sirve sobre {{qty:wholegrain-bread}} rebanadas de pan con {{qty:chives}} de cebollino.",
+        "fr": "Faites fondre {{qty:butter}} de beurre à feu doux, ajoutez les œufs et remuez lentement {{time:4}} jusqu’à ce qu’ils soient juste pris. Incorporez {{qty:prawns}} de crevettes cuites et réchauffez une minute. Servez sur {{qty:wholegrain-bread}} tranches de pain avec {{qty:chives}} de ciboulette."
+      },
+      "timerMin": 4
+    }
+  ],
+  "version": 1
+}

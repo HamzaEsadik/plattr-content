@@ -1,0 +1,111 @@
+{
+  "id": "fabada-asturiana",
+  "title": {
+    "en": "Fabada asturiana (Asturian bean stew)",
+    "de": "Fabada asturiana (asturischer Bohneneintopf)",
+    "es": "Fabada asturiana",
+    "fr": "Fabada asturienne"
+  },
+  "summary": {
+    "en": "Rich Asturian stew of large white beans with chorizo, black pudding and pork belly.",
+    "de": "Kräftiger Eintopf aus Asturien mit großen weißen Bohnen, Chorizo, Blutwurst und Schweinebauch.",
+    "es": "Contundente guiso asturiano de fabes con chorizo, morcilla y panceta.",
+    "fr": "Ragoût asturien généreux de gros haricots blancs au chorizo, boudin noir et poitrine de porc."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 900,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "dried-white-beans",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "chorizo",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "black-pudding",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "pork-belly",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "saffron",
+      "qty": 0.1,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:dried-white-beans}} dried beans in plenty of cold water overnight ({{time:720}}). Drain.",
+        "de": "Weiche {{qty:dried-white-beans}} getrocknete Bohnen über Nacht ({{time:720}}) in reichlich kaltem Wasser ein. Abgießen.",
+        "es": "Pon en remojo {{qty:dried-white-beans}} de fabes secas en abundante agua fría toda la noche ({{time:720}}). Escúrrelas.",
+        "fr": "Faites tremper {{qty:dried-white-beans}} de haricots secs dans beaucoup d’eau froide toute la nuit ({{time:720}}). Égouttez."
+      },
+      "timerMin": 720
+    },
+    {
+      "text": {
+        "en": "Put the beans in a pot with {{qty:chorizo}} chorizo, {{qty:black-pudding}} black pudding, {{qty:pork-belly}} pork belly, {{qty:onion}} whole onion, {{qty:garlic}} garlic, {{qty:olive-oil}} olive oil and {{qty:smoked-paprika}} paprika. Cover with cold water by two fingers and bring slowly to the boil, skimming.",
+        "de": "Gib die Bohnen mit {{qty:chorizo}} Chorizo, {{qty:black-pudding}} Blutwurst, {{qty:pork-belly}} Schweinebauch, {{qty:onion}} ganzer Zwiebel, {{qty:garlic}} Knoblauch, {{qty:olive-oil}} Olivenöl und {{qty:smoked-paprika}} Paprikapulver in einen Topf. Mit kaltem Wasser zwei Finger breit bedecken und langsam aufkochen; dabei abschäumen.",
+        "es": "Pon las fabes en una olla con {{qty:chorizo}} de chorizo, {{qty:black-pudding}} de morcilla, {{qty:pork-belly}} de panceta, {{qty:onion}} cebolla entera, {{qty:garlic}} ajos, {{qty:olive-oil}} de aceite de oliva y {{qty:smoked-paprika}} de pimentón. Cubre con agua fría dos dedos por encima y lleva despacio a ebullición, espumando.",
+        "fr": "Mettez les haricots dans une cocotte avec {{qty:chorizo}} de chorizo, {{qty:black-pudding}} de boudin noir, {{qty:pork-belly}} de poitrine de porc, {{qty:onion}} oignon entier, {{qty:garlic}} gousses d’ail, {{qty:olive-oil}} d’huile d’olive et {{qty:smoked-paprika}} de paprika. Couvrez d’eau froide de deux doigts et portez doucement à ébullition en écumant."
+      }
+    },
+    {
+      "text": {
+        "en": "Add {{qty:saffron}} saffron and simmer very gently, half covered, for {{time:150}}, adding splashes of cold water to keep the beans covered and shaking the pot instead of stirring. Season with {{qty:salt}} salt, slice the meats and serve in the beans.",
+        "de": "Gib {{qty:saffron}} Safran dazu und lass alles halb zugedeckt sehr sanft {{time:150}} köcheln; gieße immer wieder etwas kaltes Wasser nach und rüttle den Topf, statt umzurühren. Mit {{qty:salt}} Salz abschmecken, das Fleisch aufschneiden und in den Bohnen servieren.",
+        "es": "Añade {{qty:saffron}} de azafrán y cuece a fuego muy suave, medio tapado, {{time:150}}, «asustando» con chorritos de agua fría y moviendo la olla en lugar de remover. Sazona con {{qty:salt}} de sal, trocea el compango y sírvelo con las fabes.",
+        "fr": "Ajoutez {{qty:saffron}} de safran et laissez mijoter très doucement à demi couvert {{time:150}}, en ajoutant un peu d’eau froide de temps en temps et en secouant la cocotte plutôt que de remuer. Salez avec {{qty:salt}} de sel, tranchez les viandes et servez-les avec les haricots."
+      },
+      "timerMin": 150
+    }
+  ],
+  "version": 1
+}

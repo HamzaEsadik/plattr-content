@@ -1,0 +1,120 @@
+{
+  "id": "roast-beef-yorkshire",
+  "title": {
+    "en": "Roast beef with Yorkshire puddings",
+    "de": "Roastbeef mit Yorkshire Puddings",
+    "es": "Rosbif con Yorkshire puddings",
+    "fr": "Rosbif et Yorkshire puddings"
+  },
+  "summary": {
+    "en": "The British Sunday roast: pink beef, puffed Yorkshire puddings, roast potatoes and gravy.",
+    "de": "Der britische Sonntagsbraten: rosa Roastbeef, Yorkshire Puddings, Ofenkartoffeln und Soße.",
+    "es": "El asado dominical británico: rosbif rosado, Yorkshire puddings, patatas asadas y salsa.",
+    "fr": "Le rôti du dimanche britannique: bœuf rosé, Yorkshire puddings, pommes de terre rôties et sauce."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 110,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-topside-joint",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 6,
+      "unit": "tbsp"
+    },
+    {
+      "id": "flour",
+      "qty": 140,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "carrots",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Rub {{qty:beef-topside-joint}} beef with {{qty:mustard}} mustard, half of the {{qty:salt}} salt and {{qty:black-pepper}} pepper. Roast at {{temp:220}} for 20 minutes, then at 180 °C for about {{time:45}} for medium-rare. Rest for 20 minutes under foil.",
+        "de": "Reibe {{qty:beef-topside-joint}} Rindfleisch mit {{qty:mustard}} Senf, der Hälfte von {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer ein. Brate es 20 Minuten bei {{temp:220}} und dann etwa {{time:45}} bei 180 °C für medium-rare. 20 Minuten unter Folie ruhen lassen.",
+        "es": "Unta {{qty:beef-topside-joint}} de ternera con {{qty:mustard}} de mostaza, la mitad de {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Asa a {{temp:220}} 20 minutos y luego a 180 °C unos {{time:45}} para que quede al punto. Deja reposar 20 minutos tapada.",
+        "fr": "Frottez {{qty:beef-topside-joint}} de bœuf avec {{qty:mustard}} de moutarde, la moitié de {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Rôtissez à {{temp:220}} 20 minutes, puis à 180 °C environ {{time:45}} pour une cuisson rosée. Laissez reposer 20 minutes sous aluminium."
+      },
+      "timerMin": 45,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Parboil {{qty:potatoes}} potatoes in chunks for 8 minutes, rough them up and roast in 4 tbsp of the {{qty:vegetable-oil}} oil for about 50 minutes, turning once. Boil {{qty:carrots}} carrots.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln in Stücken 8 Minuten vor, raue sie auf und röste sie in 4 EL von {{qty:vegetable-oil}} Öl etwa 50 Minuten im Ofen, einmal wenden. Koche {{qty:carrots}} Möhren.",
+        "es": "Precuece {{qty:potatoes}} de patatas en trozos 8 minutos, sacúdelas para rasparlas y ásalas con 4 cucharadas de {{qty:vegetable-oil}} de aceite unos 50 minutos, girándolas una vez. Cuece {{qty:carrots}} zanahorias.",
+        "fr": "Précuisez {{qty:potatoes}} de pommes de terre en morceaux 8 minutes, secouez-les pour les rendre rugueuses et rôtissez-les dans 4 c. à soupe de {{qty:vegetable-oil}} d’huile environ 50 minutes en les retournant. Faites cuire {{qty:carrots}} carottes."
+      }
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:flour}} flour, {{qty:eggs}} eggs, {{qty:milk}} milk and the remaining salt. Heat the rest of the oil in a 12-hole muffin tin at 220 °C until smoking, pour in the batter and bake for {{time:20}} without opening the oven. Make gravy from the meat juices, 400 ml water, {{qty:stock-cubes}} stock cube and {{qty:cornflour}} cornflour.",
+        "de": "Verrühre {{qty:flour}} Mehl, {{qty:eggs}} Eier, {{qty:milk}} Milch und das restliche Salz. Erhitze das restliche Öl in einem 12er-Muffinblech bei 220 °C, bis es raucht, gieße den Teig hinein und backe ihn {{time:20}}, ohne den Ofen zu öffnen. Bereite aus Bratensaft, 400 ml Wasser, {{qty:stock-cubes}} Brühwürfel und {{qty:cornflour}} Stärke eine Soße.",
+        "es": "Bate {{qty:flour}} de harina, {{qty:eggs}} huevos, {{qty:milk}} de leche y el resto de la sal. Calienta el resto del aceite en un molde de 12 magdalenas a 220 °C hasta que humee, vierte la masa y hornea {{time:20}} sin abrir el horno. Prepara una salsa con el jugo de la carne, 400 ml de agua, {{qty:stock-cubes}} pastilla de caldo y {{qty:cornflour}} de maicena.",
+        "fr": "Fouettez {{qty:flour}} de farine, {{qty:eggs}} œufs, {{qty:milk}} de lait et le reste du sel. Chauffez le reste de l’huile dans un moule à 12 muffins à 220 °C jusqu’à ce qu’elle fume, versez la pâte et faites cuire {{time:20}} sans ouvrir le four. Préparez une sauce avec le jus de viande, 400 ml d’eau, {{qty:stock-cubes}} cube de bouillon et {{qty:cornflour}} de fécule."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

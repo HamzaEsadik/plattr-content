@@ -1,0 +1,99 @@
+{
+  "id": "fudgy-brownies",
+  "title": {
+    "en": "Fudgy chocolate brownies",
+    "de": "Saftige Schokoladen-Brownies",
+    "es": "Brownies de chocolate jugosos",
+    "fr": "Brownies fondants au chocolat"
+  },
+  "summary": {
+    "en": "Dense, fudgy chocolate squares with a crackly top.",
+    "de": "Dichte, saftige Schokoladenquadrate mit knuspriger Oberfläche.",
+    "es": "Cuadrados de chocolate densos y jugosos con costra crujiente.",
+    "fr": "Carrés au chocolat denses et fondants, à la surface craquelée."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 16,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "dark-chocolate",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "cocoa-powder",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "walnuts",
+      "qty": 60,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Melt {{qty:dark-chocolate}} chocolate with {{qty:butter}} butter. Whisk {{qty:eggs}} eggs with {{qty:sugar}} sugar and {{qty:vanilla-extract}} vanilla until pale, then fold in the chocolate.",
+        "de": "Schmelze {{qty:dark-chocolate}} Schokolade mit {{qty:butter}} Butter. Schlage {{qty:eggs}} Eier mit {{qty:sugar}} Zucker und {{qty:vanilla-extract}} Vanille hell auf und hebe die Schokolade unter.",
+        "es": "Funde {{qty:dark-chocolate}} de chocolate con {{qty:butter}} de mantequilla. Bate {{qty:eggs}} huevos con {{qty:sugar}} de azúcar y {{qty:vanilla-extract}} de vainilla hasta que blanqueen e incorpora el chocolate.",
+        "fr": "Faites fondre {{qty:dark-chocolate}} de chocolat avec {{qty:butter}} de beurre. Fouettez {{qty:eggs}} œufs avec {{qty:sugar}} de sucre et {{qty:vanilla-extract}} de vanille jusqu’à blanchiment, puis incorporez le chocolat."
+      }
+    },
+    {
+      "text": {
+        "en": "Sift in {{qty:flour}} flour, {{qty:cocoa-powder}} cocoa and {{qty:salt}} salt and fold gently; add {{qty:walnuts}} walnuts if you like. Pour into a lined 20×20 cm tin and bake at {{temp:180}} for {{time:25}} – the centre should still be slightly gooey. Cool before cutting into 16 squares.",
+        "de": "Siebe {{qty:flour}} Mehl, {{qty:cocoa-powder}} Kakao und {{qty:salt}} Salz darüber und hebe alles vorsichtig unter; nach Belieben {{qty:walnuts}} Walnüsse dazugeben. In eine ausgelegte Form (20×20 cm) füllen und bei {{temp:180}} {{time:25}} backen – die Mitte soll noch leicht feucht sein. Abkühlen lassen und in 16 Quadrate schneiden.",
+        "es": "Tamiza {{qty:flour}} de harina, {{qty:cocoa-powder}} de cacao y {{qty:salt}} de sal y mezcla con suavidad; añade {{qty:walnuts}} de nueces si quieres. Vierte en un molde de 20×20 cm forrado y hornea a {{temp:180}} {{time:25}}; el centro debe quedar algo húmedo. Deja enfriar antes de cortar en 16 cuadrados.",
+        "fr": "Tamisez {{qty:flour}} de farine, {{qty:cocoa-powder}} de cacao et {{qty:salt}} de sel et incorporez délicatement; ajoutez {{qty:walnuts}} de noix si vous le souhaitez. Versez dans un moule de 20×20 cm chemisé et enfournez à {{temp:180}} {{time:25}}; le centre doit rester légèrement fondant. Laissez refroidir avant de couper en 16 carrés."
+      },
+      "timerMin": 25,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

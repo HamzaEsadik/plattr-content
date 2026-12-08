@@ -1,0 +1,99 @@
+{
+  "id": "ensaladilla-rusa",
+  "title": {
+    "en": "Ensaladilla rusa (Spanish potato salad)",
+    "de": "Ensaladilla rusa (spanischer Kartoffelsalat)",
+    "es": "Ensaladilla rusa",
+    "fr": "Ensaladilla rusa (salade russe espagnole)"
+  },
+  "summary": {
+    "en": "Spain’s favourite tapa: potato, carrot, peas, tuna and egg in mayonnaise.",
+    "de": "Spaniens beliebteste Tapa: Kartoffel, Möhre, Erbsen, Thunfisch und Ei in Mayonnaise.",
+    "es": "La tapa favorita de España: patata, zanahoria, guisantes, atún y huevo con mayonesa.",
+    "fr": "La tapa préférée des Espagnols: pommes de terre, carottes, petits pois, thon et œuf à la mayonnaise."
+  },
+  "slots": [
+    "lunch",
+    "snack",
+    "lunchbox"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "tuna",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "olives",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 0.5,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} potatoes and {{qty:carrots}} carrots, diced small, for {{time:15}}, adding {{qty:frozen-peas}} peas for the last 3 minutes. Boil {{qty:eggs}} eggs for 10 minutes. Cool everything.",
+        "de": "Koche {{qty:potatoes}} Kartoffeln und {{qty:carrots}} Möhren in kleinen Würfeln {{time:15}} und gib {{qty:frozen-peas}} Erbsen für die letzten 3 Minuten dazu. Koche {{qty:eggs}} Eier 10 Minuten. Alles abkühlen lassen.",
+        "es": "Cuece {{qty:potatoes}} de patatas y {{qty:carrots}} zanahorias en daditos {{time:15}}, añadiendo {{qty:frozen-peas}} de guisantes los últimos 3 minutos. Cuece {{qty:eggs}} huevos 10 minutos. Deja enfriar todo.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre et {{qty:carrots}} carottes en petits dés {{time:15}}, en ajoutant {{qty:frozen-peas}} de petits pois pour les 3 dernières minutes. Faites durcir {{qty:eggs}} œufs 10 minutes. Laissez tout refroidir."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Mix the vegetables with 2 chopped eggs, {{qty:tuna}} tuna, {{qty:salt}} salt and {{qty:mayonnaise}} mayonnaise. Top with the last egg, {{qty:olives}} olives and {{qty:red-pepper}} pepper strips and chill for {{time:30}}.",
+        "de": "Vermische das Gemüse mit 2 gehackten Eiern, {{qty:tuna}} Thunfisch, {{qty:salt}} Salz und {{qty:mayonnaise}} Mayonnaise. Mit dem letzten Ei, {{qty:olives}} Oliven und {{qty:red-pepper}} Paprikastreifen garnieren und {{time:30}} kalt stellen.",
+        "es": "Mezcla las verduras con 2 huevos picados, {{qty:tuna}} de atún, {{qty:salt}} de sal y {{qty:mayonnaise}} de mayonesa. Decora con el último huevo, {{qty:olives}} de aceitunas y {{qty:red-pepper}} pimiento en tiras y enfría {{time:30}}.",
+        "fr": "Mélangez les légumes avec 2 œufs hachés, {{qty:tuna}} de thon, {{qty:salt}} de sel et {{qty:mayonnaise}} de mayonnaise. Décorez avec le dernier œuf, {{qty:olives}} d’olives et {{qty:red-pepper}} poivron en lanières et réfrigérez {{time:30}}."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

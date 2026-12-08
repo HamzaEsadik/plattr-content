@@ -1,0 +1,101 @@
+{
+  "id": "milchreis",
+  "title": {
+    "en": "German rice pudding with cinnamon sugar",
+    "de": "Milchreis mit Zimt und Zucker",
+    "es": "Arroz con leche alemán con azúcar y canela",
+    "fr": "Riz au lait allemand, sucre et cannelle"
+  },
+  "summary": {
+    "en": "Creamy stovetop rice pudding, a sweet main or snack for kids.",
+    "de": "Cremiger Milchreis vom Herd – süße Hauptmahlzeit oder Snack für Kinder.",
+    "es": "Arroz con leche cremoso hecho en el fuego, plato dulce o merienda para niños.",
+    "fr": "Riz au lait crémeux cuit à la casserole, plat sucré ou goûter pour les enfants."
+  },
+  "slots": [
+    "snack",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 40,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "milk",
+      "qty": 1000,
+      "unit": "ml"
+    },
+    {
+      "id": "rice",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 10,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "frozen-berries",
+      "qty": 200,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring {{qty:milk}} milk with 2 tbsp of the {{qty:sugar}} sugar, {{qty:vanilla-extract}} vanilla, {{qty:salt}} salt and {{qty:butter}} butter to the boil. Stir in {{qty:rice}} short-grain rice.",
+        "de": "Bringe {{qty:milk}} Milch mit 2 EL von {{qty:sugar}} Zucker, {{qty:vanilla-extract}} Vanille, {{qty:salt}} Salz und {{qty:butter}} Butter zum Kochen. Rühre {{qty:rice}} Rundkornreis ein.",
+        "es": "Lleva a ebullición {{qty:milk}} de leche con 2 cucharadas de {{qty:sugar}} de azúcar, {{qty:vanilla-extract}} de vainilla, {{qty:salt}} de sal y {{qty:butter}} de mantequilla. Añade {{qty:rice}} de arroz redondo.",
+        "fr": "Portez à ébullition {{qty:milk}} de lait avec 2 c. à soupe de {{qty:sugar}} de sucre, {{qty:vanilla-extract}} de vanille, {{qty:salt}} de sel et {{qty:butter}} de beurre. Versez {{qty:rice}} de riz rond."
+      }
+    },
+    {
+      "text": {
+        "en": "Simmer on the lowest heat for {{time:30}}, stirring often, until thick and creamy.",
+        "de": "Lass den Reis bei kleinster Hitze {{time:30}} unter häufigem Rühren quellen, bis er dick und cremig ist.",
+        "es": "Cuece a fuego mínimo {{time:30}}, removiendo a menudo, hasta que quede espeso y cremoso.",
+        "fr": "Laissez cuire à feu très doux {{time:30}} en remuant souvent, jusqu’à ce qu’il soit épais et crémeux."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Mix the remaining sugar with {{qty:cinnamon}} cinnamon and sprinkle over the rice. Serve warm, with {{qty:frozen-berries}} warmed berries if you like.",
+        "de": "Mische den restlichen Zucker mit {{qty:cinnamon}} Zimt und streue ihn über den Milchreis. Warm servieren, nach Belieben mit {{qty:frozen-berries}} erwärmten Beeren.",
+        "es": "Mezcla el resto del azúcar con {{qty:cinnamon}} de canela y espolvoréalo por encima. Sirve templado, con {{qty:frozen-berries}} de frutos rojos calientes si quieres.",
+        "fr": "Mélangez le reste du sucre avec {{qty:cinnamon}} de cannelle et saupoudrez le riz. Servez tiède, avec {{qty:frozen-berries}} de fruits rouges chauds si vous le souhaitez."
+      }
+    }
+  ],
+  "version": 1
+}

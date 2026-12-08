@@ -1,0 +1,86 @@
+{
+  "id": "scotch-eggs",
+  "title": {
+    "en": "Scotch eggs",
+    "de": "Scotch Eggs (Eier im Wurstmantel)",
+    "es": "Huevos escoceses",
+    "fr": "Œufs écossais (Scotch eggs)"
+  },
+  "summary": {
+    "en": "Soft-boiled eggs wrapped in herby sausage meat, breadcrumbed and fried.",
+    "de": "Wachsweiche Eier in würzigem Wurstbrät, paniert und ausgebacken.",
+    "es": "Huevos mollets envueltos en carne de salchicha con hierbas, empanados y fritos.",
+    "fr": "Œufs mollets enrobés de chair à saucisse aux herbes, panés et frits."
+  },
+  "slots": [
+    "snack",
+    "lunchbox",
+    "lunch"
+  ],
+  "servings": 6,
+  "activeMin": 35,
+  "totalMin": 50,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "pork-sausages",
+      "qty": 6,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 800,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil 6 of the {{qty:eggs}} eggs for {{time:7}}, cool in iced water and peel. Squeeze {{qty:pork-sausages}} sausage meat from the skins and mix with {{qty:dried-herbs}} herbs and {{qty:mustard}} mustard.",
+        "de": "Koche 6 von {{qty:eggs}} Eiern {{time:7}}, schrecke sie in Eiswasser ab und pelle sie. Drücke das Brät aus {{qty:pork-sausages}} Würsten und vermische es mit {{qty:dried-herbs}} Kräutern und {{qty:mustard}} Senf.",
+        "es": "Cuece 6 de los {{qty:eggs}} huevos {{time:7}}, enfríalos en agua con hielo y pélalos. Saca la carne de {{qty:pork-sausages}} salchichas y mézclala con {{qty:dried-herbs}} de hierbas y {{qty:mustard}} de mostaza.",
+        "fr": "Faites cuire 6 des {{qty:eggs}} œufs {{time:7}}, refroidissez-les dans l’eau glacée et écalez-les. Retirez la chair de {{qty:pork-sausages}} saucisses et mélangez-la avec {{qty:dried-herbs}} d’herbes et {{qty:mustard}} de moutarde."
+      },
+      "timerMin": 7
+    },
+    {
+      "text": {
+        "en": "Flatten the meat into 6 patties, wrap each around an egg, roll in {{qty:flour}} flour, the 2 remaining eggs beaten and {{qty:breadcrumbs}} breadcrumbs. Fry in {{qty:vegetable-oil}} oil at 170 °C for {{time:8}} until golden and cooked through.",
+        "de": "Drücke das Brät zu 6 Fladen, wickle je ein Ei darin ein und wende sie in {{qty:flour}} Mehl, den 2 übrigen verquirlten Eiern und {{qty:breadcrumbs}} Paniermehl. In {{qty:vegetable-oil}} Öl bei 170 °C {{time:8}} goldbraun und durchgegart frittieren.",
+        "es": "Aplana la carne en 6 tortitas, envuelve cada huevo y pásalos por {{qty:flour}} de harina, los 2 huevos restantes batidos y {{qty:breadcrumbs}} de pan rallado. Fríelos en {{qty:vegetable-oil}} de aceite a 170 °C {{time:8}} hasta que estén dorados y hechos.",
+        "fr": "Aplatissez la chair en 6 galettes, enrobez-en chaque œuf et passez-les dans {{qty:flour}} de farine, les 2 œufs restants battus et {{qty:breadcrumbs}} de chapelure. Faites frire dans {{qty:vegetable-oil}} d’huile à 170 °C {{time:8}} jusqu’à ce qu’ils soient dorés et cuits."
+      },
+      "timerMin": 8
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,122 @@
+{
+  "id": "ragout-de-boulettes",
+  "title": {
+    "en": "Ragoût de boulettes (Québec meatball stew)",
+    "de": "Ragoût de boulettes (Fleischbällchen-Ragout aus Québec)",
+    "es": "Ragoût de boulettes (guiso de albóndigas de Quebec)",
+    "fr": "Ragoût de boulettes"
+  },
+  "summary": {
+    "en": "Spiced pork meatballs in a brown gravy thickened with toasted flour – a holiday classic.",
+    "de": "Gewürzte Schweinefleischbällchen in brauner Soße mit gerösteten Mehl – ein Festtagsklassiker.",
+    "es": "Albóndigas de cerdo especiadas en salsa oscura de harina tostada, un clásico navideño.",
+    "fr": "Boulettes de porc épicées dans une sauce brune à la farine grillée, un classique des fêtes."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 90,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "freezable",
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "mixed-mince",
+      "qty": 900,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cloves",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Toast {{qty:flour}} flour in a dry pan over medium heat, stirring, for {{time:10}} until light brown; set aside.",
+        "de": "Röste {{qty:flour}} Mehl in einer trockenen Pfanne bei mittlerer Hitze unter Rühren {{time:10}}, bis es hellbraun ist; beiseitestellen.",
+        "es": "Tuesta {{qty:flour}} de harina en una sartén sin aceite a fuego medio, removiendo, {{time:10}} hasta que tome color tostado claro; resérvala.",
+        "fr": "Faites griller {{qty:flour}} de farine à sec à feu moyen en remuant {{time:10}} jusqu’à ce qu’elle blondisse; réservez."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:mixed-mince}} pork mince with 1 finely chopped onion, {{qty:breadcrumbs}} breadcrumbs, {{qty:cinnamon}} cinnamon, {{qty:cloves}} ground cloves, {{qty:nutmeg}} nutmeg, {{qty:salt}} salt and {{qty:black-pepper}} pepper. Shape 30 balls and brown in {{qty:vegetable-oil}} oil. Add the remaining {{qty:onion}} onion and 1.2 litres water with {{qty:stock-cubes}} stock cubes and simmer for {{time:30}}.",
+        "de": "Vermische {{qty:mixed-mince}} Schweinehack mit 1 fein gehackten Zwiebel, {{qty:breadcrumbs}} Semmelbröseln, {{qty:cinnamon}} Zimt, {{qty:cloves}} gemahlenen Nelken, {{qty:nutmeg}} Muskat, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer. Forme 30 Bällchen und brate sie in {{qty:vegetable-oil}} Öl an. Gib die restliche {{qty:onion}} Zwiebel und 1,2 Liter Wasser mit {{qty:stock-cubes}} Brühwürfeln dazu und lass alles {{time:30}} köcheln.",
+        "es": "Mezcla {{qty:mixed-mince}} de carne picada de cerdo con 1 cebolla muy picada, {{qty:breadcrumbs}} de pan rallado, {{qty:cinnamon}} de canela, {{qty:cloves}} clavos molidos, {{qty:nutmeg}} de nuez moscada, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Forma 30 bolas y dóralas en {{qty:vegetable-oil}} de aceite. Añade el resto de la {{qty:onion}} cebolla y 1,2 litros de agua con {{qty:stock-cubes}} pastillas de caldo y cuece {{time:30}}.",
+        "fr": "Mélangez {{qty:mixed-mince}} de porc haché avec 1 oignon finement haché, {{qty:breadcrumbs}} de chapelure, {{qty:cinnamon}} de cannelle, {{qty:cloves}} clous de girofle moulus, {{qty:nutmeg}} de muscade, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Formez 30 boulettes et faites-les dorer dans {{qty:vegetable-oil}} d’huile. Ajoutez le reste de l’{{qty:onion}} oignon et 1,2 litre d’eau avec {{qty:stock-cubes}} cubes de bouillon et laissez mijoter {{time:30}}."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Whisk the toasted flour with 200 ml cold water, stir into the stew and simmer for {{time:15}} until thickened. Serve with {{qty:potatoes}} boiled potatoes.",
+        "de": "Verrühre das geröstete Mehl mit 200 ml kaltem Wasser, rühre es in das Ragout und lass alles {{time:15}} köcheln, bis es bindet. Mit {{qty:potatoes}} Salzkartoffeln servieren.",
+        "es": "Disuelve la harina tostada en 200 ml de agua fría, incorpórala al guiso y cuece {{time:15}} hasta que espese. Sirve con {{qty:potatoes}} de patatas cocidas.",
+        "fr": "Délayez la farine grillée dans 200 ml d’eau froide, incorporez au ragoût et laissez mijoter {{time:15}} jusqu’à épaississement. Servez avec {{qty:potatoes}} de pommes de terre vapeur."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gratin-dauphinois",
+  "title": {
+    "en": "Gratin dauphinois",
+    "de": "Gratin dauphinois (Kartoffelgratin)",
+    "es": "Gratén delfinés de patatas",
+    "fr": "Gratin dauphinois"
+  },
+  "summary": {
+    "en": "Thinly sliced potatoes baked slowly in garlicky cream until meltingly soft.",
+    "de": "Dünne Kartoffelscheiben, langsam in Knoblauchsahne gebacken, bis sie zart schmelzen.",
+    "es": "Patatas en láminas finas horneadas lentamente en nata con ajo hasta quedar melosas.",
+    "fr": "Pommes de terre en fines lamelles cuites lentement dans la crème aillée jusqu’à fondre."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 100,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "cream",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "butter",
+      "qty": 15,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Peel {{qty:potatoes}} potatoes and slice them 3 mm thick. Bring {{qty:milk}} milk, {{qty:cream}} cream, {{qty:garlic}} crushed garlic, {{qty:nutmeg}} nutmeg, {{qty:salt}} salt and {{qty:black-pepper}} pepper to a simmer, add the potatoes and cook gently for {{time:10}}, stirring carefully.",
+        "de": "Schäle {{qty:potatoes}} Kartoffeln und schneide sie in 3 mm dünne Scheiben. Bringe {{qty:milk}} Milch, {{qty:cream}} Sahne, {{qty:garlic}} zerdrückten Knoblauch, {{qty:nutmeg}} Muskat, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer zum Sieden, gib die Kartoffeln hinein und gare sie unter vorsichtigem Rühren {{time:10}}.",
+        "es": "Pela {{qty:potatoes}} de patatas y córtalas en láminas de 3 mm. Calienta {{qty:milk}} de leche, {{qty:cream}} de nata, {{qty:garlic}} ajos machacados, {{qty:nutmeg}} de nuez moscada, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta, añade las patatas y cuece suavemente {{time:10}}, removiendo con cuidado.",
+        "fr": "Épluchez {{qty:potatoes}} de pommes de terre et coupez-les en lamelles de 3 mm. Portez à frémissement {{qty:milk}} de lait, {{qty:cream}} de crème, {{qty:garlic}} gousses d’ail écrasées, {{qty:nutmeg}} de muscade, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre, ajoutez les pommes de terre et cuisez doucement {{time:10}} en remuant délicatement."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Pour into a dish rubbed with {{qty:butter}} butter and bake at {{temp:160}} for {{time:75}} until tender and golden on top. Serve with a {{qty:lettuce}} green salad.",
+        "de": "Gieße alles in eine mit {{qty:butter}} Butter ausgestrichene Form und backe das Gratin bei {{temp:160}} {{time:75}}, bis die Kartoffeln weich und oben goldbraun sind. Mit {{qty:lettuce}} grünem Salat servieren.",
+        "es": "Vierte en una fuente untada con {{qty:butter}} de mantequilla y hornea a {{temp:160}} {{time:75}} hasta que esté tierno y dorado. Sirve con {{qty:lettuce}} lechuga.",
+        "fr": "Versez dans un plat beurré avec {{qty:butter}} de beurre et enfournez à {{temp:160}} {{time:75}} jusqu’à ce que ce soit fondant et doré. Servez avec une salade de {{qty:lettuce}} laitue."
+      },
+      "timerMin": 75,
+      "tempC": 160
+    }
+  ],
+  "version": 1
+}

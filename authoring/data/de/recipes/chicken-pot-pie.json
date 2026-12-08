@@ -1,0 +1,125 @@
+{
+  "id": "chicken-pot-pie",
+  "title": {
+    "en": "Chicken pot pie",
+    "de": "Chicken Pot Pie (Hähnchenpastete)",
+    "es": "Pastel de pollo americano (chicken pot pie)",
+    "fr": "Chicken pot pie (tourte au poulet américaine)"
+  },
+  "summary": {
+    "en": "Chicken and vegetables in a creamy sauce under a golden pastry lid.",
+    "de": "Hähnchen und Gemüse in cremiger Soße unter einer goldenen Teighaube.",
+    "es": "Pollo y verduras en salsa cremosa bajo una tapa de hojaldre dorada.",
+    "fr": "Poulet et légumes en sauce crémeuse sous un couvercle de pâte doré."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 30,
+  "totalMin": 70,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 50,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "frozen-peas",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "puff-pastry",
+      "qty": 275,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Poach {{qty:chicken-breast}} chicken in 500 ml water with {{qty:stock-cubes}} stock cube for {{time:15}}; dice it and keep the broth. Soften {{qty:onion}} onion, {{qty:carrots}} carrots and {{qty:celery}} celery, diced, in {{qty:butter}} butter for {{time:8}}.",
+        "de": "Gare {{qty:chicken-breast}} Hähnchenbrust in 500 ml Wasser mit {{qty:stock-cubes}} Brühwürfel {{time:15}}; würfle sie und behalte die Brühe. Dünste {{qty:onion}} Zwiebel, {{qty:carrots}} Möhren und {{qty:celery}} Sellerie gewürfelt in {{qty:butter}} Butter {{time:8}} an.",
+        "es": "Cuece {{qty:chicken-breast}} de pechuga en 500 ml de agua con {{qty:stock-cubes}} pastilla de caldo {{time:15}}; córtala en dados y reserva el caldo. Pocha {{qty:onion}} cebolla, {{qty:carrots}} zanahorias y {{qty:celery}} de apio en dados en {{qty:butter}} de mantequilla {{time:8}}.",
+        "fr": "Pochez {{qty:chicken-breast}} de blanc de poulet dans 500 ml d’eau avec {{qty:stock-cubes}} cube de bouillon {{time:15}}; coupez-le en dés et gardez le bouillon. Faites fondre {{qty:onion}} oignon, {{qty:carrots}} carottes et {{qty:celery}} de céleri en dés dans {{qty:butter}} de beurre {{time:8}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:flour}} flour, then whisk in the broth and {{qty:milk}} milk and simmer for {{time:5}} until thick. Add the chicken, {{qty:frozen-peas}} peas, {{qty:dried-herbs}} thyme, {{qty:salt}} salt and {{qty:black-pepper}} pepper. Pour into a pie dish, cover with {{qty:puff-pastry}} pastry, brush with {{qty:eggs}} beaten egg and bake at {{temp:200}} for {{time:30}}.",
+        "de": "Rühre {{qty:flour}} Mehl ein, schlage Brühe und {{qty:milk}} Milch unter und lass alles {{time:5}} köcheln, bis es dick ist. Gib Hähnchen, {{qty:frozen-peas}} Erbsen, {{qty:dried-herbs}} Thymian, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer dazu. In eine Form füllen, mit {{qty:puff-pastry}} Blätterteig abdecken, mit {{qty:eggs}} verquirltem Ei bestreichen und bei {{temp:200}} {{time:30}} backen.",
+        "es": "Añade {{qty:flour}} de harina, incorpora batiendo el caldo y {{qty:milk}} de leche y cuece {{time:5}} hasta que espese. Agrega el pollo, {{qty:frozen-peas}} de guisantes, {{qty:dried-herbs}} de tomillo, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta. Vierte en una fuente, cubre con {{qty:puff-pastry}} de hojaldre, pinta con {{qty:eggs}} huevo batido y hornea a {{temp:200}} {{time:30}}.",
+        "fr": "Ajoutez {{qty:flour}} de farine, versez le bouillon et {{qty:milk}} de lait en fouettant et laissez épaissir {{time:5}}. Ajoutez le poulet, {{qty:frozen-peas}} de petits pois, {{qty:dried-herbs}} de thym, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre. Versez dans un plat, couvrez de {{qty:puff-pastry}} de pâte feuilletée, dorez avec {{qty:eggs}} œuf battu et enfournez à {{temp:200}} {{time:30}}."
+      },
+      "timerMin": 30,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

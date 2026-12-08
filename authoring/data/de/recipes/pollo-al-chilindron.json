@@ -1,0 +1,108 @@
+{
+  "id": "pollo-al-chilindron",
+  "title": {
+    "en": "Chicken chilindrón (with peppers and ham)",
+    "de": "Pollo al chilindrón (Hähnchen mit Paprika und Schinken)",
+    "es": "Pollo al chilindrón",
+    "fr": "Poulet au chilindrón"
+  },
+  "summary": {
+    "en": "Aragonese chicken stewed with red peppers, tomato, ham and paprika.",
+    "de": "Aragonesisches Hähnchen mit roter Paprika, Tomate, Schinken und Paprikapulver geschmort.",
+    "es": "Pollo aragonés guisado con pimientos rojos, tomate, jamón y pimentón.",
+    "fr": "Poulet aragonais mijoté aux poivrons rouges, tomate, jambon et paprika."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 70,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "serrano-ham",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "white-wine",
+      "qty": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "potatoes",
+      "qty": 700,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:chicken-thighs}} chicken with {{qty:salt}} salt and brown in {{qty:olive-oil}} olive oil for {{time:10}}. Add {{qty:serrano-ham}} diced ham, {{qty:onion}} onion, {{qty:garlic}} garlic and {{qty:red-pepper}} peppers in strips and cook for {{time:10}}.",
+        "de": "Würze {{qty:chicken-thighs}} Hähnchen mit {{qty:salt}} Salz und brate es in {{qty:olive-oil}} Olivenöl {{time:10}} an. Gib {{qty:serrano-ham}} gewürfelten Schinken, {{qty:onion}} Zwiebel, {{qty:garlic}} Knoblauch und {{qty:red-pepper}} Paprika in Streifen dazu und brate alles {{time:10}}.",
+        "es": "Sala {{qty:chicken-thighs}} de pollo con {{qty:salt}} de sal y dóralo en {{qty:olive-oil}} de aceite de oliva {{time:10}}. Añade {{qty:serrano-ham}} de jamón en taquitos, {{qty:onion}} cebolla, {{qty:garlic}} ajos y {{qty:red-pepper}} pimientos en tiras y cocina {{time:10}}.",
+        "fr": "Salez {{qty:chicken-thighs}} de poulet avec {{qty:salt}} de sel et dorez-le dans {{qty:olive-oil}} d’huile d’olive {{time:10}}. Ajoutez {{qty:serrano-ham}} de jambon en dés, {{qty:onion}} oignon, {{qty:garlic}} gousses d’ail et {{qty:red-pepper}} poivrons en lanières et cuisez {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:smoked-paprika}} paprika, then {{qty:chopped-tomatoes}} tomatoes and {{qty:white-wine}} white wine. Cover and simmer for {{time:35}}. Serve with {{qty:potatoes}} fried or boiled potatoes.",
+        "de": "Rühre {{qty:smoked-paprika}} Paprikapulver ein und gib dann {{qty:chopped-tomatoes}} Tomaten und {{qty:white-wine}} Weißwein dazu. Zugedeckt {{time:35}} schmoren. Mit {{qty:potatoes}} Brat- oder Salzkartoffeln servieren.",
+        "es": "Añade {{qty:smoked-paprika}} de pimentón y después {{qty:chopped-tomatoes}} de tomate y {{qty:white-wine}} de vino blanco. Tapa y cuece {{time:35}}. Sirve con {{qty:potatoes}} de patatas fritas o cocidas.",
+        "fr": "Ajoutez {{qty:smoked-paprika}} de paprika puis {{qty:chopped-tomatoes}} de tomates et {{qty:white-wine}} de vin blanc. Couvrez et laissez mijoter {{time:35}}. Servez avec {{qty:potatoes}} de pommes de terre sautées ou vapeur."
+      },
+      "timerMin": 35
+    }
+  ],
+  "version": 1
+}

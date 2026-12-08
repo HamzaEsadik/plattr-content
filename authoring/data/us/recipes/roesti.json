@@ -1,0 +1,82 @@
+{
+  "id": "roesti",
+  "title": {
+    "en": "Rösti (crispy potato cake)",
+    "de": "Rösti",
+    "es": "Rösti (tortita crujiente de patata)",
+    "fr": "Rösti"
+  },
+  "summary": {
+    "en": "Grated potatoes fried into one big golden cake – originally a Bernese farmers’ breakfast.",
+    "de": "Geriebene Kartoffeln, zu einem großen goldenen Fladen gebraten – ursprünglich ein Berner Bauernfrühstück.",
+    "es": "Patata rallada frita en una gran tortita dorada, originalmente un desayuno campesino de Berna.",
+    "fr": "Pommes de terre râpées dorées en une grande galette, à l’origine un petit-déjeuner paysan bernois."
+  },
+  "slots": [
+    "breakfast",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 60,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "apple-sauce",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 2,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} waxy potatoes in their skins for {{time:15}} so they are still firm, cool completely (ideally overnight), peel and grate coarsely. Season with {{qty:salt}} salt and {{qty:black-pepper}} pepper.",
+        "de": "Koche {{qty:potatoes}} festkochende Kartoffeln mit Schale {{time:15}}, sodass sie noch fest sind, lass sie vollständig abkühlen (am besten über Nacht), pelle sie und raspele sie grob. Mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer würzen.",
+        "es": "Cuece {{qty:potatoes}} de patatas firmes con piel {{time:15}} para que queden aún firmes, déjalas enfriar del todo (mejor de un día para otro), pélalas y rállalas grueso. Sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta.",
+        "fr": "Faites cuire {{qty:potatoes}} de pommes de terre à chair ferme en robe des champs {{time:15}} pour qu’elles restent fermes, laissez refroidir complètement (idéalement la veille), épluchez et râpez grossièrement. Assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Heat half of the {{qty:vegetable-oil}} oil in a frying pan, press in the potatoes and fry over medium heat for {{time:12}} until a golden crust forms. Turn out onto a plate, add the rest of the oil and slide the rösti back in to fry the other side for 10 minutes. Serve with {{qty:apple-sauce}} apple sauce or {{qty:tomatoes}} sliced tomatoes.",
+        "de": "Erhitze die Hälfte von {{qty:vegetable-oil}} Öl in einer Pfanne, drücke die Kartoffeln hinein und brate sie bei mittlerer Hitze {{time:12}}, bis sich eine goldene Kruste bildet. Auf einen Teller stürzen, das restliche Öl in die Pfanne geben und die Rösti zurückgleiten lassen, um die andere Seite 10 Minuten zu braten. Mit {{qty:apple-sauce}} Apfelmus oder {{qty:tomatoes}} Tomatenscheiben servieren.",
+        "es": "Calienta la mitad de {{qty:vegetable-oil}} de aceite en una sartén, presiona la patata y fríela a fuego medio {{time:12}} hasta que se forme una costra dorada. Dale la vuelta sobre un plato, añade el resto del aceite y desliza el rösti de nuevo para dorar el otro lado 10 minutos. Sirve con {{qty:apple-sauce}} de compota de manzana o {{qty:tomatoes}} tomates en rodajas.",
+        "fr": "Chauffez la moitié de {{qty:vegetable-oil}} d’huile dans une poêle, tassez-y les pommes de terre et faites cuire à feu moyen {{time:12}} jusqu’à formation d’une croûte dorée. Retournez sur une assiette, ajoutez le reste de l’huile et faites glisser le rösti pour dorer l’autre face 10 minutes. Servez avec {{qty:apple-sauce}} de compote de pommes ou {{qty:tomatoes}} tomates en tranches."
+      },
+      "timerMin": 12
+    }
+  ],
+  "version": 1
+}

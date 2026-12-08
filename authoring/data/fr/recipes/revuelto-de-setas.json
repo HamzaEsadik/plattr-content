@@ -1,0 +1,91 @@
+{
+  "id": "revuelto-de-setas",
+  "title": {
+    "en": "Scrambled eggs with mushrooms and garlic",
+    "de": "Revuelto de setas (Rührei mit Pilzen)",
+    "es": "Revuelto de setas con ajetes",
+    "fr": "Brouillade aux champignons à l’espagnole"
+  },
+  "summary": {
+    "en": "Soft Spanish scramble with garlicky sautéed mushrooms and spring onions.",
+    "de": "Weiches spanisches Rührei mit Knoblauchpilzen und Frühlingszwiebeln.",
+    "es": "Revuelto jugoso de setas salteadas con ajo y cebolleta.",
+    "fr": "Œufs brouillés moelleux aux champignons sautés à l’ail et aux oignons nouveaux."
+  },
+  "slots": [
+    "breakfast",
+    "dinner",
+    "lunch"
+  ],
+  "servings": 2,
+  "activeMin": 15,
+  "totalMin": 15,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baguette",
+      "qty": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:garlic}} sliced garlic and {{qty:spring-onions}} spring onions in {{qty:olive-oil}} olive oil for 1 minute, add {{qty:mushrooms}} sliced mushrooms and sauté for {{time:6}}.",
+        "de": "Brate {{qty:garlic}} Knoblauch in Scheiben und {{qty:spring-onions}} Frühlingszwiebeln in {{qty:olive-oil}} Olivenöl 1 Minute an, gib {{qty:mushrooms}} Pilze in Scheiben dazu und brate sie {{time:6}}.",
+        "es": "Sofríe {{qty:garlic}} ajos laminados y {{qty:spring-onions}} cebolletas en {{qty:olive-oil}} de aceite de oliva 1 minuto, añade {{qty:mushrooms}} de setas laminadas y saltea {{time:6}}.",
+        "fr": "Faites revenir {{qty:garlic}} gousses d’ail émincées et {{qty:spring-onions}} oignons nouveaux dans {{qty:olive-oil}} d’huile d’olive 1 minute, ajoutez {{qty:mushrooms}} de champignons émincés et faites sauter {{time:6}}."
+      },
+      "timerMin": 6
+    },
+    {
+      "text": {
+        "en": "Lower the heat, add {{qty:eggs}} eggs beaten with {{qty:salt}} salt and stir gently for {{time:2}} until just creamy. Sprinkle with {{qty:parsley}} parsley and serve with {{qty:baguette}} bread.",
+        "de": "Reduziere die Hitze, gib {{qty:eggs}} mit {{qty:salt}} Salz verquirlte Eier dazu und rühre sie {{time:2}} sanft, bis sie gerade cremig sind. Mit {{qty:parsley}} Petersilie bestreuen und mit {{qty:baguette}} Brot servieren.",
+        "es": "Baja el fuego, añade {{qty:eggs}} huevos batidos con {{qty:salt}} de sal y remueve suavemente {{time:2}} hasta que queden jugosos. Espolvorea {{qty:parsley}} de perejil y sirve con {{qty:baguette}} de pan.",
+        "fr": "Baissez le feu, ajoutez {{qty:eggs}} œufs battus avec {{qty:salt}} de sel et remuez doucement {{time:2}} jusqu’à ce qu’ils soient crémeux. Parsemez de {{qty:parsley}} de persil et servez avec {{qty:baguette}} de pain."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

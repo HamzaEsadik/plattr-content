@@ -1,0 +1,115 @@
+{
+  "id": "veloute-de-champignons",
+  "title": {
+    "en": "Cream of mushroom soup",
+    "de": "Champignon-Cremesuppe",
+    "es": "Crema de champiñones",
+    "fr": "Velouté de champignons"
+  },
+  "summary": {
+    "en": "Smooth, earthy mushroom soup finished with a little cream.",
+    "de": "Feine, aromatische Pilzcremesuppe mit etwas Sahne.",
+    "es": "Crema suave y aromática de champiñones con un poco de nata.",
+    "fr": "Velouté de champignons onctueux et parfumé, à la crème."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop",
+    "blender"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cream",
+      "qty": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "baguette",
+      "qty": 150,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} chopped onion and {{qty:garlic}} garlic in {{qty:butter}} butter. Add {{qty:mushrooms}} sliced mushrooms and cook for {{time:8}} until they release their juices.",
+        "de": "Dünste {{qty:onion}} gewürfelte Zwiebel und {{qty:garlic}} Knoblauch in {{qty:butter}} Butter an. Gib {{qty:mushrooms}} Champignons in Scheiben dazu und brate sie {{time:8}}, bis sie Saft ziehen.",
+        "es": "Pocha {{qty:onion}} cebolla picada y {{qty:garlic}} ajo en {{qty:butter}} de mantequilla. Añade {{qty:mushrooms}} de champiñones laminados y cocina {{time:8}} hasta que suelten su jugo.",
+        "fr": "Faites fondre {{qty:onion}} oignon haché et {{qty:garlic}} gousse d’ail dans {{qty:butter}} de beurre. Ajoutez {{qty:mushrooms}} de champignons émincés et cuisez {{time:8}} jusqu’à ce qu’ils rendent leur eau."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} diced potatoes, 900 ml water, {{qty:stock-cubes}} stock cubes and {{qty:dried-herbs}} thyme and simmer for {{time:15}}. Blend with {{qty:cream}} cream, season with {{qty:salt}} salt and {{qty:black-pepper}} pepper and serve with {{qty:parsley}} parsley and {{qty:baguette}} baguette.",
+        "de": "Gib {{qty:potatoes}} gewürfelte Kartoffeln, 900 ml Wasser, {{qty:stock-cubes}} Brühwürfel und {{qty:dried-herbs}} Thymian dazu und lass alles {{time:15}} köcheln. Mit {{qty:cream}} Sahne pürieren, mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer würzen und mit {{qty:parsley}} Petersilie und {{qty:baguette}} Baguette servieren.",
+        "es": "Añade {{qty:potatoes}} de patatas en dados, 900 ml de agua, {{qty:stock-cubes}} pastillas de caldo y {{qty:dried-herbs}} de tomillo y cuece {{time:15}}. Tritura con {{qty:cream}} de nata, sazona con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y sirve con {{qty:parsley}} de perejil y {{qty:baguette}} de baguette.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre en dés, 900 ml d’eau, {{qty:stock-cubes}} cubes de bouillon et {{qty:dried-herbs}} de thym et laissez cuire {{time:15}}. Mixez avec {{qty:cream}} de crème, assaisonnez avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et servez avec {{qty:parsley}} de persil et {{qty:baguette}} de baguette."
+      },
+      "timerMin": 15
+    }
+  ],
+  "version": 1
+}

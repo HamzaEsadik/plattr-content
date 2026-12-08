@@ -1,0 +1,111 @@
+{
+  "id": "toad-in-the-hole",
+  "title": {
+    "en": "Toad in the hole",
+    "de": "Toad in the Hole (Würstchen im Yorkshire-Teig)",
+    "es": "Salchichas en masa de Yorkshire (toad in the hole)",
+    "fr": "Toad in the hole (saucisses en pâte à Yorkshire)"
+  },
+  "summary": {
+    "en": "Sausages baked in a puffed, golden Yorkshire pudding batter, with gravy.",
+    "de": "Würstchen im aufgegangenen, goldenen Yorkshire-Pudding-Teig gebacken, mit Soße.",
+    "es": "Salchichas horneadas en una masa de Yorkshire pudding dorada e hinchada, con salsa.",
+    "fr": "Saucisses cuites dans une pâte à Yorkshire pudding gonflée et dorée, avec une sauce."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 55,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "british",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "flour",
+      "qty": 140,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "pork-sausages",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "broccoli",
+      "qty": 400,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:flour}} flour, {{qty:eggs}} eggs, {{qty:milk}} milk and {{qty:salt}} salt into a smooth batter and rest for {{time:15}}.",
+        "de": "Verrühre {{qty:flour}} Mehl, {{qty:eggs}} Eier, {{qty:milk}} Milch und {{qty:salt}} Salz zu einem glatten Teig und lass ihn {{time:15}} ruhen.",
+        "es": "Bate {{qty:flour}} de harina, {{qty:eggs}} huevos, {{qty:milk}} de leche y {{qty:salt}} de sal hasta obtener una masa lisa y deja reposar {{time:15}}.",
+        "fr": "Fouettez {{qty:flour}} de farine, {{qty:eggs}} œufs, {{qty:milk}} de lait et {{qty:salt}} de sel en une pâte lisse et laissez reposer {{time:15}}."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Put {{qty:pork-sausages}} sausages and {{qty:vegetable-oil}} oil in a roasting tin and roast at {{temp:220}} for 10 minutes until the oil is smoking hot. Quickly pour in the batter and bake for {{time:30}} without opening the oven, until puffed and golden.",
+        "de": "Lege {{qty:pork-sausages}} Würstchen mit {{qty:vegetable-oil}} Öl in eine Bratform und brate sie bei {{temp:220}} 10 Minuten, bis das Öl sehr heiß ist. Gieße schnell den Teig hinein und backe alles {{time:30}}, ohne den Ofen zu öffnen, bis er aufgegangen und goldbraun ist.",
+        "es": "Pon {{qty:pork-sausages}} salchichas con {{qty:vegetable-oil}} de aceite en una fuente y hornea a {{temp:220}} 10 minutos hasta que el aceite esté muy caliente. Vierte rápido la masa y hornea {{time:30}} sin abrir el horno, hasta que suba y se dore.",
+        "fr": "Mettez {{qty:pork-sausages}} saucisses et {{qty:vegetable-oil}} d’huile dans un plat et enfournez à {{temp:220}} 10 minutes jusqu’à ce que l’huile fume. Versez vite la pâte et faites cuire {{time:30}} sans ouvrir le four, jusqu’à ce qu’elle soit gonflée et dorée."
+      },
+      "timerMin": 30,
+      "tempC": 220
+    },
+    {
+      "text": {
+        "en": "Meanwhile fry {{qty:onion}} sliced onions until soft, add 400 ml water with {{qty:stock-cubes}} stock cube and thicken with {{qty:cornflour}} cornflour for an onion gravy. Steam {{qty:broccoli}} broccoli and serve alongside.",
+        "de": "Brate währenddessen {{qty:onion}} Zwiebeln in Streifen weich, gieße 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel an und binde die Zwiebelsoße mit {{qty:cornflour}} Stärke. Dämpfe {{qty:broccoli}} Brokkoli dazu.",
+        "es": "Mientras, pocha {{qty:onion}} cebollas en juliana, añade 400 ml de agua con {{qty:stock-cubes}} pastilla de caldo y espesa con {{qty:cornflour}} de maicena para una salsa de cebolla. Cuece al vapor {{qty:broccoli}} de brócoli como guarnición.",
+        "fr": "Pendant ce temps, faites fondre {{qty:onion}} oignons émincés, ajoutez 400 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et liez avec {{qty:cornflour}} de fécule pour une sauce à l’oignon. Servez avec {{qty:broccoli}} de brocoli vapeur."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,100 @@
+{
+  "id": "tumbet",
+  "title": {
+    "en": "Tumbet (Mallorcan vegetable bake)",
+    "de": "Tumbet (mallorquinischer Gemüseauflauf)",
+    "es": "Tumbet mallorquín",
+    "fr": "Tumbet (gratin de légumes majorquin)"
+  },
+  "summary": {
+    "en": "Layers of fried potato, aubergine and pepper under a garlicky tomato sauce.",
+    "de": "Schichten aus gebratenen Kartoffeln, Auberginen und Paprika unter Knoblauch-Tomatensoße.",
+    "es": "Capas de patata, berenjena y pimiento fritos con salsa de tomate al ajo.",
+    "fr": "Couches de pommes de terre, aubergines et poivrons poêlés sous une sauce tomate à l’ail."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 35,
+  "totalMin": 60,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "aubergine",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 8,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "chopped-tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Slice {{qty:potatoes}} potatoes and {{qty:aubergine}} aubergines and cut {{qty:red-pepper}} peppers into strips. Fry each vegetable separately in {{qty:olive-oil}} olive oil until soft, about {{time:20}} in total, seasoning with {{qty:salt}} salt. Layer potatoes, aubergine and peppers in a dish.",
+        "de": "Schneide {{qty:potatoes}} Kartoffeln und {{qty:aubergine}} Auberginen in Scheiben und {{qty:red-pepper}} Paprika in Streifen. Brate jedes Gemüse separat in {{qty:olive-oil}} Olivenöl weich, insgesamt etwa {{time:20}}, und salze es mit {{qty:salt}} Salz. Schichte Kartoffeln, Auberginen und Paprika in eine Form.",
+        "es": "Corta en rodajas {{qty:potatoes}} de patatas y {{qty:aubergine}} berenjenas y {{qty:red-pepper}} pimientos en tiras. Fríe cada verdura por separado en {{qty:olive-oil}} de aceite de oliva hasta que esté tierna, unos {{time:20}} en total, salando con {{qty:salt}} de sal. Colócalas por capas en una fuente.",
+        "fr": "Tranchez {{qty:potatoes}} de pommes de terre et {{qty:aubergine}} aubergines et coupez {{qty:red-pepper}} poivrons en lanières. Faites cuire chaque légume séparément dans {{qty:olive-oil}} d’huile d’olive jusqu’à tendreté, environ {{time:20}} au total, en salant avec {{qty:salt}} de sel. Superposez-les dans un plat."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:garlic}} garlic in a little oil, add {{qty:chopped-tomatoes}} tomatoes, {{qty:sugar}} sugar and {{qty:dried-herbs}} oregano and simmer for {{time:10}}. Pour over the vegetables and bake at {{temp:180}} for {{time:15}}.",
+        "de": "Brate {{qty:garlic}} Knoblauch in etwas Öl an, gib {{qty:chopped-tomatoes}} Tomaten, {{qty:sugar}} Zucker und {{qty:dried-herbs}} Oregano dazu und lass alles {{time:10}} köcheln. Über das Gemüse gießen und bei {{temp:180}} {{time:15}} backen.",
+        "es": "Sofríe {{qty:garlic}} ajos en un poco de aceite, añade {{qty:chopped-tomatoes}} de tomate, {{qty:sugar}} de azúcar y {{qty:dried-herbs}} de orégano y cuece {{time:10}}. Vierte sobre las verduras y hornea a {{temp:180}} {{time:15}}.",
+        "fr": "Faites revenir {{qty:garlic}} gousses d’ail dans un peu d’huile, ajoutez {{qty:chopped-tomatoes}} de tomates, {{qty:sugar}} de sucre et {{qty:dried-herbs}} d’origan et laissez mijoter {{time:10}}. Versez sur les légumes et enfournez à {{temp:180}} {{time:15}}."
+      },
+      "timerMin": 15,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,114 @@
+{
+  "id": "marmitako",
+  "title": {
+    "en": "Marmitako (Basque tuna and potato stew)",
+    "de": "Marmitako (baskischer Thunfisch-Kartoffel-Eintopf)",
+    "es": "Marmitako de bonito",
+    "fr": "Marmitako (ragoût basque au thon)"
+  },
+  "summary": {
+    "en": "Basque fishermen’s stew of tuna, potatoes and peppers.",
+    "de": "Baskischer Fischereintopf mit Thunfisch, Kartoffeln und Paprika.",
+    "es": "Guiso marinero vasco de bonito, patatas y pimientos.",
+    "fr": "Ragoût de pêcheurs basques au thon, pommes de terre et poivrons."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "fresh-tuna",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:red-pepper}} pepper and {{qty:garlic}} garlic, chopped, in {{qty:olive-oil}} olive oil for {{time:10}}. Stir in {{qty:smoked-paprika}} paprika and {{qty:tomato-paste}} tomato purée.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch gehackt in {{qty:olive-oil}} Olivenöl {{time:10}} an. Rühre {{qty:smoked-paprika}} Paprikapulver und {{qty:tomato-paste}} Tomatenmark ein.",
+        "es": "Pocha {{qty:onion}} cebolla, {{qty:red-pepper}} pimiento y {{qty:garlic}} ajos picados en {{qty:olive-oil}} de aceite de oliva {{time:10}}. Añade {{qty:smoked-paprika}} de pimentón y {{qty:tomato-paste}} de concentrado de tomate.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:red-pepper}} poivron et {{qty:garlic}} gousses d’ail hachés dans {{qty:olive-oil}} d’huile d’olive {{time:10}}. Ajoutez {{qty:smoked-paprika}} de paprika et {{qty:tomato-paste}} de concentré de tomate."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} potatoes broken into chunks and cover with water and {{qty:stock-cubes}} fish stock cube. Simmer for {{time:20}}.",
+        "de": "Gib {{qty:potatoes}} in Stücke gebrochene Kartoffeln dazu, bedecke sie mit Wasser und gib {{qty:stock-cubes}} Fischbrühwürfel dazu. {{time:20}} köcheln lassen.",
+        "es": "Añade {{qty:potatoes}} de patatas chascadas, cubre con agua y {{qty:stock-cubes}} pastilla de caldo de pescado. Cuece {{time:20}}.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre cassées en morceaux, couvrez d’eau et ajoutez {{qty:stock-cubes}} cube de fumet de poisson. Laissez cuire {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Cut {{qty:fresh-tuna}} tuna into cubes, season with {{qty:salt}} salt and add off the heat. Cover and leave for {{time:5}} so the tuna cooks gently in the heat. Sprinkle with {{qty:parsley}} parsley.",
+        "de": "Schneide {{qty:fresh-tuna}} Thunfisch in Würfel, salze ihn mit {{qty:salt}} Salz und gib ihn vom Herd genommen dazu. Zugedeckt {{time:5}} ziehen lassen, damit er sanft gart. Mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Corta {{qty:fresh-tuna}} de bonito en tacos, sálalo con {{qty:salt}} de sal y añádelo fuera del fuego. Tapa y deja {{time:5}} para que se haga con el calor residual. Espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Coupez {{qty:fresh-tuna}} de thon en cubes, salez avec {{qty:salt}} de sel et ajoutez-le hors du feu. Couvrez et laissez {{time:5}} pour qu’il cuise doucement. Parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 5
+    }
+  ],
+  "version": 1
+}

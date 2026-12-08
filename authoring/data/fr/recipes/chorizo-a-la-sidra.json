@@ -1,0 +1,69 @@
+{
+  "id": "chorizo-a-la-sidra",
+  "title": {
+    "en": "Chorizo in cider",
+    "de": "Chorizo in Cidre",
+    "es": "Chorizo a la sidra",
+    "fr": "Chorizo au cidre"
+  },
+  "summary": {
+    "en": "Asturian tapa of chorizo simmered in dry cider until glossy.",
+    "de": "Asturische Tapa: Chorizo in trockenem Cidre geschmort, bis sie glänzt.",
+    "es": "Tapa asturiana de chorizo cocido en sidra natural.",
+    "fr": "Tapa asturienne: chorizo mijoté au cidre brut jusqu’à ce qu’il brille."
+  },
+  "slots": [
+    "snack",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 5,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chorizo",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "cider",
+      "qty": 330,
+      "unit": "ml"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "baguette",
+      "qty": 200,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Prick {{qty:chorizo}} cooking chorizo all over and put it in a pan with {{qty:cider}} cider and {{qty:bay-leaves}} bay leaf.",
+        "de": "Stich {{qty:chorizo}} Chorizo rundherum ein und gib sie mit {{qty:cider}} Cidre und {{qty:bay-leaves}} Lorbeerblatt in einen Topf.",
+        "es": "Pincha {{qty:chorizo}} de chorizo fresco por todos lados y ponlo en una cazuela con {{qty:cider}} de sidra y {{qty:bay-leaves}} hoja de laurel.",
+        "fr": "Piquez {{qty:chorizo}} de chorizo à cuire de tous côtés et mettez-le dans une casserole avec {{qty:cider}} de cidre et {{qty:bay-leaves}} feuille de laurier."
+      }
+    },
+    {
+      "text": {
+        "en": "Simmer for {{time:20}} until the cider has reduced to a glossy sauce. Slice and serve hot with {{qty:baguette}} bread.",
+        "de": "Lass alles {{time:20}} köcheln, bis der Cidre zu einer glänzenden Soße eingekocht ist. In Scheiben schneiden und heiß mit {{qty:baguette}} Brot servieren.",
+        "es": "Cuece {{time:20}} hasta que la sidra se reduzca a una salsa brillante. Corta en rodajas y sirve caliente con {{qty:baguette}} de pan.",
+        "fr": "Laissez mijoter {{time:20}} jusqu’à ce que le cidre réduise en une sauce brillante. Tranchez et servez chaud avec {{qty:baguette}} de pain."
+      },
+      "timerMin": 20
+    }
+  ],
+  "version": 1
+}

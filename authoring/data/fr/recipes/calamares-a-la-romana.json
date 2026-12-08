@@ -1,0 +1,87 @@
+{
+  "id": "calamares-a-la-romana",
+  "title": {
+    "en": "Calamares a la romana (fried squid rings)",
+    "de": "Calamares a la romana (frittierte Tintenfischringe)",
+    "es": "Calamares a la romana",
+    "fr": "Calamars à la romaine"
+  },
+  "summary": {
+    "en": "Squid rings in a light batter, fried crisp and served with lemon.",
+    "de": "Tintenfischringe in leichtem Teig knusprig frittiert, mit Zitrone.",
+    "es": "Anillas de calamar rebozadas y fritas, servidas con limón.",
+    "fr": "Anneaux d’encornet en pâte légère, frits et servis avec du citron."
+  },
+  "slots": [
+    "snack",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "squid",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 80,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Pat {{qty:squid}} squid rings dry and season with {{qty:salt}} salt. Whisk {{qty:flour}} flour, {{qty:eggs}} egg and about 150 ml cold water into a light batter.",
+        "de": "Tupfe {{qty:squid}} Tintenfischringe trocken und salze sie mit {{qty:salt}} Salz. Verrühre {{qty:flour}} Mehl, {{qty:eggs}} Ei und etwa 150 ml kaltes Wasser zu einem leichten Teig.",
+        "es": "Seca {{qty:squid}} de anillas de calamar y sálalas con {{qty:salt}} de sal. Bate {{qty:flour}} de harina, {{qty:eggs}} huevo y unos 150 ml de agua fría hasta obtener un rebozado ligero.",
+        "fr": "Séchez {{qty:squid}} d’anneaux d’encornet et salez-les avec {{qty:salt}} de sel. Fouettez {{qty:flour}} de farine, {{qty:eggs}} œuf et environ 150 ml d’eau froide en une pâte légère."
+      }
+    },
+    {
+      "text": {
+        "en": "Dip the rings in the batter and fry in batches in {{qty:vegetable-oil}} hot oil for {{time:2}} until golden. Drain and serve immediately with {{qty:lemon}} lemon wedges and {{qty:mayonnaise}} mayonnaise if you like.",
+        "de": "Tauche die Ringe in den Teig und frittiere sie portionsweise in {{qty:vegetable-oil}} heißem Öl {{time:2}} goldbraun. Abtropfen lassen und sofort mit {{qty:lemon}} Zitronenspalten und nach Belieben {{qty:mayonnaise}} Mayonnaise servieren.",
+        "es": "Pasa las anillas por el rebozado y fríelas por tandas en {{qty:vegetable-oil}} de aceite caliente {{time:2}} hasta dorarlas. Escúrrelas y sírvelas enseguida con gajos de {{qty:lemon}} limón y {{qty:mayonnaise}} de mayonesa si quieres.",
+        "fr": "Trempez les anneaux dans la pâte et faites-les frire par petites quantités dans {{qty:vegetable-oil}} d’huile chaude {{time:2}}. Égouttez et servez aussitôt avec des quartiers de {{qty:lemon}} citron et {{qty:mayonnaise}} de mayonnaise si vous le souhaitez."
+      },
+      "timerMin": 2
+    }
+  ],
+  "version": 1
+}

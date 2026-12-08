@@ -1,0 +1,71 @@
+{
+  "id": "socca",
+  "title": {
+    "en": "Socca (Niçoise chickpea pancake)",
+    "de": "Socca (Kichererbsenfladen aus Nizza)",
+    "es": "Socca (torta de garbanzo de Niza)",
+    "fr": "Socca niçoise"
+  },
+  "summary": {
+    "en": "Thin, crisp chickpea-flour pancake with olive oil and black pepper – Nice street food.",
+    "de": "Dünner, knuspriger Fladen aus Kichererbsenmehl mit Olivenöl und Pfeffer – Streetfood aus Nizza.",
+    "es": "Torta fina y crujiente de harina de garbanzo con aceite y pimienta, comida callejera de Niza.",
+    "fr": "Galette fine et croustillante à la farine de pois chiches, huile d’olive et poivre, street-food niçois."
+  },
+  "slots": [
+    "snack",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 45,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "chickpea-flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Whisk {{qty:chickpea-flour}} chickpea flour with 400 ml water, 2 tbsp of the {{qty:olive-oil}} olive oil and {{qty:salt}} salt until smooth. Rest for {{time:30}}.",
+        "de": "Verrühre {{qty:chickpea-flour}} Kichererbsenmehl mit 400 ml Wasser, 2 EL von {{qty:olive-oil}} Olivenöl und {{qty:salt}} Salz glatt. {{time:30}} ruhen lassen.",
+        "es": "Bate {{qty:chickpea-flour}} de harina de garbanzo con 400 ml de agua, 2 cucharadas de {{qty:olive-oil}} de aceite de oliva y {{qty:salt}} de sal. Deja reposar {{time:30}}.",
+        "fr": "Fouettez {{qty:chickpea-flour}} de farine de pois chiches avec 400 ml d’eau, 2 c. à soupe de {{qty:olive-oil}} d’huile d’olive et {{qty:salt}} de sel. Laissez reposer {{time:30}}."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Heat a large oiled baking tray in the oven at {{temp:250}}. Pour in a thin layer of batter and bake for {{time:8}} until blistered and crisp at the edges. Cut into pieces and grind plenty of {{qty:black-pepper}} pepper over.",
+        "de": "Erhitze ein großes, mit dem restlichen Öl gefettetes Blech im Ofen bei {{temp:250}}. Gieße eine dünne Schicht Teig hinein und backe sie {{time:8}}, bis sie Blasen wirft und am Rand knusprig ist. In Stücke schneiden und reichlich {{qty:black-pepper}} Pfeffer darübermahlen.",
+        "es": "Calienta en el horno a {{temp:250}} una bandeja grande untada con el resto del aceite. Vierte una capa fina de masa y hornea {{time:8}} hasta que tenga burbujas y bordes crujientes. Córtala en trozos y añade abundante {{qty:black-pepper}} de pimienta.",
+        "fr": "Chauffez au four à {{temp:250}} une grande plaque huilée avec le reste de l’huile. Versez une fine couche de pâte et faites cuire {{time:8}} jusqu’à ce qu’elle cloque et croustille sur les bords. Coupez en morceaux et poivrez généreusement avec {{qty:black-pepper}} de poivre."
+      },
+      "timerMin": 8,
+      "tempC": 250
+    }
+  ],
+  "version": 1
+}

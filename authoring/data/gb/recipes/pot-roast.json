@@ -1,0 +1,136 @@
+{
+  "id": "pot-roast",
+  "title": {
+    "en": "Yankee pot roast",
+    "de": "Amerikanischer Schmorbraten (Pot Roast)",
+    "es": "Asado a la cazuela americano (pot roast)",
+    "fr": "Pot roast américain (bœuf braisé aux légumes)"
+  },
+  "summary": {
+    "en": "Beef chuck braised for hours with potatoes, carrots and onions in its own gravy.",
+    "de": "Rinderschulter stundenlang mit Kartoffeln, Möhren und Zwiebeln in eigener Soße geschmort.",
+    "es": "Aguja de ternera guisada durante horas con patatas, zanahorias y cebolla en su jugo.",
+    "fr": "Paleron de bœuf braisé des heures avec pommes de terre, carottes et oignons dans son jus."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 25,
+  "totalMin": 220,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "red-wine",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "carrots",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "cornflour",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Season {{qty:beef-roast}} beef with {{qty:salt}} salt and {{qty:black-pepper}} pepper and brown all over in {{qty:vegetable-oil}} oil in a casserole. Add {{qty:onion}} onions in wedges, {{qty:garlic}} garlic and {{qty:tomato-paste}} tomato purée, then {{qty:red-wine}} red wine, 400 ml water with {{qty:stock-cubes}} stock cube, {{qty:worcestershire-sauce}} Worcestershire sauce, {{qty:bay-leaves}} bay leaves and {{qty:dried-herbs}} thyme.",
+        "de": "Würze {{qty:beef-roast}} Rindfleisch mit {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer und brate es in einem Bräter in {{qty:vegetable-oil}} Öl rundherum an. Gib {{qty:onion}} Zwiebeln in Spalten, {{qty:garlic}} Knoblauch und {{qty:tomato-paste}} Tomatenmark dazu, dann {{qty:red-wine}} Rotwein, 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel, {{qty:worcestershire-sauce}} Worcestershiresauce, {{qty:bay-leaves}} Lorbeerblätter und {{qty:dried-herbs}} Thymian.",
+        "es": "Salpimienta {{qty:beef-roast}} de ternera con {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y dórala por todos lados en {{qty:vegetable-oil}} de aceite en una cazuela. Añade {{qty:onion}} cebollas en gajos, {{qty:garlic}} ajos y {{qty:tomato-paste}} de concentrado, luego {{qty:red-wine}} de vino tinto, 400 ml de agua con {{qty:stock-cubes}} pastilla de caldo, {{qty:worcestershire-sauce}} de salsa Worcestershire, {{qty:bay-leaves}} hojas de laurel y {{qty:dried-herbs}} de tomillo.",
+        "fr": "Assaisonnez {{qty:beef-roast}} de bœuf avec {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et faites-le dorer de tous côtés dans {{qty:vegetable-oil}} d’huile en cocotte. Ajoutez {{qty:onion}} oignons en quartiers, {{qty:garlic}} gousses d’ail et {{qty:tomato-paste}} de concentré, puis {{qty:red-wine}} de vin rouge, 400 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, {{qty:worcestershire-sauce}} de sauce Worcestershire, {{qty:bay-leaves}} feuilles de laurier et {{qty:dried-herbs}} de thym."
+      }
+    },
+    {
+      "text": {
+        "en": "Cover and cook at {{temp:160}} for {{time:150}}. Add {{qty:carrots}} carrots and {{qty:potatoes}} potatoes in chunks and cook {{time:45}} more until everything is tender.",
+        "de": "Decke den Bräter zu und gare alles bei {{temp:160}} {{time:150}}. Gib {{qty:carrots}} Möhren und {{qty:potatoes}} Kartoffeln in Stücken dazu und gare alles weitere {{time:45}}, bis es weich ist.",
+        "es": "Tapa y hornea a {{temp:160}} {{time:150}}. Añade {{qty:carrots}} zanahorias y {{qty:potatoes}} de patatas en trozos y cocina {{time:45}} más hasta que todo esté tierno.",
+        "fr": "Couvrez et enfournez à {{temp:160}} {{time:150}}. Ajoutez {{qty:carrots}} carottes et {{qty:potatoes}} de pommes de terre en morceaux et poursuivez {{time:45}} jusqu’à tendreté."
+      },
+      "timerMin": 150,
+      "tempC": 160
+    },
+    {
+      "text": {
+        "en": "Lift out the meat and vegetables. Thicken the juices with {{qty:cornflour}} cornflour mixed with water. Slice or pull the beef apart and serve with the vegetables and gravy.",
+        "de": "Nimm Fleisch und Gemüse heraus. Binde den Fond mit {{qty:cornflour}} angerührter Stärke. Schneide oder zupfe das Fleisch und serviere es mit Gemüse und Soße.",
+        "es": "Saca la carne y las verduras. Espesa el jugo con {{qty:cornflour}} de maicena disuelta en agua. Corta o desmenuza la carne y sírvela con las verduras y la salsa.",
+        "fr": "Retirez la viande et les légumes. Liez le jus avec {{qty:cornflour}} de fécule délayée. Tranchez ou effilochez le bœuf et servez avec les légumes et la sauce."
+      }
+    }
+  ],
+  "version": 1
+}

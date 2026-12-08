@@ -1,0 +1,103 @@
+{
+  "id": "spargel-hollandaise",
+  "title": {
+    "en": "White asparagus with hollandaise, ham and potatoes",
+    "de": "Spargel mit Sauce Hollandaise, Schinken und Kartoffeln",
+    "es": "Espárragos blancos con salsa holandesa, jamón y patatas",
+    "fr": "Asperges blanches, sauce hollandaise, jambon et pommes de terre"
+  },
+  "summary": {
+    "en": "Germany’s spring ritual: tender white asparagus with buttery hollandaise.",
+    "de": "Das deutsche Frühlingsritual: zarter weißer Spargel mit Butter-Hollandaise.",
+    "es": "El ritual primaveral alemán: espárragos blancos tiernos con salsa holandesa.",
+    "fr": "Le rituel printanier allemand: asperges blanches tendres et hollandaise au beurre."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 35,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "asparagus",
+      "qty": 1500,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "ham",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Peel {{qty:asparagus}} white asparagus from just below the tip and cut off the woody ends. Boil {{qty:potatoes}} small potatoes for {{time:20}}.",
+        "de": "Schäle {{qty:asparagus}} weißen Spargel von knapp unter dem Kopf an und schneide die holzigen Enden ab. Koche {{qty:potatoes}} kleine Kartoffeln {{time:20}}.",
+        "es": "Pela {{qty:asparagus}} de espárragos blancos desde justo debajo de la punta y corta los extremos leñosos. Cuece {{qty:potatoes}} de patatas pequeñas {{time:20}}.",
+        "fr": "Épluchez {{qty:asparagus}} d’asperges blanches depuis juste sous la pointe et coupez les extrémités dures. Faites cuire {{qty:potatoes}} de petites pommes de terre {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Simmer the asparagus in water with {{qty:salt}} salt, {{qty:sugar}} sugar and a knob of the {{qty:butter}} butter for {{time:12}} until just tender.",
+        "de": "Gare den Spargel in Wasser mit {{qty:salt}} Salz, {{qty:sugar}} Zucker und einem Stück von {{qty:butter}} Butter {{time:12}}, bis er gerade weich ist.",
+        "es": "Cuece los espárragos en agua con {{qty:salt}} de sal, {{qty:sugar}} de azúcar y un trocito de {{qty:butter}} de mantequilla {{time:12}} hasta que estén tiernos.",
+        "fr": "Faites cuire les asperges dans de l’eau avec {{qty:salt}} de sel, {{qty:sugar}} de sucre et une noix de {{qty:butter}} de beurre {{time:12}} jusqu’à tendreté."
+      },
+      "timerMin": 12
+    },
+    {
+      "text": {
+        "en": "For the hollandaise, melt the remaining butter. Whisk the yolks of {{qty:eggs}} eggs with 2 tbsp water and the juice of half the {{qty:lemon}} lemon over a pan of simmering water until thick and foamy, then whisk in the butter in a thin stream. Serve with the asparagus, potatoes, {{qty:ham}} ham and {{qty:parsley}} parsley.",
+        "de": "Für die Hollandaise schmilzt du die restliche Butter. Schlage die Eigelbe von {{qty:eggs}} Eiern mit 2 EL Wasser und dem Saft einer halben {{qty:lemon}} Zitrone über einem heißen Wasserbad dick-schaumig und rühre die Butter in dünnem Strahl ein. Serviere sie mit Spargel, Kartoffeln, {{qty:ham}} Schinken und {{qty:parsley}} Petersilie.",
+        "es": "Para la holandesa, derrite el resto de la mantequilla. Bate las yemas de {{qty:eggs}} huevos con 2 cucharadas de agua y el zumo de medio {{qty:lemon}} limón al baño maría hasta que espesen y luego añade la mantequilla en hilo. Sirve con los espárragos, las patatas, {{qty:ham}} de jamón y {{qty:parsley}} de perejil.",
+        "fr": "Pour la hollandaise, faites fondre le reste du beurre. Fouettez les jaunes de {{qty:eggs}} œufs avec 2 c. à soupe d’eau et le jus d’un demi-{{qty:lemon}} citron au bain-marie jusqu’à ce qu’ils épaississent, puis incorporez le beurre en filet. Servez avec les asperges, les pommes de terre, {{qty:ham}} de jambon et {{qty:parsley}} de persil."
+      }
+    }
+  ],
+  "version": 1
+}

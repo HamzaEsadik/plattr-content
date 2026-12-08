@@ -1,0 +1,84 @@
+{
+  "id": "gougeres",
+  "title": {
+    "en": "Gougères (cheese puffs)",
+    "de": "Gougères (Käse-Windbeutel)",
+    "es": "Gougères (buñuelos de queso al horno)",
+    "fr": "Gougères"
+  },
+  "summary": {
+    "en": "Burgundy’s airy choux pastry puffs flavoured with Gruyère.",
+    "de": "Luftige Brandteigbällchen aus Burgund mit Gruyère.",
+    "es": "Bocaditos de masa choux de Borgoña con gruyer.",
+    "fr": "Petits choux bourguignons au gruyère."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 45,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 75,
+      "unit": "g"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 125,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "gruyere",
+      "qty": 120,
+      "unit": "g"
+    },
+    {
+      "id": "nutmeg",
+      "qty": 0.1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Bring 250 ml water, {{qty:butter}} butter and {{qty:salt}} salt to the boil. Tip in {{qty:flour}} flour at once and beat over low heat for {{time:2}} until the dough comes away from the pan.",
+        "de": "Bringe 250 ml Wasser mit {{qty:butter}} Butter und {{qty:salt}} Salz zum Kochen. Schütte {{qty:flour}} Mehl auf einmal hinein und rühre bei kleiner Hitze {{time:2}}, bis sich der Teig vom Topfboden löst.",
+        "es": "Lleva a ebullición 250 ml de agua con {{qty:butter}} de mantequilla y {{qty:salt}} de sal. Añade de golpe {{qty:flour}} de harina y remueve a fuego bajo {{time:2}} hasta que la masa se despegue.",
+        "fr": "Portez à ébullition 250 ml d’eau avec {{qty:butter}} de beurre et {{qty:salt}} de sel. Versez {{qty:flour}} de farine d’un coup et desséchez à feu doux {{time:2}} jusqu’à ce que la pâte se détache."
+      },
+      "timerMin": 2
+    },
+    {
+      "text": {
+        "en": "Off the heat beat in {{qty:eggs}} eggs one by one, then 100 g of the {{qty:gruyere}} Gruyère and {{qty:nutmeg}} nutmeg. Spoon small mounds onto a lined tray, top with the rest of the cheese and bake at {{temp:200}} for {{time:25}} until puffed and golden.",
+        "de": "Schlage vom Herd genommen {{qty:eggs}} Eier einzeln unter, dann 100 g von {{qty:gruyere}} Gruyère und {{qty:nutmeg}} Muskat. Setze kleine Häufchen auf ein Blech, bestreue sie mit dem restlichen Käse und backe sie bei {{temp:200}} {{time:25}}, bis sie aufgegangen und goldbraun sind.",
+        "es": "Fuera del fuego incorpora {{qty:eggs}} huevos de uno en uno, luego 100 g de {{qty:gruyere}} de gruyer y {{qty:nutmeg}} de nuez moscada. Forma montoncitos en una bandeja, cúbrelos con el resto del queso y hornea a {{temp:200}} {{time:25}} hasta que suban y se doren.",
+        "fr": "Hors du feu, incorporez {{qty:eggs}} œufs un à un, puis 100 g de {{qty:gruyere}} de gruyère et {{qty:nutmeg}} de muscade. Dressez de petits tas sur une plaque, parsemez du reste de fromage et enfournez à {{temp:200}} {{time:25}} jusqu’à ce qu’ils soient gonflés et dorés."
+      },
+      "timerMin": 25,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

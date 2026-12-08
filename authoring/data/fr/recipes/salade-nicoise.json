@@ -1,0 +1,114 @@
+{
+  "id": "salade-nicoise",
+  "title": {
+    "en": "Salade niçoise",
+    "de": "Salade niçoise",
+    "es": "Ensalada nizarda",
+    "fr": "Salade niçoise"
+  },
+  "summary": {
+    "en": "Provençal salad of tomatoes, tuna, eggs, green beans, olives and anchovies.",
+    "de": "Provenzalischer Salat mit Tomaten, Thunfisch, Eiern, grünen Bohnen, Oliven und Sardellen.",
+    "es": "Ensalada provenzal con tomate, atún, huevo, judías verdes, aceitunas y anchoas.",
+    "fr": "Salade provençale aux tomates, thon, œufs, haricots verts, olives et anchois."
+  },
+  "slots": [
+    "lunch",
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 30,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "eggs",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-beans",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "potatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "tomatoes",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "red-onion",
+      "qty": 0.5,
+      "unit": "pcs"
+    },
+    {
+      "id": "tuna",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "olives",
+      "qty": 60,
+      "unit": "g"
+    },
+    {
+      "id": "anchovies",
+      "qty": 8,
+      "unit": "pcs"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 4,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Boil {{qty:potatoes}} small potatoes for {{time:15}}, adding {{qty:green-beans}} beans for the last 4 minutes. Boil {{qty:eggs}} eggs for {{time:8}}, cool and quarter.",
+        "de": "Koche {{qty:potatoes}} kleine Kartoffeln {{time:15}} und gib {{qty:green-beans}} Bohnen für die letzten 4 Minuten dazu. Koche {{qty:eggs}} Eier {{time:8}}, schrecke sie ab und viertle sie.",
+        "es": "Cuece {{qty:potatoes}} de patatas pequeñas {{time:15}} y añade {{qty:green-beans}} de judías los últimos 4 minutos. Cuece {{qty:eggs}} huevos {{time:8}}, enfríalos y córtalos en cuartos.",
+        "fr": "Faites cuire {{qty:potatoes}} de petites pommes de terre {{time:15}} en ajoutant {{qty:green-beans}} de haricots les 4 dernières minutes. Faites cuire {{qty:eggs}} œufs {{time:8}}, refroidissez et coupez en quartiers."
+      },
+      "timerMin": 15
+    },
+    {
+      "text": {
+        "en": "Whisk {{qty:olive-oil}} olive oil, {{qty:vinegar}} vinegar, {{qty:mustard}} mustard and {{qty:salt}} salt. Arrange {{qty:lettuce}} lettuce, {{qty:tomatoes}} tomato wedges, {{qty:red-onion}} red onion, the potatoes, beans and eggs, {{qty:tuna}} tuna, {{qty:olives}} olives and {{qty:anchovies}} anchovies on a platter and drizzle with the dressing.",
+        "de": "Verrühre {{qty:olive-oil}} Olivenöl, {{qty:vinegar}} Essig, {{qty:mustard}} Senf und {{qty:salt}} Salz. Richte {{qty:lettuce}} Salat, {{qty:tomatoes}} Tomatenspalten, {{qty:red-onion}} rote Zwiebel, Kartoffeln, Bohnen, Eier, {{qty:tuna}} Thunfisch, {{qty:olives}} Oliven und {{qty:anchovies}} Sardellen auf einer Platte an und beträufle alles mit dem Dressing.",
+        "es": "Bate {{qty:olive-oil}} de aceite de oliva, {{qty:vinegar}} de vinagre, {{qty:mustard}} de mostaza y {{qty:salt}} de sal. Dispón en una fuente {{qty:lettuce}} lechuga, {{qty:tomatoes}} de tomate en gajos, {{qty:red-onion}} cebolla morada, las patatas, las judías, los huevos, {{qty:tuna}} de atún, {{qty:olives}} de aceitunas y {{qty:anchovies}} anchoas y aliña.",
+        "fr": "Fouettez {{qty:olive-oil}} d’huile d’olive, {{qty:vinegar}} de vinaigre, {{qty:mustard}} de moutarde et {{qty:salt}} de sel. Disposez sur un plat {{qty:lettuce}} laitue, {{qty:tomatoes}} de tomates en quartiers, {{qty:red-onion}} oignon rouge, les pommes de terre, les haricots, les œufs, {{qty:tuna}} de thon, {{qty:olives}} d’olives et {{qty:anchovies}} anchois et arrosez de vinaigrette."
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,105 @@
+{
+  "id": "brandade-de-morue",
+  "title": {
+    "en": "Brandade de morue (salt cod and potato bake)",
+    "de": "Brandade de morue (Stockfisch-Kartoffel-Püree)",
+    "es": "Brandada de bacalao",
+    "fr": "Brandade de morue"
+  },
+  "summary": {
+    "en": "Provençal whipped salt cod with potato, garlic and olive oil, browned in the oven.",
+    "de": "Provenzalisches Püree aus Klippfisch, Kartoffeln, Knoblauch und Olivenöl, im Ofen gebräunt.",
+    "es": "Brandada provenzal de bacalao, patata, ajo y aceite de oliva, gratinada al horno.",
+    "fr": "Brandade provençale de morue, pommes de terre, ail et huile d’olive, gratinée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 1500,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "salt-cod",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "milk",
+      "qty": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "olive-oil",
+      "qty": 5,
+      "unit": "tbsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "lettuce",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soak {{qty:salt-cod}} salt cod in cold water for 24 hours ({{time:1440}}), changing the water 3–4 times.",
+        "de": "Wässere {{qty:salt-cod}} Klippfisch 24 Stunden ({{time:1440}}) in kaltem Wasser und wechsle das Wasser 3–4 Mal.",
+        "es": "Desala {{qty:salt-cod}} de bacalao en agua fría 24 horas ({{time:1440}}), cambiando el agua 3 o 4 veces.",
+        "fr": "Dessalez {{qty:salt-cod}} de morue dans l’eau froide 24 heures ({{time:1440}}) en changeant l’eau 3 ou 4 fois."
+      },
+      "timerMin": 1440
+    },
+    {
+      "text": {
+        "en": "Poach the cod with {{qty:bay-leaves}} bay leaf in barely simmering water for {{time:10}}, then flake it, removing skin and bones. Boil {{qty:potatoes}} potatoes for {{time:20}}.",
+        "de": "Gare den Fisch mit {{qty:bay-leaves}} Lorbeerblatt {{time:10}} in kaum siedendem Wasser, zerpflücke ihn und entferne Haut und Gräten. Koche {{qty:potatoes}} Kartoffeln {{time:20}}.",
+        "es": "Cuece el bacalao con {{qty:bay-leaves}} hoja de laurel en agua apenas hirviendo {{time:10}} y desmígalo, quitando piel y espinas. Cuece {{qty:potatoes}} de patatas {{time:20}}.",
+        "fr": "Pochez la morue avec {{qty:bay-leaves}} feuille de laurier dans une eau à peine frémissante {{time:10}}, puis effeuillez-la en retirant peau et arêtes. Faites cuire {{qty:potatoes}} de pommes de terre {{time:20}}."
+      },
+      "timerMin": 20
+    },
+    {
+      "text": {
+        "en": "Warm {{qty:milk}} milk with {{qty:garlic}} crushed garlic. Mash the potatoes and cod, beating in the milk and 4 tbsp of the {{qty:olive-oil}} olive oil. Season with {{qty:black-pepper}} pepper, spread in a dish, drizzle with the rest of the oil and bake at {{temp:200}} for {{time:15}}. Serve with {{qty:parsley}} parsley and {{qty:lettuce}} salad.",
+        "de": "Erwärme {{qty:milk}} Milch mit {{qty:garlic}} zerdrücktem Knoblauch. Stampfe Kartoffeln und Fisch und schlage dabei die Milch und 4 EL von {{qty:olive-oil}} Olivenöl unter. Mit {{qty:black-pepper}} Pfeffer würzen, in eine Form streichen, mit dem restlichen Öl beträufeln und bei {{temp:200}} {{time:15}} überbacken. Mit {{qty:parsley}} Petersilie und {{qty:lettuce}} Salat servieren.",
+        "es": "Calienta {{qty:milk}} de leche con {{qty:garlic}} ajos machacados. Aplasta las patatas con el bacalao, incorporando la leche y 4 cucharadas de {{qty:olive-oil}} de aceite de oliva. Sazona con {{qty:black-pepper}} de pimienta, extiende en una fuente, riega con el resto del aceite y hornea a {{temp:200}} {{time:15}}. Sirve con {{qty:parsley}} de perejil y {{qty:lettuce}} lechuga.",
+        "fr": "Faites chauffer {{qty:milk}} de lait avec {{qty:garlic}} gousses d’ail écrasées. Écrasez les pommes de terre avec la morue en incorporant le lait et 4 c. à soupe de {{qty:olive-oil}} d’huile d’olive. Poivrez avec {{qty:black-pepper}} de poivre, étalez dans un plat, arrosez du reste d’huile et enfournez à {{temp:200}} {{time:15}}. Servez avec {{qty:parsley}} de persil et une salade de {{qty:lettuce}} laitue."
+      },
+      "timerMin": 15,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}

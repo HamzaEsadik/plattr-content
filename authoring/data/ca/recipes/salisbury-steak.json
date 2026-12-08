@@ -1,0 +1,128 @@
+{
+  "id": "salisbury-steak",
+  "title": {
+    "en": "Salisbury steak with mushroom gravy",
+    "de": "Salisbury Steak mit Pilzsoße",
+    "es": "Filete Salisbury con salsa de champiñones",
+    "fr": "Steak Salisbury, sauce aux champignons"
+  },
+  "summary": {
+    "en": "Seasoned beef patties simmered in onion and mushroom gravy, with mash.",
+    "de": "Gewürzte Rindfleischfrikadellen in Zwiebel-Pilz-Soße, dazu Püree.",
+    "es": "Hamburguesas sazonadas guisadas en salsa de cebolla y champiñones, con puré.",
+    "fr": "Galettes de bœuf assaisonnées, mijotées en sauce oignon-champignons, avec purée."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 25,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 600,
+      "unit": "g"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "ketchup",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "butter",
+      "qty": 40,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "flour",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "qty": 100,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Mix {{qty:minced-beef}} beef, {{qty:breadcrumbs}} breadcrumbs, {{qty:eggs}} egg, {{qty:ketchup}} ketchup, {{qty:mustard}} mustard, half of the {{qty:worcestershire-sauce}} Worcestershire sauce and 1 tsp of the {{qty:salt}} salt. Shape 4 oval patties and brown in {{qty:vegetable-oil}} oil for {{time:4}} per side; set aside.",
+        "de": "Vermische {{qty:minced-beef}} Rinderhack, {{qty:breadcrumbs}} Semmelbrösel, {{qty:eggs}} Ei, {{qty:ketchup}} Ketchup, {{qty:mustard}} Senf, die Hälfte von {{qty:worcestershire-sauce}} Worcestershiresauce und 1 TL von {{qty:salt}} Salz. Forme 4 ovale Frikadellen und brate sie in {{qty:vegetable-oil}} Öl {{time:4}} pro Seite an; beiseitestellen.",
+        "es": "Mezcla {{qty:minced-beef}} de carne picada, {{qty:breadcrumbs}} de pan rallado, {{qty:eggs}} huevo, {{qty:ketchup}} de kétchup, {{qty:mustard}} de mostaza, la mitad de {{qty:worcestershire-sauce}} de salsa Worcestershire y 1 cucharadita de {{qty:salt}} de sal. Forma 4 filetes ovalados y dóralos en {{qty:vegetable-oil}} de aceite {{time:4}} por lado; resérvalos.",
+        "fr": "Mélangez {{qty:minced-beef}} de bœuf haché, {{qty:breadcrumbs}} de chapelure, {{qty:eggs}} œuf, {{qty:ketchup}} de ketchup, {{qty:mustard}} de moutarde, la moitié de {{qty:worcestershire-sauce}} de sauce Worcestershire et 1 c. à café de {{qty:salt}} de sel. Formez 4 galettes ovales et dorez-les dans {{qty:vegetable-oil}} d’huile {{time:4}} par face; réservez."
+      },
+      "timerMin": 4
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:onion}} sliced onion and {{qty:mushrooms}} mushrooms in half of the {{qty:butter}} butter for {{time:6}}, sprinkle in {{qty:flour}} flour, add 400 ml water with {{qty:stock-cubes}} stock cube and the rest of the Worcestershire sauce. Return the patties and simmer for {{time:12}}. Boil {{qty:potatoes}} potatoes and mash with {{qty:milk}} milk, the remaining butter and salt.",
+        "de": "Brate {{qty:onion}} Zwiebel in Streifen und {{qty:mushrooms}} Pilze in der Hälfte von {{qty:butter}} Butter {{time:6}}, bestäube sie mit {{qty:flour}} Mehl und gieße 400 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und die restliche Worcestershiresauce an. Gib die Frikadellen zurück und lass alles {{time:12}} köcheln. Koche {{qty:potatoes}} Kartoffeln und stampfe sie mit {{qty:milk}} Milch, der restlichen Butter und dem restlichen Salz.",
+        "es": "Saltea {{qty:onion}} cebolla en juliana y {{qty:mushrooms}} de champiñones en la mitad de {{qty:butter}} de mantequilla {{time:6}}, espolvorea {{qty:flour}} de harina y añade 400 ml de agua con {{qty:stock-cubes}} pastilla de caldo y el resto de la salsa Worcestershire. Devuelve los filetes y cuece {{time:12}}. Cuece {{qty:potatoes}} de patatas y haz un puré con {{qty:milk}} de leche, el resto de la mantequilla y la sal.",
+        "fr": "Faites revenir {{qty:onion}} oignon émincé et {{qty:mushrooms}} de champignons dans la moitié de {{qty:butter}} de beurre {{time:6}}, saupoudrez de {{qty:flour}} de farine et ajoutez 400 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et le reste de sauce Worcestershire. Remettez les galettes et laissez mijoter {{time:12}}. Faites cuire {{qty:potatoes}} de pommes de terre et écrasez-les avec {{qty:milk}} de lait, le reste du beurre et du sel."
+      },
+      "timerMin": 12
+    }
+  ],
+  "version": 1
+}

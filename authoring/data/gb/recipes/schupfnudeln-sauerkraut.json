@@ -1,0 +1,89 @@
+{
+  "id": "schupfnudeln-sauerkraut",
+  "title": {
+    "en": "Potato noodles with sauerkraut and bacon",
+    "de": "Schupfnudeln mit Sauerkraut und Speck",
+    "es": "Schupfnudeln con chucrut y beicon",
+    "fr": "Schupfnudeln à la choucroute et au lard"
+  },
+  "summary": {
+    "en": "Golden-fried potato noodles tossed with sauerkraut and bacon – Swabian comfort food.",
+    "de": "Goldbraun gebratene Schupfnudeln mit Sauerkraut und Speck – schwäbisches Soulfood.",
+    "es": "Ñoquis de patata dorados salteados con chucrut y beicon, comida reconfortante suaba.",
+    "fr": "Quenelles de pommes de terre dorées, sautées avec choucroute et lard, réconfort souabe."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 20,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "german",
+  "tags": [],
+  "ingredients": [
+    {
+      "id": "bacon",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "schupfnudeln",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "sauerkraut",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "caraway",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Fry {{qty:bacon}} diced bacon and {{qty:onion}} chopped onion for {{time:5}}. Add {{qty:butter}} butter and {{qty:schupfnudeln}} potato noodles and fry for {{time:8}} until golden.",
+        "de": "Brate {{qty:bacon}} Speckwürfel und {{qty:onion}} gewürfelte Zwiebel {{time:5}} an. Gib {{qty:butter}} Butter und {{qty:schupfnudeln}} Schupfnudeln dazu und brate sie {{time:8}} goldbraun.",
+        "es": "Sofríe {{qty:bacon}} de beicon en dados y {{qty:onion}} cebolla picada {{time:5}}. Añade {{qty:butter}} de mantequilla y {{qty:schupfnudeln}} de schupfnudeln y dóralos {{time:8}}.",
+        "fr": "Faites revenir {{qty:bacon}} de lardons et {{qty:onion}} oignon haché {{time:5}}. Ajoutez {{qty:butter}} de beurre et {{qty:schupfnudeln}} de schupfnudeln et faites-les dorer {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:sauerkraut}} drained sauerkraut and {{qty:caraway}} caraway and fry for another {{time:6}}, turning often. Season with {{qty:black-pepper}} pepper and sprinkle with {{qty:parsley}} parsley.",
+        "de": "Gib {{qty:sauerkraut}} abgetropftes Sauerkraut und {{qty:caraway}} Kümmel dazu und brate alles unter häufigem Wenden weitere {{time:6}}. Mit {{qty:black-pepper}} Pfeffer würzen und mit {{qty:parsley}} Petersilie bestreuen.",
+        "es": "Añade {{qty:sauerkraut}} de chucrut escurrido y {{qty:caraway}} de alcaravea y saltea {{time:6}} más, removiendo a menudo. Sazona con {{qty:black-pepper}} de pimienta y espolvorea {{qty:parsley}} de perejil.",
+        "fr": "Ajoutez {{qty:sauerkraut}} de choucroute égouttée et {{qty:caraway}} de carvi et faites sauter encore {{time:6}} en remuant. Poivrez avec {{qty:black-pepper}} de poivre et parsemez de {{qty:parsley}} de persil."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

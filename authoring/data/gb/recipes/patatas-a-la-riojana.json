@@ -1,0 +1,98 @@
+{
+  "id": "patatas-a-la-riojana",
+  "title": {
+    "en": "Rioja-style potatoes with chorizo",
+    "de": "Patatas a la riojana (Kartoffeln mit Chorizo)",
+    "es": "Patatas a la riojana",
+    "fr": "Pommes de terre à la riojana"
+  },
+  "summary": {
+    "en": "Potatoes simmered with chorizo, peppers and smoked paprika – a La Rioja classic.",
+    "de": "Kartoffeln mit Chorizo, Paprika und Räucherpaprika geschmort – Klassiker aus La Rioja.",
+    "es": "Patatas guisadas con chorizo, pimiento y pimentón, un clásico riojano.",
+    "fr": "Pommes de terre mijotées au chorizo, poivron et paprika fumé, classique de La Rioja."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 15,
+  "totalMin": 45,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "spanish",
+  "tags": [
+    "batchable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "red-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "chorizo",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "smoked-paprika",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Soften {{qty:onion}} onion, {{qty:red-pepper}} pepper and {{qty:garlic}} garlic, chopped, in {{qty:olive-oil}} olive oil for {{time:8}}. Add {{qty:chorizo}} chorizo in thick slices and fry for 3 minutes, then stir in {{qty:smoked-paprika}} paprika.",
+        "de": "Dünste {{qty:onion}} Zwiebel, {{qty:red-pepper}} Paprika und {{qty:garlic}} Knoblauch gehackt in {{qty:olive-oil}} Olivenöl {{time:8}} an. Gib {{qty:chorizo}} Chorizo in dicken Scheiben dazu, brate sie 3 Minuten und rühre {{qty:smoked-paprika}} Paprikapulver ein.",
+        "es": "Pocha {{qty:onion}} cebolla, {{qty:red-pepper}} pimiento y {{qty:garlic}} ajos picados en {{qty:olive-oil}} de aceite de oliva {{time:8}}. Añade {{qty:chorizo}} de chorizo en rodajas gruesas, sofríe 3 minutos e incorpora {{qty:smoked-paprika}} de pimentón.",
+        "fr": "Faites fondre {{qty:onion}} oignon, {{qty:red-pepper}} poivron et {{qty:garlic}} gousses d’ail hachés dans {{qty:olive-oil}} d’huile d’olive {{time:8}}. Ajoutez {{qty:chorizo}} de chorizo en tranches épaisses, faites revenir 3 minutes et ajoutez {{qty:smoked-paprika}} de paprika."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:potatoes}} potatoes broken into rough chunks (so they release starch), {{qty:bay-leaves}} bay leaf, {{qty:salt}} salt and water just to cover. Simmer for {{time:30}} until the potatoes are soft and the broth thickens. Rest 5 minutes before serving.",
+        "de": "Gib {{qty:potatoes}} grob in Stücke gebrochene Kartoffeln (so geben sie Stärke ab), {{qty:bay-leaves}} Lorbeerblatt, {{qty:salt}} Salz und so viel Wasser dazu, dass sie bedeckt sind. {{time:30}} köcheln lassen, bis die Kartoffeln weich sind und die Brühe sämig ist. 5 Minuten ruhen lassen.",
+        "es": "Añade {{qty:potatoes}} de patatas «chascadas» para que suelten almidón, {{qty:bay-leaves}} hoja de laurel, {{qty:salt}} de sal y agua justo hasta cubrir. Cuece {{time:30}} hasta que estén tiernas y el caldo espese. Deja reposar 5 minutos.",
+        "fr": "Ajoutez {{qty:potatoes}} de pommes de terre cassées en morceaux irréguliers (pour qu’elles libèrent leur amidon), {{qty:bay-leaves}} feuille de laurier, {{qty:salt}} de sel et de l’eau juste à hauteur. Laissez mijoter {{time:30}} jusqu’à ce qu’elles soient tendres et le bouillon épaissi. Laissez reposer 5 minutes."
+      },
+      "timerMin": 30
+    }
+  ],
+  "version": 1
+}

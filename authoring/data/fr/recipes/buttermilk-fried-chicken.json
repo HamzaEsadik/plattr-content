@@ -1,0 +1,124 @@
+{
+  "id": "buttermilk-fried-chicken",
+  "title": {
+    "en": "Southern buttermilk fried chicken",
+    "de": "Südstaaten-Brathähnchen mit Buttermilch",
+    "es": "Pollo frito sureño con buttermilk",
+    "fr": "Poulet frit du Sud au babeurre"
+  },
+  "summary": {
+    "en": "Chicken marinated in buttermilk, coated in spiced flour and fried until crunchy.",
+    "de": "In Buttermilch mariniertes Hähnchen, in gewürztem Mehl gewälzt und knusprig frittiert.",
+    "es": "Pollo marinado en buttermilk, rebozado en harina especiada y frito hasta quedar crujiente.",
+    "fr": "Poulet mariné au babeurre, enrobé de farine épicée et frit bien croustillant."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 4,
+  "activeMin": 30,
+  "totalMin": 270,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly"
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-thighs",
+      "qty": 1000,
+      "unit": "g"
+    },
+    {
+      "id": "buttermilk",
+      "qty": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "paprika",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cornflour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 1000,
+      "unit": "ml"
+    },
+    {
+      "id": "white-cabbage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "carrots",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "mayonnaise",
+      "qty": 80,
+      "unit": "g"
+    },
+    {
+      "id": "vinegar",
+      "qty": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Marinate {{qty:chicken-thighs}} chicken pieces in {{qty:buttermilk}} buttermilk with 1 tsp of the {{qty:salt}} salt, half of the {{qty:paprika}} paprika and {{qty:garlic}} crushed garlic in the fridge for at least {{time:240}}.",
+        "de": "Mariniere {{qty:chicken-thighs}} Hähnchenstücke in {{qty:buttermilk}} Buttermilch mit 1 TL von {{qty:salt}} Salz, der Hälfte von {{qty:paprika}} Paprikapulver und {{qty:garlic}} zerdrücktem Knoblauch mindestens {{time:240}} im Kühlschrank.",
+        "es": "Marina {{qty:chicken-thighs}} de pollo troceado en {{qty:buttermilk}} de buttermilk con 1 cucharadita de {{qty:salt}} de sal, la mitad de {{qty:paprika}} de pimentón y {{qty:garlic}} ajos machacados en la nevera al menos {{time:240}}.",
+        "fr": "Faites mariner {{qty:chicken-thighs}} de poulet en morceaux dans {{qty:buttermilk}} de babeurre avec 1 c. à café de {{qty:salt}} de sel, la moitié de {{qty:paprika}} de paprika et {{qty:garlic}} gousses d’ail écrasées au réfrigérateur au moins {{time:240}}."
+      },
+      "timerMin": 240
+    },
+    {
+      "text": {
+        "en": "Mix {{qty:flour}} flour, {{qty:cornflour}} cornflour, the rest of the salt and paprika and {{qty:black-pepper}} pepper. Lift the chicken from the buttermilk, dredge well in the flour and fry in {{qty:vegetable-oil}} oil at 165 °C for {{time:14}} until deep golden and cooked through.",
+        "de": "Vermische {{qty:flour}} Mehl, {{qty:cornflour}} Stärke, das restliche Salz und Paprikapulver und {{qty:black-pepper}} Pfeffer. Nimm das Hähnchen aus der Buttermilch, wende es gründlich im Mehl und frittiere es in {{qty:vegetable-oil}} Öl bei 165 °C {{time:14}}, bis es tief goldbraun und durchgegart ist.",
+        "es": "Mezcla {{qty:flour}} de harina, {{qty:cornflour}} de maicena, el resto de la sal y del pimentón y {{qty:black-pepper}} de pimienta. Saca el pollo del buttermilk, rebózalo bien en la harina y fríelo en {{qty:vegetable-oil}} de aceite a 165 °C {{time:14}} hasta que esté muy dorado y hecho.",
+        "fr": "Mélangez {{qty:flour}} de farine, {{qty:cornflour}} de fécule, le reste du sel et du paprika et {{qty:black-pepper}} de poivre. Sortez le poulet du babeurre, enrobez-le bien de farine et faites-le frire dans {{qty:vegetable-oil}} d’huile à 165 °C {{time:14}} jusqu’à ce qu’il soit bien doré et cuit."
+      },
+      "timerMin": 14
+    },
+    {
+      "text": {
+        "en": "For coleslaw shred {{qty:white-cabbage}} cabbage and grate {{qty:carrots}} carrot and mix with {{qty:mayonnaise}} mayonnaise and {{qty:vinegar}} vinegar. Serve with the chicken.",
+        "de": "Für den Krautsalat {{qty:white-cabbage}} Weißkohl fein schneiden, {{qty:carrots}} Möhre reiben und mit {{qty:mayonnaise}} Mayonnaise und {{qty:vinegar}} Essig vermischen. Zum Hähnchen servieren.",
+        "es": "Para el coleslaw, corta fina {{qty:white-cabbage}} de col, ralla {{qty:carrots}} zanahoria y mézclalas con {{qty:mayonnaise}} de mayonesa y {{qty:vinegar}} de vinagre. Sirve con el pollo.",
+        "fr": "Pour le coleslaw, émincez {{qty:white-cabbage}} de chou, râpez {{qty:carrots}} carotte et mélangez avec {{qty:mayonnaise}} de mayonnaise et {{qty:vinegar}} de vinaigre. Servez avec le poulet."
+      }
+    }
+  ],
+  "version": 1
+}

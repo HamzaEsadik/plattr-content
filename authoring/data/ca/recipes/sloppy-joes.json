@@ -1,0 +1,114 @@
+{
+  "id": "sloppy-joes",
+  "title": {
+    "en": "Sloppy Joes",
+    "de": "Sloppy Joes (Hackfleisch-Sandwiches)",
+    "es": "Sloppy Joes (bocadillos de carne picada en salsa)",
+    "fr": "Sloppy Joes (burgers de bœuf haché en sauce)"
+  },
+  "summary": {
+    "en": "Saucy, sweet-savoury beef mince piled into soft buns – a family favourite.",
+    "de": "Saftiges, süß-würziges Rinderhack in weichen Brötchen – ein Familienliebling.",
+    "es": "Carne picada en salsa agridulce dentro de panecillos tiernos, favorita de las familias.",
+    "fr": "Bœuf haché en sauce sucrée-salée dans des pains moelleux, un favori des familles."
+  },
+  "slots": [
+    "dinner",
+    "lunch"
+  ],
+  "servings": 4,
+  "activeMin": 10,
+  "totalMin": 25,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "leftoverDays": 2,
+  "ingredients": [
+    {
+      "id": "minced-beef",
+      "qty": 500,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "ketchup",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "worcestershire-sauce",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "salt",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "burger-buns",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "gherkins",
+      "qty": 4,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:minced-beef}} beef mince with {{qty:onion}} onion, {{qty:green-pepper}} pepper and {{qty:garlic}} garlic, all chopped, for {{time:8}}.",
+        "de": "Brate {{qty:minced-beef}} Rinderhack mit {{qty:onion}} Zwiebel, {{qty:green-pepper}} Paprika und {{qty:garlic}} Knoblauch, alles gehackt, {{time:8}} an.",
+        "es": "Dora {{qty:minced-beef}} de carne picada con {{qty:onion}} cebolla, {{qty:green-pepper}} pimiento y {{qty:garlic}} ajo picados {{time:8}}.",
+        "fr": "Faites dorer {{qty:minced-beef}} de bœuf haché avec {{qty:onion}} oignon, {{qty:green-pepper}} poivron et {{qty:garlic}} gousse d’ail hachés {{time:8}}."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Stir in {{qty:ketchup}} ketchup, {{qty:tomato-paste}} tomato purée, {{qty:brown-sugar}} brown sugar, {{qty:mustard}} mustard, {{qty:worcestershire-sauce}} Worcestershire sauce, {{qty:salt}} salt and 100 ml water and simmer for {{time:10}}. Spoon into {{qty:burger-buns}} buns and serve with {{qty:gherkins}} pickles.",
+        "de": "Rühre {{qty:ketchup}} Ketchup, {{qty:tomato-paste}} Tomatenmark, {{qty:brown-sugar}} braunen Zucker, {{qty:mustard}} Senf, {{qty:worcestershire-sauce}} Worcestershiresauce, {{qty:salt}} Salz und 100 ml Wasser ein und lass alles {{time:10}} köcheln. In {{qty:burger-buns}} Brötchen füllen und mit {{qty:gherkins}} Gewürzgurken servieren.",
+        "es": "Añade {{qty:ketchup}} de kétchup, {{qty:tomato-paste}} de concentrado, {{qty:brown-sugar}} de azúcar moreno, {{qty:mustard}} de mostaza, {{qty:worcestershire-sauce}} de salsa Worcestershire, {{qty:salt}} de sal y 100 ml de agua y cuece {{time:10}}. Rellena {{qty:burger-buns}} panecillos y sirve con {{qty:gherkins}} pepinillos.",
+        "fr": "Ajoutez {{qty:ketchup}} de ketchup, {{qty:tomato-paste}} de concentré, {{qty:brown-sugar}} de cassonade, {{qty:mustard}} de moutarde, {{qty:worcestershire-sauce}} de sauce Worcestershire, {{qty:salt}} de sel et 100 ml d’eau et laissez mijoter {{time:10}}. Garnissez {{qty:burger-buns}} pains et servez avec {{qty:gherkins}} cornichons."
+      },
+      "timerMin": 10
+    }
+  ],
+  "version": 1
+}

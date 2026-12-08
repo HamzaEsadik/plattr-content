@@ -1,0 +1,118 @@
+{
+  "id": "red-beans-and-rice",
+  "title": {
+    "en": "New Orleans red beans and rice",
+    "de": "Rote Bohnen mit Reis nach New-Orleans-Art",
+    "es": "Frijoles rojos con arroz al estilo de Nueva Orleans",
+    "fr": "Haricots rouges et riz façon La Nouvelle-Orléans"
+  },
+  "summary": {
+    "en": "Creamy slow-cooked red beans with smoked sausage and Cajun spices over rice.",
+    "de": "Cremige, langsam gegarte rote Bohnen mit Räucherwurst und Cajun-Gewürzen auf Reis.",
+    "es": "Frijoles rojos cremosos cocidos a fuego lento con salchicha ahumada y especias cajún, sobre arroz.",
+    "fr": "Haricots rouges crémeux mijotés avec saucisse fumée et épices cajun, servis sur du riz."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 20,
+  "totalMin": 70,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "american",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "vegetable-oil",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "smoked-sausage",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "green-pepper",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "celery",
+      "qty": 100,
+      "unit": "g"
+    },
+    {
+      "id": "garlic",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "cajun-seasoning",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "kidney-beans",
+      "qty": 800,
+      "unit": "g"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "rice",
+      "qty": 400,
+      "unit": "g"
+    },
+    {
+      "id": "spring-onions",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "hot-sauce",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Brown {{qty:smoked-sausage}} sliced sausage in {{qty:vegetable-oil}} oil. Add {{qty:onion}} onion, {{qty:green-pepper}} pepper, {{qty:celery}} celery and {{qty:garlic}} garlic and cook for {{time:8}}. Stir in {{qty:cajun-seasoning}} Cajun seasoning.",
+        "de": "Brate {{qty:smoked-sausage}} Wurst in Scheiben in {{qty:vegetable-oil}} Öl an. Gib {{qty:onion}} Zwiebel, {{qty:green-pepper}} Paprika, {{qty:celery}} Sellerie und {{qty:garlic}} Knoblauch dazu und gare alles {{time:8}}. Rühre {{qty:cajun-seasoning}} Cajun-Gewürz ein.",
+        "es": "Dora {{qty:smoked-sausage}} de salchicha en rodajas en {{qty:vegetable-oil}} de aceite. Añade {{qty:onion}} cebolla, {{qty:green-pepper}} pimiento, {{qty:celery}} de apio y {{qty:garlic}} ajos y cocina {{time:8}}. Incorpora {{qty:cajun-seasoning}} de especias cajún.",
+        "fr": "Faites dorer {{qty:smoked-sausage}} de saucisse en rondelles dans {{qty:vegetable-oil}} d’huile. Ajoutez {{qty:onion}} oignon, {{qty:green-pepper}} poivron, {{qty:celery}} de céleri et {{qty:garlic}} gousses d’ail et cuisez {{time:8}}. Ajoutez {{qty:cajun-seasoning}} d’épices cajun."
+      },
+      "timerMin": 8
+    },
+    {
+      "text": {
+        "en": "Add {{qty:kidney-beans}} drained red beans, 600 ml water with {{qty:stock-cubes}} stock cube and {{qty:bay-leaves}} bay leaves and simmer for {{time:45}}, mashing some beans against the pot so the sauce turns creamy. Cook {{qty:rice}} rice. Season with {{qty:hot-sauce}} hot sauce and serve over rice with {{qty:spring-onions}} spring onions.",
+        "de": "Gib {{qty:kidney-beans}} abgetropfte Kidneybohnen, 600 ml Wasser mit {{qty:stock-cubes}} Brühwürfel und {{qty:bay-leaves}} Lorbeerblätter dazu und lass alles {{time:45}} köcheln; zerdrücke dabei einige Bohnen am Topfrand, damit die Soße cremig wird. Koche {{qty:rice}} Reis. Mit {{qty:hot-sauce}} scharfer Soße abschmecken und über Reis mit {{qty:spring-onions}} Frühlingszwiebeln servieren.",
+        "es": "Añade {{qty:kidney-beans}} de alubias rojas escurridas, 600 ml de agua con {{qty:stock-cubes}} pastilla de caldo y {{qty:bay-leaves}} hojas de laurel y cuece {{time:45}}, aplastando algunas alubias contra la olla para que la salsa quede cremosa. Cuece {{qty:rice}} de arroz. Sazona con {{qty:hot-sauce}} de salsa picante y sirve sobre el arroz con {{qty:spring-onions}} cebolletas.",
+        "fr": "Ajoutez {{qty:kidney-beans}} de haricots rouges égouttés, 600 ml d’eau avec {{qty:stock-cubes}} cube de bouillon et {{qty:bay-leaves}} feuilles de laurier et laissez mijoter {{time:45}} en écrasant quelques haricots contre la paroi pour rendre la sauce crémeuse. Faites cuire {{qty:rice}} de riz. Relevez avec {{qty:hot-sauce}} de sauce piquante et servez sur le riz avec {{qty:spring-onions}} oignons nouveaux."
+      },
+      "timerMin": 45
+    }
+  ],
+  "version": 1
+}

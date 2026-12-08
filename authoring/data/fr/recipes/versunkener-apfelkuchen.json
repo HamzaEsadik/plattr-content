@@ -1,0 +1,97 @@
+{
+  "id": "versunkener-apfelkuchen",
+  "title": {
+    "en": "Sunken apple cake",
+    "de": "Versunkener Apfelkuchen",
+    "es": "Bizcocho alemán de manzana",
+    "fr": "Gâteau aux pommes «englouties»"
+  },
+  "summary": {
+    "en": "Simple buttery sponge with apple quarters sinking into it – a German Sunday-afternoon cake.",
+    "de": "Einfacher Rührkuchen mit eingesunkenen Apfelvierteln – der Sonntagskuchen schlechthin.",
+    "es": "Bizcocho sencillo de mantequilla con cuartos de manzana hundidos, el pastel alemán de los domingos.",
+    "fr": "Gâteau au beurre tout simple où s’enfoncent des quartiers de pomme, le gâteau du dimanche allemand."
+  },
+  "slots": [
+    "snack"
+  ],
+  "servings": 12,
+  "activeMin": 20,
+  "totalMin": 70,
+  "equipment": [
+    "oven"
+  ],
+  "cuisine": "german",
+  "tags": [
+    "kidFriendly",
+    "freezable"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "sugar",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "vanilla-extract",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "flour",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "qty": 2,
+      "unit": "tsp"
+    },
+    {
+      "id": "milk",
+      "qty": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": "apples",
+      "qty": 4,
+      "unit": "pcs"
+    },
+    {
+      "id": "lemon",
+      "qty": 1,
+      "unit": "pcs"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Beat {{qty:butter}} soft butter with {{qty:sugar}} sugar until fluffy, then beat in {{qty:eggs}} eggs one at a time and {{qty:vanilla-extract}} vanilla. Fold in {{qty:flour}} flour, {{qty:baking-powder}} baking powder and {{qty:milk}} milk.",
+        "de": "Schlage {{qty:butter}} weiche Butter mit {{qty:sugar}} Zucker schaumig, rühre {{qty:eggs}} Eier einzeln und {{qty:vanilla-extract}} Vanille unter. Hebe {{qty:flour}} Mehl, {{qty:baking-powder}} Backpulver und {{qty:milk}} Milch unter.",
+        "es": "Bate {{qty:butter}} de mantequilla blanda con {{qty:sugar}} de azúcar hasta que blanquee y añade {{qty:eggs}} huevos de uno en uno y {{qty:vanilla-extract}} de vainilla. Incorpora {{qty:flour}} de harina, {{qty:baking-powder}} de levadura química y {{qty:milk}} de leche.",
+        "fr": "Battez {{qty:butter}} de beurre mou avec {{qty:sugar}} de sucre jusqu’à ce que le mélange blanchisse, puis ajoutez {{qty:eggs}} œufs un à un et {{qty:vanilla-extract}} de vanille. Incorporez {{qty:flour}} de farine, {{qty:baking-powder}} de levure chimique et {{qty:milk}} de lait."
+      }
+    },
+    {
+      "text": {
+        "en": "Spread into a 26 cm springform tin. Peel and quarter {{qty:apples}} apples, score the rounded side lengthways, drizzle with {{qty:lemon}} lemon juice and press into the batter. Bake at {{temp:180}} for {{time:45}}.",
+        "de": "Streiche den Teig in eine Springform (26 cm). Schäle und viertle {{qty:apples}} Äpfel, ritze die Rundung längs ein, beträufle sie mit {{qty:lemon}} Zitronensaft und drücke sie in den Teig. Bei {{temp:180}} {{time:45}} backen.",
+        "es": "Extiende la masa en un molde desmontable de 26 cm. Pela y cuartea {{qty:apples}} manzanas, haz cortes a lo largo en la parte redonda, rocíalas con el zumo de {{qty:lemon}} limón y húndelas en la masa. Hornea a {{temp:180}} {{time:45}}.",
+        "fr": "Étalez la pâte dans un moule à charnière de 26 cm. Épluchez et coupez en quartiers {{qty:apples}} pommes, incisez le côté bombé dans la longueur, arrosez du jus de {{qty:lemon}} citron et enfoncez-les dans la pâte. Enfournez à {{temp:180}} {{time:45}}."
+      },
+      "timerMin": 45,
+      "tempC": 180
+    }
+  ],
+  "version": 1
+}

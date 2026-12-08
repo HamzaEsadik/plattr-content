@@ -1,0 +1,147 @@
+{
+  "id": "boeuf-bourguignon",
+  "title": {
+    "en": "Beef bourguignon",
+    "de": "Bœuf bourguignon",
+    "es": "Ternera a la borgoñona",
+    "fr": "Bœuf bourguignon"
+  },
+  "summary": {
+    "en": "Beef slowly braised in red wine with bacon, mushrooms and onions.",
+    "de": "Rindfleisch, langsam in Rotwein geschmort, mit Speck, Pilzen und Zwiebeln.",
+    "es": "Ternera guisada lentamente en vino tinto con beicon, champiñones y cebolla.",
+    "fr": "Bœuf mijoté longuement au vin rouge avec lardons, champignons et oignons."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 6,
+  "activeMin": 35,
+  "totalMin": 200,
+  "equipment": [
+    "stovetop"
+  ],
+  "cuisine": "french",
+  "tags": [
+    "batchable",
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "beef-roast",
+      "qty": 1200,
+      "unit": "g"
+    },
+    {
+      "id": "bacon",
+      "qty": 150,
+      "unit": "g"
+    },
+    {
+      "id": "vegetable-oil",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "onion",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "carrots",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "flour",
+      "qty": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": "tomato-paste",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "red-wine",
+      "qty": 750,
+      "unit": "ml"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "bay-leaves",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "mushrooms",
+      "qty": 300,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "qty": 20,
+      "unit": "g"
+    },
+    {
+      "id": "parsley",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1000,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cut {{qty:beef-roast}} beef into large cubes and season with {{qty:salt}} salt. Fry {{qty:bacon}} bacon lardons in a heavy pot, lift out, then brown the beef in batches in {{qty:vegetable-oil}} oil, about {{time:10}}.",
+        "de": "Schneide {{qty:beef-roast}} Rindfleisch in große Würfel und salze es mit {{qty:salt}} Salz. Brate {{qty:bacon}} Speckwürfel in einem schweren Topf aus, nimm sie heraus und brate das Fleisch portionsweise in {{qty:vegetable-oil}} Öl etwa {{time:10}} an.",
+        "es": "Corta {{qty:beef-roast}} de ternera en dados grandes y sálala con {{qty:salt}} de sal. Sofríe {{qty:bacon}} de beicon en tiras en una cazuela pesada, sácalo y dora la carne por tandas en {{qty:vegetable-oil}} de aceite unos {{time:10}}.",
+        "fr": "Coupez {{qty:beef-roast}} de bœuf en gros cubes et salez avec {{qty:salt}} de sel. Faites rissoler {{qty:bacon}} de lardons dans une cocotte en fonte, retirez-les puis faites dorer la viande par fournées dans {{qty:vegetable-oil}} d’huile environ {{time:10}}."
+      },
+      "timerMin": 10
+    },
+    {
+      "text": {
+        "en": "Add {{qty:onion}} chopped onions, {{qty:carrots}} carrots in chunks and {{qty:garlic}} garlic and cook for {{time:5}}. Sprinkle in {{qty:flour}} flour and {{qty:tomato-paste}} tomato purée, then pour in {{qty:red-wine}} red wine. Add the bacon, {{qty:stock-cubes}} stock cube, {{qty:bay-leaves}} bay leaves and {{qty:dried-herbs}} thyme. Cover and simmer very gently for {{time:150}}.",
+        "de": "Gib {{qty:onion}} gehackte Zwiebeln, {{qty:carrots}} Möhren in Stücken und {{qty:garlic}} Knoblauch dazu und brate alles {{time:5}}. Bestäube mit {{qty:flour}} Mehl, rühre {{qty:tomato-paste}} Tomatenmark ein und gieße {{qty:red-wine}} Rotwein an. Gib Speck, {{qty:stock-cubes}} Brühwürfel, {{qty:bay-leaves}} Lorbeerblätter und {{qty:dried-herbs}} Thymian dazu und lass alles zugedeckt sehr sanft {{time:150}} schmoren.",
+        "es": "Añade {{qty:onion}} cebollas picadas, {{qty:carrots}} zanahorias en trozos y {{qty:garlic}} ajos y rehoga {{time:5}}. Espolvorea {{qty:flour}} de harina, añade {{qty:tomato-paste}} de concentrado y vierte {{qty:red-wine}} de vino tinto. Incorpora el beicon, {{qty:stock-cubes}} pastilla de caldo, {{qty:bay-leaves}} hojas de laurel y {{qty:dried-herbs}} de tomillo. Tapa y cuece muy suave {{time:150}}.",
+        "fr": "Ajoutez {{qty:onion}} oignons hachés, {{qty:carrots}} carottes en tronçons et {{qty:garlic}} gousses d’ail et faites revenir {{time:5}}. Saupoudrez de {{qty:flour}} de farine, ajoutez {{qty:tomato-paste}} de concentré et mouillez avec {{qty:red-wine}} de vin rouge. Remettez les lardons, ajoutez {{qty:stock-cubes}} cube de bouillon, {{qty:bay-leaves}} feuilles de laurier et {{qty:dried-herbs}} de thym. Couvrez et laissez mijoter très doucement {{time:150}}."
+      },
+      "timerMin": 150
+    },
+    {
+      "text": {
+        "en": "Fry {{qty:mushrooms}} mushrooms in {{qty:butter}} butter for {{time:6}} and stir them into the stew for the last 15 minutes. Boil {{qty:potatoes}} potatoes and serve with the stew and {{qty:parsley}} parsley.",
+        "de": "Brate {{qty:mushrooms}} Champignons in {{qty:butter}} Butter {{time:6}} und rühre sie in den letzten 15 Minuten unter. Koche {{qty:potatoes}} Kartoffeln und serviere sie mit dem Ragout und {{qty:parsley}} Petersilie.",
+        "es": "Saltea {{qty:mushrooms}} de champiñones en {{qty:butter}} de mantequilla {{time:6}} y añádelos al guiso los últimos 15 minutos. Cuece {{qty:potatoes}} de patatas y sirve con el guiso y {{qty:parsley}} de perejil.",
+        "fr": "Faites sauter {{qty:mushrooms}} de champignons dans {{qty:butter}} de beurre {{time:6}} et ajoutez-les pour les 15 dernières minutes. Faites cuire {{qty:potatoes}} de pommes de terre et servez avec le bourguignon et {{qty:parsley}} de persil."
+      },
+      "timerMin": 6
+    }
+  ],
+  "version": 1
+}

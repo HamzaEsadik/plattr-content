@@ -1,0 +1,124 @@
+{
+  "id": "tourtiere",
+  "title": {
+    "en": "Tourtière (Québec meat pie)",
+    "de": "Tourtière (Fleischpastete aus Québec)",
+    "es": "Tourtière (pastel de carne de Quebec)",
+    "fr": "Tourtière québécoise"
+  },
+  "summary": {
+    "en": "Spiced pork and beef pie with cinnamon and cloves – a Christmas Eve tradition.",
+    "de": "Gewürzte Pastete aus Schweine- und Rindfleisch mit Zimt und Nelken – Tradition an Heiligabend.",
+    "es": "Pastel de cerdo y ternera especiado con canela y clavo, tradición de Nochebuena.",
+    "fr": "Tourte au porc et au bœuf épicée à la cannelle et au clou, tradition du réveillon."
+  },
+  "slots": [
+    "dinner"
+  ],
+  "servings": 8,
+  "activeMin": 40,
+  "totalMin": 110,
+  "equipment": [
+    "oven",
+    "stovetop"
+  ],
+  "cuisine": "canadian",
+  "tags": [
+    "freezable"
+  ],
+  "leftoverDays": 3,
+  "ingredients": [
+    {
+      "id": "mixed-mince",
+      "qty": 900,
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "garlic",
+      "qty": 2,
+      "unit": "pcs"
+    },
+    {
+      "id": "potatoes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "stock-cubes",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "cinnamon",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "cloves",
+      "qty": 3,
+      "unit": "pcs"
+    },
+    {
+      "id": "dried-herbs",
+      "qty": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "salt",
+      "qty": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "black-pepper",
+      "qty": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "breadcrumbs",
+      "qty": 30,
+      "unit": "g"
+    },
+    {
+      "id": "shortcrust-pastry",
+      "qty": 460,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "qty": 1,
+      "unit": "pcs"
+    },
+    {
+      "id": "pickle-chutney",
+      "qty": 120,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": {
+        "en": "Cook {{qty:mixed-mince}} mince with {{qty:onion}} chopped onions and {{qty:garlic}} garlic for {{time:10}}. Add {{qty:potatoes}} grated potato, 250 ml water with {{qty:stock-cubes}} stock cube, {{qty:cinnamon}} cinnamon, {{qty:cloves}} ground cloves, {{qty:dried-herbs}} savory, {{qty:salt}} salt and {{qty:black-pepper}} pepper and simmer for {{time:30}}. Stir in {{qty:breadcrumbs}} breadcrumbs and cool.",
+        "de": "Gare {{qty:mixed-mince}} Hackfleisch mit {{qty:onion}} gehackten Zwiebeln und {{qty:garlic}} Knoblauch {{time:10}}. Gib {{qty:potatoes}} geriebene Kartoffel, 250 ml Wasser mit {{qty:stock-cubes}} Brühwürfel, {{qty:cinnamon}} Zimt, {{qty:cloves}} gemahlene Nelken, {{qty:dried-herbs}} Bohnenkraut, {{qty:salt}} Salz und {{qty:black-pepper}} Pfeffer dazu und lass alles {{time:30}} köcheln. Rühre {{qty:breadcrumbs}} Semmelbrösel ein und lass die Füllung abkühlen.",
+        "es": "Cocina {{qty:mixed-mince}} de carne picada con {{qty:onion}} cebollas picadas y {{qty:garlic}} ajos {{time:10}}. Añade {{qty:potatoes}} patata rallada, 250 ml de agua con {{qty:stock-cubes}} pastilla de caldo, {{qty:cinnamon}} de canela, {{qty:cloves}} clavos molidos, {{qty:dried-herbs}} de ajedrea, {{qty:salt}} de sal y {{qty:black-pepper}} de pimienta y cuece {{time:30}}. Incorpora {{qty:breadcrumbs}} de pan rallado y deja enfriar.",
+        "fr": "Faites cuire {{qty:mixed-mince}} de viande hachée avec {{qty:onion}} oignons hachés et {{qty:garlic}} gousses d’ail {{time:10}}. Ajoutez {{qty:potatoes}} pomme de terre râpée, 250 ml d’eau avec {{qty:stock-cubes}} cube de bouillon, {{qty:cinnamon}} de cannelle, {{qty:cloves}} clous de girofle moulus, {{qty:dried-herbs}} de sarriette, {{qty:salt}} de sel et {{qty:black-pepper}} de poivre et laissez mijoter {{time:30}}. Ajoutez {{qty:breadcrumbs}} de chapelure et laissez refroidir."
+      },
+      "timerMin": 30
+    },
+    {
+      "text": {
+        "en": "Line a deep pie dish with half of the {{qty:shortcrust-pastry}} pastry, fill, cover with the rest, seal and cut vents. Brush with {{qty:eggs}} beaten egg and bake at {{temp:200}} for {{time:45}} until golden. Serve with {{qty:pickle-chutney}} fruit ketchup or chutney.",
+        "de": "Lege eine tiefe Form mit der Hälfte von {{qty:shortcrust-pastry}} Mürbeteig aus, fülle sie, decke sie mit dem restlichen Teig ab, drücke die Ränder fest und schneide Dampflöcher hinein. Mit {{qty:eggs}} verquirltem Ei bestreichen und bei {{temp:200}} {{time:45}} goldbraun backen. Mit {{qty:pickle-chutney}} Chutney servieren.",
+        "es": "Forra un molde hondo con la mitad de {{qty:shortcrust-pastry}} de masa quebrada, rellena, cubre con el resto, sella y haz cortes. Pinta con {{qty:eggs}} huevo batido y hornea a {{temp:200}} {{time:45}} hasta dorar. Sirve con {{qty:pickle-chutney}} de chutney.",
+        "fr": "Foncez un moule profond avec la moitié de {{qty:shortcrust-pastry}} de pâte brisée, garnissez, couvrez du reste, soudez et faites des cheminées. Dorez avec {{qty:eggs}} œuf battu et enfournez à {{temp:200}} {{time:45}}. Servez avec {{qty:pickle-chutney}} de ketchup aux fruits ou de chutney."
+      },
+      "timerMin": 45,
+      "tempC": 200
+    }
+  ],
+  "version": 1
+}
