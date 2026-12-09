@@ -98,5 +98,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/stuffed-peppers-mince-rice-7d64cc15.jpg",
+    "credit": "Photo: Roundhere44 / Wikimedia Commons, CC0"
+  }
 }

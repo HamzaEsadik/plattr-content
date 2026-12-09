@@ -111,5 +111,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/veloute-de-champignons-12ad087b.jpg",
+    "credit": "Photo: Redeemer|Vodesnet / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

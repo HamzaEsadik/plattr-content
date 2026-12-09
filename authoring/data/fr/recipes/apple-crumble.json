@@ -105,5 +105,9 @@
       "timerMin": 6
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/apple-crumble-8d0d5513.jpg",
+    "credit": "Photo: CharmaineZoe's Marvelous Melange / Wikimedia Commons, CC BY 2.0"
+  }
 }

@@ -92,5 +92,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/churros-con-chocolate-3f267ec1.jpg",
+    "credit": "Photo: Jorge Castro Ruso / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

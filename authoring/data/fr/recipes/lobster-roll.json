@@ -95,5 +95,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lobster-roll-3bf745c4.jpg",
+    "credit": "Photo: Lee Coursey / Wikimedia Commons, CC BY 2.0"
+  }
 }

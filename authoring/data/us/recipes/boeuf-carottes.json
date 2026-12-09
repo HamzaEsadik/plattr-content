@@ -119,5 +119,9 @@
       "timerMin": 90
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/boeuf-carottes-6ad880fd.jpg",
+    "credit": "Photo: Daderot / Wikimedia Commons, CC0"
+  }
 }

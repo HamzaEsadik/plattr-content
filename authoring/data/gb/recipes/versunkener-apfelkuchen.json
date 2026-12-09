@@ -93,5 +93,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/versunkener-apfelkuchen-6095e4af.jpg",
+    "credit": "Photo: WhatamIdoing / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

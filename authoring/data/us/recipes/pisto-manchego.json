@@ -91,5 +91,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pisto-manchego-667f3ea7.jpg",
+    "credit": "Photo: Boca Dorada / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

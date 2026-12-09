@@ -103,5 +103,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/prawn-vegetable-rice-noodles-297b5bed.jpg",
+    "credit": "Photo: PattayaPatrol / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

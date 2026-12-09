@@ -79,5 +79,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/montreal-smoked-meat-sandwich-8572de3d.jpg",
+    "credit": "Photo: Guilhem Vellut from Annecy, France / Wikimedia Commons, CC BY 2.0"
+  }
 }

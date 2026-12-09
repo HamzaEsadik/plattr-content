@@ -105,5 +105,9 @@
       "tempC": 150
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/feves-au-lard-6a2b7dc2.jpg",
+    "credit": "Photo: Amqui / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

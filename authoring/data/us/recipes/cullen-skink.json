@@ -97,5 +97,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cullen-skink-3b3c2f4b.jpg",
+    "credit": "Photo: Metukkalihis / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

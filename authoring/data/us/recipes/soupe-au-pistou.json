@@ -123,5 +123,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/soupe-au-pistou-5f11520e.jpg",
+    "credit": "Photo: Jason Clevenger / Wikimedia Commons, CC BY-SA 2.5"
+  }
 }

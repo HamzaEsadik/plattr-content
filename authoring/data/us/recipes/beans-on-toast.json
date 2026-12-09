@@ -72,5 +72,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/beans-on-toast-083d995b.jpg",
+    "credit": "Photo: CharmaineZoe's Marvelous Melange from England / Wikimedia Commons, CC BY 2.0"
+  }
 }

@@ -84,5 +84,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/jacket-potato-beans-cheese-7cb34e58.jpg",
+    "credit": "Photo: Andy Li / Wikimedia Commons, CC0"
+  }
 }

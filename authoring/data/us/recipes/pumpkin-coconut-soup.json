@@ -99,5 +99,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pumpkin-coconut-soup-8823b6fb.jpg",
+    "credit": "Photo: anagoria / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -108,5 +108,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/egg-curry-spinach-eb944e77.jpg",
+    "credit": "Photo: onlybestrecipes.com / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -121,5 +121,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/empanada-gallega-358639cc.jpg",
+    "credit": "Photo: Yoolian / Wikimedia Commons, CC0"
+  }
 }

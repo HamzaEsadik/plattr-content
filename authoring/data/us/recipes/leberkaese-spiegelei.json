@@ -98,5 +98,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/leberkaese-spiegelei-4e64f8be.jpg",
+    "credit": "Photo: Kritzolina / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

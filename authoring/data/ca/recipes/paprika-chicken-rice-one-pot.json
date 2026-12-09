@@ -94,5 +94,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/paprika-chicken-rice-one-pot-1a9e60a9.jpg",
+    "credit": "Photo: aboodi vesakaran / Unsplash, Unsplash License"
+  }
 }

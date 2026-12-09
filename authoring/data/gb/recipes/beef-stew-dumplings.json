@@ -118,5 +118,9 @@
       "timerMin": 25
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/beef-stew-dumplings-8cb248f1.jpg",
+    "credit": "Photo: Conall / Wikimedia Commons, CC BY 2.0"
+  }
 }

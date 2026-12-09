@@ -110,5 +110,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cobb-salad-8d821861.jpg",
+    "credit": "Photo: Ser Amantio di Nicolao / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -113,5 +113,9 @@
       "timerMin": 8
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/potaje-de-garbanzos-82bc036c.jpg",
+    "credit": "Photo: Toniher / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

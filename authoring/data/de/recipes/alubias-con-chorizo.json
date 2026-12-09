@@ -110,5 +110,9 @@
       "timerMin": 25
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/alubias-con-chorizo-f32a0485.jpg",
+    "credit": "Photo: Valdavia / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

@@ -104,5 +104,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-fajita-wraps-ffa03062.jpg",
+    "credit": "Photo: jeffreyw / Wikimedia Commons, CC BY 2.0"
+  }
 }

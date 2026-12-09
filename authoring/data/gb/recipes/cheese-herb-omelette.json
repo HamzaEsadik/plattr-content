@@ -85,5 +85,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cheese-herb-omelette-48f61c2e.jpg",
+    "credit": "Photo: Stripey the crab / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

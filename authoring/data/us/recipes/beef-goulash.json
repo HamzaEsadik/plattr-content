@@ -103,5 +103,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/beef-goulash-f0e4eb07.jpg",
+    "credit": "Photo: Aw58 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

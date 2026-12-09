@@ -95,5 +95,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salmon-potato-traybake-6dfcfb17.jpg",
+    "credit": "Photo: Chin tin tin / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

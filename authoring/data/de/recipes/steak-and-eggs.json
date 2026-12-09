@@ -81,5 +81,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/steak-and-eggs-c832811a.jpg",
+    "credit": "Photo: Alpha from Melbourne, Australia / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

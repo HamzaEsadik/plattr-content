@@ -126,5 +126,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pot-au-feu-2ba28b1d.jpg",
+    "credit": "Photo: Andre / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

@@ -90,5 +90,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cod-provencal-7a2e9b44.jpg",
+    "credit": "Photo: Hanna Balan / Unsplash, Unsplash License"
+  }
 }

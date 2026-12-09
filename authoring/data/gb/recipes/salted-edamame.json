@@ -52,5 +52,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salted-edamame-92cb937d.jpg",
+    "credit": "Photo: yomi955 / Wikimedia Commons, CC BY 2.0"
+  }
 }

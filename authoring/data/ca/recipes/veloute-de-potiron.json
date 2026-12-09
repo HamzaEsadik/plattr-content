@@ -101,5 +101,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/veloute-de-potiron-b20b1056.jpg",
+    "credit": "Photo: MOs810 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

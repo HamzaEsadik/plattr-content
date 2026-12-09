@@ -90,5 +90,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/sopa-de-ajo-cd1400c9.jpg",
+    "credit": "Photo: Coralma* / Wikimedia Commons, CC0"
+  }
 }

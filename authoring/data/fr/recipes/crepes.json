@@ -83,5 +83,9 @@
       "timerMin": 1
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/crepes-da992119.jpg",
+    "credit": "Photo: David Monniaux / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

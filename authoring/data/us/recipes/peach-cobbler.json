@@ -102,5 +102,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/peach-cobbler-4d9a4851.jpg",
+    "credit": "Photo: Mark Pellegrini / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

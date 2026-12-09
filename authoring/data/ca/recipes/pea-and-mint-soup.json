@@ -97,5 +97,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pea-and-mint-soup-e3374afa.jpg",
+    "credit": "Photo: Andy Li / Wikimedia Commons, CC0"
+  }
 }

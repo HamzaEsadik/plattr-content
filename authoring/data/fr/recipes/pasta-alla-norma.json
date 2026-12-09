@@ -85,5 +85,9 @@
       "timerMin": 11
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pasta-alla-norma-1bbef0d3.jpg",
+    "credit": "Photo: 8w9d / Wikimedia Commons, CC0"
+  }
 }

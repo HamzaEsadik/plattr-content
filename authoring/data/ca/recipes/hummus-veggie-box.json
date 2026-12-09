@@ -59,5 +59,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/hummus-veggie-box-4977acda.jpg",
+    "credit": "Photo: Riddhi K / Unsplash, Unsplash License"
+  }
 }

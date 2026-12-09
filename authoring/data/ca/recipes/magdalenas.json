@@ -85,5 +85,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/magdalenas-228b0221.jpg",
+    "credit": "Photo: W.carter / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

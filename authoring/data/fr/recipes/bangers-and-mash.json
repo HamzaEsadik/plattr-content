@@ -121,5 +121,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bangers-and-mash-d9c94917.jpg",
+    "credit": "Photo: Andy Li / Wikimedia Commons, CC0"
+  }
 }

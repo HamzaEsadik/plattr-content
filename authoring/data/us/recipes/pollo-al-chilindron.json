@@ -104,5 +104,9 @@
       "timerMin": 35
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pollo-al-chilindron-58ae3ec3.jpg",
+    "credit": "Photo: E4024 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -49,5 +49,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cottage-cheese-berries-7c7465b1.jpg",
+    "credit": "Photo: Zizi zi / Unsplash, Unsplash License"
+  }
 }

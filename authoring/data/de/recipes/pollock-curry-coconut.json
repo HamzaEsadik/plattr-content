@@ -99,5 +99,9 @@
       "timerMin": 7
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pollock-curry-coconut-6cbe2d8d.jpg",
+    "credit": "Photo: Asif Saleh / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

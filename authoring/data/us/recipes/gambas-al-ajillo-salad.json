@@ -90,5 +90,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gambas-al-ajillo-salad-13f884f0.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

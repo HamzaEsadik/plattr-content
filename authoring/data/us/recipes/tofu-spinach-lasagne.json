@@ -114,5 +114,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tofu-spinach-lasagne-3c8eb673.jpg",
+    "credit": "Photo: J Doll / Wikimedia Commons, CC BY 3.0"
+  }
 }

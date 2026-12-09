@@ -82,5 +82,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/galettes-completes-5b38b8be.jpg",
+    "credit": "Photo: Arnaud 25 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

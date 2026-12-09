@@ -93,5 +93,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/maple-glazed-salmon-51d2e805.jpg",
+    "credit": "Photo: Karyna Panchenko / Unsplash, Unsplash License"
+  }
 }

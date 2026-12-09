@@ -96,5 +96,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/flamiche-aux-poireaux-fa183835.jpg",
+    "credit": "Photo: Bycro / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

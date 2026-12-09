@@ -102,5 +102,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/white-bean-tomato-soup-tuscan-18f81ab7.jpg",
+    "credit": "Photo: Ithunn / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

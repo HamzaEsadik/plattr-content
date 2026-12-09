@@ -97,5 +97,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/coronation-chicken-fa691bcb.jpg",
+    "credit": "Photo: Andy Li / Wikimedia Commons, CC0"
+  }
 }

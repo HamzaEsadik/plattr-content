@@ -93,5 +93,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/buttermilk-pancakes-a59d2be2.jpg",
+    "credit": "Photo: dani from wellington, new zealand / Wikimedia Commons, CC BY 2.0"
+  }
 }

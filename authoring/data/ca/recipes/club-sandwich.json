@@ -89,5 +89,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/club-sandwich-1054537f.jpg",
+    "credit": "Photo: Peachyeung316 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

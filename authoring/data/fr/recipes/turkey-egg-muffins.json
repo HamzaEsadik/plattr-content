@@ -96,5 +96,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/turkey-egg-muffins-a08947e3.jpg",
+    "credit": "Photo: Kaitlyn Chow / Unsplash, Unsplash License"
+  }
 }

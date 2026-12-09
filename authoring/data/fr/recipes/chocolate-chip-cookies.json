@@ -93,5 +93,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chocolate-chip-cookies-17fafd99.jpg",
+    "credit": "Photo: Evan-Amos / Wikimedia Commons, Public domain"
+  }
 }

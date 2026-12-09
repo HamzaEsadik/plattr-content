@@ -71,5 +71,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/banana-oat-porridge-7639723b.jpg",
+    "credit": "Photo: Shisma / Wikimedia Commons, CC BY 4.0"
+  }
 }

@@ -85,5 +85,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tarte-au-sucre-74d8be38.jpg",
+    "credit": "Photo: Rémih / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

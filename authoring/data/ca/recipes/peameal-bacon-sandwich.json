@@ -76,5 +76,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/peameal-bacon-sandwich-4207ebdd.jpg",
+    "credit": "Photo: Leventio / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

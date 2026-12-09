@@ -133,5 +133,9 @@
       "timerMin": 25
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/navarin-d-agneau-60d4b882.jpg",
+    "credit": "Photo: TonyHagale / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

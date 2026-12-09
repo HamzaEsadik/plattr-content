@@ -65,5 +65,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/weisswurst-fruehstueck-598caf94.jpg",
+    "credit": "Photo: Burkhard Mücke / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

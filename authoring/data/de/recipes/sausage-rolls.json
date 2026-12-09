@@ -79,5 +79,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/sausage-rolls-32ae713c.jpg",
+    "credit": "Photo: Andy Li / Wikimedia Commons, CC0"
+  }
 }

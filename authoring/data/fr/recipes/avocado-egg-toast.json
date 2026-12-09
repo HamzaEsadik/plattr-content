@@ -88,5 +88,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/avocado-egg-toast-dd929164.jpg",
+    "credit": "Photo: Meg H / Wikimedia Commons, CC BY 2.0"
+  }
 }

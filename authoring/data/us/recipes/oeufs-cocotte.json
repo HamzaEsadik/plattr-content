@@ -88,5 +88,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/oeufs-cocotte-8c372b5b.jpg",
+    "credit": "Photo: Jpbrigand2 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

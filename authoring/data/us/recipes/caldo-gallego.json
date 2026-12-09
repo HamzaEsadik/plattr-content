@@ -85,5 +85,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/caldo-gallego-54fe6451.jpg",
+    "credit": "Photo: Juan Mejuto / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

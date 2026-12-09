@@ -87,5 +87,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/revuelto-de-setas-a3c8f6c5.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0"
+  }
 }

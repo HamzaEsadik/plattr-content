@@ -75,5 +75,9 @@
       "timerMin": 120
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/crema-catalana-ef327101.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0"
+  }
 }

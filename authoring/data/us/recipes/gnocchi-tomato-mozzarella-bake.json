@@ -84,5 +84,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gnocchi-tomato-mozzarella-bake-1b8e1b8a.jpg",
+    "credit": "Photo: Davide Zambelli / Wikimedia Commons, CC BY 3.0"
+  }
 }

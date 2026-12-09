@@ -83,5 +83,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/calamares-a-la-romana-26723f0d.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0"
+  }
 }

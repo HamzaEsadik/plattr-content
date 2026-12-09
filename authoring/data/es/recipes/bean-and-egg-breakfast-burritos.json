@@ -107,5 +107,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bean-and-egg-breakfast-burritos-39ee1a16.jpg",
+    "credit": "Photo: John Cummings / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

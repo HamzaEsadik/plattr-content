@@ -74,5 +74,9 @@
       "timerMin": 6
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tortilla-espanola-cf2b8e7a.jpg",
+    "credit": "Photo: Tamorlan / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

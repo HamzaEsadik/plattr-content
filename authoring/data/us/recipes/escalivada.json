@@ -90,5 +90,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/escalivada-f20bf9a8.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0"
+  }
 }

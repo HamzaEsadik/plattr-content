@@ -127,5 +127,9 @@
       "timerMin": 75
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pichelsteiner-07a5280b.jpg",
+    "credit": "Photo: Josef Türk Jun. from Reit im Winkl, Deutschland / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

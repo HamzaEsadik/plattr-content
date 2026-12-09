@@ -91,5 +91,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/egg-fried-rice-d05e4f4f.jpg",
+    "credit": "Photo: Gaurav Dhwaj Khadka / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

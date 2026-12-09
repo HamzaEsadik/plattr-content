@@ -85,5 +85,9 @@
       "tempC": 210
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/madeleines-edb76063.jpg",
+    "credit": "Photo: Bernard Leprêtre / Wikimedia Commons, CC BY-SA 2.5"
+  }
 }

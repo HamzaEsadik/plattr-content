@@ -95,5 +95,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ensaladilla-rusa-132223b9.jpg",
+    "credit": "Photo: Jacek Halicki / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

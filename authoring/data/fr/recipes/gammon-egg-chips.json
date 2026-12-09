@@ -78,5 +78,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gammon-egg-chips-1d596568.jpg",
+    "credit": "Photo: Acabashi / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

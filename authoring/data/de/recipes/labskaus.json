@@ -97,5 +97,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/labskaus-e2175886.jpg",
+    "credit": "Photo: Dr. Bernd Gross / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

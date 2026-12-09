@@ -110,5 +110,9 @@
       "timerMin": 9
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lentil-bolognese-c2b825cf.jpg",
+    "credit": "Photo: Katrin Gilger / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

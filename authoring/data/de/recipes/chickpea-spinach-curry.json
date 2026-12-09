@@ -108,5 +108,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chickpea-spinach-curry-eae8b286.jpg",
+    "credit": "Photo: Kari Sullivan from Austin, TX / Wikimedia Commons, CC BY 2.0"
+  }
 }

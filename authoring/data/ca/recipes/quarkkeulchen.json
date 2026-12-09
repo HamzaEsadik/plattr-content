@@ -107,5 +107,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/quarkkeulchen-72b904f0.jpg",
+    "credit": "Photo: Schmidti (de.wikipedia) / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

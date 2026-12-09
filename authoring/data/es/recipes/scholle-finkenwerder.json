@@ -114,5 +114,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/scholle-finkenwerder-7a91ab40.jpg",
+    "credit": "Photo: Sir James / Wikimedia Commons, CC BY 4.0"
+  }
 }

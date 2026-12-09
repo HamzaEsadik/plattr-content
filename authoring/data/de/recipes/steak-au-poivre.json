@@ -101,5 +101,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/steak-au-poivre-d019892f.jpg",
+    "credit": "Photo: Cullen328 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

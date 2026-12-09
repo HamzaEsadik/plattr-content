@@ -79,5 +79,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salmon-asparagus-dill-butter-b5b55e9f.jpg",
+    "credit": "Photo: Jessica Spengler from Brighton, United Kingdom / Wikimedia Commons, CC BY 2.0"
+  }
 }

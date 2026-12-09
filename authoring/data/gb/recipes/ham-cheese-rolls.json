@@ -69,5 +69,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ham-cheese-rolls-907052cd.jpg",
+    "credit": "Photo: Alfonso Scarpa / Unsplash, Unsplash License"
+  }
 }

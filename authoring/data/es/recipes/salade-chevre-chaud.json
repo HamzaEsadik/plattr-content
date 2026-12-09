@@ -91,5 +91,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salade-chevre-chaud-e8ab0258.jpg",
+    "credit": "Photo: Arnaud 25 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

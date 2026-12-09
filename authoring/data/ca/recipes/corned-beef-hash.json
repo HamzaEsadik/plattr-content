@@ -86,5 +86,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/corned-beef-hash-8ea37c7d.jpg",
+    "credit": "Photo: Jeremy Noble from St. Paul, United States / Wikimedia Commons, CC BY 2.0"
+  }
 }

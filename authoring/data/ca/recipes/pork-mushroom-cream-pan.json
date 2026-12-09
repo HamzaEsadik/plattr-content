@@ -98,5 +98,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pork-mushroom-cream-pan-39b6a4c4.jpg",
+    "credit": "Photo: Benreis / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -107,5 +107,9 @@
       "timerMin": 6
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/shakshuka-b22322a5.jpg",
+    "credit": "Photo: Joe Mahoney / Wikimedia Commons, CC BY 2.0"
+  }
 }

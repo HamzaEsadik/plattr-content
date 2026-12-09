@@ -136,5 +136,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/blanquette-de-veau-4d3a70f9.jpg",
+    "credit": "Photo: Arnaud 25 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

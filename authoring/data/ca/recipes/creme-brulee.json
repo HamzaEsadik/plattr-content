@@ -78,5 +78,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/creme-brulee-cbb23053.jpg",
+    "credit": "Photo: Syced / Wikimedia Commons, CC0"
+  }
 }

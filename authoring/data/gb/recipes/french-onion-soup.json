@@ -96,5 +96,9 @@
       "tempC": 220
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/french-onion-soup-100a83f8.jpg",
+    "credit": "Photo: jeffreyw / Wikimedia Commons, CC BY 2.0"
+  }
 }

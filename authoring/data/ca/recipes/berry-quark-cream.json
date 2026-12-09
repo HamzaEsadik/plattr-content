@@ -64,5 +64,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/berry-quark-cream-becb83e2.jpg",
+    "credit": "Photo: Wesual Click / Unsplash, Unsplash License"
+  }
 }

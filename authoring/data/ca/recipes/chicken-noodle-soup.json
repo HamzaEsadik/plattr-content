@@ -98,5 +98,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-noodle-soup-108619dd.jpg",
+    "credit": "Photo: Nichijyou123 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

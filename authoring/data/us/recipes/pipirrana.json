@@ -95,5 +95,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pipirrana-ed3c25ce.jpg",
+    "credit": "Photo: Paul Goyette / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

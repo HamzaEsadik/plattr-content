@@ -93,5 +93,9 @@
       "tempC": 230
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tuna-melt-73978a3d.jpg",
+    "credit": "Photo: Daderot / Wikimedia Commons, CC0"
+  }
 }

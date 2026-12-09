@@ -83,5 +83,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/smoked-mackerel-pate-655f0519.jpg",
+    "credit": "Photo: Diego Arenas de Rodrigo / Unsplash, Unsplash License"
+  }
 }

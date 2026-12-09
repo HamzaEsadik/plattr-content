@@ -75,5 +75,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/berenjenas-con-miel-64c7becb.jpg",
+    "credit": "Photo: Lagambadeoro / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

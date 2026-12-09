@@ -113,5 +113,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/borscht-e7dd04d5.jpg",
+    "credit": "Photo: NevinThompson / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

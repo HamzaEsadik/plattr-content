@@ -98,5 +98,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/oven-fish-bites-wedges-a85a0fd2.jpg",
+    "credit": "Photo: Winston Tjia / Unsplash, Unsplash License"
+  }
 }

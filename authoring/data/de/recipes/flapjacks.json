@@ -75,5 +75,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/flapjacks-6a588beb.jpg",
+    "credit": "Photo: Shisma / Wikimedia Commons, CC0"
+  }
 }

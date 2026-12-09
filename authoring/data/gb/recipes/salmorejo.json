@@ -86,5 +86,9 @@
       "timerMin": 60
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salmorejo-636b72c1.jpg",
+    "credit": "Photo: P.Lechien / Wikimedia Commons, CC0"
+  }
 }

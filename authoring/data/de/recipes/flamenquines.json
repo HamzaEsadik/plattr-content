@@ -92,5 +92,9 @@
       "timerMin": 6
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/flamenquines-ac21e71d.jpg",
+    "credit": "Photo: Kent Wang from London, United Kingdom / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

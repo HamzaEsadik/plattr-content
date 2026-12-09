@@ -104,5 +104,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/currywurst-pommes-1a3c73af.jpg",
+    "credit": "Photo: Lupus in Saxonia / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

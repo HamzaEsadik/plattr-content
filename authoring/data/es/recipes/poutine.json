@@ -98,5 +98,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/poutine-d7cd48f2.jpg",
+    "credit": "Photo: Jonathunder / Wikimedia Commons, GFDL 1.2"
+  }
 }

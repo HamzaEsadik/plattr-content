@@ -93,5 +93,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tofu-scramble-1e6cecf7.jpg",
+    "credit": "Photo: Bart Everson / Wikimedia Commons, CC BY 2.0"
+  }
 }

@@ -106,5 +106,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/oeufs-en-meurette-39c67f27.jpg",
+    "credit": "Photo: Popo le Chien / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

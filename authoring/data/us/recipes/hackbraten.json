@@ -119,5 +119,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/hackbraten-1503f617.jpg",
+    "credit": "Photo: Benreis / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

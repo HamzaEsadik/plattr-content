@@ -83,5 +83,9 @@
       "timerMin": 8
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bannock-d8a65b6f.jpg",
+    "credit": "Photo: Skorp / Wikimedia Commons, CC0"
+  }
 }

@@ -110,5 +110,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/huevos-rancheros-3cf7720f.jpg",
+    "credit": "Photo: Daderot / Wikimedia Commons, CC0"
+  }
 }

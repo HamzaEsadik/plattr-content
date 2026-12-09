@@ -90,5 +90,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bircher-muesli-f9e4aecf.jpg",
+    "credit": "Photo: VirtualSteve / Wikimedia Commons, CC BY-SA 2.5"
+  }
 }

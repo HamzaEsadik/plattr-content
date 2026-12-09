@@ -117,5 +117,9 @@
       "timerMin": 60
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/nanaimo-bars-b26e229e.jpg",
+    "credit": "Photo: Joy / Wikimedia Commons, CC BY 2.0"
+  }
 }

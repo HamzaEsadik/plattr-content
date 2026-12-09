@@ -76,5 +76,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chia-coconut-pudding-90b3d7ba.jpg",
+    "credit": "Photo: Ewelina Podrez-Siama / Wikimedia Commons, CC BY 2.0"
+  }
 }

@@ -73,5 +73,9 @@
       "tempC": 160
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/flan-b41350b3.jpg",
+    "credit": "Photo: Oleg Yunakov / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

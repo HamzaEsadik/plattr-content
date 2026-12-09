@@ -107,5 +107,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gruenkohl-kassler-82eb494d.jpg",
+    "credit": "Photo: Oliver Hallmann / Wikimedia Commons, CC BY 2.0"
+  }
 }

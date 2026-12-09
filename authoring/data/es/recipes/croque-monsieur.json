@@ -98,5 +98,9 @@
       "tempC": 220
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/croque-monsieur-f6ca2f72.jpg",
+    "credit": "Photo: Michael Brewer / Wikimedia Commons, CC BY-SA 2.5"
+  }
 }

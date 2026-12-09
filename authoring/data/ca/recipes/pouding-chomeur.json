@@ -98,5 +98,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pouding-chomeur-387983dc.jpg",
+    "credit": "Photo: TomMimo / Wikimedia Commons, CC0"
+  }
 }

@@ -67,5 +67,9 @@
       "tempC": 250
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/socca-881d1e41.jpg",
+    "credit": "Photo: Paul Downey from Berkhamsted, UK / Wikimedia Commons, CC BY 2.0"
+  }
 }

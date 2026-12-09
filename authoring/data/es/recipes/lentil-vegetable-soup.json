@@ -109,5 +109,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lentil-vegetable-soup-2789c3ac.jpg",
+    "credit": "Photo: Mx. Granger / Wikimedia Commons, CC0"
+  }
 }

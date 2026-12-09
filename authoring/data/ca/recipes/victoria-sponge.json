@@ -92,5 +92,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/victoria-sponge-74c71e41.jpg",
+    "credit": "Photo: Gordonplant / Wikimedia Commons, CC BY 2.0"
+  }
 }

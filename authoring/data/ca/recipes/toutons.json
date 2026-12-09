@@ -83,5 +83,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/toutons-8bcca405.jpg",
+    "credit": "Photo: Bigmacthealmanac / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

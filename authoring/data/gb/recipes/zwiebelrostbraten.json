@@ -104,5 +104,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/zwiebelrostbraten-43b68593.jpg",
+    "credit": "Photo: Brücke-Osteuropa / Wikimedia Commons, CC0"
+  }
 }

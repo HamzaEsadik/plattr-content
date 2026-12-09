@@ -105,5 +105,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/frikadellen-cucumber-salad-72dbafed.jpg",
+    "credit": "Photo: Silar / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

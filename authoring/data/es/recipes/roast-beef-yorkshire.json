@@ -116,5 +116,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/roast-beef-yorkshire-564115f1.jpg",
+    "credit": "Photo: Jeremy Keith (adactio) / Wikimedia Commons, CC BY 2.0"
+  }
 }

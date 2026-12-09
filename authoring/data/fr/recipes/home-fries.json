@@ -92,5 +92,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/home-fries-fb57c5c1.jpg",
+    "credit": "Photo: Marshall Astor from San Pedro, California, USA / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

@@ -98,5 +98,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/mushroom-risotto-c1957e07.jpg",
+    "credit": "Photo: Katrin Gilger / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

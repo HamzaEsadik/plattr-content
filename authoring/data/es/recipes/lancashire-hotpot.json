@@ -114,5 +114,9 @@
       "tempC": 170
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lancashire-hotpot-0014fd7c.jpg",
+    "credit": "Photo: alexcwood / Wikimedia Commons, CC BY 2.0"
+  }
 }

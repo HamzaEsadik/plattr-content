@@ -98,5 +98,9 @@
       "timerMin": 50
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pumpkin-pie-9b183976.jpg",
+    "credit": "Photo: DrKathyShaginaw / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

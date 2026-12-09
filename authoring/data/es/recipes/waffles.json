@@ -98,5 +98,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/waffles-70557535.jpg",
+    "credit": "Photo: TheCulinaryGeek / Wikimedia Commons, CC BY 2.0"
+  }
 }

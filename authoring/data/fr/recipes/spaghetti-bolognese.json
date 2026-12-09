@@ -124,5 +124,9 @@
       "timerMin": 9
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/spaghetti-bolognese-704d43fe.jpg",
+    "credit": "Photo: Triplec85 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

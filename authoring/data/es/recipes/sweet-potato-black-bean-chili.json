@@ -118,5 +118,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/sweet-potato-black-bean-chili-41988b50.jpg",
+    "credit": "Photo: Svitlana / Unsplash, Unsplash License"
+  }
 }

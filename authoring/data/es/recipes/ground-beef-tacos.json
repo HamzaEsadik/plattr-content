@@ -126,5 +126,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ground-beef-tacos-1353dd03.jpg",
+    "credit": "Photo: Larry Miller / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

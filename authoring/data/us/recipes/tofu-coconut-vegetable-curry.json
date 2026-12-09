@@ -100,5 +100,9 @@
       "timerMin": 8
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tofu-coconut-vegetable-curry-9ac3676a.jpg",
+    "credit": "Photo: Anna Korcheva / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

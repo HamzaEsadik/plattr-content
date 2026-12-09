@@ -91,5 +91,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-cacciatore-a65ffa49.jpg",
+    "credit": "Photo: Evan Joshua Swigart (TheCulinaryGeek) / Wikimedia Commons, CC BY 2.0"
+  }
 }

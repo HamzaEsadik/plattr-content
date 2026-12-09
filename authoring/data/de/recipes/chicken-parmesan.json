@@ -123,5 +123,9 @@
       "tempC": 220
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-parmesan-56359ce8.jpg",
+    "credit": "Photo: Missvain / Wikimedia Commons, CC BY 4.0"
+  }
 }

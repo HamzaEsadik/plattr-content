@@ -95,5 +95,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-broccoli-cheese-bake-69b0cfad.jpg",
+    "credit": "Photo: tengrrl from Blacksburg, VA, United States / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

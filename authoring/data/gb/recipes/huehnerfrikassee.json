@@ -117,5 +117,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/huehnerfrikassee-9dacb57e.jpg",
+    "credit": "Photo: Like_the_Grand_Canyon; derivative work: Hic et nunc / Wikimedia Commons, CC BY 2.0"
+  }
 }

@@ -109,5 +109,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ratatouille-67506fdb.jpg",
+    "credit": "Photo: Marcus Guimarães / Wikimedia Commons, CC BY 2.0"
+  }
 }

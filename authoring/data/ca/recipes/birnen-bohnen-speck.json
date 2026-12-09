@@ -93,5 +93,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/birnen-bohnen-speck-7332ef6a.jpg",
+    "credit": "Photo: Abubiju; derivative work: Regi51 / Wikimedia Commons, CC0"
+  }
 }

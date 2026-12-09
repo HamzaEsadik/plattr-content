@@ -85,5 +85,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-thighs-green-beans-a874e933.jpg",
+    "credit": "Photo: jeffreyw / Wikimedia Commons, CC BY 2.0"
+  }
 }

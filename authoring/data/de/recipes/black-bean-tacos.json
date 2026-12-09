@@ -109,5 +109,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/black-bean-tacos-4e58f0b5.jpg",
+    "credit": "Photo: Jennifer from Vancouver, Canada / Wikimedia Commons, CC BY 2.0"
+  }
 }

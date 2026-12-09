@@ -96,5 +96,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/potato-ham-gratin-fc1fc05f.jpg",
+    "credit": "Photo: MarkTraceur / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

@@ -93,5 +93,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/butter-tarts-4700294f.jpg",
+    "credit": "Photo: Didriks from Cambridge, MA, USA / Wikimedia Commons, CC BY 2.0"
+  }
 }

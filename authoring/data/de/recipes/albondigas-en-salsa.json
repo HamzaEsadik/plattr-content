@@ -116,5 +116,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/albondigas-en-salsa-a65a71dc.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

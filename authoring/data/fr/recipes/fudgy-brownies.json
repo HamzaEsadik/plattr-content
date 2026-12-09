@@ -95,5 +95,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/fudgy-brownies-6c3d01c4.jpg",
+    "credit": "Photo: See photo page / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

@@ -96,5 +96,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/kaesespaetzle-c3e877d2.jpg",
+    "credit": "Photo: Takeaway / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

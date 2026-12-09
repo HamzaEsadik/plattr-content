@@ -109,5 +109,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/matjes-hausfrauenart-fd28f7a0.jpg",
+    "credit": "Photo: Jessica from Hove, United Kingdom / Wikimedia Commons, CC BY 2.0"
+  }
 }

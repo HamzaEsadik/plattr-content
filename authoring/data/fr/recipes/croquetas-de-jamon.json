@@ -108,5 +108,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/croquetas-de-jamon-a3a2fa35.jpg",
+    "credit": "Photo: Jonathan Pincas from Leon, Spain / Wikimedia Commons, CC BY 2.0"
+  }
 }

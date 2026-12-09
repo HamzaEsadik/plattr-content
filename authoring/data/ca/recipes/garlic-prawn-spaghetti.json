@@ -98,5 +98,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/garlic-prawn-spaghetti-2a0deedd.jpg",
+    "credit": "Photo: PattayaPatrol / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

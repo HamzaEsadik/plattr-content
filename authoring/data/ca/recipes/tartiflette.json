@@ -87,5 +87,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tartiflette-db83ac1d.jpg",
+    "credit": "Photo: Arnaud 25 / Wikimedia Commons, Public domain"
+  }
 }

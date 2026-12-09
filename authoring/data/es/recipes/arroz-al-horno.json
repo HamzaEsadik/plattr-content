@@ -120,5 +120,9 @@
       "tempC": 220
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/arroz-al-horno-5f101ec0.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY 4.0"
+  }
 }

@@ -70,5 +70,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/spinach-feta-omelette-ad2a9116.jpg",
+    "credit": "Photo: David Pursehouse from Kawasaki, Japan / Wikimedia Commons, CC BY 2.0"
+  }
 }

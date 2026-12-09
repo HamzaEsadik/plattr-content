@@ -94,5 +94,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cornbread-9711175b.jpg",
+    "credit": "Photo: Zankopedia / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

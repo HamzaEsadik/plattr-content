@@ -113,5 +113,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-and-dumplings-88441527.jpg",
+    "credit": "Photo: Jonathunder / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

@@ -108,5 +108,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/saucisses-aux-lentilles-af2cc7e0.jpg",
+    "credit": "Photo: Marianne Casamance / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -114,5 +114,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gulaschsuppe-644c6219.jpg",
+    "credit": "Photo: Mic of orion / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

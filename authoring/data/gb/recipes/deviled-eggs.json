@@ -82,5 +82,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/deviled-eggs-bd7cbff1.jpg",
+    "credit": "Photo: Michele Ursino / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

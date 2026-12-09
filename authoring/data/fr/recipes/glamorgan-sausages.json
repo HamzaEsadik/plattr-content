@@ -105,5 +105,9 @@
       "timerMin": 8
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/glamorgan-sausages-61e2ce3a.jpg",
+    "credit": "Photo: Medievalist / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

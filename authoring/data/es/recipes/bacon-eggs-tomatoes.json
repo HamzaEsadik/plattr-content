@@ -70,5 +70,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bacon-eggs-tomatoes-c6da4060.jpg",
+    "credit": "Photo: Kolforn / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

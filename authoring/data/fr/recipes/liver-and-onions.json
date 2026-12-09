@@ -105,5 +105,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/liver-and-onions-b6d1f528.jpg",
+    "credit": "Photo: Daderot / Wikimedia Commons, CC0"
+  }
 }

@@ -123,5 +123,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cocido-madrileno-9d20d079.jpg",
+    "credit": "Photo: jlastras / Wikimedia Commons, CC BY 2.0"
+  }
 }

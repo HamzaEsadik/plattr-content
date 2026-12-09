@@ -87,5 +87,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/waldorf-salad-358f0490.jpg",
+    "credit": "Photo: Hennem08 / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

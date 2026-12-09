@@ -105,5 +105,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/moules-marinieres-084cf2f1.jpg",
+    "credit": "Photo: dennis and aimee jonez / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

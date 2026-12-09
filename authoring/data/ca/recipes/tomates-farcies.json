@@ -111,5 +111,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tomates-farcies-6de1bd8b.jpg",
+    "credit": "Photo: DocteurCosmos / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

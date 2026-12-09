@@ -110,5 +110,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/jaegerschnitzel-3af32016.jpg",
+    "credit": "Photo: 22Kartika / Wikimedia Commons, CC BY 3.0"
+  }
 }

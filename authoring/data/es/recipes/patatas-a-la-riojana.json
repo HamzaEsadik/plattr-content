@@ -94,5 +94,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/patatas-a-la-riojana-b7146594.jpg",
+    "credit": "Photo: Artistosteles / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

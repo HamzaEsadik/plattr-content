@@ -110,5 +110,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/sloppy-joes-0406dcec.jpg",
+    "credit": "Photo: jeffreyw / Wikimedia Commons, CC BY 2.0"
+  }
 }

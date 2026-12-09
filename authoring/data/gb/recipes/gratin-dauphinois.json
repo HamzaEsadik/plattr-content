@@ -95,5 +95,9 @@
       "tempC": 160
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gratin-dauphinois-f75c50aa.jpg",
+    "credit": "Photo: Ludovic Péron / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

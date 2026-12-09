@@ -100,5 +100,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bacalao-a-la-vizcaina-2f73329d.jpg",
+    "credit": "Photo: Jorgehdezalonso / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

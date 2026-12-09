@@ -110,5 +110,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/marmitako-b46b8c13.jpg",
+    "credit": "Photo: Núria Pueyo / Wikimedia Commons, CC BY-SA 2.5"
+  }
 }

@@ -78,5 +78,9 @@
       "timerMin": 12
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/roesti-e8fb472d.jpg",
+    "credit": "Photo: Poupou l'quourouce / Wikimedia Commons, CC BY 4.0"
+  }
 }

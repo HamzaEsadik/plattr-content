@@ -84,5 +84,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/eggs-benedict-ad0309d0.jpg",
+    "credit": "Photo: Jon Mountjoy / Wikimedia Commons, CC BY 2.0"
+  }
 }

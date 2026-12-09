@@ -95,5 +95,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/full-english-008890e4.jpg",
+    "credit": "Photo: Acabashi / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

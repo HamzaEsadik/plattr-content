@@ -106,5 +106,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/patatas-bravas-1e886040.jpg",
+    "credit": "Photo: Krista / Wikimedia Commons, CC BY 2.0"
+  }
 }

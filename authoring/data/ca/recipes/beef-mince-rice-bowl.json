@@ -93,5 +93,9 @@
       "timerMin": 7
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/beef-mince-rice-bowl-5e9c287f.jpg",
+    "credit": "Photo: Jason Leung / Unsplash, Unsplash License"
+  }
 }

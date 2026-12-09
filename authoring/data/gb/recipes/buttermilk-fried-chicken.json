@@ -120,5 +120,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/buttermilk-fried-chicken-d8877def.jpg",
+    "credit": "Photo: Pannet / Wikimedia Commons, CC BY 4.0"
+  }
 }

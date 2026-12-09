@@ -75,5 +75,9 @@
       "timerMin": 12
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bratwurst-sauerkraut-pan-24e056f8.jpg",
+    "credit": "Photo: Benreis / Wikimedia Commons, CC BY 3.0"
+  }
 }

@@ -75,5 +75,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pulpo-a-la-gallega-36218d3c.jpg",
+    "credit": "Photo: Pmazzoleni / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

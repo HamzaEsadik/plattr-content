@@ -121,5 +121,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gaisburger-marsch-cf214eaf.jpg",
+    "credit": "Photo: Fabian Reidinger (Fabian-R) / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

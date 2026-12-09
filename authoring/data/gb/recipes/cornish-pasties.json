@@ -104,5 +104,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cornish-pasties-58dfaf07.jpg",
+    "credit": "Photo: David Johnson / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

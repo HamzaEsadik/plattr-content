@@ -69,5 +69,9 @@
       "timerMin": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/mousse-au-chocolat-8d3282b7.jpg",
+    "credit": "Photo: Lu from Seattle, USA / Wikimedia Commons, CC BY 2.0"
+  }
 }

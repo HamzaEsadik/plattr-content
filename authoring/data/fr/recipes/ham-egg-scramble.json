@@ -74,5 +74,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ham-egg-scramble-cf7991f6.jpg",
+    "credit": "Photo: stu_spivack / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

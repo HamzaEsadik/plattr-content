@@ -129,5 +129,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/meatloaf-d52a07f5.jpg",
+    "credit": "Photo: Renee Comet / Wikimedia Commons, Public domain"
+  }
 }

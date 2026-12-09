@@ -127,5 +127,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-sausage-gumbo-cf078e93.jpg",
+    "credit": "Photo: Jens Ohlig / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

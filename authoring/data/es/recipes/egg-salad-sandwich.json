@@ -82,5 +82,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/egg-salad-sandwich-bd19c018.jpg",
+    "credit": "Photo: Kiwima / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

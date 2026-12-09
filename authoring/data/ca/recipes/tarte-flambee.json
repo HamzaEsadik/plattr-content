@@ -88,5 +88,9 @@
       "tempC": 250
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tarte-flambee-b012b50e.jpg",
+    "credit": "Photo: Lulu Durand / Wikimedia Commons, CC BY 2.0"
+  }
 }

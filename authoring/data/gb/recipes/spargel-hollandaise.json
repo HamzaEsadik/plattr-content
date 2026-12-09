@@ -99,5 +99,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/spargel-hollandaise-47936632.jpg",
+    "credit": "Photo: Simon Legner (simon04) / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

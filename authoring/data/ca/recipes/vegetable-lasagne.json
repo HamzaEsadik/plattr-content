@@ -120,5 +120,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/vegetable-lasagne-7886abac.jpg",
+    "credit": "Photo: Wheeler Cowperthwaite / Wikimedia Commons, CC BY 2.0"
+  }
 }

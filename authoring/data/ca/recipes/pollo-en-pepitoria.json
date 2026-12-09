@@ -121,5 +121,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pollo-en-pepitoria-335f6eb7.jpg",
+    "credit": "Photo: Tamorlan / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

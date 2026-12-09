@@ -80,5 +80,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/crustless-quiche-lorraine-08bca640.jpg",
+    "credit": "Photo: Claude Humbert / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

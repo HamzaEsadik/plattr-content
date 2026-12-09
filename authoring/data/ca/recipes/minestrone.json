@@ -116,5 +116,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/minestrone-2c8b2f22.jpg",
+    "credit": "Photo: Katrin Morenz from Aachen, Deutschland / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

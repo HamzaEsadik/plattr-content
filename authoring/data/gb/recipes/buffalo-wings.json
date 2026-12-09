@@ -102,5 +102,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/buffalo-wings-00295877.jpg",
+    "credit": "Photo: stef yau / Wikimedia Commons, CC BY 2.0"
+  }
 }

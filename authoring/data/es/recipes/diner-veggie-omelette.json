@@ -90,5 +90,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/diner-veggie-omelette-4bc2f158.jpg",
+    "credit": "Photo: TriptaG / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

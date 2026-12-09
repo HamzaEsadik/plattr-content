@@ -96,5 +96,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bratwurst-sauerkraut-mash-ec19aca5.jpg",
+    "credit": "Photo: JIP / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

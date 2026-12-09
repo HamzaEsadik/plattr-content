@@ -103,5 +103,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/courgette-lasagne-beef-b8aaa2a1.jpg",
+    "credit": "Photo: Benoît Prieur / Wikimedia Commons, CC0"
+  }
 }

@@ -96,5 +96,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/date-squares-6f064315.jpg",
+    "credit": "Photo: Marchije / Wikimedia Commons, CC0"
+  }
 }

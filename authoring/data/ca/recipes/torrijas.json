@@ -83,5 +83,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/torrijas-c72b19e6.jpg",
+    "credit": "Photo: Javier Lastras from España/Spain / Wikimedia Commons, CC BY 2.0"
+  }
 }

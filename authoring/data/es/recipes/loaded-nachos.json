@@ -103,5 +103,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/loaded-nachos-2934266e.jpg",
+    "credit": "Photo: Mack Male from Edmonton, AB, Canada / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

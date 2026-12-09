@@ -80,5 +80,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gougeres-383366eb.jpg",
+    "credit": "Photo: Jules Morgan from Montreal, Canada / Wikimedia Commons, CC BY 2.0"
+  }
 }

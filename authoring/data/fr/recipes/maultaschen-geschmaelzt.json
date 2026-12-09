@@ -92,5 +92,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/maultaschen-geschmaelzt-d8b58818.jpg",
+    "credit": "Photo: Brücke-Osteuropa; derivative work MagentaGreen / Wikimedia Commons, CC0"
+  }
 }

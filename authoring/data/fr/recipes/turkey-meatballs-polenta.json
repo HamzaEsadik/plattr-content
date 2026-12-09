@@ -100,5 +100,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/turkey-meatballs-polenta-7414a63c.jpg",
+    "credit": "Photo: Jen Arrr / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

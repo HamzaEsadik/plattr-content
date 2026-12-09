@@ -122,5 +122,9 @@
       "timerMin": 6
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/maritime-seafood-chowder-cca4b322.jpg",
+    "credit": "Photo: Benreis / Wikimedia Commons, CC BY 3.0"
+  }
 }

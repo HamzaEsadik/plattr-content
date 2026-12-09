@@ -101,5 +101,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/flaedlesuppe-38a544af.jpg",
+    "credit": "Photo: Kritzolina / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

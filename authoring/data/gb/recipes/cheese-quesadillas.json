@@ -104,5 +104,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cheese-quesadillas-e7a8c32b.jpg",
+    "credit": "Photo: Daderot / Wikimedia Commons, CC0"
+  }
 }

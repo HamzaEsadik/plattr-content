@@ -73,5 +73,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pesto-pasta-salad-6262cf8f.jpg",
+    "credit": "Photo: Whitney from Chicago, IL / Wikimedia Commons, CC BY 2.0"
+  }
 }

@@ -92,5 +92,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/briam-10c70950.jpg",
+    "credit": "Photo: Christin568 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

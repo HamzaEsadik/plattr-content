@@ -98,5 +98,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/american-apple-pie-e336fde8.jpg",
+    "credit": "Photo: stu_spivack / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

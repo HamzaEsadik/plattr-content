@@ -127,5 +127,9 @@
       "timerMin": 10
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-tikka-masala-926e79c6.jpg",
+    "credit": "Photo: Lance Vanlewen / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -116,5 +116,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-and-leek-pie-635a6974.jpg",
+    "credit": "Photo: Neodymium+Nd / Wikimedia Commons, CC BY 4.0"
+  }
 }

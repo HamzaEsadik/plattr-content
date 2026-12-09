@@ -101,5 +101,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/shrimp-and-grits-5a35c2f0.jpg",
+    "credit": "Photo: Jason Riedy / Wikimedia Commons, CC BY 2.0"
+  }
 }

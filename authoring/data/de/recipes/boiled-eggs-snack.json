@@ -52,5 +52,9 @@
       "timerMin": 9
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/boiled-eggs-snack-47a409a1.jpg",
+    "credit": "Photo: Anton Nikolov / Unsplash, Unsplash License"
+  }
 }

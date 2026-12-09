@@ -126,5 +126,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-enchiladas-8fac8f5d.jpg",
+    "credit": "Photo: Missvain / Wikimedia Commons, CC BY 4.0"
+  }
 }

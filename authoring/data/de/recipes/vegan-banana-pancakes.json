@@ -76,5 +76,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/vegan-banana-pancakes-d953e6e5.jpg",
+    "credit": "Photo: Veganbaking.net from USA / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

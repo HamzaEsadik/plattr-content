@@ -101,5 +101,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/brandade-de-morue-c149cbb2.jpg",
+    "credit": "Photo: Eugene Kim / Wikimedia Commons, CC BY 2.0"
+  }
 }

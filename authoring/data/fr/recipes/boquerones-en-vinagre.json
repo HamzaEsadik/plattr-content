@@ -79,5 +79,9 @@
       "timerMin": 240
     }
   ],
-  "version": 2
+  "version": 3,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/boquerones-en-vinagre-fb2cf3a1.jpg",
+    "credit": "Photo: Kent Wang / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

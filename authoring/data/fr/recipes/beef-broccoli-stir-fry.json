@@ -98,5 +98,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/beef-broccoli-stir-fry-c899948b.jpg",
+    "credit": "Photo: jeffreyw / Wikimedia Commons, CC BY 2.0"
+  }
 }

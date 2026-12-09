@@ -65,5 +65,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chorizo-a-la-sidra-787b1e33.jpg",
+    "credit": "Photo: Lu from Seattle, USA / Wikimedia Commons, CC BY 2.0"
+  }
 }

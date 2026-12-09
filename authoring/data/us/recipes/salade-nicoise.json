@@ -110,5 +110,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salade-nicoise-222245d4.jpg",
+    "credit": "Photo: cyclonebill from Copenhagen, Denmark / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

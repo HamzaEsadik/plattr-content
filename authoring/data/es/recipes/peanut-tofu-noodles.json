@@ -90,5 +90,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/peanut-tofu-noodles-4453cbb6.jpg",
+    "credit": "Photo: USDA / Wikimedia Commons, Public domain"
+  }
 }

@@ -93,5 +93,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/bread-and-butter-pudding-059bb9e9.jpg",
+    "credit": "Photo: NemesisAT / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

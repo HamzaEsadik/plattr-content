@@ -85,5 +85,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/smoked-salmon-potato-salad-ef704f65.jpg",
+    "credit": "Photo: Jpatokal / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

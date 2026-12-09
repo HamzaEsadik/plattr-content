@@ -93,5 +93,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salmon-creamed-spinach-6cae76a9.jpg",
+    "credit": "Photo: PattayaPatrol / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

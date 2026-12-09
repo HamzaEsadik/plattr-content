@@ -76,5 +76,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/huevos-rotos-2c2cff0c.jpg",
+    "credit": "Photo: Krista / Wikimedia Commons, CC BY 2.0"
+  }
 }

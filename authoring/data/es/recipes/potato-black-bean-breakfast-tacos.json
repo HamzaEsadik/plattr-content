@@ -112,5 +112,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/potato-black-bean-breakfast-tacos-bb519af5.jpg",
+    "credit": "Photo: Michael Rivera / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

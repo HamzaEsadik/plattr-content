@@ -98,5 +98,9 @@
       "tempC": 220
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pissaladiere-fe99d7e8.jpg",
+    "credit": "Photo: Arnaud 25 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

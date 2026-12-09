@@ -100,5 +100,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/polish-cabbage-mushroom-stew-027a2393.jpg",
+    "credit": "Photo: Colin Cameron from Edinburgh, Scotland / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

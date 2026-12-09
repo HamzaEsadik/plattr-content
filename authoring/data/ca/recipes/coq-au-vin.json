@@ -137,5 +137,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/coq-au-vin-575a942f.jpg",
+    "credit": "Photo: MattHucke at en.wikipedia / Wikimedia Commons, CC BY 2.5"
+  }
 }

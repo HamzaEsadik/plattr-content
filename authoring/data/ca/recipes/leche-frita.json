@@ -87,5 +87,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/leche-frita-693dadc0.jpg",
+    "credit": "Photo: deramaenrama (Flickr) / Wikimedia Commons, CC BY 2.0"
+  }
 }

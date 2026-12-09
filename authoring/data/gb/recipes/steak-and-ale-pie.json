@@ -125,5 +125,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/steak-and-ale-pie-ad635beb.jpg",
+    "credit": "Photo: Alpha / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

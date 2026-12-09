@@ -105,5 +105,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/mushroom-goulash-c728e8e1.jpg",
+    "credit": "Photo: Dai López / Unsplash, Unsplash License"
+  }
 }

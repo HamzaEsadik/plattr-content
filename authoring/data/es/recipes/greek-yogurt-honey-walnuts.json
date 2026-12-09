@@ -49,5 +49,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/greek-yogurt-honey-walnuts-7b0d95da.jpg",
+    "credit": "Photo: cyclonebill / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

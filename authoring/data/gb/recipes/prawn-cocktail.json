@@ -92,5 +92,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/prawn-cocktail-1b4ad2a2.jpg",
+    "credit": "Photo: See photo page / Wikimedia Commons, Public domain"
+  }
 }

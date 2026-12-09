@@ -118,5 +118,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/red-lentil-dal-a5ea6ca6.jpg",
+    "credit": "Photo: Gaurav Dhwaj Khadka / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

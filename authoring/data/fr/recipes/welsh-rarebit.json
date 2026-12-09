@@ -92,5 +92,9 @@
       "tempC": 230
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/welsh-rarebit-7bc93d62.jpg",
+    "credit": "Photo: stef yau / Wikimedia Commons, CC BY 2.0"
+  }
 }

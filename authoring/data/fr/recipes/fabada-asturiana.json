@@ -107,5 +107,9 @@
       "timerMin": 150
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/fabada-asturiana-5669f940.jpg",
+    "credit": "Photo: Amanda Coutinho from São Paulo, Brasil / Wikimedia Commons, CC BY 2.0"
+  }
 }

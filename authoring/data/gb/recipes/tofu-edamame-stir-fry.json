@@ -86,5 +86,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tofu-edamame-stir-fry-7042be3a.jpg",
+    "credit": "Photo: See photo page / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

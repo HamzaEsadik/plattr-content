@@ -85,5 +85,9 @@
       "timerMin": 6
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/schupfnudeln-sauerkraut-ec3649d6.jpg",
+    "credit": "Photo: MarkusHagenlocher / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

@@ -107,5 +107,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/stuffed-aubergines-lentils-275f5279.jpg",
+    "credit": "Photo: BiHVolim / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

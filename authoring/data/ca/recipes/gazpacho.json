@@ -81,5 +81,9 @@
       "timerMin": 120
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/gazpacho-6c06e39f.jpg",
+    "credit": "Photo: Bocadorada / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

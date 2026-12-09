@@ -124,5 +124,9 @@
       "timerMin": 12
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salisbury-steak-4d3452f4.jpg",
+    "credit": "Photo: Robert Loescher / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

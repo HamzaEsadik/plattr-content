@@ -95,5 +95,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ploughmans-lunch-a8c1a5dd.jpg",
+    "credit": "Photo: Clothahump / Wikimedia Commons, Public domain"
+  }
 }

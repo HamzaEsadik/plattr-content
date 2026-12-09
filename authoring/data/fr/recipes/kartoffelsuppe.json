@@ -120,5 +120,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/kartoffelsuppe-a2804b34.jpg",
+    "credit": "Photo: Dr. Bernd Gross / Wikimedia Commons, CC BY-SA 3.0 de"
+  }
 }

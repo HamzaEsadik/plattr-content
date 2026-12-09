@@ -88,5 +88,9 @@
       "timerMin": 12
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-rice-soup-lunch-1595665c.jpg",
+    "credit": "Photo: robin.norwood / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

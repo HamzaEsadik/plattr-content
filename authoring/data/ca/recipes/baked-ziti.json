@@ -117,5 +117,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/baked-ziti-7ff45dfb.jpg",
+    "credit": "Photo: Prayitno / Wikimedia Commons, CC BY 2.0"
+  }
 }

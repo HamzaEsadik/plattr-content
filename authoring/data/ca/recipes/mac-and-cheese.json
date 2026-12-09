@@ -110,5 +110,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/mac-and-cheese-978deb2a.jpg",
+    "credit": "Photo: Scott Veg / Wikimedia Commons, CC BY 2.0"
+  }
 }

@@ -93,5 +93,9 @@
       "timerMin": 8
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/espinacas-con-garbanzos-c59d1d35.jpg",
+    "credit": "Photo: Tamorlan / Wikimedia Commons, CC BY 3.0"
+  }
 }

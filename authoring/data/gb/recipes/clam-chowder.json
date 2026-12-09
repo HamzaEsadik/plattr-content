@@ -117,5 +117,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/clam-chowder-6a1aa799.jpg",
+    "credit": "Photo: Jon Sullivan / Wikimedia Commons, Public domain"
+  }
 }

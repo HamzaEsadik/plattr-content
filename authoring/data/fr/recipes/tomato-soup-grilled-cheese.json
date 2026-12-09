@@ -93,5 +93,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tomato-soup-grilled-cheese-9c7bde85.jpg",
+    "credit": "Photo: William Stadtwald Demchick / Wikimedia Commons, CC BY 3.0"
+  }
 }

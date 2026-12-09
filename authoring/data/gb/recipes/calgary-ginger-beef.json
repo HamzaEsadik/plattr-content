@@ -120,5 +120,9 @@
       "timerMin": 2
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/calgary-ginger-beef-184695a9.jpg",
+    "credit": "Photo: Mack Male / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

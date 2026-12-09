@@ -103,5 +103,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tuna-tomato-pasta-8dbd7c26.jpg",
+    "credit": "Photo: Julien Seguinot from Lille, France / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

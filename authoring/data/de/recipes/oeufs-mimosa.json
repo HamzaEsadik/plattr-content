@@ -78,5 +78,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/oeufs-mimosa-581b7f73.jpg",
+    "credit": "Photo: Marshall Astor from San Pedro, United States / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

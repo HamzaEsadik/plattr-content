@@ -99,5 +99,9 @@
       "tempC": 220
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/scones-ab10a758.jpg",
+    "credit": "Photo: Jonathan Rolande from Worthing, England / Wikimedia Commons, CC BY 2.0"
+  }
 }

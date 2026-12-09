@@ -85,5 +85,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/kippers-poached-eggs-1ed82a12.jpg",
+    "credit": "Photo: Ben Welsh / Wikimedia Commons, CC0"
+  }
 }

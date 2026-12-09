@@ -104,5 +104,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cod-au-gratin-08ed48b3.jpg",
+    "credit": "Photo: Rafael Rodrigues / Unsplash, Unsplash License"
+  }
 }

@@ -93,5 +93,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/forelle-muellerin-ad5a94e8.jpg",
+    "credit": "Photo: Andreas Prinz - Pralinerie.de / Wikimedia Commons, CC BY 3.0"
+  }
 }

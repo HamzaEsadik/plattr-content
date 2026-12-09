@@ -100,5 +100,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/scotch-broth-b4794c2f.jpg",
+    "credit": "Photo: bnhsu / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

@@ -110,5 +110,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pork-schnitzel-potato-salad-c0440a20.jpg",
+    "credit": "Photo: Burkhard Mücke / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -100,5 +100,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/blueberry-muffins-d9db6e95.jpg",
+    "credit": "Photo: SKopp / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

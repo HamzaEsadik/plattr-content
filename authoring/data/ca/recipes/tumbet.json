@@ -96,5 +96,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tumbet-1efb1b4d.jpg",
+    "credit": "Photo: Paucabot / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

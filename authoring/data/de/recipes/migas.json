@@ -98,5 +98,9 @@
       "timerMin": 12
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/migas-4fb75501.jpg",
+    "credit": "Photo: Schumi4ever / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

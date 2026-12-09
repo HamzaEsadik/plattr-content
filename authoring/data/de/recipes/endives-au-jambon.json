@@ -114,5 +114,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/endives-au-jambon-f5a9fd4f.jpg",
+    "credit": "Photo: Vincent van Zeijst / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

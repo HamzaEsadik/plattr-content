@@ -65,5 +65,9 @@
       "timerMin": 120
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/frozen-yogurt-berry-bark-ed6cf8d7.jpg",
+    "credit": "Photo: Oatmealover / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

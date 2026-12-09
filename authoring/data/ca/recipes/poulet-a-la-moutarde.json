@@ -97,5 +97,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/poulet-a-la-moutarde-13d70f3d.jpg",
+    "credit": "Photo: Joelk75 / Wikimedia Commons, CC BY 2.0"
+  }
 }

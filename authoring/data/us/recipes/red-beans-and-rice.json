@@ -114,5 +114,9 @@
       "timerMin": 45
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/red-beans-and-rice-bb1d0ea9.jpg",
+    "credit": "Photo: Arnold Gatilao from Fremont, CA, USA / Wikimedia Commons, CC BY 2.0"
+  }
 }

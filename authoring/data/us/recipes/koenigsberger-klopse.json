@@ -127,5 +127,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/koenigsberger-klopse-04ccf3d5.jpg",
+    "credit": "Photo: Rainer Zenz / Wikimedia Commons, Public domain"
+  }
 }

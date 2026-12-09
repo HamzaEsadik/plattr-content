@@ -110,5 +110,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/creamy-chicken-leek-pasta-2372d5a6.jpg",
+    "credit": "Photo: Pixzolo Photography / Unsplash, Unsplash License"
+  }
 }

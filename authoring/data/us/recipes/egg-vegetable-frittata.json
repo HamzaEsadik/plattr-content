@@ -92,5 +92,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/egg-vegetable-frittata-cf2e0f77.jpg",
+    "credit": "Photo: Ty Feague / Unsplash, Unsplash License"
+  }
 }

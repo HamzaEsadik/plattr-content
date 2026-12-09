@@ -111,5 +111,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pate-au-saumon-d8f25cfc.jpg",
+    "credit": "Photo: David Foodphototasty / Unsplash, Unsplash License"
+  }
 }

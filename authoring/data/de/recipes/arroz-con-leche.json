@@ -77,5 +77,9 @@
       "timerMin": 60
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/arroz-con-leche-9dffc629.jpg",
+    "credit": "Photo: Juan Emilio Prades Bel / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

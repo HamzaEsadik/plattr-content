@@ -67,5 +67,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/roasted-paprika-chickpeas-68e2d694.jpg",
+    "credit": "Photo: Physicistjedi / Wikimedia Commons, Public domain"
+  }
 }

@@ -92,5 +92,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/potatoes-herb-quark-9682cc90.jpg",
+    "credit": "Photo: Dr. Bernd Gross / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

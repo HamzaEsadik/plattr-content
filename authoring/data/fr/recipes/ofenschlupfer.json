@@ -93,5 +93,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ofenschlupfer-bd0049ce.jpg",
+    "credit": "Photo: Pohled 111 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

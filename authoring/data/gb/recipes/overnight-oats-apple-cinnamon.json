@@ -81,5 +81,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/overnight-oats-apple-cinnamon-e7f626fb.jpg",
+    "credit": "Photo: Naghme Kn / Unsplash, Unsplash License"
+  }
 }

@@ -80,5 +80,9 @@
       "timerMin": 60
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ajoblanco-c0b79124.jpg",
+    "credit": "Photo: Popo le Chien / Wikimedia Commons, CC0"
+  }
 }

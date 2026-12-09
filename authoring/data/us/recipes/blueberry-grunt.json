@@ -98,5 +98,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/blueberry-grunt-233b9ff7.jpg",
+    "credit": "Photo: Leslie Seaton from Seattle, WA, USA / Wikimedia Commons, CC BY 2.0"
+  }
 }

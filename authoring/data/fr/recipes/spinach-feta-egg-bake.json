@@ -76,5 +76,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/spinach-feta-egg-bake-cb22a06b.jpg",
+    "credit": "Photo: David B Townsend / Unsplash, Unsplash License"
+  }
 }

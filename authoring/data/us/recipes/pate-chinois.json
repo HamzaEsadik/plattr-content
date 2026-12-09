@@ -106,5 +106,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pate-chinois-d1989fd5.jpg",
+    "credit": "Photo: TheSpooler / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

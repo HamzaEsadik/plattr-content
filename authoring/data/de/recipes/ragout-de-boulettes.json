@@ -118,5 +118,9 @@
       "timerMin": 15
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/ragout-de-boulettes-f37bbace.jpg",
+    "credit": "Photo: Elena Leya / Unsplash, Unsplash License"
+  }
 }

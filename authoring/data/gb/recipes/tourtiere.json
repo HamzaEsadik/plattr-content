@@ -120,5 +120,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tourtiere-c25d6257.jpg",
+    "credit": "Photo: Jibi44 / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

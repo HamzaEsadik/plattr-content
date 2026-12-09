@@ -98,5 +98,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/chicken-caesar-wrap-eeeaefbf.jpg",
+    "credit": "Photo: Mx. Granger / Wikimedia Commons, CC0"
+  }
 }

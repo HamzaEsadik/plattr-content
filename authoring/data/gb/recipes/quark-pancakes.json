@@ -84,5 +84,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/quark-pancakes-c308845f.jpg",
+    "credit": "Photo: Off-shell / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -109,5 +109,9 @@
       "tempC": 200
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/huevos-a-la-flamenca-3dcf3f97.jpg",
+    "credit": "Photo: Calliopejen1 / Wikimedia Commons, CC BY-SA 3.0"
+  }
 }

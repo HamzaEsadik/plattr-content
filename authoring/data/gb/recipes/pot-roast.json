@@ -132,5 +132,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/pot-roast-276659ba.jpg",
+    "credit": "Photo: Mark Miller / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

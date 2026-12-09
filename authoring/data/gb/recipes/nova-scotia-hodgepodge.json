@@ -99,5 +99,9 @@
       "timerMin": 5
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/nova-scotia-hodgepodge-908cf7d5.jpg",
+    "credit": "Photo: cogdogblog / Wikimedia Commons, CC0"
+  }
 }

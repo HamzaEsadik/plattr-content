@@ -109,5 +109,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/coconut-chicken-curry-f7017d8d.jpg",
+    "credit": "Photo: Daderot / Wikimedia Commons, CC0"
+  }
 }

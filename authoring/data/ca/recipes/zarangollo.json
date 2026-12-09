@@ -81,5 +81,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/zarangollo-645980f2.jpg",
+    "credit": "Photo: Tamorlan / Wikimedia Commons, CC BY 3.0"
+  }
 }

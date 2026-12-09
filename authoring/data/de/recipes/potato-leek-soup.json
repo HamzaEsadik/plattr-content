@@ -101,5 +101,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/potato-leek-soup-60704ef8.jpg",
+    "credit": "Photo: Vegan Feast Catering / Wikimedia Commons, CC BY 2.0"
+  }
 }

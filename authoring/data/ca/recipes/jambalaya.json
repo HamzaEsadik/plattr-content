@@ -118,5 +118,9 @@
       "timerMin": 20
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/jambalaya-555351e5.jpg",
+    "credit": "Photo: Arnold Gatilao / Wikimedia Commons, CC BY 2.0"
+  }
 }

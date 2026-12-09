@@ -99,5 +99,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/salade-lyonnaise-29517a69.jpg",
+    "credit": "Photo: Kui-Doraku / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

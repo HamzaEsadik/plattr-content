@@ -50,5 +50,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/apple-peanut-butter-slices-f0e451fe.jpg",
+    "credit": "Photo: Aasiya Khan / Unsplash, Unsplash License"
+  }
 }

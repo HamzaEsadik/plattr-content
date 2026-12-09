@@ -116,5 +116,9 @@
       "timerMin": 4
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/fish-and-chips-2930969c.jpg",
+    "credit": "Photo: Charles Haynes from Bangalore, India / Wikimedia Commons, CC BY-SA 2.0"
+  }
 }

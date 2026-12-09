@@ -101,5 +101,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/cheeseburgers-ea38c4e1.jpg",
+    "credit": "Photo: Renee Comet / Wikimedia Commons, Public domain"
+  }
 }

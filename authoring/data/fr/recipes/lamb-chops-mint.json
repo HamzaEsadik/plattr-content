@@ -95,5 +95,9 @@
       "timerMin": 3
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lamb-chops-mint-a89138ef.jpg",
+    "credit": "Photo: CharmaineZoe's Marvelous Melange from England / Wikimedia Commons, CC BY 2.0"
+  }
 }

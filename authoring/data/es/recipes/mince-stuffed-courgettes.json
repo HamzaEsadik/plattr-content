@@ -95,5 +95,9 @@
       "tempC": 190
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/mince-stuffed-courgettes-8bd036c1.jpg",
+    "credit": "Photo: Schnobby / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

@@ -88,5 +88,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lemon-dill-salmon-rice-e08a0a1a.jpg",
+    "credit": "Photo: BlessNathan / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

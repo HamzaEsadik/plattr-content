@@ -113,5 +113,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/halifax-donair-8b6b3f73.jpg",
+    "credit": "Photo: Morgan from Montreal, Quebec, Canada / Wikimedia Commons, CC BY 2.0"
+  }
 }

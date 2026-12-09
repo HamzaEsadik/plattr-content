@@ -107,5 +107,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/toad-in-the-hole-d89eae70.jpg",
+    "credit": "Photo: Robert Gibert / Wikimedia Commons, Public domain"
+  }
 }

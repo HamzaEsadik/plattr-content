@@ -107,5 +107,9 @@
       "tempC": 180
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/tian-provencal-29925e22.jpg",
+    "credit": "Photo: Arnaud 25 / Wikimedia Commons, CC BY-SA 4.0"
+  }
 }

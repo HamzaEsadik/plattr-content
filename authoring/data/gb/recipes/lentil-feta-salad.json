@@ -86,5 +86,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lentil-feta-salad-52831f19.jpg",
+    "credit": "Photo: Benoît Prieur / Wikimedia Commons, CC0"
+  }
 }

@@ -101,5 +101,9 @@
       "timerMin": 30
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/lentil-soup-spanish-5cba1326.jpg",
+    "credit": "Photo: Jonathan Pincas from Leon, Spain / Wikimedia Commons, CC BY 2.0"
+  }
 }

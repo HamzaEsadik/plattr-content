@@ -72,5 +72,9 @@
       }
     }
   ],
-  "version": 1
+  "version": 2,
+  "photo": {
+    "url": "https://hamzaesadik.github.io/plattr-content/photos/peanut-banana-smoothie-534e89d5.jpg",
+    "credit": "Photo: Ourlibrary / Wikimedia Commons, CC0"
+  }
 }
