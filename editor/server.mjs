@@ -139,7 +139,7 @@ async function rawBody(request, limit) {
   return Buffer.concat(chunks);
 }
 
-/** Any image macOS can read (JPEG, PNG, HEIC…) becomes a 1200 px JPEG named after its content. */
+/** Any image macOS can read (JPEG, PNG, HEIC…) becomes a 1600 px JPEG named after its content. */
 function savePhoto(recipeId, bytes) {
   const work = path.join(tmpdir(), `plattr-photo-${process.pid}-${Date.now()}`);
   mkdirSync(work, { recursive: true });
@@ -147,7 +147,7 @@ function savePhoto(recipeId, bytes) {
     const input = path.join(work, 'input');
     const output = path.join(work, 'photo.jpg');
     writeFileSync(input, bytes);
-    const converted = spawnSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '80', '-Z', '1200', input, '--out', output], { encoding: 'utf8' });
+    const converted = spawnSync('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '80', '-Z', '1600', input, '--out', output], { encoding: 'utf8' });
     if (converted.status !== 0 || !existsSync(output)) throw new Error('This file is not an image macOS can open.');
     const jpeg = readFileSync(output);
     const name = `${recipeId}-${createHash('sha256').update(jpeg).digest('hex').slice(0, 8)}.jpg`;

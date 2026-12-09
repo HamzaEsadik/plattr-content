@@ -59,7 +59,7 @@ computed from the ingredients, and the `highProtein`, `lowCalorie` and `quick` l
 from it.
 
 Photos: open a recipe and drop a photo on the Photo box (JPEG, PNG or iPhone HEIC). The editor
-resizes it to 1200 px, saves it in `public/photos/` under a name that changes with the picture,
+resizes it to 1600 px, saves it in `public/photos/` under a name that changes with the picture,
 and fills in its address. Save the recipe, then publish. With "every country" ticked, the same
 recipe in the other countries gets the photo too.
 
